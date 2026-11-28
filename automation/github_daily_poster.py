@@ -449,9 +449,10 @@ def deals_line(src):
     """Black Friday - Cyber Monday 2026: one line pointing at /r/deals (deals_page.py, every
     price drop we verified on today's chart). Empty outside Nov 25-30."""
     d = today_str()
-    if not ("2026-11-25" <= d <= "2026-11-30"):
+    if not ("2026-11-25" <= d <= "2026-12-01"):
         return ""
-    return f"🏷️ Black Friday: home deals we price-tracked ourselves → goldenhomeproject.com/r/deals?src={src}"
+    event = "Black Friday" if d < "2026-11-28" else "Cyber Monday"
+    return f"🏷️ {event}: home deals we price-tracked ourselves → goldenhomeproject.com/r/deals?src={src}"
 
 
 def build_description(title, products, tag, channel="yt"):

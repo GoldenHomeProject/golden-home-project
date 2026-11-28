@@ -35,6 +35,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOCIAL = ROOT / "social"
 OUT = SOCIAL / "price_drops.json"
+SALE = ("2026-11-20", "2026-12-02")      # BF/CM 2026: compare against prices before it began
+PRESALE = ("2026-11-01", "2026-11-20")   # [start, end)
 
 
 def price_val(p) -> float | None:
@@ -119,7 +121,14 @@ def find_drops(hist: dict, min_pct: float) -> list[dict]:
         # the all-time high); with fewer than 3 of those, the most recent prior price.
         cutoff = (dt.date.fromisoformat(latest) - dt.timedelta(days=14)).isoformat()
         prior = [r for r in rows[:-1] if r["date"] >= cutoff]
-        if len(prior) >= 3:
+        # 2026-11-28: by Black Friday the 14-day window was mostly sale prices, so real
+        # Cyber Monday deals stopped counting (69 drops 11/24 -> 8 on 11/28). During the
+        # sale window the reference is the pre-sale median (Nov 1-19), our own observations.
+        pre = [r for r in rows[:-1] if PRESALE[0] <= r["date"] < PRESALE[1]]
+        if SALE[0] <= latest <= SALE[1] and len(pre) >= 3:
+            ref, basis = statistics.median(r["price"] for r in pre), "pre-sale median"
+            since = pre[0]["date"]
+        elif len(prior) >= 3:
             ref, basis = statistics.median(r["price"] for r in prior), "14-day median"
             since = prior[0]["date"]
         elif prior:

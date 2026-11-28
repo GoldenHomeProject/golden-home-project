@@ -74,10 +74,11 @@ def recent_videos() -> list[dict]:
 def deals_box() -> str:
     """Nov 25-30 2026: the link-in-bio page leads with /r/deals (deals_page.py)."""
     d = datetime.now().strftime("%Y-%m-%d")
-    if not ("2026-11-24" <= d <= "2026-11-30"):
+    if not ("2026-11-24" <= d <= "2026-12-01"):
         return ""
+    event = "Black Friday" if d < "2026-11-28" else "Cyber Monday"
     return ('<a class="vp-card" href="/r/deals?src=ig" style="border-color:#d4a745;margin-bottom:20px">'
-            '<span class="vp-date">Black Friday</span>'
+            f'<span class="vp-date">{event}</span>'
             '<span class="vp-hook">Home deals we price-tracked ourselves</span>'
             '<span class="vp-name">Best-sellers below their usual price this week, checked every morning</span>'
             '<span class="vp-btn">See the deals &rarr;</span></a>\n')

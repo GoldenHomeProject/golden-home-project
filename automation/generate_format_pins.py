@@ -386,7 +386,8 @@ def gift_season() -> bool:
 
 def deals_window() -> bool:
     d = datetime.now()
-    return d.month == 11 and 25 <= d.day <= 30          # Black Friday - Cyber Monday 2026
+    # Black Friday - Cyber Monday 2026 (Amazon's Cyber Monday deals run through Dec 1)
+    return (d.month == 11 and d.day >= 25) or (d.month == 12 and d.day <= 1)
 
 
 def _gift_collage(v, headline, tiles, out):
@@ -431,7 +432,9 @@ def build_deals(items, pin_id, v, out):
         it = on.get(asin)
         if not it:
             continue
-        rows.append({"type": it["name"], "why": f"About {d['pct']:.0f}% below its 2-week price",
+        why = ("below its early-Nov price" if d.get("basis") == "pre-sale median"
+               else "below its 2-week price")
+        rows.append({"type": it["name"], "why": f"About {d['pct']:.0f}% {why}",
                      "band": f"Now {price_band(str(d.get('now'))).lower()}", "asin": asin})
     if len(rows) < 3:
         print(f"  [fmt] deals: only {len(rows)} verified drops on chart products - skipping")
@@ -443,11 +446,12 @@ def build_deals(items, pin_id, v, out):
     types = (got or {}).get("types") or []
     for r, t in zip(rows, types):
         r["type"] = t
-    _draw(pf.room_cart, v, "black friday deals", "Home organization deals this week",
+    event = "Cyber Monday" if datetime.now().strftime("%m-%d") >= "11-28" or datetime.now().month == 12 else "Black Friday"
+    _draw(pf.room_cart, v, f"{event.lower()} deals", "Home organization deals this week",
           [{k: r[k] for k in ("type", "why", "band")} for r in rows[:5]],
           "Verified price drops, check the listing", out)
     return dict(asin=rows[0]["asin"], board="Home Organization Finds",
-                title="Black Friday Home Organization Deals: Verified Price Drops",
+                title=f"{event} Home Organization Deals: Verified Price Drops",
                 desc=("Home organization picks whose Amazon price really dropped this week: "
                       + ", ".join(r["type"] for r in rows[:5]) + ". Prices move fast; check the "
                       "current price before you buy."), tag="deal", ai=False,
