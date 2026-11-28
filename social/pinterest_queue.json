@@ -11918,14 +11918,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-11-28-B00LS9UD2M.png",
     "queued_at": "2026-11-28T11:10:32.874382Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "Clear Waterproof Liner, $9.98",
     "recharted": true,
     "variant": "B",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-11-28T14:41:51Z"
   },
   {
     "id": "pin-2026-11-28-B0F332CCLK",
