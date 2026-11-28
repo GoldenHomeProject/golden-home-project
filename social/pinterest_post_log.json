@@ -4341,6 +4341,20 @@
       "pin_id": "pin-2026-10-30-B09TRDT1KF",
       "board": "Bedroom Storage & Bedding",
       "link": "https://www.amazon.com/dp/B09TRDT1KF?tag=ghpbranda-20&ascsubtag=pinterest_brandA"
+    },
+    {
+      "ts": "2026-11-28T14:40:26Z",
+      "action": "board_fallback",
+      "pin_id": "pin-2026-11-28-B0F332CCLK",
+      "wanted": "Bedroom Storage & Bedding",
+      "used": "Home Organization Finds"
+    },
+    {
+      "ts": "2026-11-28T14:40:37Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-11-28-B0F332CCLK",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B0F332CCLK?tag=ghpbranda-20&ascsubtag=pinterest_brandA"
     }
   ]
 }
