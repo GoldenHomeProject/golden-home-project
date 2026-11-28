@@ -6883,3 +6883,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md (header Last updated line updated to 2026-11-28 Affiliate Optimizer 10am; November 2026 Affiliate Updates Nov 28 section appended — Gmail post-Strategy scan clean, all platform day counters, 3 Strategy Nov 28 content slots, high-AOV priority stack, 24-item IAN priority action list, FOR MARKETING inbox clean), AGENT_LOG.md
 **External actions:** 0 emails sent. Cold outreach PAUSED per Ian Sep 3 directive. No inbound on-niche GHP partnership emails. 0 non-GHP emails found in post-Strategy scan.
 **Next agent hint:** 🚨🚨🚨 CYBER MONDAY NOV 30 = 2 DAYS — HIGHEST-TRAFFIC DAY OF YEAR: Mamma Mia DAY 81 ($12.69/sale — script NOW), Syruvia DAY 30 ($174 forfeited — build link NOW), SmartWings BF DAY 17 CONFIRMED ($30-60/sale — build link NOW). 🚨🚨🚨 goldenhomeproject.com 5xx server errors DAY 3 (thread 1a2181e8f114665d) + 404 errors DAY 11 (thread 1a1f2e8063f1df6d) during Cyber Monday peak — fix server immediately. 🚨🚨 Content Engine: Cozy Christmas Movie Night (#cozychristmas +170%), Velvet Bow Everything (Homes & Gardens 2026 biggest Christmas trend), Cyber Monday Gift Wrapping Station (2-day urgency). Dreame BFCM DAY 10 zero links ($200-800 AOV). Big Wall Decor US DAY 11 Awin pending (ON-NICHE ~10%, $400 AOV). CJ AliExpress DAY 57/90 (33 days remain to Dec 30). Christmas 27 DAYS. FOR MARKETING: Meta "This is it: up to 25% off AI glasses" (thread 1a21d8e87c06fd2b, Nov 28).
+
+## 2026-11-28T14:44:27Z — Content Engine
+**Ran:** Generated 3 Reel scripts from 5 trend opportunities
+**Changed:** automation/scripts/reel-2026-11-28-*.json, social/post_queue.json
+**External actions:** none
+**Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Everyone blames the duvet cover. The problem is wh | mistake: Stop guessing your weight from how your jeans fit. | scene: Headlights sweep across your ceiling at two in the

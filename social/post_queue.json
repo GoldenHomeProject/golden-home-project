@@ -11124,5 +11124,77 @@
     "keyword": "NIGHTLIGHT",
     "queued_at": "2026-11-27T17:06:20.252888Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-11-28_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-28-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Everyone blames the duvet cover. The problem is what's inside it.\n\nA duvet cover can look flat and empty no matter how nice it is if what's stuffed inside doesn't fill it out. Thin or clumped fill leaves the corners sagging and the middle looking deflated. That gap between cover and insert is usually the real issue.\n\nThe Bedsure Comforter Duvet Insert is made to fill a duvet cover edge to edge so the corners actually hold their shape. Close to eighty thousand people have rated it 4.7 stars.\n\nThe bed goes from flat and lumpy to full and even, for about $35.\n\nComment DUVET and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Bedsure Comforter Duvet Insert",
+      "dm_keyword": "DUVET",
+      "amazon_asin": "B07YKLSMFM",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07YKLSMFM?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Everyone blames the duvet cover. The problem is what's inside it."
+  },
+  {
+    "name": "reel_2026-11-28_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-28-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop guessing your weight from how your jeans fit.\n\nJeans lie. They stretch, shrink, and feel different depending on the dryer, so using them as a gauge just leaves you guessing week to week. Most people don't own a scale at all, or theirs got shoved in a closet years ago because the dial was hard to read.\n\nA digital body weight bathroom scale takes the guesswork out with a clear readout instead of a dial you have to squint at. It's a small, simple habit to add back into the bathroom routine.\n\nYou get an actual number instead of a hunch, and at about $17 it's an easy thing to keep by the tub.\n\nComment WEIGHT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Etekcity Digital Body Weight Bathroom Scale",
+      "dm_keyword": "WEIGHT",
+      "amazon_asin": "B01HI1W1V4",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01HI1W1V4?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop guessing your weight from how your jeans fit."
+  },
+  {
+    "name": "reel_2026-11-28_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-28-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Headlights sweep across your ceiling at two in the morning.\n\nMost curtains are made to look good, not to actually block light. Streetlights, headlights, and early sunrise slip in through thin fabric and around the edges of the panel.\n\nThese NICETOWN panels are a hundred percent blackout, built to block light and heat and help cut outside noise. Close to eighty thousand people rate them 4.8 stars.\n\nThat's a genuinely dark, quieter bedroom for about $24 for the pair.\n\nComment INCH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "NICETOWN White 100% Blackout Curtains 84 inch Long for Bedroom 2 Pieces | Thermal Insulated, Noise Reducing, Heat Blocki",
+      "dm_keyword": "INCH",
+      "amazon_asin": "B077RPXSF3",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B077RPXSF3?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": "https://www.amazon.com/dp/B077RPXSF3?tag=goldenhomep0a-20"
+    },
+    "hook": "Headlights sweep across your ceiling at two in the morning."
   }
 ]

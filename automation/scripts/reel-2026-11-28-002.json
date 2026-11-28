@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-11-28T14:44:27.079838Z",
+  "date": "2026-11-28",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop guessing your weight from how your jeans fit.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a person buttoning jeans in a bathroom mirror, looking unsure, morning light",
+      "on_screen_text": "Stop guessing from your jeans",
+      "voiceover": "Stop guessing your weight from how your jeans fit."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A dusty old dial bathroom scale pushed into the back corner of a closet, hand reaching to pull it out",
+      "on_screen_text": "Jeans stretch, dials lie",
+      "voiceover": "Jeans stretch and shrink, and the old dial scale in the closet is too hard to read anyway, so most people just stop checking."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Bare feet stepping onto a slim digital bathroom scale on tile floor, screen lighting up",
+      "on_screen_text": "A clear number, every time",
+      "voiceover": "A digital body weight bathroom scale swaps the dial for a clear readout, so you know the number instead of guessing at it."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of hands setting the scale down flat next to a bathtub, screen visible",
+      "on_screen_text": "Rated 4.7 by hundreds of thousands",
+      "voiceover": "This one's rated four point seven stars by over three hundred thousand people, and it runs about seventeen dollars."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person stepping off the scale and smiling slightly while glancing at the display, bright bathroom",
+      "on_screen_text": "Comment WEIGHT for the link",
+      "voiceover": "A real number beats a guess from your jeans every time. Comment WEIGHT and I'll send the link."
+    }
+  ],
+  "caption": "Stop guessing your weight from how your jeans fit.\n\nJeans lie. They stretch, shrink, and feel different depending on the dryer, so using them as a gauge just leaves you guessing week to week. Most people don't own a scale at all, or theirs got shoved in a closet years ago because the dial was hard to read.\n\nA digital body weight bathroom scale takes the guesswork out with a clear readout instead of a dial you have to squint at. It's a small, simple habit to add back into the bathroom routine.\n\nYou get an actual number instead of a hunch, and at about $17 it's an easy thing to keep by the tub.\n\nComment WEIGHT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "A digital body weight bathroom scale takes the guesswork out with a clear readout instead of a dial you have to squint at. It's a small, simple habit to add back into the bathroom routine.",
+  "affiliate_strategy": {
+    "primary_product": "Etekcity Digital Body Weight Bathroom Scale",
+    "dm_keyword": "WEIGHT",
+    "amazon_asin": "B01HI1W1V4",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B01HI1W1V4?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
