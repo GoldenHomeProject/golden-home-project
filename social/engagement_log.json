@@ -4,11 +4,11 @@
     "lifetime_follows": 26,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-11-28T1404Z",
+    "last_session": "outreach-2026-11-28T1806Z",
     "blocked_at": null,
-    "last_updated": "2026-11-28T14:06:15Z",
-    "total_actions": 808,
-    "lifetime_dms": 38,
+    "last_updated": "2026-11-28T18:07:12Z",
+    "total_actions": 809,
+    "lifetime_dms": 39,
     "lifetime_comments_outbound": 101
   },
   "actions": [
@@ -45863,6 +45863,15 @@
       "post_url": "https://www.instagram.com/neatmethod/p/DgNagVAF_MB/",
       "text": "Cute hooks for a mudroom but I'd add a shallow bench or ottoman under them\u2014shoes never make it to the floor otherwise in our house.",
       "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-11-28T18:07:12Z",
+      "action": "dm_sent",
+      "target": "breathing.room.home",
+      "session": "outreach-2026-11-28T1806Z",
+      "body_chars": 734,
+      "thread_url": "https://www.instagram.com/breathing.room.home/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
