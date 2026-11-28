@@ -6889,3 +6889,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-11-28-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Everyone blames the duvet cover. The problem is wh | mistake: Stop guessing your weight from how your jeans fit. | scene: Headlights sweep across your ceiling at two in the
+
+## 2026-11-28T16:02:21Z — Reel Producer
+**Ran:** Rendered 0/0 MP4s for 2026-11-28
+**Changed:** none
+**External actions:** none
+**Next agent hint:** No new Reels today — IG Poster should use backlog
