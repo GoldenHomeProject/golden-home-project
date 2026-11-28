@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-11-28 (Strategy & Outreach 9am)
+# Last updated: 2026-11-28 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -6222,3 +6222,92 @@ Mamma Mia 24-30% DAY 78 UNBREAKABLE ($12.69/sale, Thanksgiving TOMORROW + BFCM D
 
 **FOR MARKETING DEPT / IAN — not GHP (Nov 28, Strategy & Outreach 9am):**
 - **Meta "This is it: up to 25% off AI glasses"** (email@marketing.metamail.com, thread 1a21d8e87c06fd2b, 2026-11-28) — Meta AI glasses continued BF campaign. NOT GHP per SCOPE GUARD. No reply sent.
+
+### November 2026 Affiliate Updates (updated 2026-11-28 Affiliate Optimizer 10am):
+**BFCM DAY 10 — CYBER SATURDAY. Cyber Monday NOV 30 = 2 DAYS. Christmas = 27 DAYS.**
+
+**Built on:** Strategy & Outreach 14:00 UTC Nov 28 (Gmail: 1 new Meta AI glasses BF email thread 1a21d8e87c06fd2b FOR MARKETING/IAN; 0 on-niche GHP emails; 3 content slots: Cozy Christmas Movie Night #cozychristmas +170%, Oversized Velvet Bow Everything Homes & Gardens confirmed biggest 2026 Christmas trend, Cyber Monday Gift Wrapping Station 2-day urgency; Gater DAY 42 LONGEST 2026 GAP EVER confirmed; 3 Amazon picks). No Email Monitor entry found for Nov 28 — Strategy & Outreach agent covered Gmail scan.
+
+**Gmail post-Strategy scan (since ~14:00 UTC Nov 28):** 0 new emails — inbox CLEAN. Cold outreach PAUSED per Ian Sep 3 directive. 0 emails sent. 0 on-niche GHP partnership emails.
+
+**PLATFORM STATUS (BFCM DAY 10, Cyber Saturday, Cyber Monday NOV 30 = 2 DAYS, Christmas 27 DAYS):**
+
+**1. AMAZON goldenhomep0a-20 ACTIVE:**
+- BFCM DAY 10 — Cyber Saturday; elevated BFCM bounties and category commissions in effect
+- Cyber Monday NOV 30 = 2 DAYS (peak Amazon purchase day of year)
+- 🚨🚨🚨 goldenhomeproject.com 5xx SERVER ERRORS DAY 3 (thread 1a2181e8f114665d, Nov 26 13:49Z) + 404 errors DAY 11 UNRESOLVED (thread 1a1f2e8063f1df6d, Nov 19) — TWO indexing problems blocking Google index during BFCM Cyber Saturday + Cyber Monday 2 DAYS. Fix server immediately.
+
+**2. IMPACT.COM (Publisher ID 7104029):**
+- **Mamma Mia 24-30% — DAY 81 UNBREAKABLE** ($12.69/sale avg, Cyber Monday 2 DAYS = HIGHEST URGENCY EVER, ZERO content in GHP history. After-first hook = 6,037-view avg. Revenue math: $49 × 27% = $13.23/sale vs Amazon $1.96 = 6.75× multiplier per sale.)
+- **Syruvia 20% — DAY 30 ZERO LINKS** (est. $174.00 TOTAL FORFEITED at $5.80/day × 30 days; BFCM LIVE; candle warmer lamp $29, bamboo drawer dividers)
+- **SmartWings BF — DAY 17 CONFIRMED ACTIVE** (10% sitewide, 15% off orders $1,500+, FREE shipping, confirmed via email thread 1a21c7e9d010e1f6 Nov 27; $30-60/sale; tracking links UNBUILT; Publisher ID 7104029)
+- **Dreame BFCM — DAY 10 ZERO LINKS** ($200-800 AOV, 5%+; robot vacuum BFCM = highest-AOV category; zero GHP content ever)
+- **YEEDI — DAY 26 BFCM ZERO LINKS** (robot vacuum companion to Dreame; BFCM live)
+- **Promeed 12% — DAY 51 OVERDUE** (silk pillowcase + CoolRest; free sample comparison offer pending; contact via Impact platform messaging)
+- **Best Choice Products 15% — 1-click pre-approved, unactioned** (IAN: Join via Impact dashboard)
+- **Nanoleaf — NEW unactioned, BFCM live** (IAN: evaluate niche/commission via Impact dashboard)
+- **Riley Home — NEW unactioned** (IAN: evaluate via Impact dashboard)
+- **Campaign Logos — NEW niche-unknown** (IAN: check niche via Impact dashboard before accepting)
+
+**3. CJ AFFILIATE:**
+- **AliExpress dormancy — DAY 57 of 90** (33 days remain to ~Dec 30 deadline; must reactivate within window; AliExpress CID 7711902, 9% interior/garden)
+- Wayfair 7% applied Sep 30 — no commission confirmed; CJ dormancy risk ongoing
+
+**4. AWIN:**
+- **Rewarx 50% — DAY 75 IAN-BLOCKED** (highest commission rate in entire portfolio; recurring; Awin Advertiser ID 129153)
+- **Homary $96/sale — DAY 62 IAN-BLOCKED** (Lauren replied Sep 29 offering 6%→12% via Awin merchant 91447; IAN: Awin express signup + affiliate ID to Lauren at affiliate@homary.com)
+- **Big Wall Decor US — DAY 11 pending IAN acceptance** (ON-NICHE ~10%, $400 AOV, holiday bonus active; Awin browser dashboard)
+- **Promeed HerbalRX 20% — pending browser accept** (Awin merchant 100833)
+- **Tribesigns — pending accept** (industrial bookshelves/home office desks, ON-NICHE, $80-200 AOV)
+- **SimpleProject — pending accept** (eco-friendly bathroom remodel $200-700, ON-NICHE, merchant 99013)
+- **OKUN — pending accept**
+- **CozySpiritStudio — pending accept** (merchant 130331)
+
+**NEW STRATEGY NOV 28 CONTENT SLOTS:**
+1. **Cozy Christmas Movie Night Corner** — #cozychristmas +170% TikTok (TikTok Holiday Report 2026), bedding confirmed GHP August sales category, Cyber Monday 2-day urgency, under $55, ZERO GHP coverage, `goldenhomep0a-20`
+2. **Oversized Velvet Bow Christmas ("Bow Everything")** — Homes & Gardens/Ideal Home 2026 "biggest Christmas trend" editorial consensus, peak Pinterest save window OPEN, under $45, ZERO GHP coverage, `goldenhomep0a-20`
+3. **Cyber Monday Gift Wrapping Station** — Cyber Monday NOV 30 = 2 DAYS urgency format, zero-waste gifting trending, Pinterest gift wrapping saves surge, under $50, ZERO GHP coverage, ZERO competitor (Gater DAY 42), `goldenhomep0a-20`
+
+**HIGH-AOV CONTENT PRIORITY STACK (Nov 28, rank order):**
+1. Mamma Mia couch cover DAY 81 ($12.69/sale — Cyber Monday 2 DAYS = PEAK URGENCY EVER)
+2. Syruvia kitchen accessories DAY 30 ($174 forfeited — BFCM LIVE)
+3. SmartWings smart shades DAY 17 CONFIRMED LIVE ($30-60/sale — build Impact tracking link)
+4. Dreame robot vacuum DAY 10 ($200-800 AOV, BFCM, 5%+ — build Impact tracking link)
+5. Cozy Christmas Movie Night (bedding GHP confirmed, Cyber Monday 2 DAYS — script NOW)
+6. Cyber Monday Gift Wrapping Station (pure 2-day urgency window — script NOW)
+7. Oversized Velvet Bow Everything (Homes & Gardens biggest 2026 Christmas trend — peak NOW)
+8. Big Wall Decor US DAY 11 Awin (~10%, $400 AOV, holiday bonus)
+9. Homary DAY 62 IAN-BLOCKED ($96/sale highest single-sale in portfolio)
+10. Rewarx 50% DAY 75 IAN-BLOCKED (highest commission rate)
+11. YEEDI BFCM DAY 26 (zero links — build Impact tracking)
+12. CJ AliExpress dormancy DAY 57/90 (33 days remain to Dec 30)
+
+**IAN PRIORITY ACTION LIST (Nov 28 Affiliate Optimizer — 24 items):**
+  1. 🚨🚨🚨 Fix goldenhomeproject.com 5xx server errors (DAY 3, thread 1a2181e8f114665d) + 404 errors (DAY 11, thread 1a1f2e8063f1df6d) — Cyber Monday 2 DAYS is highest-traffic event of year.
+  2. 🚨🚨🚨 Mamma Mia: Content Engine script NOW (DAY 81, $12.69/sale, Cyber Monday 2-day urgency format; after-first hook with "last chance before Monday" CTA).
+  3. 🚨🚨🚨 Syruvia: build Impact tracking link NOW (DAY 30, $174 forfeited; candle warmer + kitchen accessories BFCM angle, goldenhomep0a-20 secondary fallback).
+  4. 🚨🚨🚨 SmartWings: build Impact tracking link (DAY 17, Publisher ID 7104029; 10% sitewide, 15% off $1,500+, FREE shipping — CONFIRMED LIVE).
+  5. 🚨🚨 Dreame: build Impact tracking link (DAY 10, $200-800 AOV, 5%+; Cyber Monday 2 DAYS = robot vacuum peak deal window).
+  6. 🚨🚨 Content Engine: script Cozy Christmas Movie Night Corner NOW (bedding, #cozychristmas +170%, Cyber Monday 2-day urgency, `goldenhomep0a-20`).
+  7. 🚨🚨 Content Engine: script Cyber Monday Gift Wrapping Station NOW (2-day urgency, Kraft paper + washi tape + twine, `goldenhomep0a-20`).
+  8. 🚨🚨 Content Engine: script Oversized Velvet Bow Everything (Homes & Gardens biggest 2026 Christmas trend confirmed, peak Pinterest save window OPEN, `goldenhomep0a-20`).
+  9. Accept Big Wall Decor US via Awin browser dashboard (DAY 11, ON-NICHE, ~10%, $400 AOV, holiday bonus).
+  10. Accept Rewarx via Awin browser dashboard (ID 129153, DAY 75, 50% recurring — highest rate in portfolio).
+  11. Contact Lauren at Homary (affiliate@homary.com) + complete Awin express signup (DAY 62, $96/sale — highest single-sale revenue).
+  12. Accept Promeed HerbalRX via Awin browser dashboard (merchant 100833, 20% commission).
+  13. Accept Tribesigns via Awin browser dashboard (industrial shelving/desks, ON-NICHE, $80-200 AOV).
+  14. Accept SimpleProject via Awin browser dashboard (bathroom remodel, ON-NICHE, merchant 99013).
+  15. Accept OKUN + CozySpiritStudio (merchant 130331) via Awin browser dashboard.
+  16. Best Choice Products: click Join via Impact dashboard (1-click pre-approved, 15%).
+  17. YEEDI: build Impact tracking link (DAY 26, BFCM robot vacuum — pairs with Dreame content).
+  18. Promeed 12%: contact via Impact platform messaging for free pillowcase sample (NOT by email — notifications@outreach.impact.com failed Sep 19).
+  19. CJ AliExpress: log into publishers.cj.com to verify/maintain active status (DAY 57/90, 33 days remain to ~Dec 30 deadline).
+  20. Nanoleaf: evaluate niche/commission via Impact dashboard (BFCM live, unactioned — if home lighting/smart home, accept).
+  21. Riley Home: evaluate via Impact dashboard (unactioned).
+  22. Campaign Logos: check niche via Impact dashboard before accepting (niche unknown).
+  23. Enter Pinterest Festive Challenge ($300 prize, ON-NICHE holiday/cozy decor, thread 1a209955673c608b).
+  24. Decline Nebulyft via Impact dashboard (OFF-NICHE beauty device, flagged Sep 24, unactioned).
+
+**FOR MARKETING DEPT / IAN — not GHP (Nov 28, Affiliate Optimizer 10am):**
+- Gmail post-Strategy scan 14:00 UTC Nov 28: 0 new emails — inbox CLEAN. No new non-GHP emails to log.
+- Previously logged by Strategy & Outreach Nov 28: **Meta "This is it: up to 25% off AI glasses"** (email@marketing.metamail.com, thread 1a21d8e87c06fd2b, 2026-11-28, NOT GHP, no reply sent).
