@@ -287,5 +287,29 @@
     "band": "Under $10"
    }
   ]
+ },
+ "MEALS": {
+  "date": "2026-11-28",
+  "reel": "v2-deals-20261128-1120.mp4",
+  "page": "https://goldenhomeproject.com/r/meals",
+  "format": "deals",
+  "posted": false,
+  "items": [
+   {
+    "asin": "B079M8FPTW",
+    "type": "Food Storage Containers",
+    "band": "Under $25"
+   },
+   {
+    "asin": "B0113UZJE2",
+    "type": "Kitchen Scale",
+    "band": "Under $10"
+   },
+   {
+    "asin": "B0C3QZ7SNF",
+    "type": "Sink Sponge Organizer",
+    "band": "Under $15"
+   }
+  ]
  }
 }
