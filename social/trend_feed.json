@@ -1,131 +1,131 @@
 {
-  "generated_at": "2026-11-27T14:38:20.503472Z",
-  "date": "2026-11-27",
+  "generated_at": "2026-11-28T13:51:28.907105Z",
+  "date": "2026-11-28",
   "opportunities": [
     {
       "rank": 1,
       "product_category": "couch/sofa covers",
-      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "specific_product": "Mamma Mia Covers waterproof stretch sofa slipcover",
       "brand": "Mamma Mia Covers",
       "target_price": "$42",
-      "transformation_hook": "$42 cover hides pet stains before Thanksgiving guests walk in",
-      "before_state": "faded, pet-hair-covered, stained couch cushions that embarrass hosts",
-      "after_state": "crisp, tailored-looking slipcovered sofa that looks brand new in under 10 minutes",
+      "transformation_hook": "Hid my pet-hair couch for $42 before Black Friday guests showed up",
+      "before_state": "Worn, pet-hair-covered, stained couch with sagging cushions dragging down the whole living room",
+      "after_state": "Crisp, tailored-looking sofa in a fresh neutral tone that matches the cozy denim-sofa living room trend",
       "buyer_intent_keywords": [
         "couch cover for pets",
-        "waterproof sofa cover",
-        "stretch couch cover black friday",
+        "waterproof sofa slipcover",
+        "stretch couch cover",
         "pet hair couch cover",
-        "slipcover for sectional"
-      ],
-      "scores": {
-        "trend": 9,
-        "transformation": 10,
-        "affiliate": 9,
-        "intent": 9
-      },
-      "composite_score": 37,
-      "why_now": "Black Friday week plus imminent holiday hosting is driving a surge in couch-cover and quick-furniture-fix searches, and Mamma Mia pays the highest commission in the lineup."
-    },
-    {
-      "rank": 2,
-      "product_category": "bathroom storage",
-      "specific_product": "over-the-toilet tiered space-saver storage rack",
-      "brand": "Amazon generic",
-      "target_price": "$39",
-      "transformation_hook": "$39 rack turns a cramped bathroom into a spa-style storage wall",
-      "before_state": "cluttered counter and floor with towels, toiletries, and toilet paper stacked haphazardly",
-      "after_state": "tiered over-toilet shelving with neatly folded towels and baskets for an instant spa look",
-      "buyer_intent_keywords": [
-        "over the toilet storage",
-        "small bathroom organization ideas",
-        "bathroom shelf space saver",
-        "toilet storage rack",
-        "bathroom storage black friday"
-      ],
-      "scores": {
-        "trend": 7,
-        "transformation": 9,
-        "affiliate": 10,
-        "intent": 7
-      },
-      "composite_score": 33,
-      "why_now": "HGTV's Pinterest content on filling the empty space above the toilet is surfacing right as Black Friday bathroom-organization deals peak."
-    },
-    {
-      "rank": 3,
-      "product_category": "carpet & upholstery cleaner",
-      "specific_product": "portable carpet and upholstery deep cleaner (Hoover AllOut Lux-style)",
-      "brand": "Amazon generic",
-      "target_price": "$179",
-      "transformation_hook": "$179 machine lifts years of stains before the holiday guests arrive",
-      "before_state": "dingy, stained carpet and furniture with visible tracked-in dirt and pet marks",
-      "after_state": "bright, streak-free carpet and upholstery ready for a house full of holiday guests",
-      "buyer_intent_keywords": [
-        "carpet cleaner black friday deal",
-        "best carpet cleaner for pet stains",
-        "upholstery cleaner machine",
-        "deep clean carpet before holidays",
-        "hoover carpet cleaner sale"
+        "sofa cover black friday deal"
       ],
       "scores": {
         "trend": 8,
-        "transformation": 8,
-        "affiliate": 8,
-        "intent": 8
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 9
       },
-      "composite_score": 32,
-      "why_now": "Apartment Therapy is actively pushing the Hoover AllOut Lux for pre-holiday hosting cleanup, and Black Friday is the peak week for vacuum and carpet-cleaner deals."
+      "composite_score": 37,
+      "why_now": "Black Friday is today, Pinterest's cozy-living-room/denim-sofa trend is peaking, and Mamma Mia's 24-30% commission makes it the highest-value pick to push hard right now."
     },
     {
-      "rank": 4,
-      "product_category": "kitchen prep tools",
-      "specific_product": "Syruvia multi-use kitchen gadget set",
-      "brand": "Syruvia",
-      "target_price": "$19",
-      "transformation_hook": "$19 tool set turns slow holiday prep into a 10-minute job",
-      "before_state": "cluttered counter with mismatched dull peelers, graters, and prep tools slowing down cooking",
-      "after_state": "streamlined prep station with one sharp multi-tool set speeding through holiday meal prep",
+      "rank": 2,
+      "product_category": "portable carpet & upholstery spot cleaner",
+      "specific_product": "Compact pet-stain carpet spot cleaner (Hoover AllOut Lux style)",
+      "brand": "Amazon generic",
+      "target_price": "$39",
+      "transformation_hook": "$39 machine erased the wine stain before Thanksgiving guests ever saw it",
+      "before_state": "Dingy carpet with visible pet and spill stains right before hosting season",
+      "after_state": "Spotless, refreshed carpet and rug ready for a house full of holiday guests",
       "buyer_intent_keywords": [
-        "best kitchen gadgets 2026",
-        "vegetable peeler amazon favorite",
-        "holiday cooking prep tools",
-        "kitchen gadgets black friday deal",
-        "easy kitchen tools for prep"
+        "portable carpet cleaner",
+        "pet stain remover machine",
+        "upholstery spot cleaner",
+        "carpet cleaner before guests",
+        "best carpet cleaner for pets"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 9,
+        "affiliate": 9,
+        "intent": 9
+      },
+      "composite_score": 35,
+      "why_now": "Apartment Therapy's pin today explicitly ties a carpet cleaner to pre-hosting prep, and it's landing in the thick of Black Friday deal-shopping urgency."
+    },
+    {
+      "rank": 3,
+      "product_category": "bathroom storage organizer",
+      "specific_product": "Over-the-toilet tiered storage shelf with baskets",
+      "brand": "Amazon generic",
+      "target_price": "$59",
+      "transformation_hook": "Turned my dead bathroom space into storage for $59",
+      "before_state": "Cramped bathroom with clutter piled on the toilet tank and counter, no real storage",
+      "after_state": "Styled tiered shelving above the toilet with matching baskets, instantly doubling storage",
+      "buyer_intent_keywords": [
+        "over the toilet storage",
+        "small bathroom organization",
+        "bathroom space saver shelf",
+        "over toilet shelf ideas",
+        "tiny bathroom storage"
       ],
       "scores": {
         "trend": 7,
-        "transformation": 7,
+        "transformation": 8,
         "affiliate": 9,
-        "intent": 8
+        "intent": 7
       },
       "composite_score": 31,
-      "why_now": "Real Simple is actively pushing viral cheap kitchen gadgets like the Spring Chef peeler right in the Thanksgiving-to-Christmas cooking window."
+      "why_now": "HGTV's pin today is literally about filling the empty space above the toilet, putting this exact transformation in front of the aesthetic-trend audience right now."
+    },
+    {
+      "rank": 4,
+      "product_category": "entryway/mudroom storage furniture",
+      "specific_product": "Best Choice Products entryway storage bench with cubbies",
+      "brand": "Best Choice Products",
+      "target_price": "$110",
+      "transformation_hook": "Chaotic shoe pile to guest-ready mudroom for $110",
+      "before_state": "Shoes, coats, and bags dumped in a pile by the front door",
+      "after_state": "Organized bench with cubbies, baskets, and coat hooks that greets holiday guests cleanly",
+      "buyer_intent_keywords": [
+        "entryway storage bench",
+        "mudroom organizer furniture",
+        "shoe storage bench with hooks",
+        "small entryway organization",
+        "mudroom laundry combo ideas"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 8,
+        "intent": 7
+      },
+      "composite_score": 30,
+      "why_now": "HGTV's mudroom/laundry storage pin is live today and holiday guest season is pushing a surge in entryway-cleanup searches."
     },
     {
       "rank": 5,
-      "product_category": "bed pillows",
-      "specific_product": "Eli & Elm side sleeper neck-support pillow",
-      "brand": "Eli & Elm",
-      "target_price": "$36",
-      "transformation_hook": "$36 pillow fixed my neck pain and made my bed look hotel-ready",
-      "before_state": "flat, lumpy mismatched pillows and nightly neck and shoulder pain for side sleepers",
-      "after_state": "supportive, fluffed matching pillow stack with visibly better neck alignment and hotel-bed styling",
+      "product_category": "kitchen gadget & drawer organization",
+      "specific_product": "Syruvia kitchen tool set with organizer caddy",
+      "brand": "Syruvia",
+      "target_price": "$34",
+      "transformation_hook": "$34 fixed my junk-drawer kitchen before holiday cooking season",
+      "before_state": "Overstuffed, mismatched utensil drawer that makes holiday meal prep a mess",
+      "after_state": "Clean counter caddy with matching Syruvia tools, open and ready for holiday cooking",
       "buyer_intent_keywords": [
-        "best pillow for side sleepers neck pain",
-        "neck support pillow",
-        "side sleeper pillow black friday",
-        "pillow for shoulder pain",
-        "hotel style bed pillows"
+        "kitchen gadgets set",
+        "kitchen tool organizer",
+        "must have kitchen gadgets",
+        "kitchen drawer organizer",
+        "best kitchen tools for holiday cooking"
       ],
       "scores": {
         "trend": 6,
         "transformation": 7,
         "affiliate": 8,
-        "intent": 9
+        "intent": 8
       },
-      "composite_score": 30,
-      "why_now": "Side-sleeper neck pain is a steady high-intent search problem, and Black Friday pillow deals are spiking purchase-ready traffic right now."
+      "composite_score": 29,
+      "why_now": "Real Simple's pin today flags 'kitchen must-haves' among early Amazon Black Friday deals, and Syruvia's 20% commission makes this the best kitchen-angle pick to run alongside the sale."
     }
   ],
   "raw_signal_count": 85,

@@ -6871,3 +6871,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md (last-updated header → 2026-11-28 Strategy & Outreach 9am; November 2026 Visual Trend Insights Nov 28 section appended — Gmail scan results, 3 content ideas, 3 Amazon picks, FOR MARKETING Meta new BF email), AGENT_LOG.md
 **External actions:** 0 emails sent. Cold outreach PAUSED per Ian Sep 3 directive. Web searches performed (TikTok Holiday Report, Homes & Gardens bow trend, Alexandra Gater VidIQ check, Pinterest/YouTube holiday trends). Gmail checked — 0 new on-niche GHP emails. 1 non-GHP Meta email logged for Marketing/Ian.
 **Next agent hint:** 🚨🚨🚨 CYBER MONDAY NOV 30 = 2 DAYS — script NOW: (1) Cozy Christmas Movie Night (#cozychristmas +170%), (2) Velvet Bow Everything (2026 biggest bow trend), (3) Gift Wrapping Station (Cyber Monday urgency). Gater DAY 42 LONGEST 2026 GAP EVER. 🚨🚨🚨 MAMMA MIA DAY 81 UNBREAKABLE. 🚨🚨🚨 SYRUVIA DAY 30 — est. $174 TOTAL FORFEITED. 🚨 goldenhomeproject.com 5xx server errors + 404 DAY 11 UNRESOLVED — fix server immediately. FOR MARKETING / IAN: Meta "This is it: up to 25% off AI glasses" (thread 1a21d8e87c06fd2b, Nov 28, NOT GHP).
+
+## 2026-11-28T13:51:28Z — Trend Scout
+**Ran:** Scanned 2 sources (google_trends_daily_us, pinterest) -> 85 items, ranked 5 opportunities
+**Changed:** automation/trends/2026-11-28.json, social/trend_feed.json
+**External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
+**Next agent hint:** Content Engine: today's top-3 opportunities are: Hid my pet-hair couch for $42 before Bla, $39 machine erased the wine stain before, Turned my dead bathroom space into stora
