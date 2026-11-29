@@ -4383,6 +4383,20 @@
       "pin_id": "pin-2026-10-29-B087WMXFPV",
       "board": "Home Organization Finds",
       "link": "https://goldenhomeproject.com/blog/posts/best-cleaning-supplies.html?v=A"
+    },
+    {
+      "ts": "2026-11-29T14:40:28Z",
+      "action": "board_fallback",
+      "pin_id": "pin-2026-10-29-B08BBZKSTS",
+      "wanted": "Bedroom Storage & Bedding",
+      "used": "Home Organization Finds"
+    },
+    {
+      "ts": "2026-11-29T14:40:39Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-10-29-B08BBZKSTS",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B08BBZKSTS?tag=ghpbranda-20&ascsubtag=pinterest_brandA"
     }
   ]
 }
