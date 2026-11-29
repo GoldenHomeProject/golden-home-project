@@ -181,6 +181,11 @@ def main() -> int:
     if not todo:
         log("all price pins fixed - nothing to do")
         return 0
+    today = datetime.now().strftime("%Y-%m-%d")
+    if sum(1 for r in ledger["pins"].values() if str(r.get("at", "")).startswith(today)
+           and r.get("status") not in ("dry", "not found on boards")) >= MAX_PER_RUN:
+        log(f"already edited {MAX_PER_RUN} today - next run tomorrow")
+        return 0
     ok, why = reach_ok()
     ledger["log"].append({"at": datetime.now().isoformat(timespec="minutes"), "reach": why,
                           "go": ok})
