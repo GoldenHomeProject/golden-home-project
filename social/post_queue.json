@@ -11185,5 +11185,77 @@
       "affiliate_url": "https://www.amazon.com/dp/B077RPXSF3?tag=goldenhomep0a-20"
     },
     "hook": "Headlights sweep across your ceiling at two in the morning."
+  },
+  {
+    "name": "reel_2026-11-29_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-29-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your old dial scale is basically a guessing game.\n\nDial scales have a needle that swings past the number you're trying to read, and the glass fogs or shifts after years of use. Most people just round to the nearest five pounds and call it good.\n\nThis is a digital bathroom scale, so instead of squinting at a needle you get a number straight on the display. It's rated 4.7 stars across more than three hundred thousand reviews.\n\nYou get a clear readout each time you step on, no guessing involved, and it runs about $17.\n\nComment BODY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Etekcity Digital Body Weight Bathroom Scale",
+      "dm_keyword": "BODY",
+      "amazon_asin": "B01HI1W1V4",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01HI1W1V4?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your old dial scale is basically a guessing game."
+  },
+  {
+    "name": "reel_2026-11-29_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-29-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop blaming your thermostat for a hot bedroom.\n\nOrdinary curtains let afternoon sun pour straight through the fabric, and that light carries heat into the room long after the sun moves on. Walls and air soak it up, so the room stays warm well into the evening.\n\nThese are thermal insulated blackout panels, two of them, built to block that heat along with the light instead of just filtering it. With over fifty thousand ratings averaging 4.6 stars, plenty of people have noticed the room runs darker and steadier because of it.\n\nA room that stays cooler in the day and goes properly dark at night, for about $14.\n\nComment LEMOMO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "LEMOMO Blackout Curtains 52 x 84 inches Long Black Curtains Set of 2 Panels Thermal Insulated Room Darkening Curtains fo",
+      "dm_keyword": "LEMOMO",
+      "amazon_asin": "B07FVMNNQ3",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07FVMNNQ3?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": "https://www.amazon.com/dp/B07FVMNNQ3?tag=goldenhomep0a-20"
+    },
+    "hook": "Stop blaming your thermostat for a hot bedroom."
+  },
+  {
+    "name": "reel_2026-11-29_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-29-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop using the green scrubber on your nonstick pans.\n\nRegular scouring pads look tough but they bite into a coated pan's surface a tiny bit every wash. Those scratches add up quietly, and a pan that used to release food easily starts sticking and looking dull months before it should.\n\nThis sponge is designed to scrub stuck-on food without scratching the surface underneath, so it works on pans, counters, and bathroom fixtures alike. It's rated 4.8 stars from over sixty thousand reviews, and it comes as a six pack.\n\nThat means a fresh sponge at every sink without re-ordering constantly, and pans and surfaces that stay looking newer longer. It's about six dollars for the whole pack.\n\nComment SCOTCH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack | Kitchen Sponges for Cleaning Home, Bathroom, Effective + Gentle Dish Sc",
+      "dm_keyword": "SCOTCH",
+      "amazon_asin": "B0043P0IAK",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0043P0IAK?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": "https://www.amazon.com/dp/B0043P0IAK?tag=goldenhomep0a-20"
+    },
+    "hook": "Stop using the green scrubber on your nonstick pans."
   }
 ]
