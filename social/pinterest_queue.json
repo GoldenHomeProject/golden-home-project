@@ -10800,14 +10800,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-11-16-B0F6LM95F2.png",
     "queued_at": "2026-11-16T11:13:46.505259Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "YaFex Curtain Rods 32-144 Inch",
     "recharted": true,
     "variant": "A",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-11-29T02:15:34Z"
   },
   {
     "id": "collage-2026-11-16-best-bath-towels-and-linens",
