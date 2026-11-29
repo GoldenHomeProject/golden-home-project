@@ -50,6 +50,23 @@ CATEGORY_SLUG = {
     "Bath Linens": "best-bath-towels-and-linens",
 }
 
+# 2026-11-29 (Pinterest SEO guidance: lead the title with what people search for, and keep
+# image / title / board / landing page telling the same story). The image keeps its number
+# hook; the searchable TITLE leads with the phrase and the pin goes to the matching board
+# (only boards that exist, see pin_stats; anything else stays on Home Organization Finds).
+SLUG_SEARCH = {
+    "best-kitchen-gadgets": ("Kitchen Gadgets", "Kitchen Organization Ideas"),
+    "best-storage-bins": ("Storage Bin Ideas", "Home Storage Solutions"),
+    "best-home-decor-finds": ("Home Decor Ideas", "Home Organization Finds"),
+    "best-home-organization-products": ("Home Organization Ideas", "Home Organization Finds"),
+    "best-bathroom-essentials": ("Bathroom Essentials", "Bathroom Storage Ideas"),
+    "best-cleaning-supplies": ("Cleaning Supplies", "Home Organization Finds"),
+    "best-bedding-essentials": ("Bedding Essentials", "Home Organization Finds"),
+    "best-sheet-sets": ("Bed Sheet Sets", "Home Organization Finds"),
+    "best-blackout-curtains": ("Blackout Curtains for Bedroom", "Home Organization Finds"),
+    "best-bath-towels-and-linens": ("Bath Towels", "Bathroom Storage Ideas"),
+}
+
 
 def _price_val(p) -> float | None:
     m = re.search(r"[\d.]+", str(p or ""))
@@ -174,13 +191,17 @@ def main() -> int:
         rts = [float(p["rating"]) for p in picks if str(p.get("rating") or "").replace(".", "", 1).isdigit()]
         proof = (f"Every pick is rated {min(rts):g} stars or higher. "
                  if len(rts) == len(picks) and min(rts) >= 4.3 else "")
+        phrase, board = SLUG_SEARCH.get(slug, (label, "Home Organization Finds"))
+        band = price_band(str(max(prices))) if prices else ""
+        title = f"{phrase} {band}: {len(picks)} Amazon Best-Sellers".replace("  ", " ")
         queue.append({
             "id": pin_id,
             "asin": picks[0]["asin"],
-            "board": "Home Organization Finds",
-            "title": headline,
+            "board": board,
+            "title": title,
             "description": (
-                f"{headline}. {proof}Picked from Amazon's live best-seller charts. "
+                f"{phrase} {band}: {', '.join(t['type'] for t in tiles)}. ".replace("  ", " ")
+                + f"{proof}Picked from Amazon's live best-seller charts. "
                 f"Price ranges were accurate when published and change often."),
             "image_path": str(out.relative_to(ROOT)),   # key every other producer uses
             "link": f"{SITE}/blog/posts/{slug}.html?v={variant}",   # hub retags by arm
