@@ -6907,3 +6907,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/pinterest_queue.json
 **External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
 **Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+
+## 2026-11-29T13:00:00Z — Email Monitor
+**Ran:** Daily Gmail triage — checked inbox for emails since 2026-11-27. Found 4 emails: (1) Amazon Associates final payment $6.49 for closed account goldenhomep06-20 — official closure confirmed; (2) SmartWings Black Friday campaign via Impact.com (ON-NICHE motorized blinds, 10% sitewide sale ends Nov 30); (3+4) Meta AI glasses promotional spam x2 — off-niche, ignored.
+**Changed:** BUSINESS_BRAIN.md (updated Amazon tag reference to goldenhomep0a-20, added SmartWings affiliate opportunity row in table)
+**External actions:** none — no GHP-scoped replies needed; SmartWings reached out via Impact affiliate channel (no direct reply, logged for Affiliate Optimizer)
+**Next agent hint:** Strategy & Outreach: SmartWings (Impact.com) motorized blinds is ON-NICHE and running Black Friday promo through Nov 30 TODAY — Affiliate Optimizer should evaluate the Impact.com program registration link and log any commission rate. Amazon goldenhomep06-20 is officially dead; use goldenhomep0a-20 everywhere.
