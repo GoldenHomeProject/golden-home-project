@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-11-29T13:58:14.520642Z",
+  "date": "2026-11-29",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "couch/sofa covers",
+      "specific_product": "Mamma Mia waterproof stretch couch cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$38",
+      "transformation_hook": "$38 slipcover turns a stained, pet-hair couch into a brand-new sofa in 2 minutes",
+      "before_state": "Lumpy, stained, pet-hair-covered couch nobody wants guests to see before holiday hosting",
+      "after_state": "Tight, wrinkle-free stretch slipcover that looks like a brand-new sofa for under $40",
+      "buyer_intent_keywords": [
+        "pet hair couch cover",
+        "waterproof sofa cover",
+        "stretch couch cover cheap",
+        "dog proof sofa cover",
+        "slipcover for sectional"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 37,
+      "why_now": "Black Friday/Cyber Monday weekend plus HGTV's holiday-hosting-prep Pinterest content is pushing fast furniture refreshes before guests arrive, and Mamma Mia's 24-30% commission makes this the highest-value pick."
+    },
+    {
+      "rank": 2,
+      "product_category": "bathroom storage",
+      "specific_product": "Amazon generic bamboo over-the-toilet storage ladder shelf",
+      "brand": "Amazon generic",
+      "target_price": "$39",
+      "transformation_hook": "$39 shelf fills the dead space above your toilet with chic storage",
+      "before_state": "Awkward blank wall above the toilet wasting storage in a small bathroom",
+      "after_state": "Styled floating ladder shelf holding towels and decor, doubling storage with no drilling",
+      "buyer_intent_keywords": [
+        "small bathroom storage ideas",
+        "over the toilet shelf",
+        "bathroom organization no drill",
+        "space saver bathroom",
+        "tiny bathroom storage"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 33,
+      "why_now": "HGTV just published a dedicated pin on filling the empty space above the toilet, aligning with RealSimple's 'declutter your bathroom ASAP' push surfacing the same week."
+    },
+    {
+      "rank": 3,
+      "product_category": "entryway/mudroom organization",
+      "specific_product": "Amazon generic stackable entryway storage bins with lids",
+      "brand": "Amazon generic",
+      "target_price": "$29",
+      "transformation_hook": "$29 bins turn entryway chaos into a magazine-ready mudroom",
+      "before_state": "Shoes, coats, and bags dumped in a pile by the door",
+      "after_state": "Labeled stacking bins and a bench turn the entryway into an organized mudroom",
+      "buyer_intent_keywords": [
+        "entryway shoe storage",
+        "mudroom organization ideas",
+        "coat and shoe storage bench",
+        "small entryway storage",
+        "laundry room organization bins"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 8,
+        "intent": 7
+      },
+      "composite_score": 30,
+      "why_now": "HGTV's mudroom/laundry storage pin is trending just as holiday guest traffic piles up coats and shoes at the door, creating urgent before/after demand."
+    },
+    {
+      "rank": 4,
+      "product_category": "kitchen organization",
+      "specific_product": "Syruvia expandable kitchen drawer organizer tray set",
+      "brand": "Syruvia",
+      "target_price": "$24",
+      "transformation_hook": "$24 organizer turns a junk drawer into a gridded, everything-has-a-place kitchen",
+      "before_state": "Jumbled utensil drawer where nothing can be found",
+      "after_state": "Expandable gridded trays make every tool visible and grabbable in seconds",
+      "buyer_intent_keywords": [
+        "kitchen drawer organizer",
+        "cabinet organization ideas",
+        "kitchen gadget storage",
+        "pantry organization bins",
+        "countertop clutter solution"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 7,
+        "affiliate": 8,
+        "intent": 8
+      },
+      "composite_score": 29,
+      "why_now": "RealSimple's roundup of early Amazon Black Friday/Cyber Monday deals explicitly calls out kitchen must-haves, and a separate pin flags next year's kitchen trends favoring open, organized storage \u2014 Syruvia's 20% commission makes it worth prioritizing."
+    },
+    {
+      "rank": 5,
+      "product_category": "cervical/neck pillows",
+      "specific_product": "Eli & Elm contour cervical neck pillow",
+      "brand": "Eli & Elm",
+      "target_price": "$34",
+      "transformation_hook": "$34 pillow fixes side-sleeper neck pain for less than a dinner out",
+      "before_state": "Stiff neck and restless tossing all night on a flat, unsupportive pillow",
+      "after_state": "Contoured cervical pillow cradles the neck for pain-free side sleeping",
+      "buyer_intent_keywords": [
+        "side sleeper neck pain pillow",
+        "cervical pillow for neck pain",
+        "best pillow for side sleepers 2026",
+        "memory foam neck pillow gift",
+        "self care gifts for her"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 7,
+        "affiliate": 8,
+        "intent": 7
+      },
+      "composite_score": 28,
+      "why_now": "Holiday gifting content (RealSimple's Hanukkah gift guide, AT's cozy blanket push) is primed for self-care/comfort gift angles right as Cyber Monday deals land, and Eli & Elm's 20% commission adds upside."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
