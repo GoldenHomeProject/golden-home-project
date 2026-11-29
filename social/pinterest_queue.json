@@ -8623,14 +8623,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-10-28-B00R55CIRQ.png",
     "queued_at": "2026-10-28T10:18:52.566167Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "Fits Corners, Scrubs Under Rim",
     "recharted": true,
     "variant": "B",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-11-29T14:41:43Z"
   },
   {
     "id": "pin-2026-10-28-B09N7JN28X",
