@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:15",
+ "updated": "2026-11-29T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 4,
+   "reels": 5,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -392,6 +392,24 @@
    "avg_watch_s": null,
    "watch_pct": null,
    "keyword": "COOKING",
+   "link_replies": 0
+  },
+  {
+   "date": "2026-11-28",
+   "variant": "v2",
+   "title": "Cyber Monday deals your kitchen actually needs",
+   "ig_media": "18113537774462241",
+   "youtube": "xB1Jf9sYDjY",
+   "length_s": 15.8,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgTWm3JONTj/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": "MEALS",
    "link_replies": 0
   }
  ]
