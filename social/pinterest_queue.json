@@ -8821,14 +8821,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-10-30-B0B6H9JF8N.png",
     "queued_at": "2026-10-30T10:11:32.766667Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "Crockpot Cleanup, Zero Scrubbing",
     "recharted": false,
     "variant": "B",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-11-29T02:16:40Z"
   },
   {
     "id": "pin-2026-10-30-B09TRDT1KF",
