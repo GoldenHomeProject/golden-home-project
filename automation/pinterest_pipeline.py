@@ -589,9 +589,18 @@ def registry_entries(reg: dict) -> list[dict]:
 def board_for(entry: dict) -> tuple[str, str]:
     cats = [c.lower() for c in (entry.get("categories") or [])]
     name = (entry.get("product_name") or "").lower()
+    # 2026-11-29: Amazon titles list every use after the product type ("Moving Bags ...
+    # for Clothes, Bedding, Pantry"), so a list-order match filed moving bags under
+    # Pantry Organization. Category tokens still win; in the name, the EARLIEST token
+    # (the product type comes first in Amazon titles) wins, list order breaks ties.
     for token, board, q in BOARD_MAP:
-        if token in cats or token.replace("-", " ") in name:
+        if token in cats:
             return board, q
+    hits = [(name.find(t.replace("-", " ")), i) for i, (t, _b, _q) in enumerate(BOARD_MAP)
+            if t.replace("-", " ") in name]
+    if hits:
+        _pos, i = min(hits)
+        return BOARD_MAP[i][1], BOARD_MAP[i][2]
     return DEFAULT_BOARD
 
 
@@ -685,7 +694,29 @@ _BOARD_SEARCH = {
 }
 
 
-def _search_phrase(board: str) -> str:
+# 2026-11-29 (Pinterest SEO guidance: the title must match the content). One phrase per
+# board put "Bedroom Storage Ideas:" on a mattress protector and on blackout curtains,
+# and "Small Bathroom Storage Ideas:" on towels. For textiles the product decides the
+# phrase. First match on the product name wins.
+_PRODUCT_PHRASE = [
+    ("blackout", "blackout curtains for bedroom"),
+    ("shower curtain", "shower curtain ideas"),
+    ("shower caddy", "shower organization ideas"),
+    ("mattress", "bedroom essentials"),
+    ("sheet set", "bed sheet sets"),
+    ("duvet", "cozy bedding ideas"),
+    ("comforter", "cozy bedding ideas"),
+    ("pillow", "cozy bedroom ideas"),
+    ("towel", "bath towel ideas"),
+]
+
+
+def _search_phrase(board: str, name: str = "") -> str:
+    if name and board != GIFT_BOARD[0]:
+        low = name.lower()
+        for token, phrase in _PRODUCT_PHRASE:
+            if token in low:
+                return phrase
     return _BOARD_SEARCH.get(board, board.replace(" Ideas", "").replace(" Finds", "").lower())
 
 
@@ -768,7 +799,7 @@ def template_copy(entry: dict, board: str) -> dict:
     price = str(entry.get("verified_price") or "").strip()
     stars = str(entry.get("verified_stars") or "").strip()
     revs = entry.get("verified_reviews")
-    phrase = _search_phrase(board)
+    phrase = _search_phrase(board, entry.get("product_name") or "")
 
     # SEARCH PHRASE FIRST, then what makes this pin specific. Pinterest ranks on how
     # well the title matches search intent and truncates around 100 characters, so the
@@ -971,7 +1002,7 @@ def compose_pin(bg_path: Path | None, overlay_hook: str, subtitle: str,
     is measured from the text so a short headline yields a bigger picture.
     """
     from product_pin import render_product_pin
-    kicker = _search_phrase(board) if board else ""
+    kicker = _search_phrase(board, subtitle) if board else ""
     updated = datetime.now(timezone.utc).strftime("Updated %B %Y")
     return render_product_pin(
         headline=overlay_hook or subtitle,
@@ -1244,7 +1275,7 @@ def main() -> int:
         if not hook or hook in _BOARD_HOOK.values() or hook.lower() in recent_hooks:
             try:
                 from video_pin import item_headline
-                hook = item_headline(name, _search_phrase(board)) or ""
+                hook = item_headline(name, _search_phrase(board, name)) or ""
             except Exception:
                 hook = ""
             if not hook:   # never a cut-off product name ("Clear 50lb(Max)...")
