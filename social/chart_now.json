@@ -1,24 +1,14 @@
 {
- "captured_at": "2026-11-29T10:55:05+00:00",
+ "captured_at": "2026-11-30T10:42:27+00:00",
  "items": [
   {
    "asin": "B0711RQMNF",
    "name": "Amazon Basics Collapsible Fabric Storage Cubes Organizer with Handles, Sturdy Storage Bins for Organization, 10.5\" x 10.",
    "price": "$15.14",
    "rating": 4.7,
-   "reviews": 121009,
+   "reviews": 121018,
    "rank": 1,
    "category": "Home Storage",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B08QRFZ6TH",
-   "name": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bot",
-   "price": "$8.49",
-   "rating": 4.5,
-   "reviews": 103393,
-   "rank": 1,
-   "category": "Bath",
    "source": "bestsellers"
   },
   {
@@ -26,59 +16,9 @@
    "name": "TICONN 6 Pack Extra Large Moving Bags Heavy Duty with Zippers & Carrying Handles, Durable Storage Bags Moving Boxes for ",
    "price": "$20.21",
    "rating": 4.8,
-   "reviews": 47083,
+   "reviews": 47087,
    "rank": 2,
    "category": "Home Storage",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0F332CCLK",
-   "name": "MIULEE Blackout Curtains for Bedroom 2 Panels 40 x 63 Inch Long Black | Thermal Insulated, Halloween Living Room Darkeni",
-   "price": "$8.53",
-   "rating": 4.5,
-   "reviews": 8299,
-   "rank": 2,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B01CS31R94",
-   "name": "NICETOWN Black Blackout Curtains for Bedroom 42\" wide x 63\" Long 2 Panels | Solid Grommet Thermal Insulated Drapes, Nois",
-   "price": "$8.78",
-   "rating": 4.7,
-   "reviews": 134997,
-   "rank": 3,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B08SBYPF14",
-   "name": "MIULEE 100% Blackout Linen Curtains for Bedroom 52x84 Inches Natural Beige | Room Darkening, Light Blocking, Thermal Ins",
-   "price": "$22.18",
-   "rating": 4.6,
-   "reviews": 10982,
-   "rank": 4,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B08CRPWQHB",
-   "name": "BigFoot Clear Shower Curtain - 72x72 Odorless Plastic with Magnets, Washable Long Bathroom Curtain - Premium PEVA Waterp",
-   "price": "$9.48",
-   "rating": 4.5,
-   "reviews": 60458,
-   "rank": 5,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0881QG5WK",
-   "name": "ChrisDowa Blackout Curtains for Bedroom and Living Room 63 Inches Long | 2 Panels Set, Thermal Insulated, Light Blocking",
-   "price": "$9.99",
-   "rating": 4.6,
-   "reviews": 32477,
-   "rank": 5,
-   "category": "Window Treatments",
    "source": "bestsellers"
   },
   {
@@ -86,79 +26,9 @@
    "name": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
    "price": "$11.49",
    "rating": 4.7,
-   "reviews": 14639,
+   "reviews": 14645,
    "rank": 5,
    "category": "Kitchen",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B00LS9UD2M",
-   "name": "LiBa Shower Curtain PEVA 8G, 72x72 Inch Waterproof Clear | Non-toxic shower curtain, waterproof plastic shower curtain, ",
-   "price": "$8.79",
-   "rating": 4.6,
-   "reviews": 148533,
-   "rank": 6,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0BR3STN87",
-   "name": "Linen Total Blackout Curtains for Bedroom Living Room 84 Inch, Cream | 100% Blackout Shield Linen Textured Back Tab/Rod ",
-   "price": "$26.37",
-   "rating": 4.5,
-   "reviews": 9440,
-   "rank": 6,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B07C9HL1G1",
-   "name": "H.VERSAILTEX 100% Blackout Linen Curtains for Bedroom 84 Inch Natural | Total Black Out Drapes, Room Darkening Thermal I",
-   "price": "$23.76",
-   "rating": 4.6,
-   "reviews": 26292,
-   "rank": 7,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B07DTZMLXD",
-   "name": "Kitsch Microfiber Hair Towel Wrap for Women - Pink | Ultra Absorbent Microfiber Hair Towels for All Hair Types \u2013 Anti-Fr",
-   "price": "$18.37",
-   "rating": 4.5,
-   "reviews": 9410,
-   "rank": 9,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B081YQBPSS",
-   "name": "Titanker Shower Curtain Hooks Rings, Rust Resistant Metal Double Glide Shower Hooks Rings for Bathroom Shower Rods Curta",
-   "price": "$5.94",
-   "rating": 4.6,
-   "reviews": 106267,
-   "rank": 10,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0897859VJ",
-   "name": "GOSHI Exfoliating Shower Towel - Long Body Scrubber, Grey | rip-resistant, rapid-drying, exfoliating long washcloth for ",
-   "price": "$14.87",
-   "rating": 4.6,
-   "reviews": 23013,
-   "rank": 10,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0BWJDW3BX",
-   "name": "Nanspring Linen Curtains 84 Inch 7ft for Living Room Back Tab Ivory Natural | Cream Beige, Semi Sheer Light Filtering Pr",
-   "price": "$11.18",
-   "rating": 4.7,
-   "reviews": 7589,
-   "rank": 10,
-   "category": "Window Treatments",
    "source": "bestsellers"
   },
   {
@@ -166,19 +36,9 @@
    "name": "Astercook Knife Set, 13 Pieces Kitchen Knives Set with Healthy Anti-Rust Coating, Dishwasher Safe, Stainless Steel Chef ",
    "price": "$18.98",
    "rating": 4.8,
-   "reviews": 7055,
-   "rank": 10,
+   "reviews": 7069,
+   "rank": 13,
    "category": "Kitchen",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B077RPXSF3",
-   "name": "NICETOWN White 100% Blackout Curtains 84 inch Long for Bedroom 2 Pieces | Thermal Insulated, Noise Reducing, Heat Blocki",
-   "price": "$16.98",
-   "rating": 4.8,
-   "reviews": 78739,
-   "rank": 12,
-   "category": "Window Treatments",
    "source": "bestsellers"
   },
   {
@@ -186,129 +46,9 @@
    "name": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, So",
    "price": "$11.99",
    "rating": 4.6,
-   "reviews": 92886,
-   "rank": 13,
-   "category": "Kitchen",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B08S31RWBK",
-   "name": "Hicober Microfiber Hair Towel Wrap for Women, Blue Grey Pink, 3-Pack | Soft, Highly Absorbent Hair Turbans for Wet Hair,",
-   "price": "$9.49",
-   "rating": 4.6,
-   "reviews": 35572,
+   "reviews": 92896,
    "rank": 14,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B078HWZJWS",
-   "name": "M-bestl 2 Pack Microfiber Hair Towel Wrap with Button,Quick Dry(Pink&Beige) | Hair Drying Towel for Women,lightweight,An",
-   "price": "$7.63",
-   "rating": 4.6,
-   "reviews": 22758,
-   "rank": 14,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B09ZYRCNJH",
-   "name": "Utopia Towels 12 Pack Washcloths, 12x12 In, 100% Cotton, White | Premium 100% Ring Spun Cotton Face Cloths - Highly Abso",
-   "price": "$12.63",
-   "rating": 4.6,
-   "reviews": 76155,
-   "rank": 16,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B00W5D1MDE",
-   "name": "Clorox Toilet Bowl Cleaner Clinging Bleach Gel, Kills 99.9% of Bacteria and Viruses, Ocean Mist, 24 Fl Oz, Pack of 2",
-   "price": "$5.24",
-   "rating": 4.8,
-   "reviews": 64572,
-   "rank": 16,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B08BZFRQLS",
-   "name": "ALYVIA SPRING Waterproof Fabric Shower Curtain or Liner White, 72x72 | 3 Magnets, Soft Cloth & Hotel Quality, Machine Wa",
-   "price": "$9.98",
-   "rating": 4.5,
-   "reviews": 62433,
-   "rank": 16,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0B3544GYM",
-   "name": "OWENIE White Sheer Curtains 84 inches Long 2 Panels Set For Living Room | Sheer White Curtain for Bedroom, Rod Pocket Li",
-   "price": "$6.73",
-   "rating": 4.7,
-   "reviews": 17826,
-   "rank": 16,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B015SJ8AM2",
-   "name": "NICETOWN Black Out Curtains for Bedroom 84 Inches Long, W52xL84, 2 Panels | Light Reducing Thermal Drapes Solid Grommet ",
-   "price": "$13.85",
-   "rating": 4.7,
-   "reviews": 62724,
-   "rank": 17,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B06W5K3ZZ2",
-   "name": "Modern Threads 6 Piece Bath Towel Set \u2013 Bathroom Set with 2 Bath Towels, 2 Hand Towels, and 2 Wash Cloths \u2013 100% Cotton,",
-   "price": "$21.44",
-   "rating": 4.5,
-   "reviews": 30993,
-   "rank": 17,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0764HS4SL",
-   "name": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Containe",
-   "price": "$23.74",
-   "rating": 4.5,
-   "reviews": 122844,
-   "rank": 18,
    "category": "Kitchen",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B09CYLLTJL",
-   "name": "Dynamene Waffle Shower Curtain 256 GSM Heavy Duty Fabric 72\"x72\" White | Thick Textured Cloth, Weighted Hem, Water Repel",
-   "price": "$12.91",
-   "rating": 4.6,
-   "reviews": 27268,
-   "rank": 19,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B079M8FPTW",
-   "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids Ideal for Lunch Meal Prep & Leftover",
-   "price": "$21.99",
-   "rating": 4.7,
-   "reviews": 19055,
-   "rank": 19,
-   "category": "Kitchen",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B01HI1W1V4",
-   "name": "Etekcity Digital Body Weight Bathroom Scale, 6mm Tempered Glass, 400 lbs | Large Blue LCD Backlight Display, High Precis",
-   "price": "$15.98",
-   "rating": 4.7,
-   "reviews": 201678,
-   "rank": 20,
-   "category": "Bath",
    "source": "bestsellers"
   },
   {
@@ -316,39 +56,29 @@
    "name": "KitchenAid All Purpose Kitchen Shears with Protective Sheath Durable Stainless Steel Scissors, Dishwasher Safe, Soft Gri",
    "price": "$6.99",
    "rating": 4.8,
-   "reviews": 73243,
-   "rank": 20,
+   "reviews": 73257,
+   "rank": 16,
    "category": "Kitchen",
    "source": "bestsellers"
   },
   {
-   "asin": "B0CRWRHLCF",
-   "name": "Lysol Toilet Bowl Cleaner Clinging Gel, Power, 24 oz, 4 Pack | Disinfecting, Sanitizing, Deodorizing, Septic Safe, Bleac",
-   "price": "$7.51",
-   "rating": 4.8,
-   "reviews": 129770,
-   "rank": 21,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B01N20YR6B",
-   "name": "rabbitgoo Rainbow Window Privacy Film, Stained Glass Cling, 17.5\" x 78.7\" | Decorative Static Sticker, Non-Adhesive Reus",
-   "price": "$5.68",
+   "asin": "B0764HS4SL",
+   "name": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Containe",
+   "price": "$23.74",
    "rating": 4.5,
-   "reviews": 81080,
-   "rank": 21,
-   "category": "Window Treatments",
+   "reviews": 122853,
+   "rank": 17,
+   "category": "Kitchen",
    "source": "bestsellers"
   },
   {
-   "asin": "B07D1C5S71",
-   "name": "Turbie Twist Microfiber Hair Towel | Super Absorbent, Hands-Free Drying Wrap - Reduces Frizz, Breakage & Heat Damage - L",
-   "price": "$15.98",
+   "asin": "B079M8FPTW",
+   "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids Ideal for Lunch Meal Prep & Leftover",
+   "price": "$21.99",
    "rating": 4.7,
-   "reviews": 25004,
-   "rank": 22,
-   "category": "Bath Linens",
+   "reviews": 19056,
+   "rank": 18,
+   "category": "Kitchen",
    "source": "bestsellers"
   },
   {
@@ -356,69 +86,9 @@
    "name": "SONGMICS Storage Cubes, Set of 6, 11-Inch Foldable Closet Organizers | Non-Woven Fabric Bins with Double Handles, for Sh",
    "price": "$16.13",
    "rating": 4.7,
-   "reviews": 14165,
-   "rank": 23,
+   "reviews": 14167,
+   "rank": 20,
    "category": "Home Storage",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B09CKSCYF8",
-   "name": "YFONG 3 Pack Microfiber Hair Towels Wrap for Women, Super Absorbent Drying | 9.8\" x 25.6\", Anti Hair Frizz, Fast Drying ",
-   "price": "$7.99",
-   "rating": 4.6,
-   "reviews": 8172,
-   "rank": 23,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B003OAJGJO",
-   "name": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings",
-   "price": "$31.99",
-   "rating": 4.6,
-   "reviews": 63348,
-   "rank": 24,
-   "category": "Kitchen",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0C1DWC251",
-   "name": "Swiffer PowerMop Mopping Kit for Floor Cleaning, Set Includes 1 Power Mop, 2 Replacement Pads, 1 Liquid Solution Refill,",
-   "price": "$18.99",
-   "rating": 4.5,
-   "reviews": 48562,
-   "rank": 24,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0BDRGFZRF",
-   "name": "Simplebrand Black Sheer Curtains 84 Inches Long 2 Panels for Living Room | Light Filtering, Rod Pocket, Solid Color, Ele",
-   "price": "$6.77",
-   "rating": 4.7,
-   "reviews": 12311,
-   "rank": 24,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B07236M4HC",
-   "name": "AmazerBath Plastic Shower Curtain Clear Premium PEVA, Clear Shower Curtain Heavy Duty 8G, Weighted Shower Curtains for B",
-   "price": "$8.53",
-   "rating": 4.6,
-   "reviews": 93170,
-   "rank": 25,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B01GCLYV5K",
-   "name": "NICETOWN Black out Curtain Blinds for Bedroom 2 Panels 42\" Wide by 63\" Long | Rod Pocket Thermal Insulated shades, Noise",
-   "price": "$9.99",
-   "rating": 4.6,
-   "reviews": 47494,
-   "rank": 25,
-   "category": "Window Treatments",
    "source": "bestsellers"
   },
   {
@@ -426,129 +96,9 @@
    "name": "KitchenAid Ribbed Soft Silicone Pot Holder 2-Pack Set, Milkshake Tan, 7\"x9\"",
    "price": "$8.10",
    "rating": 4.6,
-   "reviews": 11035,
-   "rank": 25,
+   "reviews": 11040,
+   "rank": 21,
    "category": "Kitchen",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0C2LS4FGL",
-   "name": "100% Cotton Turkish Hand Towels for Bathroom Set Soft Face Towel, Navy Blue | 16x28\" Large 600 GSM Weight 4 Piece Face H",
-   "price": "$16.99",
-   "rating": 4.5,
-   "reviews": 7971,
-   "rank": 25,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0BZDLT95R",
-   "name": "Joydeco 100% Blackout Curtains for Bedroom - Nature Linen 84 Inch Long | Light Blocking 2 Panels Set, Rod Pocket & Back ",
-   "price": "$20.74",
-   "rating": 4.6,
-   "reviews": 11030,
-   "rank": 26,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B01F5K9YNS",
-   "name": "GORILLA GRIP Bath Tub Shower Mat, Bathtub Floor Liner, 35x16 Clear | Patented Large Mats, Machine Washable, Suction Cups",
-   "price": "$22.60",
-   "rating": 4.5,
-   "reviews": 112834,
-   "rank": 27,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B07FVMNNQ3",
-   "name": "LEMOMO Blackout Curtains 52 x 84 inches Long Black Curtains Set of 2 Panels Thermal Insulated Room Darkening Curtains fo",
-   "price": "$13.04",
-   "rating": 4.6,
-   "reviews": 51356,
-   "rank": 27,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B08WPQ12XX",
-   "name": "AquaCare 8-mode High Pressure Handheld Shower Head with 2-mode Power Wash | Stay Clean Nozzles, Dual Power Wash for Tub,",
-   "price": "$25.45",
-   "rating": 4.5,
-   "reviews": 51187,
-   "rank": 28,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B000ST1DZO",
-   "name": "Drano Max Gel Drain Clog Remover & Cleaner, Safe for All Pipes/Septic, 32oz | Works on Tough Hair, Grease, Soap & Food C",
-   "price": "$5.17",
-   "rating": 4.5,
-   "reviews": 77737,
-   "rank": 29,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0GCMVLG75",
-   "name": "Veken Shower Caddy 6-Pack with Hooks, Bathroom Organizers & Storage, Black | Advanced Rustproof Design, Large Capacity, ",
-   "price": "$17.09",
-   "rating": 4.6,
-   "reviews": 16443,
-   "rank": 31,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0FFGNQH3H",
-   "name": "BEoffer 2 Pack Microfiber Hair Towel XL 41\" x 24\" Fast Dry, Soft, Absorbent | Without Frizz Hair Towel Wrap for Women Lo",
-   "price": "$7.67",
-   "rating": 4.6,
-   "reviews": 15593,
-   "rank": 31,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0DLWDVZCD",
-   "name": "TEECK Shower Curtain Rod, 32-80 inch Adjustable Spring Tension Curtain Rod, Never Rust Anti-Slip Shower Curtain Rod for ",
-   "price": "$12.79",
-   "rating": 4.5,
-   "reviews": 31691,
-   "rank": 32,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0100V7F4W",
-   "name": "White Classic Luxury White Washcloths 12 Pack - 13x13, 100% Turkish Cotton",
-   "price": "$18.69",
-   "rating": 4.6,
-   "reviews": 22825,
-   "rank": 32,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B09N7JN28X",
-   "name": "OVZME Bedroom Curtains 2 Panel Sets 84\" Inch Length - Transparent Light Weight Soft Window Treatment Panels for Study Ro",
-   "price": "$6.79",
-   "rating": 4.7,
-   "reviews": 11620,
-   "rank": 32,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0BZZDPPRX",
-   "name": "All-Purpose Stainless Steel Shower Squeegee for Shower Glass Door with 2 Adhesive Hooks, Bathroom Cleaner Tool Household",
-   "price": "$9.48",
-   "rating": 4.5,
-   "reviews": 18972,
-   "rank": 33,
-   "category": "Bath",
    "source": "bestsellers"
   },
   {
@@ -556,99 +106,39 @@
    "name": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare function, ideal for baking, weight loss, keto, meal p",
    "price": "$9.99",
    "rating": 4.6,
-   "reviews": 178669,
+   "reviews": 178688,
+   "rank": 23,
+   "category": "Kitchen",
+   "source": "bestsellers"
+  },
+  {
+   "asin": "B003OAJGJO",
+   "name": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings",
+   "price": "$31.99",
+   "rating": 4.6,
+   "reviews": 63357,
+   "rank": 25,
+   "category": "Kitchen",
+   "source": "bestsellers"
+  },
+  {
+   "asin": "B00G2XGC88",
+   "name": "Lodge Pre-Seasoned Cast Iron Skillet with Silicone Handle Holder, 12 Inches | Non-Toxic & Naturally Non-Stick Frying Pan",
+   "price": "$28.99",
+   "rating": 4.7,
+   "reviews": 21558,
    "rank": 34,
    "category": "Kitchen",
    "source": "bestsellers"
   },
   {
-   "asin": "B09FX7TFJV",
-   "name": "MR.SIGA Microfiber Cleaning Cloths, Streak Free Microfiber Towels, 12 Pack | All-purpose microfiber cloths, ultra absorb",
-   "price": "$16.75",
+   "asin": "B0CHGFG64S",
+   "name": "ChefAide 5 Pieces Silicone Spatulas Set, Heat Resistant Rubber Spatula | Food Grade Silicone, Heat Resistant Up to 600\u00b0F",
+   "price": "$7.56",
    "rating": 4.7,
-   "reviews": 105874,
-   "rank": 34,
-   "category": "Bath Linens",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B00SXC85IQ",
-   "name": "Affresh Dishwasher Cleaner, Mess-Free Deep-Cleaning Tablet, 6 Month Supply | Helps Power Away Smells from Limescale & Mi",
-   "price": "$7.49",
-   "rating": 4.6,
-   "reviews": 81623,
-   "rank": 35,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0B8KW1955",
-   "name": "Chyhomenyc Ivory Sheer Curtains 84 Inches Long for Living Room, 2 Panels | Light Filtering, Voile Drapes, Rod Pocket, Wi",
-   "price": "$6.83",
-   "rating": 4.7,
-   "reviews": 9870,
-   "rank": 35,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0035G078Q",
-   "name": "Swiffer WetJet Multi-Purpose Floor Cleaner Solution with Febreze Refill, Hardwood Floor Cleaner, Lavender Scent, 1.25 Li",
-   "price": "$12.94",
-   "rating": 4.8,
-   "reviews": 142448,
-   "rank": 36,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B010S5VXKC",
-   "name": "Amazon Basics Cotton Washcloths for Bathroom, Machine Washable, Soft and Absorbent, 12 x 12 in, White, 24-Pack",
-   "price": "$14.38",
-   "rating": 4.6,
-   "reviews": 76641,
-   "rank": 36,
-   "category": "Bath",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0043P0IAK",
-   "name": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack | Kitchen Sponges for Cleaning Home, Bathroom, Effective + Gentle Dish Sc",
-   "price": "$6.79",
-   "rating": 4.8,
-   "reviews": 66912,
-   "rank": 37,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B09SYYRBVP",
-   "name": "kelamayi Upgrade Broom and Dustpan Set, Self-Cleaning with Dustpan Teeth, Indoor&Outdoor Sweeping, Ideal for Dog Cat Pet",
-   "price": "$17.89",
-   "rating": 4.5,
-   "reviews": 53348,
+   "reviews": 6821,
    "rank": 38,
-   "category": "Cleaning",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B0BB31CL9N",
-   "name": "SpaceDresser Sheer Voile Window Treatment Rod Pocket Curtain Panels for Kitchen Bedroom Living Room Drapes Sunlight Filt",
-   "price": "$9.99",
-   "rating": 4.7,
-   "reviews": 13106,
-   "rank": 38,
-   "category": "Window Treatments",
-   "source": "bestsellers"
-  },
-  {
-   "asin": "B09FLJS24B",
-   "name": "YFONG Large Microfiber Hair Towel Wrap for Women, 26\" X 40\" Super Absorbent | Fast Drying, Hair Turbans Secure Fit with ",
-   "price": "$9.44",
-   "rating": 4.7,
-   "reviews": 5691,
-   "rank": 38,
-   "category": "Bath Linens",
+   "category": "Kitchen",
    "source": "bestsellers"
   }
  ]
