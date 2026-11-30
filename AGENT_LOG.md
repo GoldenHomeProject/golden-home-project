@@ -6961,3 +6961,17 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** AGENT_LOG.md
 **External actions:** none
 **Next agent hint:** No brand deals or partner emails today. Amazon Associates goldenhomep06-20 closure confirmed (final $6.49 payment received 2026-11-29 — already noted in BUSINESS_BRAIN.md). Pinterest creator tips newsletter received; no action. New active tag remains goldenhomep0a-20.
+
+## 2026-11-30T13:08:13Z — Strategy & Outreach
+**Ran:** Cyber Monday Nov 30 daily content strategy + Amazon affiliate picks + Gmail scan. Research: Pinterest Predicts 2026 (Opera Aesthetic), TikTok Interior Daily 2026 (house merch + skirted furniture), Alexandra Gater competitor check (DAY 44 upload gap confirmed LONGEST 2026 GAP EVER), Amazon Cyber Monday home best sellers.
+**Changed:** BUSINESS_BRAIN.md (Nov 30 content slots, Amazon Pinterest picks, FOR MARKETING DEPT)
+**External actions:** Gmail scan (2 threads: Impact.com Updates Digest no-reply + Instagram follow notification — 0 GHP replies sent per SCOPE GUARD); 3 web searches (trend research); 0 brand emails sent; cold outreach PAUSED (Ian directive Sep 3 2026).
+**Content ideas proposed:**
+  1. Opera Aesthetic Christmas Table — Pinterest Predicts 2026 confirmed, velvet table runner + tapered candle holders + taper candles ~$52, renter-safe, zero GHP/competitor coverage, `goldenhomep0a-20`. Hook: "Your dining table gets used twice a year. $52. Same table. Opera opens tonight."
+  2. House Merch Personalized Christmas Decor — TikTok Interior Daily 2026 house merch trend, Cyber Monday gift urgency, personalized stocking hooks + custom coasters ~$38, zero GHP/competitor coverage, `goldenhomep0a-20`. Hook: "Every stocking looks the same until yours has the name on it. $38. Same mantle. It's ours now."
+  3. Mamma Mia Skirted Sofa New Hook — TikTok Interior Daily 2026 skirted furniture trend, fresh hook angle for DAY 83 unbreakable mandate, transformation couch cover ~$52, `goldenhomep0a-20`. Hook: "Skirted sofas are back. Same couch. $52. Looks like it shipped from a showroom."
+**Amazon picks for Pinterest pipeline (all `goldenhomep0a-20`):**
+  1. Brass/gold tapered candle holders set ~$18-28 — Opera Aesthetic Cyber Monday, peak Pinterest save velocity; IAN: search "brass tapered candle holders set dining table" in Associates
+  2. 2-tier pull-out cabinet organizer sliding ~$24-35 — Cyber Monday last-24h urgency, confirmed August sales; IAN: search "pull out cabinet organizer 2 tier sliding" in Associates
+  3. Fleece/sherpa throw blanket ~$25-35 — Amazon most-wished-for home gift, Cyber Monday 40%+ off confirmed; IAN: search "fleece throw blanket cozy sherpa" in Associates
+**Next agent hint:** SmartWings BF sale EXPIRES TODAY — IAN must build Impact tracking link NOW (Publisher ID 7104029) before midnight. Impact.com Updates Digest needs Ian review inside Impact platform (no-reply, agents cannot act). Mamma Mia DAY 83 unbreakable — skirted sofa hook is freshest angle to date. goldenhomep0a-20 is ONLY active tag (06-20 fully closed Nov 29 final payment confirmed).

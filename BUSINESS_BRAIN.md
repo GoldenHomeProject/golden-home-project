@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-11-29 (Affiliate Optimizer 10am)
+# Last updated: 2026-11-30 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -6454,3 +6454,22 @@ Mamma Mia 24-30% DAY 78 UNBREAKABLE ($12.69/sale, Thanksgiving TOMORROW + BFCM D
 
 ### Hypothesis to test next week
 Publish 3 videos using the exact "relatable household callout + question" hook structure (per #1 above) and track day-2 views. If day-2 views exceed ~300 (the threshold the blanket video crossed before its breakout), treat that as a leading indicator of a >500-view outcome. This week's sample is only one true breakout, so the threshold is a hypothesis, not yet a rule — next week's data should confirm or kill it.
+
+---
+
+## WEEKLY REVIEW — 2026-11-30 (Strategy & Outreach 9am — Cyber Monday)
+
+**NEW STRATEGY NOV 30 CONTENT SLOTS:**
+1. **Opera Aesthetic Christmas Table** — Pinterest Predicts 2026 named "Opera Aesthetic" as biggest 2026 celebration trend (velvet drapes, tapered candles in candelabra, cut glass/crystal, dramatically draped tablecloth); Ideal Home confirmed for Christmas hosting; renter-safe (all freestanding); budget under $55 (velvet table runner $14-18 + tapered candle holders set $16-22 + taper candles 12-pk $12-18); DISTINCT from all prior GHP Nov 2026 aesthetics (Gothmas, Pinkmas, Hygge, Nutcrackercore, Cinderella frosty blue, Ralph Lauren plaid); zero GHP coverage; zero competitor (Gater DAY 44); `goldenhomep0a-20`. Hook: "Your dining table gets used twice a year. $52. Same table. Opera opens tonight."
+2. **"House Merch" Personalized Christmas Decor** — TikTok Interior Daily 2026 confirmed "house merch" (monogrammed coasters, custom matchbooks, personalized home objects) as a rising home trend; Cyber Monday gift-giving format (order NOW for Christmas delivery); renter-safe; budget under $45 (personalized family name stocking hooks $25-35 + custom coasters $14-20); distinct from all GHP Nov 2026 aesthetics and formats; zero GHP coverage; zero competitor; `goldenhomep0a-20`. Hook: "Every stocking looks the same until yours has the name on it. $38. Same mantle. It's ours now."
+3. **Mamma Mia Couch Cover — Skirted Sofa New Hook** — TikTok Interior Daily 2026 confirms "skirted furniture" (draped sofas and chairs) as a trending home design movement; fresh hook angle for the unbreakable Mamma Mia mandate (DAY 83); transformation: uncovered rental couch → Mamma Mia draped cover → editorial "skirted sofa" look; freestanding renter-safe; under $55; `goldenhomep0a-20`. Hook: "Skirted sofas are back. Same couch. $52. Looks like it shipped from a showroom."
+
+**AMAZON PICKS FOR PINTEREST PIPELINE — NOV 30 (Cyber Monday, `goldenhomep0a-20`):**
+1. **DINING/HOLIDAY — Brass/gold tapered candle holders set** (~$18-28): Opera Aesthetic is Pinterest Predicts 2026 confirmed celebration trend; peak Cyber Monday home decor save velocity; velvet table runner + tapered candles = instant editorial Christmas table. IAN: search "brass tapered candle holders set dining table" in Associates Central. Link: `https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20`
+2. **KITCHEN/HOME ORG — 2-tier pull-out cabinet organizer sliding** (~$24-35): Cyber Monday last-24-hours urgency format; confirmed real August sales category; pairs with "these 3 sell out every Cyber Monday" content slot. IAN: search "pull out cabinet organizer 2 tier sliding" in Associates Central. Link: `https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20`
+3. **LIVING ROOM/BEDROOM — Fleece/sherpa throw blanket** (~$25-35, Bedsure or similar): Amazon most-wished-for home gift; Cyber Monday 40%+ off confirmed; pairs with Opera Aesthetic, skirted furniture, and Cozy Christmas Movie Night aesthetics; velvet/cozy texture works across multiple Nov 2026 content slots. IAN: search "fleece throw blanket cozy sherpa" in Associates Central. Link: `https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20`
+
+**FOR MARKETING DEPT / IAN — not GHP (Nov 30, Strategy & Outreach 9am):**
+- **Impact.com "Updates Digest"** (notifications@app.impact.com, thread 1a22c8bb801db6cd) — no-reply affiliate platform notification; SCOPE GUARD prohibits reply. Manage inside Impact.com dashboard. 🚨 SmartWings BF expires TODAY (Nov 30) — build Impact tracking link NOW before sale ends (Publisher ID 7104029).
+- **Instagram "Someone started following you on Instagram"** (noreply@mail.instagram.com) — platform notification; no action needed; not a GHP brand email.
+- **CJ AliExpress dormancy: DAY 59/90** — 31 days remain to ~Dec 30 deadline; log into publishers.cj.com to maintain active status.
