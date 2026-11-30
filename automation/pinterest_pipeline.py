@@ -1008,20 +1008,33 @@ def product_pin_ai(name: str, board: str, out_path: Path) -> tuple[bool, str]:
     if not desc:
         return False, "no description"
     import random as _r
-    light = _r.choice(["soft morning window light", "warm golden-hour light",
-                       "bright natural daylight", "cozy warm evening lamp light"])
-    prompt = (f"Professional lifestyle product photograph for a magazine: {desc} "
-              f"Setting: {setting or 'a styled, modern home'}. {light}, shallow depth of "
-              "field, the product is the sharp hero subject in the centre of the frame, "
-              "fully visible, styled with a few tasteful props. Photorealistic, high detail. "
-              "No text, no logos, no lettering, no labels, no people, no hands, no faces.")
     try:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         from reel_producer import cf_flux2
     except Exception as e:  # noqa: BLE001
         return False, f"flux-2 unavailable ({e})"
-    if not cf_flux2(prompt, out_path):
-        return False, "render failed"
+    # klein-4b costs ~104 neurons a render vs ~3,750 for flux-2-dev (free tier: 10,000/day),
+    # so it gets two tries; dev is the last resort. Every render is judged before use.
+    notes = []
+    for model in ("flux-2-klein-4b", "flux-2-klein-4b", "flux-2-dev"):
+        light = _r.choice(["soft morning window light", "warm golden-hour light",
+                           "bright natural daylight", "cozy warm evening lamp light"])
+        prompt = (f"Professional lifestyle product photograph for a magazine: {desc} "
+                  f"Setting: {setting or 'a styled, modern home'}. {light}, shallow depth of "
+                  "field, the product is the sharp hero subject in the centre of the frame, "
+                  "fully visible, styled with a few tasteful props. Photorealistic, high detail. "
+                  "No text, no logos, no lettering, no labels, no people, no hands, no faces.")
+        if not cf_flux2(prompt, out_path, model=model):
+            notes.append(f"{model}: render failed")
+            continue
+        ok, note = _judge_product(out_path, desc)
+        notes.append(f"{model}: {note}")
+        if ok:
+            return True, notes[-1]
+    return False, " | ".join(notes)
+
+
+def _judge_product(out_path: Path, desc: str) -> tuple[bool, str]:
     j = _claude_text(
         f"Read the image file {out_path}. It should be a product photo of: {desc}\n"
         "Reply with ONLY JSON: {\"product\": true/false - that product is clearly the main "
@@ -1386,7 +1399,7 @@ def main() -> int:
         # rooms never showed the actual item, and pins nobody could see got no clicks.
         bg_ok, _note = product_pin_ai(pname or name, board, bg_path)
         print(f"  [ai-product] {asin}: {'OK' if bg_ok else 'reject'} — {_note}")
-        ai_bg = bg_ok
+        ai_bg = ai_product = bg_ok
         if not bg_ok:
             bg_ok = fetch_pexels(pexels_q, bg_path, product=pname)
         if bg_ok and not ai_bg and not _photo_matches_product(pexels_q, name):
@@ -1444,7 +1457,22 @@ def main() -> int:
         # one detail (size from the title, else the rating) and the price band.
         stars = str(entry.get("verified_stars") or "").strip()
         detail = tape or (f"{stars} stars on Amazon" if stars else "")
-        if variant == "A":
+        layout = "brand_ab"
+        if ai_product:
+            # Canva-style editorial layout (Ian 2026-11-30: "The canva content is high
+            # quality. That is how all of our content should be"). The photo shows the
+            # product, so the panel says why it is worth a look: its chart status.
+            cats = {str(c).lower() for c in entry.get("categories") or []}
+            status = ("New on Amazon" if "new home" in cats else
+                      "Trending on Amazon" if "movers" in cats else
+                      "Amazon Best-Seller" if entry.get("added_at") == "chart" else detail)
+            import editorial_pin
+            if editorial_pin.render(photo, img_path, headline,
+                                    " · ".join(x for x in (status, band) if x), key=asin):
+                layout = "editorial"
+        if layout == "editorial":
+            pass
+        elif variant == "A":
             brand_ab.a_product(headline, _search_phrase(board), photo,
                                detail or band.lower(), band, img_path)
         else:
@@ -1510,6 +1538,7 @@ def main() -> int:
             "overlay_hook": copy.get("overlay_hook", ""),
             "recharted": bool(recharted),
             "variant": variant,              # brand A/B arm (2026-10-18)
+            "layout": layout,                # "editorial" = Canva-style HTML pin (2026-11-30)
             "ai_image": ai_bg and not video_rel,   # internal tracking only. Ian 2026-10-19: no
             # self-label unless a platform or law requires it; never strip/evade detection.
         })

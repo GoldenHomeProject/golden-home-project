@@ -283,13 +283,18 @@ def cf_flux(prompt: str, seed: int, out_path: Path, steps: int = 6) -> bool:
         return False
 
 
-def cf_flux2(prompt: str, out_path: Path, width: int = 1024, height: int = 1024) -> bool:
+def cf_flux2(prompt: str, out_path: Path, width: int = 1024, height: int = 1024,
+             model: str = "flux-2-dev") -> bool:
     """FLUX.2 [dev] on Cloudflare Workers AI (multipart form, returns base64 JPEG).
 
     Added 2026-11-30 for product pins (Ian: "ai generated photos are fine ... create the
     high quality image"). Side-by-side on the same tumbler prompt: flux-1-schnell and
     leonardo/lucid-origin both painted fake brand lettering on the product; FLUX.2 got
     the handle, straw lid and finish right with no text. Same free account as cf_flux.
+
+    Cost (CF pricing page, 2026-11-30): flux-2-dev bills 37.5 neurons per 512 tile PER
+    STEP, ~3,750 for one 1024x1024, so the 10,000/day free allocation is ~2 images.
+    flux-2-klein-4b bills 26.05 per output tile with no step charge, ~104 per 1024x1024.
     """
     tok, acct = _cf_creds()
     if not (tok and acct):
@@ -301,7 +306,7 @@ def cf_flux2(prompt: str, out_path: Path, width: int = 1024, height: int = 1024)
     body = "".join(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n"
                    for k, v in parts) + f"--{b}--\r\n"
     req = request.Request(
-        f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-2-dev",
+        f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/{model}",
         data=body.encode(), headers={"Authorization": f"Bearer {tok}",
                                      "Content-Type": f"multipart/form-data; boundary={b}"})
     try:
@@ -311,13 +316,13 @@ def cf_flux2(prompt: str, out_path: Path, width: int = 1024, height: int = 1024)
             d = json.loads(raw)
             img = (d.get("result") or {}).get("image")
             if not img:
-                print(f"    cloudflare flux-2: no image ({str(d.get('errors'))[:120]})")
+                print(f"    cloudflare {model}: no image ({str(d.get('errors'))[:120]})")
                 return False
             raw = base64.b64decode(img)
         out_path.write_bytes(raw)
         return True
     except Exception as e:  # noqa: BLE001
-        print(f"    cloudflare flux-2 failed: {str(e)[:120]}")
+        print(f"    cloudflare {model} failed: {str(e)[:120]}")
         return False
 
 
