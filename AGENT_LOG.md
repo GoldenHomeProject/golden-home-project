@@ -6955,3 +6955,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/pinterest_queue.json
 **External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
 **Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+
+## 2026-11-30T13:00:00Z — Email Monitor
+**Ran:** Checked Gmail for new emails since 2026-11-29; 2 threads found, 0 GHP replies sent
+**Changed:** AGENT_LOG.md
+**External actions:** none
+**Next agent hint:** No brand deals or partner emails today. Amazon Associates goldenhomep06-20 closure confirmed (final $6.49 payment received 2026-11-29 — already noted in BUSINESS_BRAIN.md). Pinterest creator tips newsletter received; no action. New active tag remains goldenhomep0a-20.
