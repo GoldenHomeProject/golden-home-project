@@ -102,12 +102,11 @@
     "gift guide": "12",
     "fall decor": "11"
   },
-  "_retired_doc": "A theme past its month is actively harmful: it consumes pin slots and lands on a search term nobody is typing. Use SINGLE TOKENS ('dorm', not 'dorm room') \u2014 products are titled 'for Dorm & College', so a two-word key never matches and the demotion silently does nothing.",
+  "_retired_doc": "A theme past its month is actively harmful: it consumes pin slots and lands on a search term nobody is typing. Use SINGLE TOKENS ('dorm', not 'dorm room') — products are titled 'for Dorm & College', so a two-word key never matches and the demotion silently does nothing.",
   "off_niche_block": [
     "bluey",
     "bento",
     "kids water bottle",
-    "thermos",
     "tv wall mount",
     "vesa",
     "tv mount",
@@ -115,13 +114,7 @@
     "sippy",
     "toddler",
     "character",
-    "water bottle",
-    "tumbler",
     "stadium seat",
-    "hydrojug",
-    "owala",
-    "stanley quencher",
-    "sports bottle",
     "ant killer",
     "insect killer",
     "bug spray",
@@ -135,5 +128,6 @@
     "mouse trap"
   ],
   "_off_niche_doc": "Golden Home Project is home organization. Kids' character bottles, bento boxes and TV wall mounts drifted into the vetted pool and were consuming pin slots on 2026-09-02. Blocked from pinning; they stay in the catalogue for other uses. Extended 2026-09-14: drinkware and stadium seating were still publishing from queue entries created before the block existed; the block is now applied at POSTING time as well as generation.",
-  "_seasonal_doc": "Halloween and Christmas were absent entirely until 2026-09-13. Pinterest reports Halloween search peaking July-October and holiday planning starting in September, so both windows were being entered after they had already opened. Sourced from Amazon's Seasonal Decor best-seller node (13679381), which rotates its own inventory with the calendar."
+  "_seasonal_doc": "Halloween and Christmas were absent entirely until 2026-09-13. Pinterest reports Halloween search peaking July-October and holiday planning starting in September, so both windows were being entered after they had already opened. Sourced from Amazon's Seasonal Decor best-seller node (13679381), which rotates its own inventory with the calendar.",
+  "_off_niche_note_2026_11_30": "Drinkware unblocked (Ian: promote cool, trending best-sellers). HydroJug, Stanley and Owala are #1-3 on Amazon's Home & Kitchen chart. Kids/character bottles stay blocked."
 }

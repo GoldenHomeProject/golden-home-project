@@ -32,25 +32,36 @@ from trending_daily import CATEGORY_ROTATION, qualify, scrape_bestsellers  # noq
 
 OUT = ROOT / "social" / "chart_now.json"
 MOVERS = ("Movers", "home", "https://www.amazon.com/gp/movers-and-shakers/home-garden/")
+# 2026-11-30 (Ian: "find cool, trending, highly desired and selling products"): the
+# whole-store charts, not just our sub-categories. The top of Home & Kitchen is HydroJug,
+# Stanley, Owala, Echo, Ninja, Dyson, heated throws: none of it was ever pinned because
+# only the textile and organisation sub-charts were read. Not category-checked, like
+# Movers: being on the top chart IS the reason to pin it.
+WHOLE_STORE = [
+    ("Top Home", "home", "https://www.amazon.com/gp/bestsellers/home-garden/"),
+    ("Top Kitchen", "kitchen", "https://www.amazon.com/gp/bestsellers/kitchen/"),
+    ("New Home", "home", "https://www.amazon.com/gp/new-releases/home-garden/"),
+]
+UNCHECKED = {"Movers"} | {n for n, _, _ in WHOLE_STORE}
 # Commodities that slip past trending_daily's 60-char head check ("13 Gallon Flextra
 # Strength Tall Kitchen Drawstring..." is trash bags): pennies of commission, no pin appeal.
 LOW_VALUE = re.compile(r"\b(trash|garbage|drawstring bags?|gallon .*bags?)\b", re.I)
 
 
 def main() -> int:
-    nodes = list(CATEGORY_ROTATION) + [MOVERS]
+    nodes = WHOLE_STORE + list(CATEGORY_ROTATION) + [MOVERS]
     items = scrape_bestsellers(nodes)
     keep = []
     for it in qualify(items):
         title, cat = it.get("title") or "", it.get("cat_label") or ""
         if off_niche_hit(title) or LOW_VALUE.search(title):
             continue
-        if cat != "Movers" and not in_category(title, cat):
+        if cat not in UNCHECKED and not in_category(title, cat):
             continue
         keep.append({
             "asin": it["asin"], "name": title, "price": it.get("price"),
             "rating": it.get("rating"), "reviews": it.get("reviews"), "rank": it.get("rank"),
-            "category": cat, "source": "movers" if cat == "Movers" else "bestsellers",
+            "category": cat, "source": "movers" if cat == "Movers" else ("top" if cat in UNCHECKED else "bestsellers"),
         })
     if len(keep) < 5:   # a blocked or broken scrape must not wipe yesterday's good feed
         print(f"[chart-scan] only {len(keep)} qualified of {len(items)} scraped — keeping old file")

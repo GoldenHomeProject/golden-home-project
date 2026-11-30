@@ -75,7 +75,9 @@ CATEGORY_ROTATION = [
     # Nodes verified by scraping before adding (31 products each) — Mattress Pads
     # (3732741) and Shower Curtains (1063258) returned 1 item and were discarded.
     ("Bedding",          "home",      "https://www.amazon.com/gp/bestsellers/home-garden/1063252/"),
-    ("Sheets",           "home",      "https://www.amazon.com/gp/bestsellers/home-garden/1063308/"),
+    # 2026-11-30: Sheets and Bath Linens dropped from the rotation (textile overweight; both
+    # hubs refuse to publish anyway). Kept as comments so the verified nodes are not lost.
+    # ("Sheets",           "home",      "https://www.amazon.com/gp/bestsellers/home-garden/1063308/"),
     # 2026-09-13: was 1063296, which is the TABLE LAMPS chart. Every "blackout curtain"
     # pick it ever produced was a bedside lamp, and best-blackout-curtains.html went
     # live listing four of them. The real node was read off Amazon's own breadcrumb on
@@ -84,7 +86,7 @@ CATEGORY_ROTATION = [
     # Verified: 1063302 is titled "Best Window Treatments" and returns NICETOWN and
     # MIULEE blackout curtain panels.
     ("Window Treatments", "home",     "https://www.amazon.com/gp/bestsellers/home-garden/1063302/"),
-    ("Bath Linens",      "home",      "https://www.amazon.com/gp/bestsellers/home-garden/1063244/"),
+    # ("Bath Linens",      "home",      "https://www.amazon.com/gp/bestsellers/home-garden/1063244/"),
     # Seasonal Décor, added 2026-09-13. Pinterest is a planning platform: Halloween
     # search peaks there from JULY through October and Christmas planning starts in
     # September, so Q4 decor is the biggest demand window of the year and GHP was
@@ -136,9 +138,12 @@ EVERGREEN = {
 
 # Proven-demand filter — the profile that actually converts (cheap, high-rating,
 # low-return impulse buys with real review depth).
-MIN_PRICE, MAX_PRICE = 5.0, 35.0
-MIN_RATING = 4.5
-MIN_REVIEWS = 5000
+# 2026-11-30 (Ian): "you dont have to cap the items at 35 dollars, find the best selling
+# items at any price". The $35 / 5k-review bar selected curtain rods, Drano and toilet
+# brushes; the cool, trending best-sellers (tumblers, air fryers, Echo, Dyson) cost more.
+MIN_PRICE, MAX_PRICE = 5.0, 1500.0
+MIN_RATING = 4.3
+MIN_REVIEWS = 1000
 PICKS_PER_POST = 6
 FRESH_WINDOW_DAYS = 21          # legacy: only consulted if EVERGREEN_IGNORE_HISTORY is False
 EVERGREEN_IGNORE_HISTORY = True  # see pick_fresh() — evergreen pages must show today's truth
@@ -479,10 +484,10 @@ def build_post(picks: list[dict], today: date, cat_label: str) -> tuple[str, str
         cat_label, (f"best-{_slugify(cat_label)}-finds", f"best {cat_label.lower()} finds"))
     url = f"https://goldenhomeproject.com/blog/posts/{slug}.html"
     headline = target_query.title().replace(" And ", " and ")
-    title = (f"{headline}: {n} Picks Under ${int(MAX_PRICE)} "
+    title = (f"{headline}: {n} Best-Sellers "
              f"(Updated {today.strftime('%B %Y')})")
-    desc = (f"The {target_query} on Amazon right now — {n} picks under ${int(MAX_PRICE)}, "
-            f"each with thousands of reviews. Updated {today.strftime('%B %-d, %Y')}.")
+    desc = (f"The {target_query} on Amazon right now — {n} best-selling picks, "
+            f"each with 1,000+ reviews. Updated {today.strftime('%B %-d, %Y')}.")
 
     def afurl(a):
         return f"https://www.amazon.com/dp/{a}?tag={AFFIL_TAG}&ascsubtag={subtag}"
@@ -798,8 +803,8 @@ def main() -> int:
 
     slug, html, record = build_post(picks, today, cat_label)
     desc = (f"The {cat_label.lower()} products actually topping Amazon's charts this week — "
-            f"proven-demand picks under ${int(MAX_PRICE)}, each with thousands of reviews.")
-    title = f"{len(picks)} {cat_label} Best-Sellers Everyone's Buying Right Now (Under ${int(MAX_PRICE)})"
+            f"best-sellers with 1,000+ reviews each.")
+    title = f"{len(picks)} {cat_label} Best-Sellers Everyone's Buying Right Now"
 
     if args.dry_run:
         print(f"[dry-run] category={cat_label}  picks:")

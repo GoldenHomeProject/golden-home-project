@@ -953,6 +953,81 @@ def scene_pin_image(context: str, out_path: Path, seed: int) -> bool:
     return flux_scene(context, out_path, seed=seed)
 
 
+def _claude_text(prompt: str, tools: bool = False, timeout: int = 150) -> str:
+    try:
+        from _claude_api import _load_token_file
+        _load_token_file()
+    except Exception:
+        pass
+    import subprocess as _sp
+    cmd = ["claude", "-p", "--max-turns", "3"] + (["--allowedTools", "Read"] if tools else [])
+    try:
+        return _sp.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout).stdout
+    except Exception as e:  # noqa: BLE001
+        print(f"  [claude] unavailable ({str(e)[:60]})")
+        return ""
+
+
+def product_pin_ai(name: str, board: str, out_path: Path) -> tuple[bool, str]:
+    """AI lifestyle photo WITH the product as the hero (Ian, 2026-11-30).
+
+    "ai generated photos are fine, its the world we live in now ... you can create the
+    high quality image". The old rule (AI rooms only, never the product) produced pins
+    with no product in them: 4,455 views across 172 pins, 0 saves, 2 clicks.
+
+    Claude turns the listing title into a plain visual description (shape, colour,
+    material, parts; no brand, nothing the title does not say) so the render looks like
+    the item, FLUX.2 renders it, and a second Claude pass rejects anything where the
+    product is not clearly the subject, or that has people or lettering.
+    """
+    out = _claude_text(
+        "Amazon listing title:\n" + name + "\n\nWrite ONE sentence (max 45 words) that "
+        "visually describes this product for a photographer: what it is, shape, colour, "
+        "material and visible parts. Use only what the title says or what such a product "
+        "plainly looks like. No brand names, no logos, no text on the product. Then on a "
+        "new line, a fitting setting in a home (max 15 words). Reply as JSON: "
+        "{\"product\": \"...\", \"setting\": \"...\"}")
+    m = re.search(r"\{.*\}", out, re.S)
+    try:
+        d = json.loads(m.group()) if m else {}
+    except ValueError:
+        d = {}
+    desc, setting = str(d.get("product") or "").strip(), str(d.get("setting") or "").strip()
+    if not desc:
+        return False, "no description"
+    import random as _r
+    light = _r.choice(["soft morning window light", "warm golden-hour light",
+                       "bright natural daylight", "cozy warm evening lamp light"])
+    prompt = (f"Professional lifestyle product photograph for a magazine: {desc} "
+              f"Setting: {setting or 'a styled, modern home'}. {light}, shallow depth of "
+              "field, the product is the sharp hero subject in the centre of the frame, "
+              "fully visible, styled with a few tasteful props. Photorealistic, high detail. "
+              "No text, no logos, no lettering, no labels, no people, no hands, no faces.")
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from reel_producer import cf_flux2
+    except Exception as e:  # noqa: BLE001
+        return False, f"flux-2 unavailable ({e})"
+    if not cf_flux2(prompt, out_path):
+        return False, "render failed"
+    j = _claude_text(
+        f"Read the image file {out_path}. It should be a product photo of: {desc}\n"
+        "Reply with ONLY JSON: {\"product\": true/false - that product is clearly the main "
+        "subject and fully visible; \"people\": true/false - any person, face, hand or body "
+        "part; \"text\": true/false - any letters, logos, labels or numbers; \"score\": 1-10 "
+        "how real, appealing and click-worthy it looks; \"note\": \"<10 words>\"}", tools=True)
+    m = re.search(r"\{.*\}", j, re.S)
+    try:
+        v = json.loads(m.group()) if m else None
+    except ValueError:
+        v = None
+    if not v:
+        return False, "unchecked"
+    ok = (v.get("product") and not v.get("people") and not v.get("text")
+          and int(v.get("score") or 0) >= 7)
+    return bool(ok), f"{v.get('score')}/10 {str(v.get('note'))[:60]}"
+
+
 def _judge_scene(path: Path) -> tuple[bool, str]:
     """AI room check: no people, no fake text, reads as a real, save-worthy photo."""
     try:
@@ -1295,8 +1370,14 @@ def main() -> int:
         # Real photo FIRST (judged: the item visible, 8+/10). AI never renders the product
         # (marketing dept, 2026-10-18) — if no real photo fits, an AI room for its space.
         ai_bg = False
-        bg_ok = fetch_pexels(pexels_q, bg_path, product=pname)
-        if bg_ok and not _photo_matches_product(pexels_q, name):
+        # 2026-11-30 (Ian): an AI photo OF THE PRODUCT comes first. Stock photos and AI
+        # rooms never showed the actual item, and pins nobody could see got no clicks.
+        bg_ok, _note = product_pin_ai(pname or name, board, bg_path)
+        print(f"  [ai-product] {asin}: {'OK' if bg_ok else 'reject'} — {_note}")
+        ai_bg = bg_ok
+        if not bg_ok:
+            bg_ok = fetch_pexels(pexels_q, bg_path, product=pname)
+        if bg_ok and not ai_bg and not _photo_matches_product(pexels_q, name):
             print(f"  [pin] {asin} no relevant photo for {pexels_q!r}")
             bg_ok = False
         if not bg_ok:
