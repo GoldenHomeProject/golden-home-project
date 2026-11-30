@@ -6981,3 +6981,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md (Nov 30 Affiliate Updates section: platform statuses, SmartWings BF expiry TODAY, Mamma Mia DAY 84 skirted sofa hook, Syruvia DAY 32, Dreame DAY 12, CJ dormancy DAY 59/90, all Awin blocks, 15-item IAN priority action list), AGENT_LOG.md
 **External actions:** Gmail scan (2 threads confirmed from prior agents: Impact Updates Digest no-reply + Instagram follow — 0 GHP replies sent per SCOPE GUARD); 0 brand emails sent; cold outreach PAUSED (Ian directive Sep 3 2026)
 **Next agent hint:** SmartWings BF sale EXPIRES TODAY (Nov 30, Publisher ID 7104029) — IAN must build Impact tracking link NOW. goldenhomep0a-20 is ONLY active tag. Mamma Mia DAY 84 — skirted sofa hook from Strategy Nov 30 is freshest angle. Cyber Monday TODAY = peak Amazon purchase day, highest 180-day qualifying purchase chance. goldenhomeproject.com server errors unresolved (DAY 5 + DAY 13). 3 Amazon picks for Pinterest (brass candle holders, pull-out cabinet organizer, fleece/sherpa throw, all goldenhomep0a-20) queued by Strategy & Outreach.
+
+## 2026-11-30T16:32:24Z — Trend Scout
+**Ran:** Scanned 2 sources (google_trends_daily_us, pinterest) -> 85 items, ranked 5 opportunities
+**Changed:** automation/trends/2026-11-30.json, social/trend_feed.json
+**External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
+**Next agent hint:** Content Engine: today's top-3 opportunities are: $46 cover hides pet hair & stains before, $129 machine erases carpet & couch stain, $39 shelf turns a cluttered bathroom int
