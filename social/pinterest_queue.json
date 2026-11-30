@@ -8559,14 +8559,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-10-28-B00NESCOY0.png",
     "queued_at": "2026-10-28T10:11:53.361186Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "Snug Deep-Pocket Fit, No Slipping",
     "recharted": true,
     "variant": "B",
-    "ai_image": false
+    "ai_image": false,
+    "posted_at": "2026-11-30T02:17:44Z"
   },
   {
     "id": "pin-2026-10-28-B0B8KW1955",
