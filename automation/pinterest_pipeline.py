@@ -361,6 +361,11 @@ BOARD_MAP = [
     ("blackout", "Bedroom Storage & Bedding", "blackout curtains bedroom"),
 ]
 DEFAULT_BOARD = ("Home Organization Finds", "minimal organized home")
+# 2026-11-30: products from the whole-store Home & Kitchen charts (HydroJug, Stanley,
+# Echo, air fryers) are not "organization ideas". Filing a tumbler there told Pinterest
+# the pin was about the wrong search. They get their own board, matched on chart label.
+TREND_BOARD = ("Amazon Home Finds", "amazon home finds")
+TREND_CHARTS = {"top home", "top kitchen", "new home", "movers"}
 
 # ---------------------------------------------------------------- gift lane
 # Added 2026-09-30. From October to Christmas the highest-intent home searches on
@@ -592,6 +597,8 @@ def registry_entries(reg: dict) -> list[dict]:
 def board_for(entry: dict) -> tuple[str, str]:
     cats = [c.lower() for c in (entry.get("categories") or [])]
     name = (entry.get("product_name") or "").lower()
+    if TREND_CHARTS & set(cats):
+        return TREND_BOARD
     # 2026-11-29: Amazon titles list every use after the product type ("Moving Bags ...
     # for Clothes, Bedding, Pantry"), so a list-order match filed moving bags under
     # Pantry Organization. Category tokens still win; in the name, the EARLIEST token
@@ -654,6 +661,7 @@ _BOARD_HOOK = {
     "Outdoor & Patio": "Make the Patio Yours",
     "Home Storage Solutions": "Storage That Works",
     "Home Organization Finds": "The Find Worth Sharing",
+    "Amazon Home Finds": "Everyone's Buying This",
     "Gifts Under $25 for the Home": "A Gift They'll Actually Use",
 }
 
@@ -692,6 +700,7 @@ _BOARD_SEARCH = {
     "Outdoor & Patio":            "porch and patio decor",
     "Home Storage Solutions":     "home storage solutions",
     "Home Organization Finds":    "home organization ideas",
+    "Amazon Home Finds":          "amazon home finds",
     "Bedroom Storage & Bedding":  "bedroom storage ideas",
     "Gifts Under $25 for the Home": "gift ideas under $25",
 }
