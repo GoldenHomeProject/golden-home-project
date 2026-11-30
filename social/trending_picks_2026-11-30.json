@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-11-30",
+  "category": "Bedding",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-bedding-essentials.html",
+  "picks": [
+    {
+      "asin": "B0BPLB81LX",
+      "name": "Bedsure GentleSoft White Throw Blanket for Couch",
+      "price": "$12.81",
+      "rating": 4.6,
+      "reviews": 29597,
+      "rank": 2
+    },
+    {
+      "asin": "B01LYNW421",
+      "name": "Beckham Hotel Collection Bed Pillows Queen Size Set of 2",
+      "price": "$37.87",
+      "rating": 4.3,
+      "reviews": 265986,
+      "rank": 4
+    },
+    {
+      "asin": "B07PCQKTCN",
+      "name": "Bedsure Prewashed Duvet Cover Queen",
+      "price": "$18.99",
+      "rating": 4.5,
+      "reviews": 38847,
+      "rank": 15
+    },
+    {
+      "asin": "B0BBSSRNHM",
+      "name": "Blissy Silk Pillowcase",
+      "price": "$39.47",
+      "rating": 4.5,
+      "reviews": 10721,
+      "rank": 19
+    },
+    {
+      "asin": "B0B6GMZ1LS",
+      "name": "Kitsch Satin Pillowcase With Zipper",
+      "price": "$14.99",
+      "rating": 4.6,
+      "reviews": 31663,
+      "rank": 5
+    },
+    {
+      "asin": "B0725WFLMB",
+      "name": "Bedsure Satin Pillowcases Queen Set of 2",
+      "price": "$5.69",
+      "rating": 4.5,
+      "reviews": 323967,
+      "rank": 6
+    }
+  ]
+}
