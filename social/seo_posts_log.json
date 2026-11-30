@@ -2156,6 +2156,16 @@
       "last_user_authored_commit": "2894a690 Ian McWherter 2026-09-23 (67 days stale)",
       "reopen_trigger_fired_today": "NONE. (a) no new user-authored commit. (b) `git log -1 --pretty='%h %ad' --date=short social/improvement_queue.md` unchanged. (c) no user GSC/Associates pull. (d) Stage-4 post-deadline-silent-hold. No trigger fired.",
       "action": "logged marker, committed, stopped \u2014 no on-page/polish/infra work shipped"
+    },
+    {
+      "date": "2026-11-30",
+      "marker": "queue exhausted, ending",
+      "queue_state": "0 open items in improvement_queue.md (`grep -cE '^- \\[ \\]' social/improvement_queue.md` = 0); 0 learnings_log evals due today (`grep -c 2026-11-30 social/learnings_log.jsonl` = 0)",
+      "stage_4_state": "deadline 2026-11-12 passed 18 days ago; no user C1/C2/C3/C4 decision; post-deadline silent-hold continues per CEO prompt line 108 premature-kill-criterion rule",
+      "pre_commitment_status": "11-22 terminal_cert violated for the 7th active-cron day. Cause unchanged: loop prompt explicitly instructs the snapshot write on queue-exhausted sessions, so the pre-commitment is structurally incompatible with the loop prompt. Resolution requires either (i) user edits the loop prompt to replace the snapshot-write instruction with a true-silence instruction, or (ii) retract the 11-22 pre-commitment. Flagging; not resolving unilaterally.",
+      "last_user_authored_commit": "2894a690 Ian McWherter 2026-09-23 (68 days stale)",
+      "reopen_trigger_fired_today": "NONE. (a) no new user-authored commit. (b) `git log -1 --pretty='%h %ad' --date=short social/improvement_queue.md` unchanged. (c) no user GSC/Associates pull. (d) Stage-4 post-deadline silent-hold. No trigger fired.",
+      "action": "logged marker, committed, stopped \u2014 no on-page/polish/infra work shipped"
     }
   ],
   "cadence_violation_2026-05-05": "7 posts published in 12 days violates CEO rule #1 (1 post/week max). All 7 target near-identical 'waterproof stretch sofa cover' keyword cluster \u2014 diminishing return per post. NEXT ACTION = stop posting, wait for GSC indexing + organic clicks, monitor Amazon Associates daily for first conversion. Do NOT publish week-2 post until at least 2026-05-12 AND only if first 7 have produced organic impressions.",
