@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-11-30T21:54:35.233652Z",
+  "date": "2026-11-30",
+  "seq": 902,
+  "source": "repurpose",
+  "hook": "Why I skipped the $1,500 rental for a $39 machine",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Grocery store kiosk rental steamer machine with a visible price tag reading $35-45/day",
+      "on_screen_text": "$35-45/day rental",
+      "voiceover": "This is the machine everyone thinks they need."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a spec sheet showing 'dry time: 6-24 hours'",
+      "on_screen_text": "Dry time: 6-24 hours",
+      "voiceover": "It floods the carpet backing with water. That's why it takes so long to dry."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand holding a small 2-3 lb spot cleaner next to the bulky rental unit for size comparison",
+      "on_screen_text": "2-3 lbs vs. 20+ lbs",
+      "voiceover": "A spot cleaner weighs a fraction of that \u2014 because it's not trying to clean the whole room."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Spot cleaner nozzle pressed on a single stain, tank visibly filling with lifted liquid",
+      "on_screen_text": "2.5-6 oz tank",
+      "voiceover": "Small tank, immediate suction, one stain at a time."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Clock graphic ticking from 0 to 2 hours over a drying carpet",
+      "on_screen_text": "1-2 hour dry time",
+      "voiceover": "That's the entire difference."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Clean dry carpet with a guest walking across it in socks",
+      "on_screen_text": "No damp patch",
+      "voiceover": "No one steps on a wet spot at 7pm."
+    },
+    {
+      "n": 7,
+      "duration_sec": 2,
+      "visual_prompt": "Price comparison graphic '$1,500 rental vs $39 machine' with a checkmark on the $39 side",
+      "on_screen_text": "$39 beats $1,500 here",
+      "voiceover": "For this specific job, the cheaper machine wins. Link in bio."
+    }
+  ],
+  "caption": "I ran the numbers: a rented steamer costs more, takes longer to dry, and is built for the wrong job. Here's what actually works for a single stain before guests arrive.",
+  "hashtags": [
+    "#carpetstainremoval",
+    "#cleaninghacks",
+    "#guestprep",
+    "#budgetfinds",
+    "#spotcleaner",
+    "#amazonfinds",
+    "#hostingseason"
+  ]
+}

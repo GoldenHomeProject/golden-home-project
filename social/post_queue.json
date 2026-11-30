@@ -11317,5 +11317,93 @@
       "affiliate_url": null
     },
     "hook": "The curtain sticks to your leg every shower"
+  },
+  {
+    "name": "reel_repurpose_2026-11-30_901",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-901.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "I didn't rent a $1,500 steamer for one wine stain \u2014 I used a $39 machine built for exactly this problem. Full price and dry-time breakdown on the blog (link in bio).",
+    "hashtags": [
+      "#carpetcleaninghacks",
+      "#hostingtips",
+      "#thanksgivingprep",
+      "#spotcleaner",
+      "#petfriendlyhome",
+      "#budgetcleaning"
+    ],
+    "hook": "A $39 machine erased a wine stain before guests arrived"
+  },
+  {
+    "name": "reel_repurpose_2026-11-30_902",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-902.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "I ran the numbers: a rented steamer costs more, takes longer to dry, and is built for the wrong job. Here's what actually works for a single stain before guests arrive.",
+    "hashtags": [
+      "#carpetstainremoval",
+      "#cleaninghacks",
+      "#guestprep",
+      "#budgetfinds",
+      "#spotcleaner",
+      "#amazonfinds",
+      "#hostingseason"
+    ],
+    "hook": "Why I skipped the $1,500 rental for a $39 machine"
+  },
+  {
+    "name": "reel_repurpose_2026-11-30_903",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-903.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "A clean carpet still smelled faintly off to guests \u2014 because the odor wasn't coming from the surface. Here's the $16.99 fix that actually addresses it (and where to put it).",
+    "hashtags": [
+      "#petodor",
+      "#airwick",
+      "#hostingtips",
+      "#guestready",
+      "#homehacks",
+      "#petfriendlyhome"
+    ],
+    "hook": "The stain was gone. The smell wasn't. Here's the $16.99 fix."
+  },
+  {
+    "name": "reel_repurpose_2026-11-30_904",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-904.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The carpet wasn't the problem \u2014 the pile of coats on a chair by the door was. $35.99 fixed the first thing guests actually see.",
+    "hashtags": [
+      "#entrywaydecor",
+      "#coatrack",
+      "#hostingtips",
+      "#smallspacehacks",
+      "#guestready",
+      "#organizationtips",
+      "#amazonfinds"
+    ],
+    "hook": "Six coats, one chair. The $35.99 fix before guests arrive."
+  },
+  {
+    "name": "reel_repurpose_2026-11-30_905",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-905.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Five hosting problems, five specific products, one blog post with the actual specs and prices. No guesswork \u2014 link in bio.",
+    "hashtags": [
+      "#hostingonabudget",
+      "#guestprep",
+      "#thanksgivinghosting",
+      "#amazonfinds",
+      "#cleaninghacks",
+      "#homehacks",
+      "#budgetfinds"
+    ],
+    "hook": "I spent $115 total prepping for guests. Here's the list."
   }
 ]

@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-11-30T21:54:35.233771Z",
+  "date": "2026-11-30",
+  "seq": 903,
+  "source": "repurpose",
+  "hook": "The stain was gone. The smell wasn't. Here's the $16.99 fix.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Clean spotless carpet, person sniffing with a confused, slightly grimacing expression",
+      "on_screen_text": "Carpet: spotless. Smell: still there.",
+      "voiceover": "I pulled the stain out completely. The smell stuck around."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Microscope-style zoom animation on carpet fibers showing crystal structures labeled 'uric acid crystals'",
+      "on_screen_text": "Uric acid crystals",
+      "voiceover": "Pet urine odor comes from crystals that bind to the carpet backing, not just the liquid on top."
+    },
+    {
+      "n": 3,
+      "duration_sec": 3,
+      "visual_prompt": "Person spraying a one-time air freshener, clock overlay showing it fading after 20-30 minutes",
+      "on_screen_text": "One spray: gone in 20-30 min",
+      "voiceover": "A single spray masks it for half an hour, max."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Air Wick plug-in warmer glowing in an outlet, soft continuous mist overlay shown across several days",
+      "on_screen_text": "Plug-in: runs for weeks",
+      "voiceover": "A plug-in diffuses continuously instead of once."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Product shot: 2 warmers plus 6 refills laid out, price tag '$16.99' and a rating badge '4.5 stars, 20,196 reviews'",
+      "on_screen_text": "$16.99 \u2014 4.5\u2605, 20,196 reviews",
+      "voiceover": "One kit, two rooms \u2014 the stain's room and the entryway."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Guest walking in through the front door, taking a breath, neutral pleasant expression",
+      "on_screen_text": "First impression: handled",
+      "voiceover": "That's the room guests smell before they see anything."
+    },
+    {
+      "n": 7,
+      "duration_sec": 2,
+      "visual_prompt": "Text card reading 'Full guest-prep list' with a link icon",
+      "on_screen_text": "Full list on the blog",
+      "voiceover": "Rest of the list is on the blog."
+    }
+  ],
+  "caption": "A clean carpet still smelled faintly off to guests \u2014 because the odor wasn't coming from the surface. Here's the $16.99 fix that actually addresses it (and where to put it).",
+  "hashtags": [
+    "#petodor",
+    "#airwick",
+    "#hostingtips",
+    "#guestready",
+    "#homehacks",
+    "#petfriendlyhome"
+  ]
+}
