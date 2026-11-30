@@ -452,8 +452,11 @@ def chart_now(max_age_days: int = 3) -> list[dict]:
         age = datetime.now(timezone.utc) - datetime.fromisoformat(d["captured_at"])
         if age.days > max_age_days:
             return []
+        # Whole-store charts and Movers first (2026-11-30): rank 1 on the blackout-curtain
+        # sub-chart is not the same thing as rank 1 in all of Home & Kitchen.
         return sorted(d.get("items") or [],
-                      key=lambda x: (x.get("rank") or 99, -(x.get("reviews") or 0)))
+                      key=lambda x: (x.get("source") not in ("top", "movers"),
+                                     x.get("rank") or 99, -(x.get("reviews") or 0)))
     except (OSError, ValueError, KeyError):
         return []
 
