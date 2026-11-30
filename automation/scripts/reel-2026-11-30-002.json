@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-11-30T17:43:39.197995Z",
+  "date": "2026-11-30",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "You step on the scale and can't read the numbers.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Bare feet stepping onto a small bathroom scale on a tile floor in soft early morning light, person looking down trying to read the display",
+      "on_screen_text": "Can't read the number?",
+      "voiceover": "You step on the scale and squint, trying to make out the number."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of an older bathroom scale with a dim, faint screen, tucked in the corner of a dimly lit bathroom",
+      "on_screen_text": "Bathroom light makes it worse",
+      "voiceover": "Most bathroom scales have a small screen, and bathroom light in the morning is never great."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Feet standing on a glass bathroom scale with a glowing blue digital display clearly visible against a tile floor",
+      "on_screen_text": "Large glowing display, tempered glass",
+      "voiceover": "This one has a large blue backlit display on 6 millimeter tempered glass, built to read up to 400 pounds."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A bathroom scale sitting neatly beside a bath mat near the tub, blue display glowing with a clear readable number",
+      "on_screen_text": "4.7 stars from over 200k buyers",
+      "voiceover": "With over two hundred thousand reviews averaging four point seven stars, it's one people keep reaching for."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person stepping off a glass bathroom scale, glancing down at the glowing blue number with a calm expression in a bright bathroom",
+      "on_screen_text": "Comment HIGH for the link",
+      "voiceover": "Step on, glance down, done. It's about sixteen dollars. Comment HIGH and I'll send the link."
+    }
+  ],
+  "caption": "You step on the scale and can't read the numbers.\n\nMost bathroom scales have small, dim screens that are hard to read first thing in the morning. Bathroom lighting is rarely strong, and squinting at a faint number ends up being part of the routine for a lot of people.\n\nThis scale uses 6mm tempered glass with a large blue backlit LCD, built to read up to 400 pounds with high precision. With over 200,000 reviews and a 4.7 star average, it's clearly one a lot of people find easy to read and trust.\n\nStep on, glance down, and the number is right there, no squinting required. It's about $15.98.\n\nComment HIGH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This scale uses 6mm tempered glass with a large blue backlit LCD, built to read up to 400 pounds with high precision. With over 200,000 reviews and a 4.7 star average, it's clearly one a lot of people",
+  "affiliate_strategy": {
+    "primary_product": "Etekcity Digital Body Weight Bathroom Scale, 6mm Tempered Glass, 400 lbs | Large Blue LCD Backlight Display, High Precis",
+    "dm_keyword": "HIGH",
+    "amazon_asin": "B01HI1W1V4",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B01HI1W1V4?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

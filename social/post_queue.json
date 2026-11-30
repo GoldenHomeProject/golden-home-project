@@ -11245,5 +11245,77 @@
       "affiliate_url": "https://www.amazon.com/dp/B0043P0IAK?tag=goldenhomep0a-20"
     },
     "hook": "Stop using the green scrubber on your nonstick pans."
+  },
+  {
+    "name": "reel_2026-11-30_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Everyone blames the duvet cover. The problem is what's inside it.\n\nA duvet cover can look flat and empty no matter how nice it is if what's stuffed inside doesn't fill it out. Thin or clumped fill leaves the corners sagging and the middle looking deflated. That gap between cover and insert is usually the real issue.\n\nThe Bedsure Comforter Duvet Insert is made to fill a duvet cover edge to edge so the corners actually hold their shape. Close to eighty thousand people have rated it 4.7 stars.\n\nThe bed goes from flat and lumpy to full and even, for about $35.\n\nComment DUVET and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Bedsure Comforter Duvet Insert",
+      "dm_keyword": "DUVET",
+      "amazon_asin": "B07YKLSMFM",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07YKLSMFM?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Everyone blames the duvet cover. The problem is what's inside it."
+  },
+  {
+    "name": "reel_2026-11-30_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "You step on the scale and can't read the numbers.\n\nMost bathroom scales have small, dim screens that are hard to read first thing in the morning. Bathroom lighting is rarely strong, and squinting at a faint number ends up being part of the routine for a lot of people.\n\nThis scale uses 6mm tempered glass with a large blue backlit LCD, built to read up to 400 pounds with high precision. With over 200,000 reviews and a 4.7 star average, it's clearly one a lot of people find easy to read and trust.\n\nStep on, glance down, and the number is right there, no squinting required. It's about $15.98.\n\nComment HIGH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Etekcity Digital Body Weight Bathroom Scale, 6mm Tempered Glass, 400 lbs | Large Blue LCD Backlight Display, High Precis",
+      "dm_keyword": "HIGH",
+      "amazon_asin": "B01HI1W1V4",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01HI1W1V4?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "You step on the scale and can't read the numbers."
+  },
+  {
+    "name": "reel_2026-11-30_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-11-30-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The curtain sticks to your leg every shower\n\nThin vinyl liners billow and cling because the water pressure pulls them inward, and a lot of them come wrapped in that sharp new-shower-curtain smell straight out of the package.\n\nThis is an Oeko-tex certified liner in the standard size, so it's tested for harmful substances before it ever gets to your bathroom. Over a hundred thousand people rate it 4.5 stars.\n\nYou hang it and stop thinking about it, no chemical smell, no guessing about what's in the plastic, just a liner in the size your tub already needs. It's about nine dollars.\n\nComment SHOWER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size",
+      "dm_keyword": "SHOWER",
+      "amazon_asin": "B08QRFZ6TH",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B08QRFZ6TH?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "The curtain sticks to your leg every shower"
   }
 ]
