@@ -6003,6 +6003,53 @@
         ],
         "reel_format": "problem_fix"
       }
+    ],
+    "COOLING": [
+      {
+        "hook_category": "question",
+        "hook": "Why does one fitted sheet corner always let go first?",
+        "beat1": "A fitted sheet that's slightly off for your mattress never grips evenly. One corner takes most of the tension overnight, so it's the first to slip, and the rest of the sheet starts to bunch and pool instead of lying flat.",
+        "turn": "This is a queen size four piece sheet set built for breathable, cooling comfort, and it holds a 4.5 star rating across roughly 468,000 reviews. The set includes the matching pieces, so fit and feel stay consistent across the whole bed, not just the top sheet.",
+        "result": "A full set that's sized to actually stay put through the night, for about $17.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands pulling a fitted sheet corner back over a mattress edge, the corner slightly loose and lifting.",
+            "on_screen_text": "One corner always gives up first",
+            "voiceover": "Why does one fitted sheet corner always let go first?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a bed with the fitted sheet elastic edge visibly slack, pulled slightly away from the mattress corner.",
+            "on_screen_text": "Elastic already feels loose",
+            "voiceover": "Sign three. The elastic edge feels loose before you've even made the bed."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands smoothing a top sheet that bunches and pools in the middle of the mattress instead of lying flat.",
+            "on_screen_text": "Sheet pools instead of lying flat",
+            "voiceover": "Sign two. The flat sheet pools in the middle instead of sitting smooth."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Two pillows on a bed with pillowcases that look slightly different in shade or texture from the rest of the sheets.",
+            "on_screen_text": "Pillowcases don't quite match",
+            "voiceover": "Sign one. The pillowcases don't quite match the rest, because they came from somewhere else. A matching four piece queen set fixes all three at once, with a breathable, cooling feel in white."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Wide shot of a neatly made queen bed in white sheets, morning light coming through a nearby window.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Rated 4.5 stars by hundreds of thousands of people, for about seventeen dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
     ]
   },
   "hashtag_pools": {
