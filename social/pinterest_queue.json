@@ -12118,14 +12118,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-11-30-B0BWJRJYS7-gift.png",
     "queued_at": "2026-11-30T11:11:40.802297Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "marycele candle warmer lamp with timer, ",
     "overlay_hook": "Gift Ideas Under $25: Candle",
     "recharted": false,
     "variant": "A",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-11-30T14:40:34Z"
   },
   {
     "id": "pin-2026-11-30-B0711RQMNF",
