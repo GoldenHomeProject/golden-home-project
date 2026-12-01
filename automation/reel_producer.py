@@ -1095,6 +1095,83 @@ def kinetic_card_scene(on_text: str, accent: bool, duration: float, out_path: Pa
                     "-preset", "medium", "-crf", "21", str(out_path)], check=True)
 
 
+VENV_PY = Path.home() / ".ghp-engagement" / "venv" / "bin" / "python"
+
+
+def product_card_scene(script: dict, duration: float, out_path: Path, work_dir: Path) -> bool:
+    try:
+        return _product_card_scene(script, duration, out_path, work_dir)
+    except Exception as e:  # noqa: BLE001 - a failed card falls back to the normal scene
+        print(f"    product card failed: {str(e)[:160]}")
+        out_path.unlink(missing_ok=True)
+        return False
+
+
+def _product_card_scene(script: dict, duration: float, out_path: Path, work_dir: Path) -> bool:
+    """Closing scene: an AI photo OF THE PRODUCT in the editorial 9:16 layout, slow push-in.
+
+    Ian, 2026-11-30: the Canva-quality look on Instagram and YouTube too. Reels were all
+    stock footage plus text cards, so the viewer never saw the item being sold. Runs only
+    where the Cloudflare key and Playwright exist (the Pi); anywhere else it returns False
+    at once and the reel keeps its normal last scene.
+    """
+    tok, acct = _cf_creds()
+    if not (tok and acct) or not VENV_PY.exists():
+        return False
+    aff = script.get("affiliate_strategy") or {}
+    name = str(aff.get("primary_product") or script.get("product_name") or "").strip()
+    if not name:
+        return False
+    try:
+        import pinterest_pipeline as pp
+    except Exception as e:  # noqa: BLE001
+        print(f"    product card: pipeline import failed ({e})")
+        return False
+    photo = work_dir / "product_photo.jpg"
+    card = work_dir / "product_card.png"
+    ok, note = pp.product_pin_ai(name, "", photo, allow_dev=False)   # 1280x1280 fills the 9:16 photo area
+    print(f"    product card photo: {'OK' if ok else 'reject'} - {note}")
+    if not ok:
+        return False
+    # The closing card names the product. A raw listing title ("Barossa Design Oeko-tex
+    # Certified Shower Curtain Liner...") is not a headline, and the hook names the problem.
+    headline = pp._strip_brand(pp._short_name(name, limit=40)).rstrip(".…")
+    try:
+        h = pp._claude_text(
+            "Write ONE short headline (3-7 words) that names this product plainly and says "
+            f"what it does, for the closing card of a home video: {name}\nNo brand, no "
+            "price, no hype words, no first-person claims. Reply with the headline only.",
+            timeout=90).strip().strip('"')
+        if 2 < len(h.split()) <= 8 and "$" not in h and not pp.fabrication_match(h):
+            headline = h
+    except Exception as e:  # noqa: BLE001
+        print(f"    product card headline: fallback ({str(e)[:80]})")
+    asin = str(aff.get("amazon_asin") or "")
+    # "Best-Seller" only while it is on a chart we scanned this week (scripts render up to
+    # 7 days after they are written).
+    on_chart = bool(asin) and any(it.get("asin") == asin for it in pp.chart_now(max_age_days=7))
+    sub = "Amazon Best-Seller · Link in bio" if on_chart else "Link in bio"
+    try:
+        r = subprocess.run([str(VENV_PY), str(ROOT / "automation" / "editorial_pin.py"),
+                            str(photo), str(card), headline, sub, "", "story"],
+                           capture_output=True, text=True, timeout=120)
+        if r.returncode != 0 or not card.exists():
+            print(f"    product card render failed: {(r.stdout + r.stderr)[-160:]}")
+            return False
+        d = max(duration, 2.5)
+        # 4% push-in over the scene; scaled per frame from a 2x source so it stays sharp
+        vf = (f"scale=2160:3840,scale=w='trunc(1080*(1+0.04*t/{d:.2f})/2)*2':h=-2:eval=frame,"
+              f"crop=1080:1920,format=yuv420p")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", f"{d}",
+                        "-i", str(card), "-vf", vf, "-t", f"{d}", "-r", "30", "-c:v", "libx264",
+                        "-preset", "medium", "-crf", "19", str(out_path)], check=True, timeout=300)
+    except Exception as e:  # noqa: BLE001 - never cost the reel its normal last scene
+        print(f"    product card failed: {str(e)[:160]}")
+        out_path.unlink(missing_ok=True)
+        return False
+    return out_path.exists()
+
+
 def pick_music_bed(script: dict) -> Path | None:
     """Pick a music bed based on script content mood. Returns None if none found."""
     if not MUSIC_DIR.exists():
@@ -1305,10 +1382,14 @@ def produce_reel(script_path: Path) -> Path | None:
             _SEEN_THIS_REEL.clear()
             sq = scene_queries(scenes, product_hint)
             real = 0
-        if visual and scene_video_clip(visual, product_hint, on_text, n == 1,
-                                       duration, clip_path, work_dir,
-                                       queries=sq.get(n) or sq.get(i + 1),
-                                       room=sq.get(0)):
+        if i == len(scenes) - 1 and i > 0 and product_card_scene(script, duration, clip_path,
+                                                                  work_dir):
+            print("    closing scene: editorial product card")
+            real += 1     # a photo of the product, not a text card
+        elif visual and scene_video_clip(visual, product_hint, on_text, n == 1,
+                                         duration, clip_path, work_dir,
+                                         queries=sq.get(n) or sq.get(i + 1),
+                                         room=sq.get(0)):
             real += 1
         else:
             print("    no clip passed — animated brand card")

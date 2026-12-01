@@ -981,7 +981,8 @@ def _claude_text(prompt: str, tools: bool = False, timeout: int = 150) -> str:
 
 
 def product_pin_ai(name: str, board: str, out_path: Path,
-                   size: tuple[int, int] = (1280, 1280)) -> tuple[bool, str]:
+                   size: tuple[int, int] = (1280, 1280),
+                   allow_dev: bool = True) -> tuple[bool, str]:
     """AI lifestyle photo WITH the product as the hero (Ian, 2026-11-30).
 
     "ai generated photos are fine, its the world we live in now ... you can create the
@@ -1017,7 +1018,9 @@ def product_pin_ai(name: str, board: str, out_path: Path,
     # klein-4b costs ~104 neurons a render vs ~3,750 for flux-2-dev (free tier: 10,000/day),
     # so it gets two tries; dev is the last resort. Every render is judged before use.
     notes = []
-    for model in ("flux-2-klein-4b", "flux-2-klein-4b", "flux-2-dev"):
+    # allow_dev=False for reels: they render at 03:30, before the 06:10 pins, and one dev
+    # render is over a third of the day's free quota.
+    for model in ("flux-2-klein-4b", "flux-2-klein-4b") + (("flux-2-dev",) if allow_dev else ()):
         light = _r.choice(["soft morning window light", "warm golden-hour light",
                            "bright natural daylight", "cozy warm evening lamp light"])
         prompt = (f"Professional lifestyle product photograph for a magazine: {desc} "
