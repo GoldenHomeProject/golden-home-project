@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-11-30 (Strategy & Outreach 9am)
+# Last updated: 2026-12-01 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -6554,3 +6554,26 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 
 **FOR MARKETING DEPT / IAN — not GHP (Nov 30, Affiliate Optimizer 10am):**
 - Gmail post-Strategy scan (since ~13:08 UTC Nov 30): 0 new emails — inbox CLEAN. No new non-GHP emails beyond those already logged by Email Monitor and Strategy & Outreach Nov 30.
+
+### December 2026 Visual Trend Insights (updated 2026-12-01 Strategy & Outreach 9am):
+
+**Gmail scan Dec 1 (Strategy & Outreach, since Email Monitor Nov 30 13:00 UTC):** 4 threads in inbox since Nov 30 — all no-reply/notifications: (1) notifications@app.impact.com "Updates Digest" (no-reply, handle inside Impact.com platform, see FOR MARKETING below); (2) noreply@mail.instagram.com "Someone started following you on Instagram" (not GHP); (3) activity@notifications.pinterest.com "3 tools to lighten your creator workload" (Pinterest creator newsletter, not a brand partnership); (4) pinmail@marketing.pinterest.com "Turn seasonal inspiration into sales" (Pinterest marketing, not a brand partnership). 0 on-niche GHP brand emails. 0 replies sent. Cold outreach PAUSED per Ian Sep 3 directive. Email Monitor Dec 1 (8am ET = 13:00 UTC) entry not yet visible in AGENT_LOG at time of this run — possible commit delay.
+
+**Competitor check Dec 1:** Alexandra Gater — DAY 45 upload gap (LONGEST 2026 GAP EVER, CONFIRMED). No December 2026 upload found. Nest With Me / DIY Creators — no December 2026 uploads found in search. Zero competitor activity in GHP niche.
+
+**Trend 1 — Pinksmas Bedroom Reset:** TikTok official 2026 holiday report (via Social Media Today) confirms #pinkchristmas +210% — largest growth of any Christmas aesthetic this season. Blush velvet ribbon + rose gold ornaments + pink faux fur throw ~$45; renter-safe apartment bedroom; DISTINCT from all prior GHP Christmas content (opera table, velvet bow, nutcrackercore, hygge Nordic, house merch, cozy movie night, skirted sofa); zero GHP history; zero competitor coverage (Gater DAY 45). Visual format: bedroom before (bare/neutral) → Pinksmas-styled transformation. High Pinterest save potential Dec 1-25.
+
+**Trend 2 — Beaded Tinsel Tree Jewelry:** Ideal Home 2026 + TikTok confirm viral — draping pearl/crystal bead garlands over Christmas tree branches "like jewelry" instead of tinsel. ~$22-30 for a set of crystal/pearl bead chains; renter-safe no-hardware styling; DISTINCT from all prior GHP tree/Christmas aesthetics; zero GHP history; zero competitor coverage. TikTok search: pearl bead garland tree tutorial. Visual format: standard tinsel tree before → bead-jewelry-draped tree after. Peak save window now through Dec 15.
+
+**Trend 3 — Yule / Dark Christmas Aesthetic (Burgundy + Forest):** Yahoo Shopping 2026 + TikTok confirm "darker Yule aesthetic" — burgundy/brown trees, dried botanicals, forest palette trending vs. prior bright/cozy aesthetics. Burgundy velvet ribbon + dark dried orange slice garland + pine cone wreath cluster ~$42; renter-safe; DISTINCT from all prior GHP Christmas (all previously skewed light/cozy/neutral); zero GHP history; zero competitor coverage (Gater DAY 45). Visual format: standard green/gold tree → moody Yule transformation. High engagement potential for aspirational "dark academia" home audience.
+
+**Amazon picks for Pinterest pipeline (Dec 1 — all goldenhomep0a-20):**
+1. Crystal/pearl bead garland Christmas tree decoration ~$18-28 — beaded tinsel Trend 2, peak Pinterest save velocity Dec 1-25, zero prior GHP; IAN: search "crystal pearl bead garland Christmas tree" in Associates; tag goldenhomep0a-20
+2. Blush pink rose gold Christmas ornament ball set ~$22-30 — Pinksmas Trend 1 (#pinkchristmas +210% TikTok official), peak Pinterest save window; IAN: search "blush pink rose gold Christmas ornament set" in Associates; tag goldenhomep0a-20
+3. 2-tier sliding pull-out cabinet organizer ~$24-34 — December "new year org reset" Pinterest momentum, confirmed August GHP sales category, strong ongoing pin performance; IAN: search "pull out cabinet organizer 2 tier sliding shelf" in Associates; tag goldenhomep0a-20
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 1, Strategy & Outreach 9am):**
+- Impact.com "Updates Digest" (notifications@app.impact.com, thread 1a22c8bb801db6cd) — no-reply affiliate platform digest; manage inside Impact.com dashboard. 🚨 SmartWings BF sale expired Nov 30 — verify SmartWings tracking link status inside Impact dashboard.
+- Instagram "Someone started following you" (noreply@mail.instagram.com) — notification only, no action needed.
+- Pinterest "3 tools to lighten your creator workload" (activity@notifications.pinterest.com) — creator newsletter, no action needed.
+- Pinterest "Turn seasonal inspiration into sales" (pinmail@marketing.pinterest.com) — marketing email, no action needed.
