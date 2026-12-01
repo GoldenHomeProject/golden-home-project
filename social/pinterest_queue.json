@@ -11779,14 +11779,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-11-26-B00FXNABPI.png",
     "queued_at": "2026-11-26T11:13:11.095769Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "Slim Hangers, Double Your Closet Space",
     "recharted": true,
     "variant": "A",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-01T02:17:22Z"
   },
   {
     "id": "deals-2026-11-26",
