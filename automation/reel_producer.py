@@ -258,11 +258,54 @@ def _cf_creds() -> tuple[str, str]:
     return tok, acct
 
 
+# Daily Workers AI ledger (2026-12-01). The 10,000-neuron free allocation was already gone
+# by the 06:10 pin run on 12/01 and nothing showed who spent it: the API token cannot read
+# usage analytics, and the reel log is git-tracked, so the 06:30 reset erased it. Every
+# call is now logged OUTSIDE the repo with its caller and estimated cost, and flux-2-dev
+# (~3,750 a render) is refused once the day's estimate passes CF_DEV_CEILING, so one job
+# can no longer starve the morning pins.
+CF_LEDGER = Path.home() / ".ghp-engagement" / "cf_usage.log"
+CF_DEV_CEILING = 5000
+
+
+def _cf_cost(model: str, w: int, h: int, steps: int = 0) -> int:
+    tiles = -(-w // 512) * -(-h // 512)
+    if model == "flux-2-dev":
+        return round(37.5 * tiles * 25)
+    if model.startswith("flux-2-klein"):
+        return round(26.05 * tiles)
+    return round(4.8 * tiles + 9.6 * (steps or 4))      # flux-1-schnell
+
+
+def _cf_spent_today() -> int:
+    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    total = 0
+    try:
+        for line in CF_LEDGER.read_text().splitlines():
+            p = line.split("\t")
+            if p[0].startswith(day) and len(p) >= 5 and p[4] == "ok":
+                total += int(p[3])
+    except (OSError, ValueError):
+        pass
+    return total
+
+
+def _cf_log(model: str, cost: int, result: str) -> None:
+    try:
+        CF_LEDGER.parent.mkdir(parents=True, exist_ok=True)
+        with CF_LEDGER.open("a") as f:
+            f.write(f"{datetime.now(timezone.utc).isoformat(timespec='seconds')}\t"
+                    f"{Path(sys.argv[0]).name}\t{model}\t{cost}\t{result}\n")
+    except OSError:
+        pass
+
+
 def cf_flux(prompt: str, seed: int, out_path: Path, steps: int = 6) -> bool:
     """FLUX.1-schnell on Cloudflare Workers AI. Returns a 1024x1024 JPEG; callers crop."""
     tok, acct = _cf_creds()
     if not (tok and acct):
         return False
+    cost = _cf_cost("flux-1-schnell", 1024, 1024, steps)
     import base64
     # No "seed": Cloudflare's flux-1-schnell schema rejects it (AiError 5006).
     body = json.dumps({"prompt": prompt[:2000], "steps": steps}).encode()
@@ -275,11 +318,14 @@ def cf_flux(prompt: str, seed: int, out_path: Path, steps: int = 6) -> bool:
         img = (d.get("result") or {}).get("image")
         if not img:
             print(f"    cloudflare flux: no image ({str(d.get('errors'))[:120]})")
+            _cf_log("flux-1-schnell", cost, "noimage")
             return False
         out_path.write_bytes(base64.b64decode(img))
+        _cf_log("flux-1-schnell", cost, "ok")
         return True
     except Exception as e:  # noqa: BLE001
         print(f"    cloudflare flux failed: {str(e)[:120]}")
+        _cf_log("flux-1-schnell", cost, str(getattr(e, "code", "err")))
         return False
 
 
@@ -299,6 +345,12 @@ def cf_flux2(prompt: str, out_path: Path, width: int = 1024, height: int = 1024,
     tok, acct = _cf_creds()
     if not (tok and acct):
         return False
+    cost = _cf_cost(model, width, height)
+    if model == "flux-2-dev" and _cf_spent_today() + cost > CF_DEV_CEILING:
+        print(f"    cloudflare {model}: skipped, today's estimate {_cf_spent_today()} + {cost} "
+              f"> {CF_DEV_CEILING} (leaves room for the cheap model)")
+        _cf_log(model, cost, "budget")
+        return False
     import base64
     import uuid
     b = "----ghp" + uuid.uuid4().hex
@@ -317,12 +369,15 @@ def cf_flux2(prompt: str, out_path: Path, width: int = 1024, height: int = 1024,
             img = (d.get("result") or {}).get("image")
             if not img:
                 print(f"    cloudflare {model}: no image ({str(d.get('errors'))[:120]})")
+                _cf_log(model, cost, "noimage")
                 return False
             raw = base64.b64decode(img)
         out_path.write_bytes(raw)
+        _cf_log(model, cost, "ok")
         return True
     except Exception as e:  # noqa: BLE001
         print(f"    cloudflare {model} failed: {str(e)[:120]}")
+        _cf_log(model, cost, str(getattr(e, "code", "err")))
         return False
 
 
