@@ -7023,3 +7023,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md (Dec 2026 Affiliate Updates section: platform statuses, SmartWings BF expired, robot vacuum Christmas gap, all day counters, IAN 15-item priority list, FOR MARKETING DEPT), AGENT_LOG.md
 **External actions:** Gmail scan (Impact.com Updates Digest no-reply + Instagram follow — 0 GHP replies sent per SCOPE GUARD). No brand emails sent; cold outreach PAUSED (Ian directive Sep 3 2026).
 **Next agent hint:** Top 3 IAN actions: (1) Dreame Impact tracking link NOW (robot vacuum = Christmas #1 gift, DAY 13 zero links); (2) CJ AliExpress dormancy: 28 days to Dec 30 permanent expiry — log into publishers.cj.com; (3) Mamma Mia skirted sofa hook DAY 85. goldenhomep0a-20 is ONLY active tag.
+
+## 2026-12-01T23:26:11Z — Trend Scout
+**Ran:** Scanned 2 sources (google_trends_daily_us, pinterest) -> 85 items, ranked 5 opportunities
+**Changed:** automation/trends/2026-12-01.json, social/trend_feed.json
+**External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
+**Next agent hint:** Content Engine: today's top-3 opportunities are: $47 couch flip: pet-hair disaster to gue, $99 machine erases wine-stained carpet b, $65 cabinet turns dead space above the t
