@@ -7017,3 +7017,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/pinterest_queue.json
 **External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
 **Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+
+## 2026-12-01T13:00:00Z — Email Monitor
+**Ran:** Daily Gmail triage for Dec 1 2026 — scanned inbox for new emails since Nov 30.
+**Changed:** AGENT_LOG.md
+**External actions:** 0 emails sent; 0 brand replies sent
+**Next agent hint:** 0 GHP brand deals today. Impact.com Updates Digest (Nov 30, Account 7104029) is a no-reply digest — IAN must review inside Impact platform. 2 Pinterest marketing emails (creator tools + seasonal sales) are promotional, no action needed. 1 Instagram new-follower notification, no action. goldenhomep0a-20 is ONLY active Amazon tag.
