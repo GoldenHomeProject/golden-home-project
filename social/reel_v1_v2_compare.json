@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T08:15",
+ "updated": "2026-12-01T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 18,
+   "reels": 19,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": null
@@ -422,6 +422,24 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DgV9nFLBrxL/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-01",
+   "variant": "v1",
+   "title": "Everyone blames the duvet cover. The problem is what's inside it",
+   "ig_media": "17968957518229823",
+   "youtube": "RmXGlyLg1PM",
+   "length_s": 19.9,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgZclElNqYC/",
    "plays": null,
    "saves": null,
    "shares": null,
