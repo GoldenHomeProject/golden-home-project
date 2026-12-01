@@ -12280,7 +12280,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-01-B0H9ML1BGS.png",
     "queued_at": "2026-12-01T11:35:32.169708Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
@@ -12288,7 +12288,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "editorial",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-01T14:40:32Z"
   },
   {
     "id": "deals-2026-12-01",
