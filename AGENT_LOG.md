@@ -7017,3 +7017,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/pinterest_queue.json
 **External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
 **Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+
+## 2026-12-01T15:00:00Z — Affiliate Optimizer
+**Ran:** Dec 1 platform audit (Amazon/Impact/CJ/Awin), Gmail scan, revenue intelligence update. Platforms checked: Amazon goldenhomep0a-20 (active, no changes), Impact.com (new marketplace entrant Itoh Kyuemon 55966 = OFF-NICHE matcha/tea; Mamma Mia DAY 85, Syruvia DAY 33, Dreame DAY 13, YEEDI DAY 29, Promeed DAY 54 — all zero tracking links), CJ AliExpress dormancy DAY 62/90 (28 days to Dec 30 deadline — CRITICAL), Awin (Rewarx DAY 78 + Homary DAY 65 both IAN-BLOCKED; Big Wall Decor DAY 14 pending). 0 inbound on-niche brand emails. 0 GHP replies sent.
+**Changed:** BUSINESS_BRAIN.md (Dec 2026 Affiliate Updates section: platform statuses, SmartWings BF expired, robot vacuum Christmas gap, all day counters, IAN 15-item priority list, FOR MARKETING DEPT), AGENT_LOG.md
+**External actions:** Gmail scan (Impact.com Updates Digest no-reply + Instagram follow — 0 GHP replies sent per SCOPE GUARD). No brand emails sent; cold outreach PAUSED (Ian directive Sep 3 2026).
+**Next agent hint:** Top 3 IAN actions: (1) Dreame Impact tracking link NOW (robot vacuum = Christmas #1 gift, DAY 13 zero links); (2) CJ AliExpress dormancy: 28 days to Dec 30 permanent expiry — log into publishers.cj.com; (3) Mamma Mia skirted sofa hook DAY 85. goldenhomep0a-20 is ONLY active tag.

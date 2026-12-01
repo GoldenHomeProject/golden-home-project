@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-11-30 (Strategy & Outreach 9am)
+# Last updated: 2026-12-01 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -6554,3 +6554,83 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 
 **FOR MARKETING DEPT / IAN — not GHP (Nov 30, Affiliate Optimizer 10am):**
 - Gmail post-Strategy scan (since ~13:08 UTC Nov 30): 0 new emails — inbox CLEAN. No new non-GHP emails beyond those already logged by Email Monitor and Strategy & Outreach Nov 30.
+
+---
+
+### December 2026 Affiliate Updates (updated 2026-12-01 Affiliate Optimizer 10am):
+
+**Built on:** Email Monitor + Strategy & Outreach Nov 30 (Cyber Monday content slots, Amazon picks, SmartWings BF expires TODAY). Prior Affiliate Optimizer Nov 30 (full platform audit, IAN priority list). Pinterest Pipeline Dec 1 (3 pins generated). Reel Producer Dec 1 (2 reels rendered 04:12 UTC).
+
+**GMAIL AUDIT (Dec 1, post-Nov 30 15:00 UTC):**
+- **Impact.com Updates Digest** (thread 1a22c8bb801db6cd, received Nov 30 13:01 UTC — no-reply, cannot reply per SCOPE GUARD): New marketplace entrant **Itoh Kyuemon (55966)** — Japanese matcha/tea brand. OFF-NICHE. No action. Log only.
+- **Instagram follow notification** — irrelevant.
+- **0 inbound on-niche GHP partnership emails. 0 GHP replies sent.**
+
+**1. AMAZON goldenhomep0a-20 (Dec 1):**
+- goldenhomep0a-20 ACTIVE — ONLY valid tag (06-20 fully closed Nov 29)
+- Active bounties: Audible $20/signup through Dec 15, Prime $12/signup through Dec 31, Subscribe & Save $0.25/signup ongoing
+- **SmartWings BF window CLOSED** — sale expired Nov 30; IAN never built Impact tracking link; $0 earned on SmartWings. Lesson: unbuilt tracking links = $0 regardless of active partnership.
+- December = peak Christmas gift-buying season — highest AOV purchase intent of year. Amazon commission opportunity maximized by: robot vacuums, air purifiers, bedding, kitchen appliances.
+- No new promotions or commission changes today.
+
+**2. IMPACT.COM (Publisher ID 7104029, Dec 1):**
+- **Mamma Mia 24-30% — DAY 85 UNBREAKABLE** ($12.69/sale avg, Christmas gift season NOW = highest urgency ever, ZERO content in GHP history. Skirted sofa hook from Strategy Nov 30 is freshest. Revenue math: $49 × 27% = $13.23/sale vs Amazon $1.96 = 6.75× multiplier.)
+- **Syruvia 20% — DAY 33 ZERO LINKS** (est. ~$191.40 TOTAL FORFEITED at $5.80/day × 33 days; December gift season = peak kitchen accessories)
+- **Dreame 5%+ — DAY 13 ZERO LINKS** ($200-800 AOV; robot vacuums are the #1 Christmas gift category — this is highest-AOV gap in entire portfolio during December)
+- **YEEDI — DAY 29 ZERO LINKS** (robot vacuum companion to Dreame; BFCM → Christmas window open)
+- **Promeed 12% — DAY 54 OVERDUE** (silk pillowcase + CoolRest; sample SAMPLE-IAN-COOL3-2026 in hand; December = peak bedding gift season; 12% vs Amazon 4% = 3× revenue per click)
+- **Best Choice 15% — still 1-click pre-approved, unjoined** (IAN: Join via Impact dashboard)
+- New marketplace entrant Itoh Kyuemon (55966) — Japanese tea/matcha, OFF-NICHE, no action
+
+**3. CJ AFFILIATE (Dec 1):**
+- **AliExpress dormancy — DAY 62 of 90** (28 days remain to ~Dec 30 deadline; CRITICAL — if no CJ commission by Dec 30 the AliExpress relationship is permanently lost)
+- Wayfair 7% applied Sep 30 — no commission confirmed; reactivation still unresolved
+- IAN: log into publishers.cj.com → check Wayfair/GreenLife/Levoit application status → any single approval = reactivation
+
+**4. AWIN (Dec 1):**
+- **Rewarx 50% — DAY 78 IAN-BLOCKED** (Advertiser ID 129153; highest commission rate in entire portfolio)
+- **Homary $96/sale — DAY 65 IAN-BLOCKED** (Awin merchant 91447; highest single-sale dollar amount in portfolio)
+- **Big Wall Decor US — DAY 14 pending IAN browser accept** (ON-NICHE ~10%, $400 AOV, holiday bonus active)
+- Promeed HerbalRX 20% — pending browser accept (merchant 100833)
+- Tribesigns, SimpleProject, OKUN, CozySpiritStudio — pending browser accept
+
+**HIGH-AOV DECEMBER OPPORTUNITIES:**
+- 🎄 **Robot vacuums (Dreame/YEEDI) — Christmas #1 gift category.** $200-800 AOV × 5%+ = $10-40/sale. ZERO tracking links built. Impact dashboard. This is the most urgent revenue gap of December.
+- 🎄 **Opera Aesthetic Christmas Table** — Pinterest Predicts 2026 confirmed celebration trend. Velvet table runner + brass tapered candle holders + taper candles ~$52. Peak Pinterest save window Nov 30 through Dec 25. Zero GHP coverage. `goldenhomep0a-20`.
+- 🎄 **Nutcrackercore renter mantel** — AOL/HouseDigest/PureWow editorial consensus 2026, $38-48, TikTok discover pages active. Zero GHP coverage. `goldenhomep0a-20`.
+- 🎄 **Hygge Nordic Christmas** — Homes & Gardens 2026 confirmed, $50, anti-maximalism. Zero GHP coverage. `goldenhomep0a-20`.
+- 🎄 **Promeed silk pillowcase** — Christmas gift for self/others. 12% vs Amazon 4% = 3× per click. Sample in hand. Script due NOW.
+- 🎄 **Syruvia kitchen accessories** — Candle warmer + bamboo drawer dividers + rice dispenser = natural Christmas gifting products. 20% commission.
+- 🎄 **Air purifiers winter season** — Levoit CJ pending; Amazon fallback Levoit Core 300 `goldenhomep0a-20`.
+
+**LESSONS LEARNED (Dec 1):**
+- SmartWings BF missed entirely (IAN never built Impact tracking link before Nov 30 expiry = $0 earned on a confirmed active partnership with a live sale window). Dreame, YEEDI, Promeed are in the same "active but zero tracking links" state. Each day = more revenue forfeited. This is the single biggest fixable gap in the portfolio.
+
+**CONTENT PRIORITY STACK (Dec 1, rank order):**
+1. 🚨🚨🚨 Mamma Mia couch cover DAY 85 — skirted sofa hook, Christmas gift season, $13.23/sale
+2. 🚨🚨 Dreame/YEEDI robot vacuum — Christmas #1 gift, build Impact tracking links + content
+3. 🚨🚨 Syruvia kitchen accessories DAY 33 — candle warmer/dividers, Christmas gifting, 20%
+4. 🚨 Promeed silk pillowcase DAY 54 — Christmas gift for self, 12%, sample in hand
+5. 🎄 Opera Aesthetic Christmas Table — Pinterest Predicts 2026, peak save window
+6. 🎄 Nutcrackercore renter mantel — editorial consensus 2026, TikTok active
+7. 🎄 Hygge Nordic Christmas — Homes & Gardens 2026 confirmed
+
+**IAN PRIORITY ACTION LIST (Dec 1 Affiliate Optimizer — ranked by urgency):**
+  1. 🚨🚨🚨 Dreame: build Impact tracking link NOW (DAY 13, $200-800 AOV, 5%+, robot vacuums = #1 Christmas gift)
+  2. 🚨🚨🚨 Mamma Mia: Content Engine script skirted sofa hook (DAY 85, $13.23/sale — Christmas peak)
+  3. 🚨🚨 Syruvia: build Impact tracking link (DAY 33, 20%, ~$191.40 forfeited; candle warmer + drawer dividers)
+  4. 🚨🚨 Promeed: build Impact tracking link (DAY 54, 12%, Christmas gift bedding; 3× revenue vs Amazon)
+  5. 🚨🚨 CJ AliExpress dormancy: log into publishers.cj.com (DAY 62/90, 28 days to Dec 30 deadline — CJ expires permanently if unresolved)
+  6. YEEDI: build Impact tracking link (DAY 29, robot vacuum companion to Dreame; BFCM → Christmas)
+  7. Accept Rewarx via Awin browser dashboard (ID 129153, DAY 78, 50% recurring)
+  8. Accept Big Wall Decor US via Awin browser dashboard (DAY 14, ON-NICHE, ~10%, $400 AOV, holiday bonus active)
+  9. Contact Lauren at Homary + complete Awin express signup (DAY 65, $96/sale)
+  10. Best Choice Products: click Join via Impact dashboard (1-click pre-approved, 15%)
+  11. Accept Promeed HerbalRX + Tribesigns + SimpleProject + OKUN + CozySpiritStudio via Awin dashboard
+  12. Fix goldenhomeproject.com 5xx server errors + 404 errors (IAN: check server status)
+  13. Content Engine: script Opera Aesthetic Christmas Table + Nutcrackercore mantel + Hygge Nordic Christmas NOW
+  14. Content Engine: script Promeed silk pillowcase Christmas gift format (sample in hand, 12%)
+  15. Content Engine: script Syruvia candle warmer / kitchen Christmas gifting format
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 1, Affiliate Optimizer 10am):**
+- Impact.com Updates Digest (thread 1a22c8bb801db6cd, Nov 30 13:01 UTC): New marketplace entrant Itoh Kyuemon (55966) — Japanese matcha/tea brand. OFF-NICHE per SCOPE GUARD. No action by GHP agents.
