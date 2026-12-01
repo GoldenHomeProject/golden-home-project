@@ -1776,6 +1776,51 @@
       "source": "chart",
       "keyword": "COOLING",
       "promoted_at": "2026-11-30T13:20:20Z"
+    },
+    {
+      "asin": "B085DV8T75",
+      "product_name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$24.00",
+      "verified_stars": "4.6",
+      "verified_reviews": 154852,
+      "source": "chart",
+      "keyword": "OWALA",
+      "promoted_at": "2026-12-01T13:20:27Z"
+    },
+    {
+      "asin": "B0BFC7WQ6R",
+      "product_name": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$109.99",
+      "verified_stars": "4.5",
+      "verified_reviews": 47523,
+      "source": "chart",
+      "keyword": "ECHO",
+      "promoted_at": "2026-12-01T13:20:55Z"
+    },
+    {
+      "asin": "B0FK124QCT",
+      "product_name": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder F",
+      "categories": [
+        "home",
+        "Top Kitchen"
+      ],
+      "status": "live",
+      "verified_price": "$28.00",
+      "verified_stars": "4.6",
+      "verified_reviews": 15114,
+      "source": "chart",
+      "keyword": "FREESIP",
+      "promoted_at": "2026-12-01T13:23:35Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -3230,22 +3275,6 @@
       "verified_price": "$26.99",
       "verified_stars": "4.5",
       "verified_reviews": 42318,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
-      "asin": "B0FK124QCT",
-      "product_name": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry",
-      "categories": [
-        "kitchen",
-        "Kitchen & Dining"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FK124QCT?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-08-24",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$34.99",
-      "verified_stars": "4.6",
-      "verified_reviews": 11199,
       "discovery_source": "harvest_catalogue"
     },
     {
