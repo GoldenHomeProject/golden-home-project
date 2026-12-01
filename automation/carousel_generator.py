@@ -129,9 +129,18 @@ def pick_asin(reg: dict, carousel_history_dir: Path) -> list[dict]:
     cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
     fresh = [e for e in pool if used_at.get(e.get("asin", ""), "") < cutoff] or pool
     order = chart_order()
-    fresh.sort(key=lambda e: (order.get(e.get("asin"), (True, 99)),
+    textile = re.compile(r"sheet|pillow|blanket|throw|comforter|duvet|bedding|mattress|"
+                         r"shower curtain|liner|towel|washcloth|curtain", re.I)
+    # Bedding/bath staples last (Ian, 2026-11-30: "not bedding/staples"), then chart rank.
+    fresh.sort(key=lambda e: (bool(textile.search(str(e.get("product_name", "")))),
+                              order.get(e.get("asin"), (True, 99)),
                               used_at.get(e.get("asin", ""), "")))
-    return fresh
+    out, seen = [], set()          # the registry lists some ASINs under several keywords
+    for e in fresh:
+        if e.get("asin") not in seen:
+            seen.add(e.get("asin"))
+            out.append(e)
+    return out
 
 
 def fetch_pexels(query: str, out_path: Path) -> bool:
