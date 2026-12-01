@@ -50,7 +50,7 @@ html,body {{ width:1000px; height:{lh}px; background:var(--panel); overflow:hidd
   padding:16px 24px; border-radius:40px; box-shadow:0 6px 24px rgba(0,0,0,.12); }}
 .rule {{ position:absolute; top:{ph}px; left:0; right:0; height:4px; background:var(--gold); }}
 .panel {{ position:absolute; top:{pt}px; left:0; right:0; bottom:0; display:flex; flex-direction:column;
-  align-items:center; justify-content:center; padding:0 70px 16px; }}
+  align-items:center; justify-content:center; padding:0 70px {pb}px; }}
 .leaf {{ position:absolute; left:-10px; bottom:-10px; width:250px; opacity:.2; color:var(--gold); }}
 h1 {{ font:400 84px/1.06 "DM Serif Display",serif; color:var(--ink); text-align:center; text-wrap:balance; }}
 .sub {{ margin-top:24px; font:500 32px/1.25 Montserrat,sans-serif; color:var(--sub); text-align:center; }}
@@ -65,7 +65,7 @@ h1 {{ font:400 84px/1.06 "DM Serif Display",serif; color:var(--ink); text-align:
 // shrink the headline until the panel fits (3-line headlines, long words)
 const h = document.getElementById('h'), t = document.getElementById('t'), p = document.querySelector('.panel');
 document.fonts.load('84px "DM Serif Display"').then(() => document.fonts.ready).then(() => {{
-  let s = 84; while (t.offsetHeight > p.clientHeight - 56 && s > 46) {{ s -= 2; h.style.fontSize = s + 'px'; }}
+  let s = 84; while (t.offsetHeight > p.clientHeight - {pb} - 40 && s > 46) {{ s -= 2; h.style.fontSize = s + 'px'; }}
   document.body.dataset.ready = s;
 }});
 </script></body></html>"""
@@ -78,7 +78,9 @@ FORMATS = {
     "ig": (1080, 1350),      # Instagram feed / carousel 4:5
     "story": (1080, 1920),   # Reels / Shorts / Stories 9:16
 }
-PANEL = {"pin": 470, "ig": 360, "story": 560}   # logical px for the text panel (rule incl.)
+PANEL = {"pin": 470, "ig": 360, "story": 760}   # logical px for the text panel (rule incl.)
+# bottom padding inside the panel: Reels/Shorts cover the bottom ~15% with buttons + caption
+PAD_BOTTOM = {"pin": 16, "ig": 16, "story": 290}
 MAX_UPSCALE = 1.15           # refuse photos that would be stretched more than this
 
 
@@ -120,7 +122,7 @@ def render(photo: Path, out: Path, headline: str, subline: str, badge: str = "",
     panel, ink, accent, sub = PALETTES[idx]
     doc = PAGE.format(
         font=FONT.resolve().as_uri(), panel=panel, ink=ink, accent=accent, sub=sub,
-        lh=lh, ph=ph, pt=ph + 4,
+        lh=lh, ph=ph, pt=ph + 4, pb=PAD_BOTTOM[fmt],
         photo=Path(photo).resolve().as_uri(), leaf=LEAF,
         badge=f'<div class="badge">{html.escape(badge)}</div>' if badge else "",
         headline=html.escape(headline), subline=html.escape(subline))
