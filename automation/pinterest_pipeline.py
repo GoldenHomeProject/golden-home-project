@@ -980,7 +980,8 @@ def _claude_text(prompt: str, tools: bool = False, timeout: int = 150) -> str:
         return ""
 
 
-def product_pin_ai(name: str, board: str, out_path: Path) -> tuple[bool, str]:
+def product_pin_ai(name: str, board: str, out_path: Path,
+                   size: tuple[int, int] = (1280, 1280)) -> tuple[bool, str]:
     """AI lifestyle photo WITH the product as the hero (Ian, 2026-11-30).
 
     "ai generated photos are fine, its the world we live in now ... you can create the
@@ -1024,7 +1025,11 @@ def product_pin_ai(name: str, board: str, out_path: Path) -> tuple[bool, str]:
                   "field, the product is the sharp hero subject in the centre of the frame, "
                   "fully visible, styled with a few tasteful props. Photorealistic, high detail. "
                   "No text, no logos, no lettering, no labels, no people, no hands, no faces.")
-        if not cf_flux2(prompt, out_path, model=model):
+        # Render larger than the pin's photo area (1000x1030) so it is downscaled, never
+        # stretched (Ian: "make sure they are good high resolution"). klein at 1280x1280
+        # is ~234 neurons; dev stays 1024 because it is billed per step.
+        w, h = size if model != "flux-2-dev" else (1024, round(1024 * size[1] / size[0]))
+        if not cf_flux2(prompt, out_path, width=w, height=h, model=model):
             notes.append(f"{model}: render failed")
             continue
         ok, note = _judge_product(out_path, desc)
