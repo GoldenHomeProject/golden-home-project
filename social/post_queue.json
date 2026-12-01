@@ -11355,10 +11355,10 @@
   },
   {
     "name": "reel_repurpose_2026-11-30_903",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-30-903.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-30-903.mp4",
     "caption": "A clean carpet still smelled faintly off to guests \u2014 because the odor wasn't coming from the surface. Here's the $16.99 fix that actually addresses it (and where to put it).",
     "hashtags": [
       "#petodor",
@@ -11368,14 +11368,15 @@
       "#homehacks",
       "#petfriendlyhome"
     ],
-    "hook": "The stain was gone. The smell wasn't. Here's the $16.99 fix."
+    "hook": "The stain was gone. The smell wasn't. Here's the $16.99 fix.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-30-903.mp4"
   },
   {
     "name": "reel_repurpose_2026-11-30_904",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-30-904.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-30-904.mp4",
     "caption": "The carpet wasn't the problem \u2014 the pile of coats on a chair by the door was. $35.99 fixed the first thing guests actually see.",
     "hashtags": [
       "#entrywaydecor",
@@ -11386,7 +11387,8 @@
       "#organizationtips",
       "#amazonfinds"
     ],
-    "hook": "Six coats, one chair. The $35.99 fix before guests arrive."
+    "hook": "Six coats, one chair. The $35.99 fix before guests arrive.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-30-904.mp4"
   },
   {
     "name": "reel_repurpose_2026-11-30_905",
