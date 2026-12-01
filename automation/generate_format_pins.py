@@ -359,7 +359,11 @@ def queue_ig(fmt: str, pin_id: str, meta: dict) -> None:
                f"{tags} #amazonfinds #homefinds")
     q = json.loads(IG_QUEUE.read_text())
     lst = q if isinstance(q, list) else q.setdefault("queue", [])
-    lst.insert(0, {"id": f"ig-{pin_id}", "name": meta["title"][:60], "media_type": "IMAGE",
+    # Today's editorial product post (pinterest_pipeline.queue_ig_editorial, 2026-11-30)
+    # keeps first place: Ian wants the Canva-quality look leading on Instagram.
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    pos = 1 if lst and lst[0].get("source") == "editorial" and str(lst[0].get("queued_at", "")).startswith(today) else 0
+    lst.insert(pos, {"id": f"ig-{pin_id}", "name": meta["title"][:60], "media_type": "IMAGE",
                    "image_url": f"{SITE}/{out.relative_to(ROOT)}", "caption": caption[:2100],
                    "status": "ready", "source": "generate_format_pins", "format": fmt,
                    "asin": meta["asin"], "queued_at": datetime.now(timezone.utc).isoformat()})

@@ -22,6 +22,8 @@ set +a
   2>&1 | tee -a "$HOME/.ghp-engagement/pinterest_generate.log"
 
 git add social/pinterest_queue.json social/pinterest/ 2>/dev/null || true
+# editorial Instagram post (queue_ig_editorial): image, IG queue, link-in-bio ledger
+git add social/instagram/ig-editorial-*.jpg social/post_queue.json social/ig_format_posts.json 2>/dev/null || true
 if git diff --staged --quiet; then
   echo "[pin-gen] nothing new to commit"
   exit 0

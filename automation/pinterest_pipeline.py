@@ -1119,6 +1119,45 @@ def compose_pin(bg_path: Path | None, overlay_hook: str, subtitle: str,
     )
 
 
+def queue_ig_editorial(photo: Path, headline: str, subline: str, asin: str, name: str,
+                       title: str, desc: str) -> bool:
+    """The day's first editorial pin, re-laid at Instagram 4:5 and put FIRST in the IG queue.
+
+    Ian, 2026-11-30: apply the Canva-quality look to Instagram. The IG poster (Actions,
+    22:00 UTC) posts the first ready entry of social/post_queue.json, so one product post a
+    day. It is listed on the link-in-bio page via social/ig_format_posts.json
+    (build_video_links.py), which is where the caption sends people.
+    """
+    import editorial_pin
+    out = SOCIAL / "instagram" / f"ig-editorial-{datetime.now():%Y-%m-%d}-{asin}.jpg"
+    png = out.with_suffix(".png")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if not editorial_pin.render(photo, png, headline, subline, key=asin, fmt="ig"):
+        return False
+    Image.open(png).convert("RGB").save(out, "JPEG", quality=94, optimize=True)  # IG API: JPEG only
+    png.unlink(missing_ok=True)
+    caption = (f"{headline}\n\n{scrub_prices(desc)[:600]}\n\nSave this for later.\n\n"
+               "🔗 This product: tap the link in our bio → 'From our videos' at the top.\n\n"
+               "As an Amazon Associate we earn from qualifying purchases.\n\n"
+               "#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo")
+    qp = SOCIAL / "post_queue.json"
+    q = json.loads(qp.read_text())          # re-read right before writing (06:20 job writes it too)
+    lst = q if isinstance(q, list) else q.setdefault("queue", [])
+    lst.insert(0, {"id": f"ig-editorial-{datetime.now():%Y-%m-%d}-{asin}", "name": scrub_prices(title)[:60],
+                   "media_type": "IMAGE", "image_url": f"{SITE}/{out.relative_to(ROOT)}",
+                   "caption": caption[:2100], "status": "ready", "source": "editorial",
+                   "format": "editorial", "asin": asin,
+                   "queued_at": datetime.now(timezone.utc).isoformat()})
+    qp.write_text(json.dumps(q, indent=2))
+    led_p = SOCIAL / "ig_format_posts.json"
+    led = json.loads(led_p.read_text()) if led_p.exists() else []
+    led.append({"date": datetime.now().strftime("%Y-%m-%d"), "hook": headline, "asin": asin,
+                "name": _strip_brand(_short_name(name, limit=70)), "format": "editorial"})
+    led_p.write_text(json.dumps(led[-60:], indent=1))
+    print(f"  [ig] editorial post queued first on Instagram: {out.name}")
+    return True
+
+
 def already_queued(asin: str, queue: list[dict]) -> bool:
     # allow_repin: retired only for its old design (2026-10-20), not for the product.
     return any(p.get("asin") == asin and not p.get("allow_repin") for p in queue)
@@ -1263,6 +1302,7 @@ def main() -> int:
     queue = load_json(QUEUE_PATH, [])
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     made = 0
+    ig_done = False   # one editorial Instagram post per run (queue_ig_editorial)
 
     # Gift lane: in season, 1 in every N slots goes to a gift pin, best-reviewed first,
     # each product at most one gift pin ever.
@@ -1472,8 +1512,8 @@ def main() -> int:
                       "Trending on Amazon" if "movers" in cats else
                       "Amazon Best-Seller" if entry.get("added_at") == "chart" else detail)
             import editorial_pin
-            if editorial_pin.render(photo, img_path, headline,
-                                    " · ".join(x for x in (status, band) if x), key=asin):
+            editorial_sub = " · ".join(x for x in (status, band) if x)
+            if editorial_pin.render(photo, img_path, headline, editorial_sub, key=asin):
                 layout = "editorial"
         if layout == "editorial":
             pass
@@ -1549,6 +1589,9 @@ def main() -> int:
         })
         made += 1
         print(f"  [pin] {asin} board={board!r} link={'blog' if link.startswith(SITE) else 'amazon'} -> {rel}")
+        if layout == "editorial" and not ig_done:
+            ig_done = queue_ig_editorial(photo, headline, editorial_sub, asin, name,
+                                         copy["title"], copy["description"])
 
     # Re-read and MERGE before writing. This run holds an in-memory copy taken at
     # startup and generation takes ~15 minutes (10 pins, each with image work), so any
