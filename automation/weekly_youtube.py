@@ -60,6 +60,12 @@ def week_items(days: int = 7, max_items: int = 8) -> list[dict]:
         if str(d.get("date", "")) < cut:
             continue
         aff = s.get("affiliate_strategy") or {}
+        if not aff and s.get("items"):
+            # reel_v2 videos (deals / roundups) carry a list of products, not one
+            # affiliate_strategy. They were invisible here, so the week of 11/23 counted
+            # 3 videos instead of 6 and the weekly upload skipped (2026-12-01).
+            first = next((i for i in s["items"] if i.get("asin")), {})
+            aff = {"amazon_asin": first.get("asin"), "primary_product": first.get("name")}
         asin, video = aff.get("amazon_asin"), REELS / str(d.get("video") or "")
         key = " ".join(short_name(aff.get("primary_product") or "").lower().split()[-2:])
         if not asin or asin in seen or key in seen or not video.is_file():

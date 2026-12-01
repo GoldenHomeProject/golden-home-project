@@ -35,7 +35,7 @@ import json
 import re
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib import parse, request
 
@@ -84,17 +84,37 @@ def _font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFont.I
     return ImageFont.load_default()
 
 
-def pick_asin(reg: dict, carousel_history_dir: Path) -> dict:
-    """Pick the vetted/entries product whose ASIN was carousel-featured the
-    longest ago (or never). Avoids back-to-back duplicates."""
+def chart_order() -> dict:
+    """asin -> (not whole-store chart, rank) from social/chart_now.json; {} if stale/missing."""
+    try:
+        d = json.loads((SOCIAL / "chart_now.json").read_text())
+        if (datetime.now(timezone.utc) - datetime.fromisoformat(d["captured_at"])).days > 3:
+            return {}
+    except (OSError, ValueError, KeyError):
+        return {}
+    out = {}
+    for i in d.get("items", []):
+        k = (i.get("source") not in ("top", "movers"), i.get("rank") or 99)
+        if i.get("asin") and (i["asin"] not in out or k < out[i["asin"]]):
+            out[i["asin"]] = k
+    return out
+
+
+def pick_asin(reg: dict, carousel_history_dir: Path) -> list[dict]:
+    """Candidates, best first: on today's whole-store chart by rank, then any chart, and
+    never a product carouselled in the last 14 days.
+
+    2026-12-01: this was "least recently used" over the whole registry, and a product whose
+    copy got rejected left only an empty (uncommitted) folder, so the same night light was
+    picked and rejected four days running. The caller now tries the next candidate."""
     # Live products only: a vetted-but-not-live entry has no comment keyword (the CTA
-    # fell back to "LINK") and nothing stopped a $114.99 pick in a $5-35 niche.
+    # fell back to "LINK"). No upper price cap (Ian, 2026-11-30: "at any price").
     def _price(e):
         m = re.search(r"[\d,]+\.\d{2}", str(e.get("verified_price") or ""))
         return float(m.group().replace(",", "")) if m else None
     pool = [e for e in reg.get("entries", [])
             if e.get("status") == "live" and e.get("keyword")
-            and (_price(e) is None or 5 <= _price(e) <= 35)]
+            and (_price(e) is None or _price(e) >= 5)]
     if not pool:
         raise RuntimeError("No registry entries to pick from.")
     used_at: dict[str, str] = {}
@@ -106,9 +126,12 @@ def pick_asin(reg: dict, carousel_history_dir: Path) -> dict:
             parts = sub.name.rsplit("-", 1)
             if len(parts) == 2:
                 used_at[parts[1]] = parts[0]
-    # Sort by (last-used-date or zero); pick the oldest / never-used
-    pool.sort(key=lambda e: used_at.get(e.get("asin", ""), ""))
-    return pool[0]
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
+    fresh = [e for e in pool if used_at.get(e.get("asin", ""), "") < cutoff] or pool
+    order = chart_order()
+    fresh.sort(key=lambda e: (order.get(e.get("asin"), (True, 99)),
+                              used_at.get(e.get("asin", ""), "")))
+    return fresh
 
 
 def fetch_pexels(query: str, out_path: Path) -> bool:
@@ -381,7 +404,12 @@ Return STRICT JSON:
     if stock:
         print(f"[carousel] REJECTED — stock AI opener: {stock!r}")
         return None
-    if re.search(r"\d", str(content.get("slide_1", ""))):
+    # A stat opener ("106,545 reviews...", "$24", "4.6 stars", "3 reasons") -- not any digit.
+    # "Stop fumbling for the switch at 2am" is a scene, and rejecting it (any-digit rule)
+    # killed four carousels in a row, 2026-11-27..30.
+    s1 = str(content.get("slide_1", ""))
+    if (re.match(r"\W*\d", s1) or re.search(r"[$%]|\d[\d,.]*\s*(k\b|reviews?|stars?|ratings?)", s1, re.I)
+            or re.search(r"\d{3,}|\d,\d", s1)):
         print(f"[carousel] REJECTED — hook opens on a number: {content.get('slide_1')!r}")
         return None
     return content
@@ -392,35 +420,40 @@ def main() -> int:
         print("ERROR: registry missing", file=sys.stderr)
         return 1
     reg = json.loads(REGISTRY_PATH.read_text())
-    entry = pick_asin(reg, CAROUSELS)
+    content, entry, errors = None, {}, 0
+    for entry in pick_asin(reg, CAROUSELS)[:3]:    # the gate rejects one -> try the next
+        print(f"[carousel] generating for {entry.get('asin')} ({entry.get('product_name','')[:60]!r})")
+        try:
+            content = claude_slide_content(entry)
+        except ClaudeUsageLimit as e:
+            # Out of subscription quota until a stated reset. Not our bug, and not
+            # fixable by retrying in seconds. Skip today's carousel instead of failing
+            # the workflow: a red email for a condition that heals itself on a clock
+            # trains us to ignore the red emails that matter. Deliberately NOT falling
+            # back to templated copy — see claude_slide_content(); templates shipped for
+            # weeks and produced zero engagement, which is why this path uses Claude.
+            resets = f" (resets {e.resets})" if e.resets else ""
+            print(f"::warning::Carousel skipped — Claude subscription out of quota{resets}. "
+                  f"No carousel generated today; the next scheduled run will pick it up.")
+            print(f"[carousel] SKIP: {e}")
+            return 0
+        except Exception as e:  # noqa: BLE001
+            print(f"[carousel] ERROR: Claude content failed for {entry.get('asin')}: {e}",
+                  file=sys.stderr)
+            errors += 1
+            content = None
+        if content:
+            break
+
+    if not content:
+        print("[carousel] SKIP: no usable slide content today (gate rejected every candidate)")
+        return 1 if errors else 0
+
     asin = entry.get("asin", "")
     keyword = entry.get("keyword", "LINK")
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     out_dir = CAROUSELS / f"{date_str}-{asin}"
     out_dir.mkdir(parents=True, exist_ok=True)
-    print(f"[carousel] generating for {asin} ({entry.get('product_name','')[:60]!r})")
-
-    try:
-        content = claude_slide_content(entry)
-    except ClaudeUsageLimit as e:
-        # Out of subscription quota until a stated reset. Not our bug, and not
-        # fixable by retrying in seconds. Skip today's carousel instead of failing
-        # the workflow: a red email for a condition that heals itself on a clock
-        # trains us to ignore the red emails that matter. Deliberately NOT falling
-        # back to templated copy — see claude_slide_content(); templates shipped for
-        # weeks and produced zero engagement, which is why this path uses Claude.
-        resets = f" (resets {e.resets})" if e.resets else ""
-        print(f"::warning::Carousel skipped — Claude subscription out of quota{resets}. "
-              f"No carousel generated today; the next scheduled run will pick it up.")
-        print(f"[carousel] SKIP: {e}")
-        return 0
-    except Exception as e:
-        print(f"[carousel] ERROR: Claude content failed: {e}", file=sys.stderr)
-        return 1
-
-    if not content:
-        print("[carousel] SKIP: no usable slide content today (gate rejected it)")
-        return 0
 
     # Fetch 4 Pexels photos
     queries = content.get("pexels_queries", []) or []

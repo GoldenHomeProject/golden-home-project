@@ -117,6 +117,19 @@ jobs:
                       (q.get("image_url") or q.get("image_urls"))),
                   None,
               )
+              # Carousels every other day (2026-12-01). The daily product posts are inserted
+              # at the FRONT and carousels are appended at the back, so with one post a day
+              # a carousel never reached the slot: 0 posted since 2026-11-15.
+              _today = datetime.now(timezone.utc)
+              if _today.toordinal() % 2 == 1:
+                  _cut = (_today.date().toordinal() - 3)
+                  _car = [i for i, q in enumerate(queue)
+                          if q.get("status", "ready") == "ready" and q.get("image_urls")
+                          and q.get("media_type") == "CAROUSEL_ALBUM"
+                          and str(q.get("queued_at", ""))[:10] >= datetime.fromordinal(_cut).strftime("%Y-%m-%d")]
+                  if _car:
+                      ready_idx = _car[-1]          # newest fresh carousel
+                      print(f"Carousel day: posting {queue[ready_idx].get('id')}")
               if ready_idx is None:
                   not_ready = sum(1 for q in queue if q.get("status") == "awaiting_video")
                   print(f"No ready entries in queue ({not_ready} awaiting video). Nothing to post.")

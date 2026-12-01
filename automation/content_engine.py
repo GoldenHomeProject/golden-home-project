@@ -89,11 +89,12 @@ def recently_used_keywords(days: int = KEYWORD_COOLDOWN_DAYS) -> set:
 
 
 def in_policy(entry: dict) -> bool:
-    """$5-35 and >= 4.5 stars — the rule the blog, trending and carousel paths already
-    apply. Reels had no check, so a $114.99 pillow could still front a reel."""
+    """>= $5 and >= 4.5 stars. The $35 cap is gone (Ian, 2026-11-30: "find the best
+    selling items at any price") -- it is what kept reels on sheets and shower liners
+    while Owala bottles and Echo Spots topped the whole-store chart."""
     p = re.search(r"[\d,]+\.\d{2}", str(entry.get("verified_price") or ""))
     s = re.search(r"\d+(?:\.\d+)?", str(entry.get("verified_stars") or ""))
-    if p and not 5 <= float(p.group().replace(",", "")) <= 35:
+    if p and float(p.group().replace(",", "")) < 5:
         return False
     return not (s and float(s.group()) < 4.5)
 
@@ -295,6 +296,35 @@ def chart_now_asins(max_age_days: int = 3) -> set:
     except (OSError, ValueError, KeyError):
         return set()
 
+
+_TEXTILE = re.compile(r"sheet|pillow|blanket|throw|comforter|duvet|bedding|mattress|"
+                      r"shower curtain|liner|towel|washcloth|blackout|curtain", re.I)
+
+
+def _textile(entry: dict) -> bool:
+    return bool(_TEXTILE.search(str(entry.get("product_name", ""))))
+
+
+def chart_order(max_age_days: int = 3) -> dict:
+    """asin -> sort key. Whole-store charts (Top / New / Movers) before sub-charts.
+
+    Rank 3 on the Bath sub-chart is a shower liner; rank 3 in all of Home is an Owala
+    bottle. Treating both as "on the chart" is why reels kept showing textiles.
+    """
+    try:
+        d = json.loads((Path(__file__).resolve().parent.parent / "social" / "chart_now.json").read_text())
+        from datetime import datetime as _dt, timezone as _tz
+        if (_dt.now(_tz.utc) - _dt.fromisoformat(d["captured_at"])).days > max_age_days:
+            return {}
+        out = {}
+        for i in d.get("items", []):
+            k = (i.get("source") not in ("top", "movers"), i.get("rank") or 99)
+            if i.get("asin") and (i["asin"] not in out or k < out[i["asin"]]):
+                out[i["asin"]] = k
+        return out
+    except (OSError, ValueError, KeyError):
+        return {}
+
 def generate_scripts(opportunities: list[dict], n: int = DAILY_SCRIPT_COUNT) -> list[dict]:
     """Pick N variants from copy_library.json, balanced across hook categories
     and avoiding 7-day repetition. opportunities is accepted for backward compat
@@ -400,7 +430,10 @@ def generate_scripts(opportunities: list[dict], n: int = DAILY_SCRIPT_COUNT) -> 
         if not pool:
             print("[content-engine] no variants for today's chart products - writing none")
             return []
+    # Whole-store chart rank first (2026-12-01), then the least-used hook category.
+    order = chart_order()
     pool.sort(key=lambda kv: (by_kw[kv[0]].get("asin") not in on_chart,
+                              order.get(by_kw[kv[0]].get("asin"), (True, 99)),
                               hook_counts.get(kv[1].get("hook_category", ""), 0)))
     print(f"[content-engine] {sum(1 for kw, _ in pool if by_kw[kw].get('asin') in on_chart)} "
           f"of {len(pool)} candidate variants are on today's chart")
@@ -418,6 +451,9 @@ def generate_scripts(opportunities: list[dict], n: int = DAILY_SCRIPT_COUNT) -> 
                for p, _ in picked for k in ("asin", "product_name") if k in by_kw[p]):
             continue
         if any(v["hook"].strip().lower() == variant["hook"].strip().lower() for _, v in picked):
+            continue
+        # At most one bedding/bath textile per day (Ian, 2026-11-30: "not bedding/staples").
+        if _textile(by_kw[kw]) and any(_textile(by_kw[p]) for p, _ in picked):
             continue
         picked.append((kw, variant))
         used_kws.append(kw)

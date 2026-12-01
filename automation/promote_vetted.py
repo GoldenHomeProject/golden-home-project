@@ -118,7 +118,9 @@ def _place(cats: list[str]) -> str:
     return "home"
 
 
-MIN_PRICE, MAX_PRICE, MIN_STARS = 5.0, 35.0, 4.5
+# No upper price cap (Ian, 2026-11-30: "find the best selling items at any price").
+MIN_PRICE, MAX_PRICE, MIN_STARS = 5.0, float("inf"), 4.5
+PER_RUN = 3          # was 1/day: the reel pool could never catch up with the chart
 
 
 def _reviews_value(r):
@@ -160,6 +162,20 @@ def chart_now_asins(max_age_days: int = 3) -> set:
         return {i["asin"] for i in d.get("items", [])}
     except (OSError, ValueError, KeyError):
         return set()
+
+
+def chart_order() -> dict:
+    """asin -> (not whole-store chart, rank). Top / New / Movers beat sub-chart ranks."""
+    try:
+        d = json.loads((ROOT / "social" / "chart_now.json").read_text())
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for i in d.get("items", []):
+        k = (i.get("source") not in ("top", "movers"), i.get("rank") or 99)
+        if i.get("asin") and (i["asin"] not in out or k < out[i["asin"]]):
+            out[i["asin"]] = k
+    return out
 
 
 def trending_pool(days: int = 10) -> list[dict]:
@@ -287,7 +303,7 @@ def build_variant(entry: dict, keyword: str) -> dict | None:
     _st = _stars_value(entry.get("verified_stars"))
     if _p is not None and not (MIN_PRICE <= _p <= MAX_PRICE):
         print(f"  [skip] {entry.get('asin')} price {entry.get('verified_price')} "
-              f"outside ${MIN_PRICE:.0f}-${MAX_PRICE:.0f}")
+              f"under ${MIN_PRICE:.0f}")
         return None
     if _st is not None and _st < MIN_STARS:
         print(f"  [skip] {entry.get('asin')} rated {_st} < {MIN_STARS}")
@@ -361,7 +377,7 @@ Return STRICT JSON only:
   "hook": "under 12 words, no digits, no fabricated experience",
   "beat1": "2-3 sentences: why the problem happens. Concrete, true in general.",
   "turn": "2 sentences: what the product does about it. Mention {reviews_fmt} reviews at {entry.get('verified_stars')} stars at most once, rounded.",
-  "result": "1-2 sentences on the outcome for the reader, plus the price {entry.get('verified_price')} rounded (about $X).",
+  "result": "1-2 sentences on the outcome for the reader, plus a price BAND for {entry.get('verified_price')} (e.g. 'under $50'), never the exact price.",
   "scenes": [
     {{"n": 1, "duration_sec": 3, "visual_prompt": "...", "on_screen_text": "Hook in 3-7 words", "voiceover": "...", "label": "(only for structures that ask for labels)"}},
     {{"n": 2, "duration_sec": 4, "visual_prompt": "...", "on_screen_text": "...", "voiceover": "..."}},
@@ -506,13 +522,24 @@ def main() -> int:
                 " ".join(e.get("categories", []) or [])).lower()
         return 1 if any(w in blob for w in PROVEN) else 0
 
-    # Selling TODAY first (Ian, 2026-11-04), then proven themes, then review depth.
+    # 2026-12-01: the PROVEN textile bias above is retired (kept for history). It came from
+    # one August basket, and it is why every reel was sheets, liners and curtains while
+    # Owala bottles, Echo Spots and Ninja blenders topped the whole-store chart. Ian,
+    # 2026-11-30: "find cool, trending, highly desired and selling products". Order is now
+    # whole-store chart rank, then any chart, then review depth. Up to PER_RUN a day.
     on_chart = chart_now_asins()
+    order = chart_order()
+    live_asins = {e.get("asin") for e in entries}
+    promoted_n, last_kw, last_asin = 0, "", ""
     for entry in sorted(vetted,
-                        key=lambda e: (e.get("asin") in on_chart, proven_rank(e),
-                                       _reviews_value(e.get("verified_reviews"))),
-                        reverse=True):
+                        key=lambda e: (e.get("asin") not in on_chart,
+                                       order.get(e.get("asin"), (True, 99)),
+                                       -_reviews_value(e.get("verified_reviews")))):
+        if promoted_n >= PER_RUN:
+            break
         if not entry.get("asin") or not entry.get("verified_reviews"):
+            continue
+        if entry["asin"] in live_asins:
             continue
         keyword = derive_keyword(entry, taken)
         if not keyword:
@@ -529,17 +556,23 @@ def main() -> int:
 
         print(f"[promote] selected {entry['asin']} -> keyword {keyword} "
               f"({entry.get('verified_stars')}* / {entry['verified_reviews']} reviews)")
+        live_asins.add(entry["asin"])
+        taken.add(keyword.upper())
+        promoted_n += 1
+        last_kw, last_asin = keyword, entry["asin"]
         if args.dry_run:
             print("[promote] --dry-run: writing nothing.")
-            return 0
+            continue
 
         # 1) vetted -> entries (live)
         promoted = dict(entry)
         promoted["keyword"] = keyword
         promoted["status"] = "live"
         promoted["promoted_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        reg["entries"] = entries + [promoted]
-        reg["vetted"] = [v for v in persisted_vetted if v.get("asin") != entry["asin"]]
+        entries = entries + [promoted]
+        persisted_vetted = [v for v in persisted_vetted if v.get("asin") != entry["asin"]]
+        reg["entries"] = entries
+        reg["vetted"] = persisted_vetted
         REGISTRY.write_text(json.dumps(reg, indent=2) + "\n")
 
         # 2) seed the copy_library variant
@@ -550,11 +583,10 @@ def main() -> int:
         print(f"[promote] LIVE: {keyword} -> {entry['asin']} "
               f"(entries now {len(reg['entries'])}, vetted now {len(reg['vetted'])})")
 
-        if args.commit:
-            commit_and_push(keyword, entry["asin"])
-        return 0
-
-    print("[promote] no promotable vetted product this run.")
+    if not promoted_n:
+        print("[promote] no promotable vetted product this run.")
+    elif args.commit and not args.dry_run:
+        commit_and_push(last_kw if promoted_n == 1 else f"{last_kw} +{promoted_n - 1}", last_asin)
     return 0
 
 
