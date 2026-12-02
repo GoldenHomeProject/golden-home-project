@@ -208,5 +208,41 @@
   "source": "social/reels/canva/canva-20261208-B01LYNW421.json",
   "variant": "canva",
   "slot": "evening"
+ },
+ "2026-12-02 evening": {
+  "date": "2026-12-02",
+  "title": "The cozy white throw on Amazon's best-seller list",
+  "video_file": "motion/motion-20261202-B0BPLB81LX.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Bedsure GentleSoft White Fleece Throw Blanket",
+    "price": "under $15",
+    "asin": "B0BPLB81LX"
+   }
+  ],
+  "caption_override": "The couch corner everyone wants in December 🎄\n\nBedsure's GentleSoft white throw is on Amazon's Home best-seller list right now, under $15.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#cozyhome #christmasdecor #throwblanket #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261202-B0BPLB81LX.json",
+  "variant": "motion",
+  "slot": "evening"
+ },
+ "2026-12-03 evening": {
+  "date": "2026-12-03",
+  "title": "The white sheet set topping Amazon's home chart",
+  "video_file": "motion/motion-20261203-B01M16WBW1.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Queen 4-Piece Cooling Sheet Set, White",
+    "price": "under $25",
+    "asin": "B01M16WBW1"
+   }
+  ],
+  "caption_override": "Fresh sheets before the guests arrive ✨\n\nThis white 4-piece queen sheet set is on Amazon's Home best-seller list right now, under $25.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#bedding #guestroom #hotelbed #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261203-B01M16WBW1.json",
+  "variant": "motion",
+  "slot": "evening"
  }
 }
