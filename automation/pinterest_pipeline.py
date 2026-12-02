@@ -1023,10 +1023,22 @@ def product_pin_ai(name: str, board: str, out_path: Path,
     for model in ("flux-2-klein-4b", "flux-2-klein-4b") + (("flux-2-dev",) if allow_dev else ()):
         light = _r.choice(["soft morning window light", "warm golden-hour light",
                            "bright natural daylight", "cozy warm evening lamp light"])
-        prompt = (f"Professional lifestyle product photograph for a magazine: {desc} "
-                  f"Setting: {setting or 'a styled, modern home'}. {light}, shallow depth of "
-                  "field, the product is the sharp hero subject in the centre of the frame, "
-                  "fully visible, styled with a few tasteful props. Photorealistic, high detail. "
+        # Shot variety (Ian 2026-12-02: "mix it up"): every render was the same window-lit
+        # countertop with a succulent. Rotate the kind of photograph, not just the light.
+        shot = _r.choices([
+            f"Professional lifestyle product photograph for a magazine. Setting: "
+            f"{setting or 'a styled, modern home'}. {light}, shallow depth of field, styled "
+            "with a few tasteful props",
+            f"Clean studio product photograph on a seamless {_r.choice(['warm sand', 'soft sage', 'pale blush', 'light grey', 'cream'])} "
+            "paper backdrop, soft diffused studio lighting, gentle contact shadow, minimal",
+            f"Overhead flat-lay product photograph on {_r.choice(['light oak', 'white marble', 'natural linen', 'warm walnut'])}, "
+            "neatly styled with two or three small complementary props, soft even daylight",
+            f"Cosy holiday lifestyle product photograph. Setting: {setting or 'a warm living room'}, "
+            "styled with subtle seasonal touches (a pine sprig, warm fairy-light bokeh in the "
+            "background), warm evening light, shallow depth of field",
+        ], weights=[4, 3, 2, 2])[0]
+        prompt = (f"{shot}: {desc} The product is the sharp hero subject in the centre of "
+                  "the frame, fully visible. Photorealistic, high detail. "
                   "No text, no logos, no lettering, no labels, no people, no hands, no faces.")
         # Render larger than the pin's photo area (1000x1030) so it is downscaled, never
         # stretched (Ian: "make sure they are good high resolution"). klein at 1280x1280
@@ -1131,11 +1143,14 @@ def queue_ig_editorial(photo: Path, headline: str, subline: str, asin: str, name
     day. It is listed on the link-in-bio page via social/ig_format_posts.json
     (build_video_links.py), which is where the caption sends people.
     """
-    import editorial_pin
+    import studio
     out = SOCIAL / "instagram" / f"ig-editorial-{datetime.now():%Y-%m-%d}-{asin}.jpg"
     png = out.with_suffix(".png")
     out.parent.mkdir(parents=True, exist_ok=True)
-    if not editorial_pin.render(photo, png, headline, subline, key=asin, fmt="ig"):
+    # rotating look (2026-12-02); the IG grid should not repeat the pin's layout either
+    look = studio.render_varied("ig", photo, png, headline, subline, fmt="ig",
+                                kicker=studio.kicker_for(asin), key=asin)
+    if not look:
         return False
     Image.open(png).convert("RGB").save(out, "JPEG", quality=94, optimize=True)  # IG API: JPEG only
     png.unlink(missing_ok=True)
@@ -1514,11 +1529,17 @@ def main() -> int:
             status = ("New on Amazon" if "new home" in cats else
                       "Trending on Amazon" if "movers" in cats else
                       "Amazon Best-Seller" if entry.get("added_at") == "chart" else detail)
-            import editorial_pin
+            # 2026-12-02 (Ian: "mix it up, give variety"): rotate through five designed
+            # looks (editorial, arch, magazine, poster, product cut-out spotlight) so a
+            # board never shows the same layout twice in a row. studio.py falls through to
+            # the next look if one fails; editorial is in the rotation and is the fallback.
+            import studio
             editorial_sub = " · ".join(x for x in (status, band) if x)
-            if editorial_pin.render(photo, img_path, headline, editorial_sub, key=asin):
-                layout = "editorial"
-        if layout == "editorial":
+            used = studio.render_varied("pin", photo, img_path, headline, editorial_sub, fmt="pin",
+                                        kicker=_search_phrase(board) or "Golden Home picks", key=asin)
+            if used:
+                layout = used
+        if layout != "brand_ab":
             pass
         elif variant == "A":
             brand_ab.a_product(headline, _search_phrase(board), photo,

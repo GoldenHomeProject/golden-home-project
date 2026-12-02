@@ -329,8 +329,49 @@ def cf_flux(prompt: str, seed: int, out_path: Path, steps: int = 6) -> bool:
         return False
 
 
+HF_PY = Path.home() / ".ghp-presenter" / "venv" / "bin" / "python"
+
+
+def hf_klein(prompt: str, out_path: Path, width: int = 1024, height: int = 1024) -> bool:
+    """Backup: the same FLUX.2 klein 4B model on a free Hugging Face Space (2026-12-02).
+
+    Used when Cloudflare refuses (daily quota gone, 429, outage). Capped at 1024 px by the
+    Space; every caller's blur guard still decides whether that is big enough."""
+    if not HF_PY.exists():
+        return False
+    s = min(1.0, 1024 / max(width, height))
+    w, h = int(width * s) // 16 * 16, int(height * s) // 16 * 16
+    tmp = out_path.with_suffix(".hf.webp")
+    try:
+        r = subprocess.run([str(HF_PY), str(Path(__file__).resolve().parent / "hf_image.py"),
+                            prompt, str(tmp), str(w), str(h)],
+                           capture_output=True, text=True, timeout=240)
+        if r.returncode != 0 or not tmp.exists():
+            print(f"    huggingface klein failed: {(r.stderr or r.stdout)[-160:]}")
+            _cf_log("hf-klein-4b", 0, "fail")
+            return False
+        Image.open(tmp).convert("RGB").save(out_path, "JPEG", quality=95)
+        _cf_log("hf-klein-4b", 0, "ok")
+        print(f"    huggingface klein: ok {w}x{h}")
+        return True
+    except Exception as e:  # noqa: BLE001
+        print(f"    huggingface klein failed: {str(e)[:120]}")
+        _cf_log("hf-klein-4b", 0, "fail")
+        return False
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
 def cf_flux2(prompt: str, out_path: Path, width: int = 1024, height: int = 1024,
              model: str = "flux-2-dev") -> bool:
+    """Cloudflare FLUX.2, then the Hugging Face copy of klein if Cloudflare refuses."""
+    if _cf_flux2_cloudflare(prompt, out_path, width, height, model):
+        return True
+    return model != "flux-2-dev" and hf_klein(prompt, out_path, width, height)
+
+
+def _cf_flux2_cloudflare(prompt: str, out_path: Path, width: int = 1024, height: int = 1024,
+                         model: str = "flux-2-dev") -> bool:
     """FLUX.2 [dev] on Cloudflare Workers AI (multipart form, returns base64 JPEG).
 
     Added 2026-11-30 for product pins (Ian: "ai generated photos are fine ... create the
@@ -1206,6 +1247,22 @@ def _product_card_scene(script: dict, duration: float, out_path: Path, work_dir:
     # 7 days after they are written).
     on_chart = bool(asin) and any(it.get("asin") == asin for it in pp.chart_now(max_age_days=7))
     sub = "Amazon Best-Seller · Link in bio" if on_chart else "Link in bio"
+    # 2026-12-02 (Ian: "mix it up ... you are able to create images and videos too"): the
+    # closing card is now an ANIMATED design (studio.py motion: headline slides in, the
+    # product pops/floats, chip and brand follow), rotating through 4 looks so consecutive
+    # reels end differently. The static editorial card below stays as the fallback.
+    try:
+        d = max(duration, 2.5)
+        r = subprocess.run([str(VENV_PY), str(ROOT / "automation" / "studio.py"), str(photo),
+                            str(out_path), headline, sub, "--fmt", "story", "--motion",
+                            "--dur", f"{d:.2f}", "--vary", "reel_card", "--key", asin or headline],
+                           capture_output=True, text=True, timeout=420)
+        print(f"    closing scene: {(r.stdout.strip().splitlines() or ['?'])[-2:]}")
+        if r.returncode == 0 and out_path.exists():
+            return True
+    except Exception as e:  # noqa: BLE001
+        print(f"    animated card failed, using the still card: {str(e)[:120]}")
+    out_path.unlink(missing_ok=True)
     try:
         r = subprocess.run([str(VENV_PY), str(ROOT / "automation" / "editorial_pin.py"),
                             str(photo), str(card), headline, sub, "", "story"],
