@@ -23,7 +23,11 @@ set +a
 
 git add social/pinterest_queue.json social/pinterest/ 2>/dev/null || true
 # editorial Instagram post (queue_ig_editorial): image, IG queue, link-in-bio ledger
-git add social/instagram/ig-editorial-*.jpg social/instagram/ig-motion-*.mp4 social/post_queue.json social/ig_format_posts.json 2>/dev/null || true
+# one pathspec per add: git aborts the WHOLE add if any glob matches nothing, and a day
+# has either the still (.jpg) or the motion post (.mp4), never both
+for f in social/instagram/ig-editorial-*.jpg social/instagram/ig-motion-*.mp4 social/post_queue.json social/ig_format_posts.json; do
+  [ -e "$f" ] && git add "$f"
+done
 if git diff --staged --quiet; then
   echo "[pin-gen] nothing new to commit"
   exit 0
