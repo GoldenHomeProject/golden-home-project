@@ -8282,6 +8282,40 @@
       "verified_stars": "4.4",
       "verified_reviews": 5586,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0CHMG5XHM",
+      "product_name": "Extension Cord 15 Ft, Flat Plug Surge Protector Power Strip 15 Ft Long Cord",
+      "categories": [
+        "dorm",
+        "college",
+        "organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CHMG5XHM?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-02",
+      "verified_method": "source_dorm/search+dp",
+      "verified_price": "$17.99",
+      "verified_stars": "4.8",
+      "verified_reviews": 6649,
+      "discovery_source": "back_to_college_2026"
+    },
+    {
+      "asin": "B0FH9DGWWY",
+      "product_name": "YASONIC 3 Tier Metal Rolling Cart, Green Utility Storage Cart with Wheels",
+      "categories": [
+        "dorm",
+        "college",
+        "organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FH9DGWWY?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-02",
+      "verified_method": "source_dorm/search+dp",
+      "verified_price": "$33.99",
+      "verified_stars": "4.7",
+      "verified_reviews": 2286,
+      "discovery_source": "back_to_college_2026"
     }
   ]
 }
