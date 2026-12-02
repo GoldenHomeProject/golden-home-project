@@ -4481,6 +4481,13 @@
       "pin_id": "pin-2026-12-01-B0HKX1PZKB",
       "board": "Amazon Home Finds",
       "link": "https://www.amazon.com/dp/B0HKX1PZKB?tag=ghpbrandb-20&ascsubtag=pinterest_brandB"
+    },
+    {
+      "ts": "2026-12-02T02:16:25Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-11-10-B00W5D1MDE",
+      "board": "Home Organization Finds",
+      "link": "https://www.amazon.com/dp/B00W5D1MDE?tag=ghpbrandb-20&ascsubtag=pinterest_brandB"
     }
   ]
 }
