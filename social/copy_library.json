@@ -6201,6 +6201,155 @@
         ],
         "reel_format": "pov"
       }
+    ],
+    "HYDROJUG": [
+      {
+        "hook_category": "scene",
+        "hook": "Your water bottle sweats a ring onto every desk.",
+        "beat1": "Thin plastic bottles can't hold a temperature for long, so ice melts fast and the outside fogs up. That condensation drips onto desks, cupholders, and bags, and the water inside goes warm by lunch anyway.",
+        "turn": "The HydroJug Traveler is triple wall insulated with a ceramic lining, so the outside stays dry while the inside stays cold, and the flip straw makes it easy to actually drink from all day. It sits at 4.6 stars across roughly 21,600 reviews.",
+        "result": "No ring on the desk, no warm water by afternoon, and a side handle for carrying it one-handed, all for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up on a wooden desk where a water bottle has just been lifted, leaving a wet condensation ring behind, a laptop and papers nearby",
+            "on_screen_text": "That ring again",
+            "voiceover": "Your water bottle sweats a ring onto every desk."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hand holding a plain thin plastic water bottle with visible condensation dripping down the sides in a bright kitchen",
+            "on_screen_text": "Thin bottles can't keep up",
+            "voiceover": "Regular bottles can't hold a temperature, so the ice melts fast, the outside fogs up, and the water goes warm by lunch."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand holding a berry-colored insulated water bottle with a side handle and flip-up straw lid, flipping the straw open on a kitchen counter",
+            "on_screen_text": "Triple wall, ceramic lined",
+            "voiceover": "The HydroJug Traveler is triple wall insulated with a ceramic lining inside, and the flip straw makes it easy to actually drink from all day."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "The same insulated bottle sitting dry on a desk next to a laptop, no condensation visible, afternoon light through a window",
+            "on_screen_text": "Over twenty thousand people agree",
+            "voiceover": "It's sitting at four point six stars across about twenty one thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand carrying the insulated bottle by its side handle out the front door into daylight, bag over the other shoulder",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "No ring on the desk, cold water all day, and a handle to grab on your way out. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "BOTTLE": [
+      {
+        "hook_category": "scene",
+        "hook": "You grab your bag and it's soaked again.",
+        "beat1": "Most bottles only seal well standing straight up, so the second they tip over in a bag or a cup holder, water finds the gap. A single spout also forces a choice between a slow sip and a fast gulp, with no setting in between.",
+        "turn": "This one gives you two spouts, a straw-style sip side and a wider swig side, and locks shut so it won't leak when it's locked closed. It sits at 4.6 stars across roughly 154,000 reviews.",
+        "result": "A bottle that locks closed and still fits a standard cup holder, for under $35.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand pulling a water bottle out of a tote bag, the bottom of the bag visibly damp with a small water ring.",
+            "on_screen_text": "the bag is always damp",
+            "voiceover": "You grab your bag and it's soaked again."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Dashboard view of a car cup holder with a wide water bottle wobbling loosely, not seated flush.",
+            "on_screen_text": "won't sit in the cup holder",
+            "voiceover": "It's too wide to sit flat in the cup holder.",
+            "label": "3"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand tilting a bottle to drink, water spilling slightly from a too-wide single spout onto a chin.",
+            "on_screen_text": "one spout, wrong speed every time",
+            "voiceover": "And one spout is never the right speed, too slow or too much at once.",
+            "label": "2"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Gym bag on a bench with a bottle lying sideways inside, a small puddle forming next to it, then a hand reaching in to flip a lock switch on a denim-colored steel bottle.",
+            "on_screen_text": "sideways and it leaks anyway",
+            "voiceover": "Lay it sideways in a gym bag and it leaks anyway. This bottle locks the spout shut and gives you two ways to drink, a sip side and a swig side.",
+            "label": "1"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand setting a denim-blue stainless steel water bottle neatly into a car cup holder, lock switch visible on the lid.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If you want one that locks shut and actually fits the cup holder, comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "RIBBED": [
+      {
+        "hook_category": "question",
+        "hook": "Potholder or mitt \u2014 which one actually grips the pan?",
+        "beat1": "Thin cloth potholders fold flat in a drawer but they slip off a rounded pan handle right when it matters. A stiff quilted mitt covers your hand but heat still works its way through the fabric after a few seconds on a hot rack.",
+        "turn": "This is a ribbed silicone oven mitt that comes as a two-pack, so there's one for each hand instead of hunting for a second potholder. It's rated 4.7 stars from nearly 15,000 reviews.",
+        "result": "A pair of mitts sized for pulling a full tray without juggling, for under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand reaching for a thin folded potholder on a kitchen counter, oven door visible in the background",
+            "on_screen_text": "Potholder or mitt?",
+            "voiceover": "Potholder or mitt \u2014 which one actually grips the pan?",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hand using a flat cloth potholder to grab a hot baking sheet from an oven, fingers bunched awkwardly around the handle",
+            "on_screen_text": "The flat potholder grab",
+            "voiceover": "Most of us reach for a flat potholder because it's thin enough to stuff in a drawer.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a pan handle slipping slightly out of a thin fabric potholder as it's lifted from the oven",
+            "on_screen_text": "Thin fabric, heat gets through",
+            "voiceover": "But thin fabric slides on a round handle, and heat still creeps through after a few seconds.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands wearing a pair of tan silicone ribbed oven mitts lifting a hot tray out of an oven, the ribbed texture visible on the mitt surface",
+            "on_screen_text": "Ribbed silicone, one for each hand",
+            "voiceover": "This pair is ribbed silicone instead of fabric, and it comes as two so both hands are covered.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Both tan silicone mitts resting on a kitchen counter next to a cooling tray of food, warm kitchen lighting",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Worth it if you've ever had a pan slip out of a potholder. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
     ]
   },
   "hashtag_pools": {
