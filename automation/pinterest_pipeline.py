@@ -1147,13 +1147,27 @@ def queue_ig_editorial(photo: Path, headline: str, subline: str, asin: str, name
     out = SOCIAL / "instagram" / f"ig-editorial-{datetime.now():%Y-%m-%d}-{asin}.jpg"
     png = out.with_suffix(".png")
     out.parent.mkdir(parents=True, exist_ok=True)
-    # rotating look (2026-12-02); the IG grid should not repeat the pin's layout either
-    look = studio.render_varied("ig", photo, png, headline, subline, fmt="ig",
-                                kicker=studio.kicker_for(asin), key=asin)
-    if not look:
-        return False
-    Image.open(png).convert("RGB").save(out, "JPEG", quality=94, optimize=True)  # IG API: JPEG only
-    png.unlink(missing_ok=True)
+    # Even (UTC ordinal) days: a VIDEO post (Ian 2026-12-02: "make more videos ... automate
+    # the pi"). motion_post turns the photo into ~4 s of real motion (free Hugging Face
+    # Wan 2.2) inside a designed layout with music. Odd days already go to carousels.
+    # Any failure (ZeroGPU quota, Space down) falls through to the still post below.
+    media, fmt_name = "IMAGE", "editorial"
+    if datetime.now(timezone.utc).toordinal() % 2 == 0:
+        try:
+            import motion_post
+            mp4 = SOCIAL / "instagram" / f"ig-motion-{datetime.now():%Y-%m-%d}-{asin}.mp4"
+            if motion_post.make(photo, mp4, headline, subline, key=asin, kicker=studio.kicker_for(asin)):
+                out, media, fmt_name = mp4, "REELS", "motion"
+        except Exception as e:  # noqa: BLE001
+            print(f"  [ig] motion post failed, posting the still: {str(e)[:160]}")
+    if media == "IMAGE":
+        # rotating look (2026-12-02); the IG grid should not repeat the pin's layout either
+        look = studio.render_varied("ig", photo, png, headline, subline, fmt="ig",
+                                    kicker=studio.kicker_for(asin), key=asin)
+        if not look:
+            return False
+        Image.open(png).convert("RGB").save(out, "JPEG", quality=94, optimize=True)  # IG API: JPEG only
+        png.unlink(missing_ok=True)
     caption = (f"{headline}\n\n{scrub_prices(desc)[:600]}\n\nSave this for later.\n\n"
                "🔗 This product: tap the link in our bio → 'From our videos' at the top.\n\n"
                "As an Amazon Associate we earn from qualifying purchases.\n\n"
@@ -1161,18 +1175,18 @@ def queue_ig_editorial(photo: Path, headline: str, subline: str, asin: str, name
     qp = SOCIAL / "post_queue.json"
     q = json.loads(qp.read_text())          # re-read right before writing (06:20 job writes it too)
     lst = q if isinstance(q, list) else q.setdefault("queue", [])
-    lst.insert(0, {"id": f"ig-editorial-{datetime.now():%Y-%m-%d}-{asin}", "name": scrub_prices(title)[:60],
-                   "media_type": "IMAGE", "image_url": f"{SITE}/{out.relative_to(ROOT)}",
+    lst.insert(0, {"id": f"ig-{fmt_name}-{datetime.now():%Y-%m-%d}-{asin}", "name": scrub_prices(title)[:60],
+                   "media_type": media, "image_url": f"{SITE}/{out.relative_to(ROOT)}",
                    "caption": caption[:2100], "status": "ready", "source": "editorial",
-                   "format": "editorial", "asin": asin,
+                   "format": fmt_name, "asin": asin,
                    "queued_at": datetime.now(timezone.utc).isoformat()})
     qp.write_text(json.dumps(q, indent=2))
     led_p = SOCIAL / "ig_format_posts.json"
     led = json.loads(led_p.read_text()) if led_p.exists() else []
     led.append({"date": datetime.now().strftime("%Y-%m-%d"), "hook": headline, "asin": asin,
-                "name": _strip_brand(_short_name(name, limit=70)), "format": "editorial"})
+                "name": _strip_brand(_short_name(name, limit=70)), "format": fmt_name})
     led_p.write_text(json.dumps(led[-60:], indent=1))
-    print(f"  [ig] editorial post queued first on Instagram: {out.name}")
+    print(f"  [ig] {fmt_name} post queued first on Instagram: {out.name}")
     return True
 
 

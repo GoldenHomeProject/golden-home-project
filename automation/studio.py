@@ -123,6 +123,7 @@ html,body{width:1000px;height:%(lh)dpx;overflow:hidden;background:var(--bg)}
 .kick{font:600 22px/1 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase}
 .sub{font:500 30px/1.3 Montserrat,sans-serif}
 h1{font-family:"DM Serif Display",serif;font-weight:400;text-wrap:balance}
+video{width:100%%;height:100%%;object-fit:cover;display:block}
 @keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes zoom{from{transform:scale(1.0)}to{transform:scale(1.09)}}
@@ -267,6 +268,10 @@ def _page(layout: str, c: dict, motion: bool, dur: float) -> str:
     bg, ink, accent, soft = PALETTES[c["palette"]]
     css = BASE_CSS % {"lh": c["lh"], "bg": bg, "ink": ink, "accent": accent, "soft": soft}
     body = BUILDERS[layout](c)
+    if c.get("video"):
+        # motion photo: the product clip plays where the photo would sit (same crop/zoom)
+        body = body.replace('<img class="a-zoom" src="%s">' % c["photo"],
+                            '<video class="a-zoom" src="%s" muted playsinline preload="auto"></video>' % c["video"])
     mx = HEAD_MAX[layout]
     # Auto-fit: shrink the headline until nothing overlaps the block below it / overflows.
     fit = f"""
@@ -280,7 +285,9 @@ function bad(){{
   const t=document.querySelector('.txt.bound');                                 // bounded text panels
   return !!(t && t.scrollHeight>t.clientHeight+2);
 }}
-document.fonts.load('{mx}px "DM Serif Display"').then(()=>document.fonts.ready).then(()=>{{
+document.fonts.load('{mx}px "DM Serif Display"').then(()=>document.fonts.ready).then(()=>Promise.all(
+  [...document.querySelectorAll('video')].map(v=>v.readyState>=2?1:new Promise(r=>v.addEventListener('loadeddata',r,{{once:true}})))
+)).then(()=>{{
   document.getAnimations().forEach(a=>{{a.pause();a.currentTime=60000}});
   let s={mx}; while(bad() && s>44){{s-=2;h.style.fontSize=s+'px'}}
   document.getAnimations().forEach(a=>a.currentTime=0);
@@ -294,7 +301,7 @@ document.fonts.load('{mx}px "DM Serif Display"').then(()=>document.fonts.ready).
 
 
 # ---------------------------------------------------------------- rendering
-def _ctx(photo, headline, subline, kicker, key, fmt, layout, photos=None, names=None, cut=None):
+def _ctx(photo, headline, subline, kicker, key, fmt, layout, photos=None, names=None, cut=None, video=None):
     w, h = FORMATS[fmt]
     lh = round(1000 * h / w)
     top, bot = SAFE[fmt]
@@ -306,7 +313,8 @@ def _ctx(photo, headline, subline, kicker, key, fmt, layout, photos=None, names=
             "lh": lh, "fmt": fmt, "safe": (top, bot), "palette": pal,
             "note": random.Random(key).choice(NOTES),
             "cut": Path(cut).resolve().as_uri() if cut else "",
-            "photos": [Path(p).resolve().as_uri() for p in (photos or [])], "names": names or []}
+            "photos": [Path(p).resolve().as_uri() for p in (photos or [])], "names": names or [],
+            "video": Path(video).resolve().as_uri() if video else ""}
 
 
 def _open(pw, doc: str, fmt: str):
@@ -323,11 +331,14 @@ def _open(pw, doc: str, fmt: str):
 
 def render(photo: Path, out: Path, headline: str, subline: str, *, layout: str, fmt: str = "pin",
            kicker: str = "", key: str = "", motion: bool = False, dur: float = 7.0,
-           photos: list | None = None, names: list | None = None) -> bool:
-    """Still PNG/JPG, or with motion=True an MP4 (H.264, 30 fps, silent). Never raises."""
+           photos: list | None = None, names: list | None = None, video: Path | None = None) -> bool:
+    """Still PNG/JPG, or with motion=True an MP4 (H.264, 30 fps, silent). Never raises.
+    video: a WebM clip (VP9, all-intra so seeks are exact) shown in place of the photo."""
     try:
         from playwright.sync_api import sync_playwright
         if layout == "editorial":
+            if video:
+                return False
             import editorial_pin
             return editorial_pin.render(Path(photo), Path(out), headline, subline, key=key, fmt=fmt)
         cut = None
@@ -335,7 +346,7 @@ def render(photo: Path, out: Path, headline: str, subline: str, *, layout: str, 
             cut = Path(tempfile.mkstemp(suffix=".png")[1])
             if not cutout(Path(photo), cut):
                 return False
-        c = _ctx(photo, headline, subline, kicker, key or headline, fmt, layout, photos, names, cut)
+        c = _ctx(photo, headline, subline, kicker, key or headline, fmt, layout, photos, names, cut, video)
         doc = _page(layout, c, motion, dur)
         with sync_playwright() as pw:
             b, pg, lh, tmp = _open(pw, doc, fmt)
@@ -355,6 +366,12 @@ def render(photo: Path, out: Path, headline: str, subline: str, *, layout: str, 
         return False
 
 
+_SEEK = """async (t) => { for (const v of document.querySelectorAll('video')) {
+  const tt = Math.max(0, Math.min(t, v.duration - 0.04));
+  if (Math.abs(v.currentTime - tt) < 0.004) continue;
+  await new Promise(r => { v.addEventListener('seeked', r, {once: true}); v.currentTime = tt; }); } }"""
+
+
 def _record(pg, lh: int, out: Path, dur: float, fps: int = 30) -> None:
     """Step every CSS animation to t and screenshot: frame-exact, no dropped frames."""
     ff = shutil.which("ffmpeg")
@@ -368,6 +385,7 @@ def _record(pg, lh: int, out: Path, dur: float, fps: int = 30) -> None:
     for i in range(int(dur * fps)):
         t = i * 1000 / fps
         pg.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={t})")
+        pg.evaluate(_SEEK, t / 1000)
         proc.stdin.write(pg.screenshot(type="jpeg", quality=92,
                                        clip={"x": 0, "y": 0, "width": w, "height": lh}))
     proc.stdin.close()
@@ -408,13 +426,13 @@ def remember(kind: str, layout: str) -> None:
 
 def render_varied(kind: str, photo: Path, out: Path, headline: str, subline: str, *, fmt: str,
                   kicker: str = "", key: str = "", motion: bool = False, dur: float = 7.0,
-                  options: tuple[str, ...] | None = None) -> str | None:
+                  options: tuple[str, ...] | None = None, video: Path | None = None) -> str | None:
     """Render with the next layout in the rotation; falls through layouts on failure.
     Returns the layout used, or None."""
     opts = options or (MOTION_LAYOUTS if motion else STILL_LAYOUTS)
     for layout in choose(kind, key, opts):
         if render(photo, out, headline, subline, layout=layout, fmt=fmt, kicker=kicker, key=key,
-                  motion=motion, dur=dur):
+                  motion=motion, dur=dur, video=video):
             remember(kind, layout)
             print(f"  [studio] {kind}: {layout} ({fmt}{', motion' if motion else ''}) -> {Path(out).name}")
             return layout
