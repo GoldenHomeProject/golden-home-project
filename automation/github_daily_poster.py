@@ -50,7 +50,7 @@ def pick_v2_entry(date_str, slot="noon"):
         return None
     posted = already_posted_sources()
     # earliest approved reel that is due and not yet out (a missed day catches up)
-    for day in sorted(d for d in sched if d <= date_str):
+    for day in sorted(d for d in sched if d[:10] <= date_str):  # "YYYY-MM-DD evening" keys too
         e = sched[day]
         if (e.get("slot", "noon") == "evening") != (slot == "evening"):
             continue
