@@ -154,5 +154,56 @@
   "ig": true,
   "source": "social/reels/canva/canva-20261202-B0BZYCJK89.json",
   "variant": "canva"
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "title": "The storage cubes topping Amazon's home storage chart",
+  "video_file": "canva/canva-20261204-B0711RQMNF.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Amazon Basics Collapsible Fabric Storage Cubes (6-pack)",
+    "price": "under $20",
+    "asin": "B0711RQMNF"
+   }
+  ],
+  "caption_override": "Shelves that finally look finished \u2728\n\nThese fold-flat fabric cubes with handles are one of the best-selling home storage picks on Amazon right now. Six to a pack, under $20.\n\nShown here as a styled render; check the listing for colours and sizes.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#organization #storageideas #amazonfinds #homeorganization #amazonhome",
+  "ig": true,
+  "source": "social/reels/canva/canva-20261204-B0711RQMNF.json",
+  "variant": "canva"
+ },
+ "2026-12-06": {
+  "date": "2026-12-06",
+  "title": "The satin pillowcases on Amazon's best-seller list",
+  "video_file": "canva/canva-20261206-B08616PS69.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Bedsure Satin Pillowcases (Queen, set of 2)",
+    "price": "under $10",
+    "asin": "B08616PS69"
+   }
+  ],
+  "caption_override": "The small bedroom upgrade everyone is gifting \ud83c\udf19\n\nBedsure's satin pillowcases are on Amazon's Home best-seller list right now: a set of two, queen size, under $10.\n\nShown here as a styled render; check the listing for colours.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#satinpillowcase #selfcare #giftideas #amazonfinds #bedroomdecor",
+  "ig": true,
+  "source": "social/reels/canva/canva-20261206-B08616PS69.json",
+  "variant": "canva"
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "title": "Hotel-style pillows for the guest room this holiday",
+  "video_file": "canva/canva-20261208-B01LYNW421.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Beckham Hotel Collection Bed Pillows (Queen, set of 2)",
+    "price": "under $60",
+    "asin": "B01LYNW421"
+   }
+  ],
+  "caption_override": "Get the guest room ready for the holidays \ud83c\udf84\n\nBeckham Hotel Collection pillows are on Amazon's Home best-seller list: a set of two queen pillows, under $60.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#guestroom #holidayhosting #bedding #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/canva/canva-20261208-B01LYNW421.json",
+  "variant": "canva"
  }
 }
