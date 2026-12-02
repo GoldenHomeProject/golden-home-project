@@ -11446,10 +11446,10 @@
   },
   {
     "name": "reel_2026-12-02_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-02-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-02-002.mp4",
     "caption": "Stop charging your phone on the nightstand overnight.\n\nPhones sitting on the nightstand double as the alarm, so notifications and a bright screen are the last thing you see before sleep and the first thing you grab in the morning. That habit turns a two-second alarm check into a scroll session before you're even out of bed.\n\nThe Echo Spot is a smart alarm clock designed for Alexa+, built for nightstands, offices and kitchens. Nearly 48,000 reviewers rate it 4.5 stars.\n\nSwapping in a dedicated nightstand device means the phone can charge across the room while the alarm, clock and weather stay within reach, all for under $120.\n\nComment ECHO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -11466,7 +11466,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop charging your phone on the nightstand overnight."
+    "hook": "Stop charging your phone on the nightstand overnight.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-02-002.mp4"
   },
   {
     "name": "reel_2026-12-02_003",
