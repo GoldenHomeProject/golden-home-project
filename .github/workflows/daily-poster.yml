@@ -12,12 +12,18 @@ on:
   # earnings report, this cron pauses again.
   schedule:
     - cron: '0 17 * * *'
+    # 2026-12-02: second daily video (7 PM ET) for schedule entries with slot=evening
+    - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
       date:
         description: 'Override date (YYYY-MM-DD) to post a missed day'
         required: false
         default: ''
+      slot:
+        description: 'noon or evening'
+        required: false
+        default: 'noon'
 
 permissions:
   contents: write
@@ -57,14 +63,18 @@ jobs:
         env:
           AMAZON_ASSOCIATE_TAG: ${{ secrets.AMAZON_ASSOCIATE_TAG }}
           DATE_OVERRIDE: ${{ github.event.inputs.date }}
+          SLOT_INPUT: ${{ github.event.inputs.slot }}
+          CRON: ${{ github.event.schedule }}
         run: |
-          DATE_ARG=""
+          SLOT=noon
+          if [ "$CRON" = "0 0 * * *" ] || [ "$SLOT_INPUT" = "evening" ]; then SLOT=evening; fi
+          DATE_ARG="--slot $SLOT"
           if [ -n "$DATE_OVERRIDE" ]; then
             if ! printf '%s' "$DATE_OVERRIDE" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'; then
               echo "ERROR: --date must be YYYY-MM-DD; got: $DATE_OVERRIDE"
               exit 1
             fi
-            DATE_ARG="--date $DATE_OVERRIDE"
+            DATE_ARG="$DATE_ARG --date $DATE_OVERRIDE"
           fi
           python3 automation/github_daily_poster.py \
             --yt-token /tmp/yt_token.json \

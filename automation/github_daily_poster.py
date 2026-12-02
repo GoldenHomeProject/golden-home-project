@@ -37,9 +37,13 @@ LOGS_DIR.mkdir(exist_ok=True)
 V2_SCHEDULE = REPO_ROOT / "social" / "reel_v2_schedule.json"
 
 
-def pick_v2_entry(date_str):
+def pick_v2_entry(date_str, slot="noon"):
     """Ian-approved v2 trend reels (2026-11-07), one per scheduled date. They take the
-    daily slot on alternate days so v1 and v2 run at the same hour for the comparison."""
+    daily slot on alternate days so v1 and v2 run at the same hour for the comparison.
+
+    slot: entries marked "slot": "evening" (the Canva reels, 2026-12-02: the first one
+    drew 476 YouTube views in 5 h vs 36-90 for most reels) post ONLY from the 7 PM run,
+    so they add a second daily video instead of displacing the noon reel."""
     try:
         sched = json.loads(V2_SCHEDULE.read_text())
     except (OSError, ValueError):
@@ -48,6 +52,8 @@ def pick_v2_entry(date_str):
     # earliest approved reel that is due and not yet out (a missed day catches up)
     for day in sorted(d for d in sched if d <= date_str):
         e = sched[day]
+        if (e.get("slot", "noon") == "evening") != (slot == "evening"):
+            continue
         if e.get("source") in posted:
             continue
         if not (REELS_DIR / e["video_file"]).exists():
@@ -610,7 +616,10 @@ def main():
     parser.add_argument("--meta-token", required=True)
     parser.add_argument("--associate-tag", default="goldenhomep0a-20")
     parser.add_argument("--date", default=None, help="Override date (YYYY-MM-DD)")
+    parser.add_argument("--slot", default="noon", choices=("noon", "evening"),
+                        help="evening = second daily post, schedule entries with slot=evening only")
     args = parser.parse_args()
+    evening = args.slot == "evening"
 
     today = args.date or today_str()
     is_saturday = datetime.strptime(today, "%Y-%m-%d").weekday() == 5
@@ -625,8 +634,15 @@ def main():
     # The dynamic fallback fixes the 2026-05-12 "no_content_scheduled" bug — see
     # social/improvement_queue.md TOP PRIORITY 2026-05-13 — and keeps the YT half
     # of prediction #8 (parallel-channel attribution) testable.
-    entry = next((e for e in APRIL_CALENDAR if e["date"] == today), None)
-    source = "calendar"
+    if evening:
+        entry = pick_v2_entry(today, slot="evening")
+        if not entry:
+            print(f"  No evening reel due for {today}. Done.")
+            sys.exit(0)
+        source = "reel_v2"
+    else:
+        entry = next((e for e in APRIL_CALENDAR if e["date"] == today), None)
+        source = "calendar"
     if not entry:
         entry = pick_v2_entry(today)
         source = "reel_v2" if entry else None
@@ -724,7 +740,7 @@ def main():
            # The SCRIPT path, not the "calendar"/"reel_producer" label - this is what
            # already_posted_sources() reads to avoid shipping the same reel twice.
            "source": entry.get("source", source), "source_kind": source}
-    log_path = LOGS_DIR / f"gh_post_{today}.json"
+    log_path = LOGS_DIR / f"gh_post_{today}{'_evening' if evening else ''}.json"
     with open(log_path, "w") as f:
         json.dump(log, f, indent=2)
 
