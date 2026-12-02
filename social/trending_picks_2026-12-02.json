@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-02",
+  "category": "Seasonal D\u00e9cor",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-seasonal-decor.html",
+  "picks": [
+    {
+      "asin": "B075LQ4WTF",
+      "name": "PREXTEX Christmas Lights Clear Outdoor and Indoor Lights",
+      "price": "$14.74",
+      "rating": 4.4,
+      "reviews": 34697,
+      "rank": 2
+    },
+    {
+      "asin": "B08D9RNB1D",
+      "name": "Leafeon 150 Pack Ornament Hooks for Christmas",
+      "price": "$7.99",
+      "rating": 4.6,
+      "reviews": 6213,
+      "rank": 3
+    },
+    {
+      "asin": "B07H4HHNQK",
+      "name": "Sattiyrch 15 Inch Steel Wreath Hanger for Front Door",
+      "price": "$6.99",
+      "rating": 4.7,
+      "reviews": 30726,
+      "rank": 9
+    },
+    {
+      "asin": "B09XK1KFYV",
+      "name": "Swarovski Annual Edition Ornament 2026",
+      "price": "$59.99",
+      "rating": 4.8,
+      "reviews": 8392,
+      "rank": 13
+    },
+    {
+      "asin": "B0070G7IS4",
+      "name": "Brite Star 1000 Strands 18 inch Icicles",
+      "price": "$7.38",
+      "rating": 4.6,
+      "reviews": 8195,
+      "rank": 16
+    },
+    {
+      "asin": "B076ZR13BJ",
+      "name": "Christmas Elf Behaving Badly Plush Toy",
+      "price": "$14.39",
+      "rating": 4.7,
+      "reviews": 14649,
+      "rank": 18
+    }
+  ]
+}
