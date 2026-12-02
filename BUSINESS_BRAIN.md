@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-02 (Strategy & Outreach 9am)
+# Last updated: 2026-12-02 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -6653,3 +6653,81 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 - Pinterest "3 tools to lighten your creator workload" (activity@notifications.pinterest.com, thread 1a22e93cfed05919): Pinterest creator newsletter. No GHP action.
 - Pinterest "Turn seasonal inspiration into sales" (pinmail@marketing.pinterest.com, thread 1a22df93b465c8a6): Pinterest marketing newsletter. No GHP action.
 - 🆕 HOROW x Golden Home Project (duck@mcn.noxinfluencer.com, thread 1a231eb74524c357): ON-NICHE inbound partnership (smart toilets/bathroom, LINKOLS agency). Reply already sent from our account at 12:13 UTC Dec 2 with rate card. IAN: watch for campaign brief reply from Duck@winfluenceagency.com; this is a potential paid collaboration. If brief arrives, evaluate scope, usage rights, and whether rate is negotiable.
+
+### December 2026 Affiliate Updates (updated 2026-12-02 Affiliate Optimizer 10am):
+**Gmail post-Strategy scan (since ~14:00 UTC Dec 2):** 0 new emails — inbox CLEAN. Cold outreach PAUSED per Ian Sep 3 directive. 0 emails sent.
+
+**Platform Status (Christmas 23 DAYS):**
+
+*Amazon goldenhomep0a-20* — ACTIVE. goldenhomep06-20 OFFICIALLY CLOSED Nov 29 (final $6.49 confirmed). No new bounties/commission changes detected. Active bounties: $12 Prime/signup through Dec 31 + $20 Audible/signup through Dec 15 + $0.25 Subscribe & Save.
+
+*Impact.com:*
+- Mamma Mia 24-30% — **DAY 87 UNBREAKABLE** ($13.23/sale, Christmas 23 DAYS = peak revenue window, skirted sofa hook from Strategy Nov 30 is freshest angle — script immediately)
+- Syruvia 20% — **DAY 35 ZERO LINKS** (~$203.00 TOTAL FORFEITED at $5.80/day, Christmas gifting peak NOW — candle warmer + bamboo drawer dividers + rice dispenser are natural Christmas gift formats)
+- Dreame 5%+ — **DAY 15 ZERO TRACKING LINKS** ($200-800 AOV, robot vacuums = #1 Christmas gift category, active program confirmed — Impact tracking link MUST be built today)
+- YEEDI — **DAY 30 ZERO TRACKING LINKS** (robot vacuum companion to Dreame, Christmas gifting)
+- Promeed 12% — **DAY 55 OVERDUE** (3× revenue vs Amazon; Christmas silk pillowcase gift format; sample SAMPLE-IAN-COOL3-2026 in hand — script immediately)
+- Best Choice 15% — 1-click pre-approved, unactioned
+- SmartWings 8% — BF sale EXPIRED Nov 30; evaluate regular program via Impact dashboard
+- HOROW paid collab — rate card sent Dec 2 12:13 UTC ($400 YouTube, $200 Reel, $550 bundle); await Duck@winfluenceagency.com campaign brief
+- Nanoleaf / Riley Home / Campaign Logos — NEW unactioned; Nanoleaf = smart home ON-NICHE Dec gifting peak
+
+*CJ Affiliate:* AliExpress dormancy **DAY 64/90** — 26 days to Dec 30 PERMANENT EXPIRY. IAN: log into publishers.cj.com immediately.
+
+*Awin:*
+- Rewarx 50% recurring — **DAY 79 IAN-BLOCKED** (highest commission in portfolio; accept Advertiser ID 129153 via Awin browser dashboard NOW)
+- Homary $96/sale — **DAY 66 IAN-BLOCKED** (complete Awin express signup, send affiliate ID to Lauren at affiliate@homary.com)
+- Big Wall Decor US — **DAY 15 pending** IAN acceptance (ON-NICHE ~10%, $400 AOV, holiday bonus — accept NOW before invitation expires)
+- Promeed HerbalRX 20% / Tribesigns / SimpleProject / OKUN / CozySpiritStudio — pending IAN browser accepts
+
+*goldenhomeproject.com* — 🚨🚨🚨 5xx server errors **DAY 7** (started Nov 26, thread 1a2181e8f114665d) + 404 errors **DAY 15** (started Nov 19, thread 1a1f2e8063f1df6d). BOTH blocking Google indexing during Christmas peak traffic. Fix server IMMEDIATELY.
+
+**High-AOV Opportunity Scan (Dec 2 — Christmas 23 DAYS):**
+- 🤖 Robot vacuums ($100-350): **HIGHEST PRIORITY** — Dreame DAY 15 + YEEDI DAY 30 on Impact, both active programs, zero tracking links = zero revenue from #1 Christmas gift category. Build links TODAY.
+- 🛋️ Couch cover ($42-52): Mamma Mia DAY 87 UNBREAKABLE, 24-30%, skirted sofa hook = freshest angle yet
+- 💰 Syruvia kitchen accessories (20%): Christmas gifting peak — candle warmer + drawer dividers + rice dispenser
+- 🛏️ Silk/linen bedding ($40-80): Promeed 12% DAY 55, sample in hand, Christmas gift for self
+- 🏠 Smart home (Nanoleaf): NEW Impact program, Dec Christmas gifting peak, evaluate immediately
+- 🪵 Homary home furniture ($96/sale DAY 66): blocked by IAN Awin signup — highest absolute dollar/sale
+
+**New Strategy Dec 2 content slots (zero GHP + zero competitor coverage):**
+1. 🎄 Ralph Lauren Heritage Christmas / "Scottish Lodge" — TikTok viral 2025-2026, $52, tartan throw + forest green pillows + tartan ribbon, renter-safe, `goldenhomep0a-20`
+2. 🎄 Whimsical DIY Christmas Door Wreath — Pinterest DIY Christmas easy +680%, $22-28, over-door, renter-safe, `goldenhomep0a-20`
+3. 🎄 Hot Cocoa Bar Christmas Morning Station — daily ritual format Dec 1-24, $38, tiered tray + mugs + mason jars, `goldenhomep0a-20`
+
+**LESSONS LEARNED (Dec 2):**
+- Dreame + YEEDI pattern mirrors SmartWings BF miss exactly: both are active Impact programs confirmed in writing, both have ZERO tracking links built, both are now in the peak seasonal window (Christmas) for their product category. If IAN doesn't build the robot vacuum tracking links this week, GHP will forfeit the single highest-AOV affiliate gap in the entire portfolio during Christmas.
+
+**CONTENT PRIORITY STACK (Dec 2, rank order):**
+1. 🚨🚨🚨 Mamma Mia couch cover DAY 87 — skirted sofa hook, Christmas peak, $13.23/sale
+2. 🚨🚨🚨 Dreame/YEEDI robot vacuum — build Impact tracking links + script Christmas gift content
+3. 🚨🚨 Syruvia kitchen accessories DAY 35 — candle warmer/dividers/rice dispenser, Christmas gifting, 20%
+4. 🚨🚨 Promeed silk pillowcase DAY 55 — Christmas gift for self, 12%, sample in hand
+5. 🎄 Ralph Lauren Heritage Christmas — TikTok viral, $52, zero GHP, zero competitor (Gater DAY 46)
+6. 🎄 Hot Cocoa Bar Christmas Morning Station — daily ritual, $38, zero GHP
+7. 🎄 Whimsical DIY Christmas Wreath — Pinterest +680%, $24, zero GHP
+
+**IAN PRIORITY ACTION LIST (Dec 2 Affiliate Optimizer 10am — ranked by urgency):**
+  1. 🚨🚨🚨 Dreame: build Impact tracking link NOW (DAY 15, $200-800 AOV, 5%+, robot vacuums = #1 Christmas gift category, 23 days left)
+  2. 🚨🚨🚨 Mamma Mia: Content Engine script skirted sofa hook (DAY 87, $13.23/sale, Christmas 23 DAYS peak)
+  3. 🚨🚨 Syruvia: build Impact tracking link (DAY 35, 20%, ~$203.00 forfeited; candle warmer + drawer dividers)
+  4. 🚨🚨 Promeed Impact: log into Impact.com → Promeed program → contact advertiser (DAY 55, 12%, Christmas gift bedding)
+  5. 🚨🚨 goldenhomeproject.com: fix 5xx server errors (DAY 7, thread 1a2181e8f114665d) + 404 errors (DAY 15, thread 1a1f2e8063f1df6d) — blocking Google indexing during Christmas traffic peak
+  6. 🚨 CJ AliExpress dormancy: log into publishers.cj.com (DAY 64/90, 26 days to Dec 30 PERMANENT EXPIRY)
+  7. 🆕 HOROW: watch for campaign brief from Duck@winfluenceagency.com; do NOT follow up until brief received
+  8. YEEDI: build Impact tracking link (DAY 30, robot vacuum Christmas gift companion to Dreame)
+  9. Rewarx: accept Advertiser ID 129153 via Awin browser dashboard (DAY 79, 50% recurring)
+  10. Big Wall Decor US: accept via Awin browser dashboard (DAY 15 pending, ON-NICHE ~10%, $400 AOV, holiday bonus)
+  11. Homary: complete Awin express signup + send affiliate ID to Lauren (DAY 66, $96/sale)
+  12. Best Choice Products: click Join via Impact dashboard (1-click pre-approved, 15%)
+  13. Nanoleaf: evaluate via Impact dashboard (new program, smart home, Christmas gifting peak)
+  14. Content Engine: script Ralph Lauren Heritage Christmas + Hot Cocoa Bar + Whimsical Wreath NOW
+  15. Content Engine: script Dreame/YEEDI robot vacuum Christmas gift format (once tracking link built)
+  16. Amazon Audible $20/signup (expires Dec 15) + Prime $12/signup (through Dec 31) — build dedicated bounty links
+  17. Accept Promeed HerbalRX (Awin 100833) + Tribesigns + SimpleProject + OKUN + CozySpiritStudio via Awin browser dashboard
+  18. Pinterest Festive Challenge — $300 prize (thread 1a209955673c608b, ON-NICHE holiday/cozy decor) — IAN: check and enter
+  19. Amazon Associates: use ONLY goldenhomep0a-20 everywhere — goldenhomep06-20 PERMANENTLY CLOSED
+  20. Gater DAY 46 CONFIRMED LONGEST 2026 GAP EVER — Ralph Lauren Heritage Christmas + Wreath + Hot Cocoa Bar are ALL zero competitor coverage
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 2, Affiliate Optimizer 10am):**
+- 0 new non-GHP emails in post-Strategy Gmail scan. All prior non-GHP threads already logged by Strategy & Outreach Dec 2 (Impact Updates Digest, Instagram follow, Pinterest marketing x3, HOROW partnership already replied).
