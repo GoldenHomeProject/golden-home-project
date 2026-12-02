@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-02T00:41:33.096256Z",
+  "date": "2026-12-02",
+  "seq": 1,
+  "hook_category": "question",
+  "hook": "Why does every bottle cap leak in your bag?",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands pulling a water bottle out of a backpack, the inside lining visibly damp around the bottle's base.",
+      "on_screen_text": "the leak you keep ignoring",
+      "voiceover": "Why does every bottle cap leak in your bag?",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A hand twisting the cap off a plain plastic water bottle on a kitchen counter, water droplets along the threads.",
+      "on_screen_text": "the usual twist cap",
+      "voiceover": "Most of us just grab whatever bottle has a twist cap or a flip top.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A bag's interior shown with a slightly damp patch of fabric where a bottle had been sitting, a phone nearby looking at risk.",
+      "on_screen_text": "seals wear out fast",
+      "voiceover": "That seal wears down over time, and once it does, water finds its way out.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A soft marshmallow-pink stainless steel water bottle standing upright on a counter next to a gym bag, condensation beading on the metal.",
+      "on_screen_text": "steel build, FreeSip design",
+      "voiceover": "The Owala FreeSip skips that single cap setup for its own sip design, built in stainless steel.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A hand slipping the same pink stainless bottle into a backpack side pocket, zipping the bag closed.",
+      "on_screen_text": "comment OWALA for the link",
+      "voiceover": "If bag leaks are the reason you keep switching bottles, this one's worth a look. Comment OWALA and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Why does every bottle cap leak in your bag?\n\nMost bottles rely on a single twist cap or flip top. The seal wears down with every open and close, and once it loses its grip, water finds the gap. That usually shows up as a damp bag or a wet car cupholder.\n\nThe Owala FreeSip is a stainless steel bottle built around its own sip design instead of a single standard cap. It holds 154,000 reviews at 4.6 stars, in a soft shy marshmallow shade.\n\nFor anyone who has given up on bottles leaking in their bag, this is a steel option worth a look, and it lands under $30.\n\nComment OWALA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Owala FreeSip is a stainless steel bottle built around its own sip design instead of a single standard cap. It holds 154,000 reviews at 4.6 stars, in a soft shy marshmallow shade.",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
+    "dm_keyword": "OWALA",
+    "amazon_asin": "B085DV8T75",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B085DV8T75?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

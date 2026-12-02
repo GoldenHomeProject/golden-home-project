@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-02T00:41:33.229027Z",
+  "date": "2026-12-02",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop buying a straw bottle when you also chug.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand pulling a stainless steel water bottle out of a car cup holder, morning light through the windshield.",
+      "on_screen_text": "One bottle for both",
+      "voiceover": "POV: you want a sip, not a flood."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a thumb flipping open a spout lid on a kitchen counter, water bottle in focus.",
+      "on_screen_text": "Flip for a quick sip",
+      "voiceover": "You just want a quick sip between meetings, not a mouthful."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A hand pressing open the push-button spout on the same bottle while walking out a front door with a gym bag.",
+      "on_screen_text": "Swig spout for the gym",
+      "voiceover": "The Owala FreeSip Sway has a 2-in-1 sip or swig spout for exactly that switch."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "The black cherry stainless steel bottle sitting upright in a car cup holder, condensation on the metal.",
+      "on_screen_text": "Leakproof, fits cup holders",
+      "voiceover": "It's leakproof and sized to fit most cup holders, rated 4.6 stars from over 15,000 reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A hand setting the bottle down on a kitchen counter next to a bag, daylight from a window.",
+      "on_screen_text": "Comment FREESIP for the link",
+      "voiceover": "Comment FREESIP and I'll send the link."
+    }
+  ],
+  "caption": "Stop buying a straw bottle when you also chug.\n\nBottles usually make you choose: a straw for sipping or a wide mouth for chugging, not both. On a commute or at the gym that split means carrying two bottles or putting up with the one you don't actually want.\n\nThe Owala FreeSip Sway switches between a sip spout and a swig spout on the same lid, so one 30 oz bottle covers both. It's rated 4.6 stars from over 15,000 reviews.\n\nThat's one less bottle to pack, in a stainless steel black cherry bottle sized to fit most cup holders, priced under $30.\n\nComment FREESIP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Owala FreeSip Sway switches between a sip spout and a swig spout on the same lid, so one 30 oz bottle covers both. It's rated 4.6 stars from over 15,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder F",
+    "dm_keyword": "FREESIP",
+    "amazon_asin": "B0FK124QCT",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FK124QCT?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

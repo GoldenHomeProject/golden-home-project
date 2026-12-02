@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-02T00:41:33.168261Z",
+  "date": "2026-12-02",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop charging your phone on the nightstand overnight.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand setting a phone onto a charging pad on a dim bedroom nightstand at night",
+      "on_screen_text": "Stop charging your phone there",
+      "voiceover": "Stop charging your phone on the nightstand overnight.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Phone screen lighting up with notifications on a dark nightstand as a hand reaches for it from under the covers",
+      "on_screen_text": "One glance turns into twenty minutes",
+      "voiceover": "It backfires because that phone buzzing inches from your pillow pulls you in every time, so a quick peek turns into endless scrolling before sleep.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Person placing a phone to charge on a dresser across the bedroom, away from the bed",
+      "on_screen_text": "Give the alarm its own spot",
+      "voiceover": "Instead, keep a separate device for the alarm, the time and the weather, so the phone can charge somewhere else in the room.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Echo Spot smart alarm clock glowing softly on a nightstand beside a lamp in a dim bedroom",
+      "on_screen_text": "Nightstand, office, or kitchen ready",
+      "voiceover": "The Echo Spot is a smart alarm clock designed for Alexa+, built for nightstands, offices and kitchens, and nearly 48,000 reviewers give it 4.5 stars.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand tapping the top of a nightstand alarm clock to silence it as morning light comes through the window",
+      "on_screen_text": "Comment ECHO for the link",
+      "voiceover": "It runs under $120. Comment ECHO and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop charging your phone on the nightstand overnight.\n\nPhones sitting on the nightstand double as the alarm, so notifications and a bright screen are the last thing you see before sleep and the first thing you grab in the morning. That habit turns a two-second alarm check into a scroll session before you're even out of bed.\n\nThe Echo Spot is a smart alarm clock designed for Alexa+, built for nightstands, offices and kitchens. Nearly 48,000 reviewers rate it 4.5 stars.\n\nSwapping in a dedicated nightstand device means the phone can charge across the room while the alarm, clock and weather stay within reach, all for under $120.\n\nComment ECHO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Echo Spot is a smart alarm clock designed for Alexa+, built for nightstands, offices and kitchens. Nearly 48,000 reviewers rate it 4.5 stars.",
+  "affiliate_strategy": {
+    "primary_product": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
+    "dm_keyword": "ECHO",
+    "amazon_asin": "B0BFC7WQ6R",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

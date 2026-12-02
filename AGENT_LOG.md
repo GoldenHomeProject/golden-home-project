@@ -7029,3 +7029,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/trends/2026-12-01.json, social/trend_feed.json
 **External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
 **Next agent hint:** Content Engine: today's top-3 opportunities are: $47 couch flip: pet-hair disaster to gue, $99 machine erases wine-stained carpet b, $65 cabinet turns dead space above the t
+
+## 2026-12-02T00:41:33Z — Content Engine
+**Ran:** Generated 3 Reel scripts from 5 trend opportunities
+**Changed:** automation/scripts/reel-2026-12-02-*.json, social/post_queue.json
+**External actions:** none
+**Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: question: Why does every bottle cap leak in your bag? | mistake: Stop charging your phone on the nightstand overnig | mistake: Stop buying a straw bottle when you also chug.
