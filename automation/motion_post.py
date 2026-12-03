@@ -141,7 +141,7 @@ def parallax_clip(photo: Path, out: Path, key: str, dur: float = 8.0) -> bool:
 def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
          kind: str = "ig_motion", dur: float = 8.0, kicker: str = "",
          clip: Path | None = None, voice: str = "",
-         options: tuple[str, ...] = ("arch", "magazine", "poster")) -> str | None:
+         options: tuple[str, ...] = ("arch", "poster")) -> str | None:
     """Returns the layout used, or None (caller falls back to the still post).
     `clip`: a ready-made motion clip (e.g. the Mac's depth-parallax render) used
     instead of asking the Wan Space — no ZeroGPU quota spent.
