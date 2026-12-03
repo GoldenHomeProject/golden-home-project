@@ -56,7 +56,9 @@ PALETTES = {
 }
 
 STILL_LAYOUTS = ("editorial", "magazine", "arch", "spotlight", "poster")
-MOTION_LAYOUTS = ("magazine", "arch", "spotlight", "poster")
+# No "spotlight": it shows a still cut-out of the product, so a video never plays in it
+# (caught 2026-12-03 on the 12/5 evening reel). Spotlight stays for stills / end cards.
+MOTION_LAYOUTS = ("magazine", "arch", "poster")
 
 
 def _font_face() -> str:
