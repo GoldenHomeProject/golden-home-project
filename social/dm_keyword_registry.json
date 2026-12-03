@@ -1866,6 +1866,51 @@
       "source": "chart",
       "keyword": "RIBBED",
       "promoted_at": "2026-12-02T13:21:15Z"
+    },
+    {
+      "asin": "B07Y3TN3NP",
+      "product_name": "Kitsch Satin Pillowcase With Zipper - Standard Size, Blush | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow ",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$18.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 31641,
+      "source": "chart",
+      "keyword": "KITSCH",
+      "promoted_at": "2026-12-03T13:20:25Z"
+    },
+    {
+      "asin": "B08BR9HBZ3",
+      "product_name": "Rubbermaid Brilliance Glass Food Storage Containers, Clear, 9-Count | Airtight and Leakproof, Oven-Safe up to 450 Degree",
+      "categories": [
+        "home",
+        "Top Kitchen"
+      ],
+      "status": "live",
+      "verified_price": "$79.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 14922,
+      "source": "chart",
+      "keyword": "RUBBERMAID",
+      "promoted_at": "2026-12-03T13:20:54Z"
+    },
+    {
+      "asin": "B0764HS4SL",
+      "product_name": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Containe",
+      "categories": [
+        "home",
+        "Top Kitchen"
+      ],
+      "status": "live",
+      "verified_price": "$29.99",
+      "verified_stars": "4.5",
+      "verified_reviews": 122860,
+      "source": "chart",
+      "keyword": "ORIGINAL",
+      "promoted_at": "2026-12-03T13:21:09Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -4906,22 +4951,6 @@
       "verified_price": "$6.49",
       "verified_stars": "4.5",
       "verified_reviews": 45418,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
-      "asin": "B0764HS4SL",
-      "product_name": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Containe",
-      "categories": [
-        "kitchen",
-        "Kitchen Storage"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0764HS4SL?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-09-12",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$24.97",
-      "verified_stars": "4.5",
-      "verified_reviews": 95851,
       "discovery_source": "harvest_catalogue"
     },
     {
