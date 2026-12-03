@@ -8343,14 +8343,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-10-26-B07PMFVC9X.png",
     "queued_at": "2026-10-26T10:17:09.501277Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "Waterproof Protection, Deep Pocket Fit",
     "recharted": true,
     "variant": "A",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-03T14:40:31Z"
   },
   {
     "id": "collage-2026-10-26-best-bath-towels-and-linens",
