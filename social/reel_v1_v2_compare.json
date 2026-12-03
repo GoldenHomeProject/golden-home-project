@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:15",
+ "updated": "2026-12-03T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 5,
+   "reels": 7,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -440,6 +440,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DgZclElNqYC/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-02",
+   "variant": "v2",
+   "title": "Sip or swig: the bottle on Amazon's best-seller list",
+   "ig_media": "17954418795358060",
+   "youtube": "SnJjR2u43LU",
+   "length_s": 11.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgcwJaPqWfp/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-03",
+   "variant": "v2",
+   "title": "The cozy white throw on Amazon's best-seller list",
+   "ig_media": "18082874960392215",
+   "youtube": "O4RjwMEley8",
+   "length_s": 10.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgfDWYko-6M/",
    "plays": null,
    "saves": null,
    "shares": null,
