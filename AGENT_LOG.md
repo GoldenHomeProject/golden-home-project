@@ -7083,3 +7083,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-03-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: scene: Your water bottle sweats a ring onto every desk. | scene: You grab your bag and it's soaked again. | question: Potholder or mitt — which one actually grips the p
+
+## 2026-12-03T08:33:28Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0H4X1SBC7 (HydroJug Traveler 40oz, Insulated Water )
+**Changed:** social/carousels/2026-12-03-B0H4X1SBC7/slide-1.png, social/carousels/2026-12-03-B0H4X1SBC7/slide-2.png, social/carousels/2026-12-03-B0H4X1SBC7/slide-3.png, social/carousels/2026-12-03-B0H4X1SBC7/slide-4.png, social/carousels/2026-12-03-B0H4X1SBC7/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0H4X1SBC7 carousel.
