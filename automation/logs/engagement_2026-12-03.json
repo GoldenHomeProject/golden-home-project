@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "agent": "engagement-monitor",
+  "metrics": {
+    "subscribers": 6660,
+    "total_views": 31151,
+    "total_videos": 286
+  },
+  "top_videos": [
+    {
+      "title": "Ever kick the blanket off then grab it right back? #shorts #",
+      "views": 756,
+      "likes": 5,
+      "comments": 1
+    },
+    {
+      "title": "Sip or swig: the bottle on Amazon's best-seller list #shorts",
+      "views": 590,
+      "likes": 5,
+      "comments": 1
+    },
+    {
+      "title": "Stop blaming your thermostat for a hot bedroom #shorts #amaz",
+      "views": 234,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Everyone blames the duvet cover. The problem is what's insid",
+      "views": 159,
+      "likes": 2,
+      "comments": 1
+    },
+    {
+      "title": "Your couch cushions go flat before anyone even sits down #sh",
+      "views": 80,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Watch the kitchen scissors finally get their own sheath #sho",
+      "views": 49,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Cyber Monday deals your kitchen actually needs #shorts #amaz",
+      "views": 37,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Black Friday deals your kitchen actually needs #shorts #amaz",
+      "views": 36,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "The cozy white throw on Amazon's best-seller list #shorts #a",
+      "views": 16,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Your water bottle sweats a ring onto every desk #shorts #ama",
+      "views": 11,
+      "likes": 0,
+      "comments": 1
+    }
+  ],
+  "comments_responded": 0,
+  "actions_taken": [
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 Hydro",
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 Bedsu",
+    "Updated BUSINESS_BRAIN.md metrics"
+  ]
+}
