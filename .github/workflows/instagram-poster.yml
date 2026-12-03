@@ -141,6 +141,11 @@ jobs:
               image_urls = next_post.get("image_urls") or []
               caption    = next_post["caption"]
               media_type = next_post.get("media_type", "IMAGE")
+              # CC BY 3.0 music beds (social/music) need a credit; Canva videos bring their own audio
+              if media_type == "REELS" and "/canva/" not in image_url and "Broke For Free" not in caption:
+                  _credit = '\n\n🎵 Music: "Night Owl" / "Day Bird" by Broke For Free (CC BY 3.0)'
+                  _i = caption.find("\n#")
+                  caption = caption[:_i] + _credit + caption[_i:] if _i > 0 else caption + _credit
               used_queue = True
               print(f"Picked from queue: {next_post.get('name', next_post.get('id', 'unnamed'))}")
           else:

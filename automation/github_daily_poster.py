@@ -700,6 +700,11 @@ def main():
     # caption_override for its own caption below.
     caption_override = entry.get("caption_override")
     description = build_description(title, products, tag, channel="yt")
+    # CC BY 3.0 music beds need a credit (YouTube + Facebook use this description)
+    import music_credit
+    credit_needed = music_credit.needed(video_file)
+    if credit_needed:
+        description = music_credit.add(description)
     pin_comment = build_pin_comment(products, tag, channel="yt")
     yt_title    = f"{title} #shorts #amazonfinds #homedecor"
 
@@ -743,6 +748,8 @@ def main():
             note = "\n\n" + deals_line("ig")
             i = ig_caption.find("\n#")
             ig_caption = ig_caption[:i] + note + ig_caption[i:] if i > 0 else ig_caption + note
+        if credit_needed:
+            ig_caption = music_credit.add(ig_caption)
         ig_id = post_ig_reel(video_file, ig_caption, meta_tokens, video_dir=video_dir)
 
     print(f"\n  Posting to Facebook Page...")
