@@ -67,7 +67,7 @@ def parallax_clip(photo: Path, out: Path, key: str, dur: float = 8.0) -> bool:
     """Fallback when the Wan quota is spent: a 2.5D depth-parallax camera move made on the
     Pi's CPU (Depth Anything V2 Small). parallax.py rotates 7 camera moves x 3 light styles,
     least-recently-used first (~/.ghp-parallax/move_history.json), so posts don't repeat."""
-    py, script = PARALLAX_DIR / "venv" / "bin" / "python", PARALLAX_DIR / "parallax.py"
+    py, script = PARALLAX_DIR / "venv" / "bin" / "python", ROOT / "automation" / "parallax.py"
     if not (py.exists() and script.exists()):
         return False
     try:
