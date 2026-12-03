@@ -61,13 +61,19 @@ def wan_clip(photo: Path, out: Path) -> bool:
 
 
 def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
-         kind: str = "ig_motion", dur: float = 8.0, kicker: str = "") -> str | None:
-    """Returns the layout used, or None (caller falls back to the still post)."""
+         kind: str = "ig_motion", dur: float = 8.0, kicker: str = "",
+         clip: Path | None = None,
+         options: tuple[str, ...] = ("arch", "magazine", "poster")) -> str | None:
+    """Returns the layout used, or None (caller falls back to the still post).
+    `clip`: a ready-made motion clip (e.g. the Mac's depth-parallax render) used
+    instead of asking the Wan Space — no ZeroGPU quota spent."""
     import studio
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         raw, webm, silent = td / "wan.mp4", td / "clip.webm", td / "silent.mp4"
-        if not wan_clip(Path(photo), raw):
+        if clip:
+            raw = Path(clip)
+        elif not wan_clip(Path(photo), raw):
             return None
         # stretch the 4 s clip over the post (slow, calm motion), upscale once with lanczos,
         # all-intra VP9 so Chromium can seek to every frame exactly
@@ -81,7 +87,7 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
                         "-deadline", "realtime", "-cpu-used", "8", str(webm)], check=True, timeout=300)
         used = studio.render_varied(kind, Path(photo), silent, headline, subline, fmt="story",
                                     kicker=kicker, key=key, motion=True, dur=dur,
-                                    options=("arch", "magazine", "poster"), video=webm)
+                                    options=options, video=webm)
         if not used:
             return None
         beds = sorted(MUSIC.glob("*.mp3"))
