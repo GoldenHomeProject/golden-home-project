@@ -6731,3 +6731,28 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 
 **FOR MARKETING DEPT / IAN — not GHP (Dec 2, Affiliate Optimizer 10am):**
 - 0 new non-GHP emails in post-Strategy Gmail scan. All prior non-GHP threads already logged by Strategy & Outreach Dec 2 (Impact Updates Digest, Instagram follow, Pinterest marketing x3, HOROW partnership already replied).
+
+### December 2026 Affiliate Updates (updated 2026-12-03 Email Monitor 8am):
+**Gmail scan (since Dec 2 15:00 UTC):** 2 new emails — both Amazon Associates notifications. No on-niche brand deals. No collaboration requests. 0 GHP replies sent.
+
+**Amazon Associates — NEW BOUNTY / COMMISSION CHANGES (Dec 3):**
+
+1. **Prime Video Subscriptions bounty INCREASE — ACTIVE NOW (no opt-in required)**
+   - Free Trial bounty: **$6.00** (was $2.50) — 140% increase
+   - Paid Membership bounty: **$6.00** (was $3.00) — 100% increase
+   - Window: **December 1, 2026 – January 31, 2027** (auto-applied to all Associates)
+   - Products: Paramount+, HBO Max, STARZ, AMC+, MGM+, Peacock Premium Plus, Apple TV via primevideo.com/addons
+   - Note: Off-niche for home content, but if any content touches movie night / home theater setup, this bounty is 2–3x normal rate. `goldenhomep0a-20` applies.
+
+2. **Merch on Demand +3% bonus — REQUIRES OPT-IN by Dec 12**
+   - Bonus: Additional 3% on select Merch on Demand tees + fleece (hoodies, crewnecks, zip jackets)
+   - Window: **December 5–15, 2026** (must opt in by Dec 12 at 11:59 PM PT)
+   - Opt-in URL: https://affiliate-program.amazon.com/creatorRewards (Associates Central)
+   - ⚠️ Email was addressed to old `goldenhomep06-20` tag (CLOSED Nov 29) — IAN: opt in via `goldenhomep0a-20` account to capture the bonus for the active tag
+   - Note: Merch on Demand apparel is off-niche for home content, so the incremental revenue opportunity is low unless content happens to link to branded apparel
+
+**IAN ACTION ITEM (Dec 3):**
+- Accept the Merch on Demand +3% opt-in at Associates Central (goldenhomep0a-20 account) by Dec 12 — costs nothing, activates Dec 5–15 bonus automatically
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 3, Email Monitor 8am):**
+- 0 non-GHP emails. Both emails were Amazon Associates program notifications (applicable to GHP goldenhomep0a-20 account).

@@ -7095,3 +7095,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** none
 **External actions:** none
 **Next agent hint:** No new Reels today — IG Poster should use backlog
+
+## 2026-12-03T13:00:00Z — Email Monitor
+**Ran:** Daily Gmail triage (8am ET). 2 new emails since Dec 2 15:00 UTC — both Amazon Associates program notifications; 0 on-niche brand deals; 0 collaboration requests; 0 GHP replies sent.
+**Changed:** BUSINESS_BRAIN.md (December 2026 Affiliate Updates Dec 3 section: Prime Video bounty $6 active no-opt-in through Jan 31; Merch on Demand +3% Dec 5-15 requires opt-in by Dec 12; IAN action item)
+**External actions:** 0 emails sent. No on-niche brand emails; no brand deal actions taken.
+**Next agent hint:** 🎄 CHRISTMAS 22 DAYS. 🚨 IAN: Accept Merch on Demand +3% opt-in at Associates Central (goldenhomep0a-20) by Dec 12 — costs nothing. Prime Video bounty now $6 (was $2.50/$3), active through Jan 31, no opt-in needed. 🚨🚨🚨 MAMMA MIA DAY 88 UNBREAKABLE. 🚨🚨🚨 DREAME DAY 16 zero links. 🚨🚨 SYRUVIA DAY 36 ~$208.80 TOTAL FORFEITED. 🚨 CJ AliExpress DAY 65/90 (25 days to Dec 30 PERMANENT EXPIRY). goldenhomep0a-20 is ONLY active tag.
