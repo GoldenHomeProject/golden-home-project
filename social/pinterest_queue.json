@@ -12339,7 +12339,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-02-B0B6GMZ1LS-gift.png",
     "queued_at": "2026-12-02T11:11:49.071011Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "kitsch satin pillowcase with zipper",
@@ -12347,7 +12347,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "editorial",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-03T02:15:26Z"
   },
   {
     "id": "pin-2026-12-02-B0DF472VMZ-gift",
