@@ -17,6 +17,7 @@ If the Space refuses, the caller posts the still image as before.
 from __future__ import annotations
 
 import argparse
+import json
 import random
 import subprocess
 import sys
@@ -61,6 +62,61 @@ def wan_clip(photo: Path, out: Path) -> bool:
 
 
 PARALLAX_DIR = Path.home() / ".ghp-parallax"
+LTX_DIR = Path.home() / ".ghp-ltx"          # the Mac's nightly LTX clips land in clips/<key>/<move>.mp4
+# English-locked edge-tts voices only: the Multilingual ones drift into non-English sounds
+# on brand names (reel_producer.render_voiceover, 2026-06-04). Rotated so posts don't sound alike.
+VOICES = ("en-US-AvaNeural", "en-US-AndrewNeural", "en-US-EmmaNeural", "en-US-BrianNeural")
+LAST: dict = {}                              # what the last make() used (source, shots, voice)
+
+
+def _state() -> dict:
+    try:
+        return json.loads((LTX_DIR / "used.json").read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_state(st: dict) -> None:
+    LTX_DIR.mkdir(parents=True, exist_ok=True)
+    (LTX_DIR / "used.json").write_text(json.dumps(st))
+
+
+def ltx_shots(key: str, n: int = 3) -> list[Path]:
+    """Up to n different camera moves of this product from the Mac's LTX pool, the
+    least-used first, so the same product posted twice gets a different cut."""
+    clips = [c for c in sorted((LTX_DIR / "clips" / key).glob("*.mp4")) if c.stat().st_size > 50_000]
+    if len(clips) < 2:
+        return []
+    st = _state()
+    used = st.get(key, [])
+    rnd = random.Random(f"{key}{len(used)}")
+    pick = sorted(clips, key=lambda c: (used.count(c.stem), rnd.random()))[:n]
+    st[key] = (used + [c.stem for c in pick])[-30:]
+    _save_state(st)
+    return pick
+
+
+def voiceover(text: str, out: Path, key: str) -> float:
+    """edge-tts voice (free, no key) in the least-recently-used voice. Returns seconds, 0 on failure."""
+    st = _state()
+    hist = st.get("_voices", [])
+    voice = sorted(VOICES, key=lambda v: (hist[::-1].index(v) * -1 if v in hist else -99,
+                                          random.Random(key + v).random()))[0]
+    try:
+        subprocess.run(["/usr/bin/python3", "-m", "edge_tts", "--voice", voice, "--rate", "+4%",
+                        "--text", text, "--write-media", str(out)], check=True,
+                       capture_output=True, timeout=90)
+        secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                     "-of", "csv=p=0", str(out)], capture_output=True,
+                                    text=True).stdout.strip() or 0)
+    except Exception as e:  # noqa: BLE001
+        print(f"  [motion] voice failed: {str(e)[:160]}")
+        return 0.0
+    st["_voices"] = (hist + [voice])[-8:]
+    _save_state(st)
+    LAST["voice"] = voice
+    print(f"  [motion] voice {voice} {secs:.1f}s")
+    return secs
 
 
 def parallax_clip(photo: Path, out: Path, key: str, dur: float = 8.0) -> bool:
@@ -84,25 +140,48 @@ def parallax_clip(photo: Path, out: Path, key: str, dur: float = 8.0) -> bool:
 
 def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
          kind: str = "ig_motion", dur: float = 8.0, kicker: str = "",
-         clip: Path | None = None,
+         clip: Path | None = None, voice: str = "",
          options: tuple[str, ...] = ("arch", "magazine", "poster", "spotlight")) -> str | None:
     """Returns the layout used, or None (caller falls back to the still post).
     `clip`: a ready-made motion clip (e.g. the Mac's depth-parallax render) used
-    instead of asking the Wan Space — no ZeroGPU quota spent."""
+    instead of asking the Wan Space — no ZeroGPU quota spent.
+    Source order: the Mac's LTX pool (2-3 camera moves cut together) -> Wan (HF quota)
+    -> Pi depth parallax. `voice`: optional voiceover text (music drops under it)."""
     import studio
+    LAST.clear()
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
-        raw, webm, silent = td / "wan.mp4", td / "clip.webm", td / "silent.mp4"
+        raw, webm, silent, vo = td / "wan.mp4", td / "clip.webm", td / "silent.mp4", td / "vo.mp3"
+        vo_s = voiceover(voice, vo, key or headline) if voice else 0.0
+        if vo_s:
+            dur = min(max(dur, vo_s + 1.6), 15.0)
+        shots = [] if clip else ltx_shots(key or headline, 2 if dur <= 9 else 3)
         if clip:
             raw = Path(clip)
-        elif not wan_clip(Path(photo), raw) and not parallax_clip(Path(photo), raw, key or headline, dur):
+            LAST["source"] = "given"
+        elif shots:
+            # hard cuts between camera moves of the same product: a real edit, not one long drift
+            n = len(shots)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *sum((["-i", str(c)] for c in shots), []),
+                            "-filter_complex", "".join(f"[{i}:v]fps=24,scale=512:512,setsar=1[v{i}];" for i in range(n))
+                            + "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]",
+                            "-map", "[v]", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", str(raw)],
+                           check=True, timeout=300)
+            LAST.update(source="ltx", shots=[c.stem for c in shots])
+            print(f"  [motion] ltx {n} shots: {', '.join(c.stem for c in shots)}")
+        elif wan_clip(Path(photo), raw):
+            LAST["source"] = "wan"
+        elif parallax_clip(Path(photo), raw, key or headline, dur):
+            LAST["source"] = "parallax"
+        else:
             return None
-        # stretch the 4 s clip over the post (slow, calm motion), upscale once with lanczos,
-        # all-intra VP9 so Chromium can seek to every frame exactly
+        # fit the clip to the post (a single 4 s clip is slowed for calm motion; a multi-shot
+        # cut is retimed to the post length), upscale once with lanczos, all-intra VP9 so
+        # Chromium can seek to every frame exactly
         src = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                     "-of", "csv=p=0", str(raw)], capture_output=True,
                                    text=True).stdout.strip() or 4)
-        k = max(1.0, dur / max(src, 1))
+        k = min(max(0.8, dur / max(src, 1)), 2.5) if shots else max(1.0, dur / max(src, 1))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-vf",
                         f"setpts={k:.3f}*PTS,fps=30,scale=1080:-2:flags=lanczos", "-an",
                         "-c:v", "libvpx-vp9", "-g", "1", "-crf", "28", "-b:v", "0",
@@ -113,7 +192,15 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
         if not used:
             return None
         beds = sorted(MUSIC.glob("*.mp3"))
-        if beds:
+        if beds and vo_s:
+            bed = random.Random(key or headline).choice(beds)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(bed), "-i", str(vo),
+                            "-filter_complex", f"[1:a]atrim=0:{dur},volume=0.10,afade=t=in:d=0.6,"
+                            f"afade=t=out:st={dur - 1.2}:d=1.2[m];[2:a]adelay=400|400,volume=1.0[v];"
+                            "[m][v]amix=inputs=2:duration=first:normalize=0[a]", "-map", "0:v", "-map", "[a]",
+                            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest",
+                            "-movflags", "+faststart", str(out)], check=True, timeout=120)
+        elif beds:
             bed = random.Random(key or headline).choice(beds)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(bed),
                             "-filter_complex", f"[1:a]atrim=0:{dur},volume=0.55,afade=t=in:d=0.6,"
