@@ -60,10 +60,32 @@ def wan_clip(photo: Path, out: Path) -> bool:
         return False
 
 
+PARALLAX_DIR = Path.home() / ".ghp-parallax"
+
+
+def parallax_clip(photo: Path, out: Path, key: str, dur: float = 8.0) -> bool:
+    """Fallback when the Wan quota is spent: a 2.5D depth-parallax camera move made on the
+    Pi's CPU (Depth Anything V2 Small). parallax.py rotates 7 camera moves x 3 light styles,
+    least-recently-used first (~/.ghp-parallax/move_history.json), so posts don't repeat."""
+    py, script = PARALLAX_DIR / "venv" / "bin" / "python", PARALLAX_DIR / "parallax.py"
+    if not (py.exists() and script.exists()):
+        return False
+    try:
+        r = subprocess.run([str(py), "-I", str(script), str(photo), str(out), "--key", key, "--dur", f"{dur:.1f}",
+                            "--history", str(PARALLAX_DIR / "move_history.json")],
+                           capture_output=True, text=True, timeout=1500)
+        ok = r.returncode == 0 and out.exists() and out.stat().st_size > 50_000
+        print(f"  [motion] parallax {(r.stdout.strip().splitlines() or ['?'])[-1] if ok else 'failed: ' + (r.stderr or '').strip()[-200:]}")
+        return ok
+    except Exception as e:  # noqa: BLE001
+        print(f"  [motion] parallax failed: {str(e)[:160]}")
+        return False
+
+
 def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
          kind: str = "ig_motion", dur: float = 8.0, kicker: str = "",
          clip: Path | None = None,
-         options: tuple[str, ...] = ("arch", "magazine", "poster")) -> str | None:
+         options: tuple[str, ...] = ("arch", "magazine", "poster", "spotlight")) -> str | None:
     """Returns the layout used, or None (caller falls back to the still post).
     `clip`: a ready-made motion clip (e.g. the Mac's depth-parallax render) used
     instead of asking the Wan Space — no ZeroGPU quota spent."""
@@ -73,7 +95,7 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
         raw, webm, silent = td / "wan.mp4", td / "clip.webm", td / "silent.mp4"
         if clip:
             raw = Path(clip)
-        elif not wan_clip(Path(photo), raw):
+        elif not wan_clip(Path(photo), raw) and not parallax_clip(Path(photo), raw, key or headline, dur):
             return None
         # stretch the 4 s clip over the post (slow, calm motion), upscale once with lanczos,
         # all-intra VP9 so Chromium can seek to every frame exactly
