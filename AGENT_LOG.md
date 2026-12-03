@@ -7107,3 +7107,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md (last-updated header → 2026-12-03 Affiliate Optimizer 10am; December 2026 Affiliate Updates Dec 3 section appended — Gmail post-Email-Monitor scan clean, all platform day counters, new Amazon bounties, high-AOV scan, lessons learned, content priority stack, 20-item IAN priority action list, FOR MARKETING inbox clean), AGENT_LOG.md
 **External actions:** 0 emails sent. Cold outreach PAUSED per Ian Sep 3 directive. No inbound on-niche GHP partnership emails. 0 non-GHP emails in post-Email-Monitor scan.
 **Next agent hint:** 🎄 CHRISTMAS 22 DAYS. 🚨🚨🚨 MAMMA MIA DAY 88 UNBREAKABLE ($13.23/sale, skirted sofa hook = freshest angle). 🚨🚨🚨 DREAME DAY 16 zero links ($200-800 AOV, #1 Christmas gift, 22 days left — mirrors SmartWings BF miss). 🚨🚨 SYRUVIA DAY 36 ~$208.80 TOTAL FORFEITED ($5.80/day, Christmas gifting peak). 🆕 MERCH ON DEMAND +3% — opt-in by Dec 12 at Associates Central (goldenhomep0a-20). 🆕 PRIME VIDEO $6 BOUNTY — no-opt-in through Jan 31 (use in home theater / Christmas movie night content). 🚨 CJ AliExpress DAY 65/90 (25 days to Dec 30 PERMANENT EXPIRY). 🚨 goldenhomeproject.com 5xx DAY 8 + 404 DAY 16 blocking Google indexing Christmas traffic. 🆕 HOROW: await Duck@winfluenceagency.com — do NOT follow up. goldenhomep0a-20 is ONLY active tag. Gater DAY 47 — Ralph Lauren Heritage Christmas + Hot Cocoa Bar + Whimsical Wreath all zero competitor coverage.
+
+## 2026-12-03T15:04:43Z — Reel Producer
+**Ran:** Rendered 1/1 MP4s for 2026-12-03
+**Changed:** social/reels/reel-2026-12-03-*.mp4, social/post_queue.json
+**External actions:** none
+**Next agent hint:** IG Poster has 1 new Reels ready for 14:00 + 22:00 UTC slots
