@@ -703,8 +703,21 @@ def main():
     pin_comment = build_pin_comment(products, tag, channel="yt")
     yt_title    = f"{title} #shorts #amazonfinds #homedecor"
 
+    # Shorts descriptions aren't clickable, so the last ~2 s show the site address
+    # (YouTube only; IG/FB fetch the original file by URL and have link-in-bio).
+    # Any failure uploads the original unchanged.
+    yt_file = video_path
+    try:
+        from end_card import add_end_card
+        carded = Path("/tmp") / f"endcard_{video_path.name}"
+        if add_end_card(video_path, carded):
+            yt_file = carded
+            print("  End card added.")
+    except Exception as e:  # noqa: BLE001
+        print(f"  End card skipped: {str(e)[:160]}")
+
     print(f"\n  Uploading to YouTube...")
-    yt_id = post_yt_short(str(video_path), yt_title, description, pin_comment, yt_token)
+    yt_id = post_yt_short(str(yt_file), yt_title, description, pin_comment, yt_token)
 
     # IG ships when entry opts in (`ig: True`). Saturday weekly cadence is the
     # default for the legacy calendar; DM-funnel reels override and post any day.
