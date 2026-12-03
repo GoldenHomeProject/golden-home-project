@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-03",
+  "category": "Kitchen",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-kitchen-gadgets.html",
+  "picks": [
+    {
+      "asin": "B0H4X1SBC7",
+      "name": "HydroJug Traveler 40oz",
+      "price": "$26.99",
+      "rating": 4.6,
+      "reviews": 21749,
+      "rank": 1
+    },
+    {
+      "asin": "B08J8GZXKZ",
+      "name": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set",
+      "price": "$11.49",
+      "rating": 4.7,
+      "reviews": 14675,
+      "rank": 4
+    },
+    {
+      "asin": "B0DF472VMZ",
+      "name": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler",
+      "price": "$24.98",
+      "rating": 4.6,
+      "reviews": 16684,
+      "rank": 5
+    },
+    {
+      "asin": "B0CSZ7WBYW",
+      "name": "Ninja Air Fryer Pro",
+      "price": "$78.99",
+      "rating": 4.7,
+      "reviews": 11200,
+      "rank": 9
+    },
+    {
+      "asin": "B0764HS4SL",
+      "name": "Fullstar Pro Original Vegetable Chopper & Spiralizer",
+      "price": "$29.99",
+      "rating": 4.5,
+      "reviews": 122868,
+      "rank": 11
+    },
+    {
+      "asin": "B08BR9HBZ3",
+      "name": "Rubbermaid Brilliance Glass Food Storage Containers",
+      "price": "$79.99",
+      "rating": 4.6,
+      "reviews": 14928,
+      "rank": 13
+    }
+  ]
+}
