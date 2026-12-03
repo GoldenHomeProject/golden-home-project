@@ -11520,5 +11520,77 @@
     "keyword": "OWALA",
     "queued_at": "2026-12-02T03:49:53.418960Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-03_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-03-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your water bottle sweats a ring onto every desk.\n\nThin plastic bottles can't hold a temperature for long, so ice melts fast and the outside fogs up. That condensation drips onto desks, cupholders, and bags, and the water inside goes warm by lunch anyway.\n\nThe HydroJug Traveler is triple wall insulated with a ceramic lining, so the outside stays dry while the inside stays cold, and the flip straw makes it easy to actually drink from all day. It sits at 4.6 stars across roughly 21,600 reviews.\n\nNo ring on the desk, no warm water by afternoon, and a side handle for carrying it one-handed, all for under $30.\n\nComment HYDROJUG and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw",
+      "dm_keyword": "HYDROJUG",
+      "amazon_asin": "B0H4X1SBC7",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0H4X1SBC7?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your water bottle sweats a ring onto every desk."
+  },
+  {
+    "name": "reel_2026-12-03_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-03-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "You grab your bag and it's soaked again.\n\nMost bottles only seal well standing straight up, so the second they tip over in a bag or a cup holder, water finds the gap. A single spout also forces a choice between a slow sip and a fast gulp, with no setting in between.\n\nThis one gives you two spouts, a straw-style sip side and a wider swig side, and locks shut so it won't leak when it's locked closed. It sits at 4.6 stars across roughly 154,000 reviews.\n\nA bottle that locks closed and still fits a standard cup holder, for under $35.\n\nComment BOTTLE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder F",
+      "dm_keyword": "BOTTLE",
+      "amazon_asin": "B0BZYCJK89",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0BZYCJK89?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "You grab your bag and it's soaked again."
+  },
+  {
+    "name": "reel_2026-12-03_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-03-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Potholder or mitt \u2014 which one actually grips the pan?\n\nThin cloth potholders fold flat in a drawer but they slip off a rounded pan handle right when it matters. A stiff quilted mitt covers your hand but heat still works its way through the fabric after a few seconds on a hot rack.\n\nThis is a ribbed silicone oven mitt that comes as a two-pack, so there's one for each hand instead of hunting for a second potholder. It's rated 4.7 stars from nearly 15,000 reviews.\n\nA pair of mitts sized for pulling a full tray without juggling, for under $15.\n\nComment RIBBED and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
+      "dm_keyword": "RIBBED",
+      "amazon_asin": "B08J8GZXKZ",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B08J8GZXKZ?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Potholder or mitt \u2014 which one actually grips the pan?"
   }
 ]

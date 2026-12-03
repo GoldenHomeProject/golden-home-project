@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-12-03T05:53:38.879427Z",
+  "date": "2026-12-03",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "You grab your bag and it's soaked again.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand pulling a water bottle out of a tote bag, the bottom of the bag visibly damp with a small water ring.",
+      "on_screen_text": "the bag is always damp",
+      "voiceover": "You grab your bag and it's soaked again."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Dashboard view of a car cup holder with a wide water bottle wobbling loosely, not seated flush.",
+      "on_screen_text": "won't sit in the cup holder",
+      "voiceover": "It's too wide to sit flat in the cup holder.",
+      "label": "3"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand tilting a bottle to drink, water spilling slightly from a too-wide single spout onto a chin.",
+      "on_screen_text": "one spout, wrong speed every time",
+      "voiceover": "And one spout is never the right speed, too slow or too much at once.",
+      "label": "2"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Gym bag on a bench with a bottle lying sideways inside, a small puddle forming next to it, then a hand reaching in to flip a lock switch on a denim-colored steel bottle.",
+      "on_screen_text": "sideways and it leaks anyway",
+      "voiceover": "Lay it sideways in a gym bag and it leaks anyway. This bottle locks the spout shut and gives you two ways to drink, a sip side and a swig side.",
+      "label": "1"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand setting a denim-blue stainless steel water bottle neatly into a car cup holder, lock switch visible on the lid.",
+      "on_screen_text": "Comment BOTTLE for the link",
+      "voiceover": "If you want one that locks shut and actually fits the cup holder, comment BOTTLE and I'll send the link."
+    }
+  ],
+  "caption": "You grab your bag and it's soaked again.\n\nMost bottles only seal well standing straight up, so the second they tip over in a bag or a cup holder, water finds the gap. A single spout also forces a choice between a slow sip and a fast gulp, with no setting in between.\n\nThis one gives you two spouts, a straw-style sip side and a wider swig side, and locks shut so it won't leak when it's locked closed. It sits at 4.6 stars across roughly 154,000 reviews.\n\nA bottle that locks closed and still fits a standard cup holder, for under $35.\n\nComment BOTTLE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one gives you two spouts, a straw-style sip side and a wider swig side, and locks shut so it won't leak when it's locked closed. It sits at 4.6 stars across roughly 154,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder F",
+    "dm_keyword": "BOTTLE",
+    "amazon_asin": "B0BZYCJK89",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BZYCJK89?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

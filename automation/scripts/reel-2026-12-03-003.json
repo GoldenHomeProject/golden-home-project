@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-03T05:53:38.889488Z",
+  "date": "2026-12-03",
+  "seq": 3,
+  "hook_category": "question",
+  "hook": "Potholder or mitt \u2014 which one actually grips the pan?",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand reaching for a thin folded potholder on a kitchen counter, oven door visible in the background",
+      "on_screen_text": "Potholder or mitt?",
+      "voiceover": "Potholder or mitt \u2014 which one actually grips the pan?",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hand using a flat cloth potholder to grab a hot baking sheet from an oven, fingers bunched awkwardly around the handle",
+      "on_screen_text": "The flat potholder grab",
+      "voiceover": "Most of us reach for a flat potholder because it's thin enough to stuff in a drawer.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a pan handle slipping slightly out of a thin fabric potholder as it's lifted from the oven",
+      "on_screen_text": "Thin fabric, heat gets through",
+      "voiceover": "But thin fabric slides on a round handle, and heat still creeps through after a few seconds.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands wearing a pair of tan silicone ribbed oven mitts lifting a hot tray out of an oven, the ribbed texture visible on the mitt surface",
+      "on_screen_text": "Ribbed silicone, one for each hand",
+      "voiceover": "This pair is ribbed silicone instead of fabric, and it comes as two so both hands are covered.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Both tan silicone mitts resting on a kitchen counter next to a cooling tray of food, warm kitchen lighting",
+      "on_screen_text": "Comment RIBBED for the link",
+      "voiceover": "Worth it if you've ever had a pan slip out of a potholder. Comment RIBBED and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Potholder or mitt \u2014 which one actually grips the pan?\n\nThin cloth potholders fold flat in a drawer but they slip off a rounded pan handle right when it matters. A stiff quilted mitt covers your hand but heat still works its way through the fabric after a few seconds on a hot rack.\n\nThis is a ribbed silicone oven mitt that comes as a two-pack, so there's one for each hand instead of hunting for a second potholder. It's rated 4.7 stars from nearly 15,000 reviews.\n\nA pair of mitts sized for pulling a full tray without juggling, for under $15.\n\nComment RIBBED and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is a ribbed silicone oven mitt that comes as a two-pack, so there's one for each hand instead of hunting for a second potholder. It's rated 4.7 stars from nearly 15,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
+    "dm_keyword": "RIBBED",
+    "amazon_asin": "B08J8GZXKZ",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B08J8GZXKZ?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

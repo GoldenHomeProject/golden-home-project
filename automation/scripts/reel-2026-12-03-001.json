@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-03T05:53:38.868192Z",
+  "date": "2026-12-03",
+  "seq": 1,
+  "hook_category": "scene",
+  "hook": "Your water bottle sweats a ring onto every desk.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up on a wooden desk where a water bottle has just been lifted, leaving a wet condensation ring behind, a laptop and papers nearby",
+      "on_screen_text": "That ring again",
+      "voiceover": "Your water bottle sweats a ring onto every desk."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hand holding a plain thin plastic water bottle with visible condensation dripping down the sides in a bright kitchen",
+      "on_screen_text": "Thin bottles can't keep up",
+      "voiceover": "Regular bottles can't hold a temperature, so the ice melts fast, the outside fogs up, and the water goes warm by lunch."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand holding a berry-colored insulated water bottle with a side handle and flip-up straw lid, flipping the straw open on a kitchen counter",
+      "on_screen_text": "Triple wall, ceramic lined",
+      "voiceover": "The HydroJug Traveler is triple wall insulated with a ceramic lining inside, and the flip straw makes it easy to actually drink from all day."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "The same insulated bottle sitting dry on a desk next to a laptop, no condensation visible, afternoon light through a window",
+      "on_screen_text": "Over twenty thousand people agree",
+      "voiceover": "It's sitting at four point six stars across about twenty one thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand carrying the insulated bottle by its side handle out the front door into daylight, bag over the other shoulder",
+      "on_screen_text": "Comment HYDROJUG for the link",
+      "voiceover": "No ring on the desk, cold water all day, and a handle to grab on your way out. Comment HYDROJUG and I'll send the link."
+    }
+  ],
+  "caption": "Your water bottle sweats a ring onto every desk.\n\nThin plastic bottles can't hold a temperature for long, so ice melts fast and the outside fogs up. That condensation drips onto desks, cupholders, and bags, and the water inside goes warm by lunch anyway.\n\nThe HydroJug Traveler is triple wall insulated with a ceramic lining, so the outside stays dry while the inside stays cold, and the flip straw makes it easy to actually drink from all day. It sits at 4.6 stars across roughly 21,600 reviews.\n\nNo ring on the desk, no warm water by afternoon, and a side handle for carrying it one-handed, all for under $30.\n\nComment HYDROJUG and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The HydroJug Traveler is triple wall insulated with a ceramic lining, so the outside stays dry while the inside stays cold, and the flip straw makes it easy to actually drink from all day. It sits at ",
+  "affiliate_strategy": {
+    "primary_product": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw",
+    "dm_keyword": "HYDROJUG",
+    "amazon_asin": "B0H4X1SBC7",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0H4X1SBC7?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
