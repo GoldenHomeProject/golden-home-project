@@ -753,7 +753,12 @@ def main():
            # The SCRIPT path, not the "calendar"/"reel_producer" label - this is what
            # already_posted_sources() reads to avoid shipping the same reel twice.
            "source": entry.get("source", source), "source_kind": source}
-    log_path = LOGS_DIR / f"gh_post_{today}{'_evening' if evening else ''}.json"
+    stem = f"gh_post_{today}{'_evening' if evening else ''}"
+    log_path = LOGS_DIR / f"{stem}.json"
+    n = 2
+    while log_path.exists():  # a catch-up run already posted today: never overwrite its record
+        log_path = LOGS_DIR / f"{stem}_{n}.json"
+        n += 1
     with open(log_path, "w") as f:
         json.dump(log, f, indent=2)
 
