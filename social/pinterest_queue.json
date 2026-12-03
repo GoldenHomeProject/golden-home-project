@@ -8113,14 +8113,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-10-25-B07R9ZKW43.png",
     "queued_at": "2026-10-25T10:11:44.747106Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
     "overlay_hook": "12-Cup Nonstick Pan, $6.99",
     "recharted": false,
     "variant": "A",
-    "ai_image": false
+    "ai_image": false,
+    "posted_at": "2026-12-03T14:41:33Z"
   },
   {
     "id": "pin-2026-10-25-B0CHGFG64S",
