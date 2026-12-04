@@ -1,122 +1,122 @@
 {
-  "generated_at": "2026-12-03T04:35:13.475384Z",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T05:45:08.889327Z",
+  "date": "2026-12-04",
   "opportunities": [
     {
       "rank": 1,
-      "product_category": "couch/sofa covers",
-      "specific_product": "Mamma Mia stretch waterproof sofa cover",
-      "brand": "Mamma Mia Covers",
-      "target_price": "$45",
-      "transformation_hook": "Hide a stained, pet-hair couch for $45 before guests arrive",
-      "before_state": "Worn, stained couch covered in pet hair and holiday guest dread",
-      "after_state": "Crisp, hotel-like sofa cover that looks brand new in under 5 minutes",
-      "buyer_intent_keywords": [
-        "couch cover for pets",
-        "waterproof sofa cover",
-        "stretch couch cover holiday",
-        "pet hair couch solution",
-        "cheap way to update old couch"
-      ],
-      "scores": {
-        "trend": 8,
-        "transformation": 9,
-        "affiliate": 9,
-        "intent": 9
-      },
-      "composite_score": 35,
-      "why_now": "Holiday hosting season plus Apartment Therapy's 'home sparkles before hosting' piece and HGTV's denim-sofa trend are both pointing straight at the couch right now, and Mamma Mia's 24-30% commission makes it the highest-margin pick."
-    },
-    {
-      "rank": 2,
-      "product_category": "bathroom storage",
-      "specific_product": "3-tier bamboo over-the-toilet storage ladder shelf",
+      "product_category": "over-the-toilet storage",
+      "specific_product": "bamboo over-the-toilet ladder shelf with woven baskets",
       "brand": "Amazon generic",
       "target_price": "$39",
-      "transformation_hook": "Turn a cluttered bathroom corner into storage for $39",
-      "before_state": "Toiletries piled on the tank, towels stuffed in a drawer, no counter space",
-      "after_state": "Tiered ladder shelf above the toilet with baskets, towels, and decor neatly organized",
+      "transformation_hook": "Turned a cluttered bathroom into a boutique spa for $39",
+      "before_state": "narrow bathroom with towels piled on the floor and toiletries crowding the sink",
+      "after_state": "vertical ladder shelf with neat baskets, folded towels, calm spa-like look",
       "buyer_intent_keywords": [
         "over the toilet storage",
         "small bathroom organization ideas",
         "bathroom shelf no drilling",
-        "tiny bathroom storage solutions",
-        "bathroom organization on a budget"
+        "space saving bathroom storage",
+        "bathroom ladder shelf"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 35,
+      "why_now": "HGTV just pinned over-the-toilet storage fixes and a 2027 bathroom trend report (circulating this week via RealSimple) says bathrooms are going bigger and smarter, reviving search interest in small-bath storage solutions."
+    },
+    {
+      "rank": 2,
+      "product_category": "couch/sofa covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$52",
+      "transformation_hook": "Covered a stained $52 couch and it looked brand new in 10 minutes",
+      "before_state": "worn, pet-hair-covered, stained couch nobody wants guests to sit on",
+      "after_state": "clean, tailored-looking slipcovered sofa ready for holiday company",
+      "buyer_intent_keywords": [
+        "couch cover for pet hair",
+        "waterproof stretch sofa cover",
+        "couch cover for dogs",
+        "slipcover for reclining sofa",
+        "cheap way to update old couch"
       ],
       "scores": {
         "trend": 7,
-        "transformation": 9,
+        "transformation": 10,
         "affiliate": 9,
         "intent": 8
       },
-      "composite_score": 33,
-      "why_now": "HGTV just published a piece specifically on creative ways to fill the empty space above the toilet, signaling this exact niche is about to surface broadly."
+      "composite_score": 34,
+      "why_now": "Apartment Therapy's denim-sofa trend pin plus holiday hosting prep (3 weeks out) is spiking searches for instant couch refreshes, and Mamma Mia pays the highest commission (24-30%) of any home category we track."
     },
     {
       "rank": 3,
-      "product_category": "cordless vacuum",
-      "specific_product": "Cordless stick vacuum with pet hair attachment",
-      "brand": "Amazon generic (Hoover-style)",
-      "target_price": "$129",
-      "transformation_hook": "Clean a pet-hair-covered carpet in 2 minutes for under $130",
-      "before_state": "Carpet covered in pet hair, crumbs, and tracked-in debris before guests arrive",
-      "after_state": "Spotless, freshly-vacuumed carpet with visible clean lines",
+      "product_category": "coffee bar / hosting cart",
+      "specific_product": "Best Choice Products rolling bar cart with storage",
+      "brand": "Best Choice Products",
+      "target_price": "$89",
+      "transformation_hook": "Built an $89 coffee bar corner every holiday guest asks about",
+      "before_state": "empty awkward corner or counter cluttered with scattered coffee supplies",
+      "after_state": "styled rolling cart coffee/cocoa station with mugs and syrups on display",
       "buyer_intent_keywords": [
-        "best vacuum for pet hair",
-        "cordless vacuum for holidays",
-        "vacuum before guests come over",
-        "lightweight stick vacuum",
-        "vacuum for carpet and hard floors"
+        "coffee bar cart",
+        "holiday hosting essentials",
+        "coffee station ideas",
+        "bar cart for small space",
+        "christmas hosting setup"
       ],
       "scores": {
-        "trend": 7,
+        "trend": 8,
         "transformation": 8,
-        "affiliate": 8,
-        "intent": 8
+        "affiliate": 9,
+        "intent": 7
       },
-      "composite_score": 31,
-      "why_now": "Apartment Therapy explicitly named a vacuum (Hoover AllOut Lux) as the tool for making a home 'sparkle' before holiday hosting duties begin."
+      "composite_score": 32,
+      "why_now": "BHG's hosting-essentials pin highlighting coffee bars is landing right as holiday guest season peaks, and Best Choice Products furniture carries a strong 15% commission."
     },
     {
       "rank": 4,
-      "product_category": "small-space seating",
-      "specific_product": "Best Choice Products round storage ottoman set",
-      "brand": "Best Choice Products",
-      "target_price": "$89",
-      "transformation_hook": "Add extra holiday guest seating for $89 with no new furniture",
-      "before_state": "Cramped living room with not enough seats for holiday guests",
-      "after_state": "Cozy extra seating with storage ottomans doubling as a coffee table",
+      "product_category": "entryway/mudroom storage",
+      "specific_product": "storage bench with coat hooks and shoe cubbies",
+      "brand": "Amazon generic",
+      "target_price": "$74",
+      "transformation_hook": "Fixed our $74 entryway chaos before guests walked in",
+      "before_state": "pile of winter coats, boots, and bags dumped by the door",
+      "after_state": "bench with hooks and cubbies, coats hung, boots tucked into baskets",
       "buyer_intent_keywords": [
-        "extra seating for small living room",
-        "storage ottoman set",
-        "floor pillows for seating",
-        "ottoman coffee table combo",
-        "small space seating ideas"
+        "mudroom storage bench",
+        "entryway organization ideas",
+        "shoe storage bench",
+        "small entryway solutions",
+        "winter coat storage"
       ],
       "scores": {
         "trend": 6,
         "transformation": 8,
-        "affiliate": 8,
+        "affiliate": 9,
         "intent": 7
       },
-      "composite_score": 29,
-      "why_now": "HGTV.com just ran a piece on creative living room seating alternatives like floor pillows, poufs, and ottomans, a trend about to hit mainstream feeds."
+      "composite_score": 30,
+      "why_now": "HGTV's mudroom/laundry combo pin is circulating just as winter gear piles up at entryways nationwide, a classic pre-holiday organization pain point."
     },
     {
       "rank": 5,
-      "product_category": "entryway/mudroom storage",
-      "specific_product": "Wall-mounted mudroom storage bench with hooks and bins",
-      "brand": "Amazon generic",
-      "target_price": "$95",
-      "transformation_hook": "Fix holiday coat-and-shoe chaos at the door for $95",
-      "before_state": "Shoes, coats, and bags dumped in a pile by the front door",
-      "after_state": "Organized mudroom bench with labeled bins, hooks, and a seat for boots",
+      "product_category": "kitchen tool organization",
+      "specific_product": "Syruvia stackable kitchen drawer organizer set",
+      "brand": "Syruvia",
+      "target_price": "$29",
+      "transformation_hook": "Fixed our chaotic $29 kitchen drawer and it's oddly satisfying",
+      "before_state": "jumbled utensil drawer with mismatched, colorful kitchen gadgets",
+      "after_state": "neatly stacked, color-coordinated tools in labeled organizer bins",
       "buyer_intent_keywords": [
-        "mudroom storage ideas",
-        "entryway organization bench",
-        "shoe and coat storage",
-        "small entryway solutions",
-        "laundry room mudroom combo"
+        "kitchen drawer organizer",
+        "kitchen gadget organization",
+        "colorful kitchen tools",
+        "kitchen cabinet organization ideas",
+        "satisfying kitchen organization"
       ],
       "scores": {
         "trend": 6,
@@ -125,7 +125,7 @@
         "intent": 7
       },
       "composite_score": 28,
-      "why_now": "HGTV just featured a mudroom-and-laundry combo praised for pretty, practical storage, right as holiday guest traffic through entryways peaks."
+      "why_now": "HGTV's colorful-kitchen pin is fueling renewed interest in kitchen gadget organization, and Syruvia's kitchen tools carry a 20% affiliate commission."
     }
   ],
   "raw_signal_count": 85,
