@@ -7125,3 +7125,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-04-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop microwaving leftovers in the container they c | mistake: Stop buying pillowcases that slide off by morning. | mistake: Stop buying a separate chopper, dicer, and spirali
+
+## 2026-12-04T08:39:31Z — Reel Producer
+**Ran:** Rendered 2/2 MP4s for 2026-12-04
+**Changed:** social/reels/reel-2026-12-04-*.mp4, social/post_queue.json
+**External actions:** none
+**Next agent hint:** IG Poster has 2 new Reels ready for 14:00 + 22:00 UTC slots
