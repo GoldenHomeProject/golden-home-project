@@ -11620,10 +11620,10 @@
   },
   {
     "name": "reel_2026-12-04_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-04-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-002.mp4",
     "caption": "Stop buying pillowcases that slide off by morning.\n\nMost pillowcases are just an open pocket with no closure. As you move in your sleep, the pillow shifts inside the fabric, the corner gaps open, and by morning the case has bunched up at one end instead of covering the pillow.\n\nThis one closes with an actual zipper, so the pillow stays sealed inside instead of sliding loose, and it's made of satin instead of regular cotton. It's rated 4.6 stars across more than 31,000 reviews.\n\nA pillowcase that stays put and glides smoother against skin and hair overnight, for under $20.\n\nComment KITSCH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -11640,14 +11640,15 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop buying pillowcases that slide off by morning."
+    "hook": "Stop buying pillowcases that slide off by morning.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-002.mp4"
   },
   {
     "name": "reel_2026-12-04_003",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-04-003.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-003.mp4",
     "caption": "Stop buying a separate chopper, dicer, and spiralizer.\n\nMost kitchen drawers end up with three or four single-job gadgets: one for dicing onions, one for slicing cucumbers, one for making noodles out of zucchini. Each one does its own small job, then takes up its own slot in a drawer that's already full.\n\nThis is one container with interchangeable blades that chop, dice, and spiralize, so it replaces that whole lineup with one tool. It's rated 4.5 stars across roughly 122,000 reviews, which is a lot of people putting it through dinner prep.\n\nInstead of digging through a drawer for the right gadget, you reach for one container and swap a blade. It sits under $30.\n\nComment ORIGINAL and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -11664,6 +11665,7 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop buying a separate chopper, dicer, and spiralizer."
+    "hook": "Stop buying a separate chopper, dicer, and spiralizer.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-003.mp4"
   }
 ]
