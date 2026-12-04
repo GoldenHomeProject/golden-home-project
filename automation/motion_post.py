@@ -155,20 +155,30 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
         vo_s = voiceover(voice, vo, key or headline) if voice else 0.0
         if vo_s:
             dur = min(max(dur, vo_s + 1.6), 15.0)
-        shots = [] if clip else ltx_shots(key or headline, 2 if dur <= 9 else 3)
+        shots = [] if clip else ltx_shots(key or headline, 2)
         if clip:
             raw = Path(clip)
             LAST["source"] = "given"
         elif shots:
-            # hard cuts between camera moves of the same product: a real edit, not one long drift
-            n = len(shots)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *sum((["-i", str(c)] for c in shots), []),
-                            "-filter_complex", "".join(f"[{i}:v]fps=24,scale=512:512,setsar=1[v{i}];" for i in range(n))
-                            + "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]",
+            # Every LTX clip STARTS on the product photo and moves away from it, so hard cuts
+            # snapped back to the start pose each time (Ian 2026-12-03: "harsh and jerky and
+            # jumps around"). Play move A in reverse (it ends on the photo frame), then move B
+            # forward from that same frame: one continuous camera move, no jump. A short fade
+            # at the join smooths the change of direction.
+            a_len = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                          "-of", "csv=p=0", str(shots[0])], capture_output=True,
+                                         text=True).stdout.strip() or 4)
+            fade = 0.35
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(shots[0]), "-i", str(shots[1]),
+                            "-filter_complex",
+                            # fps AFTER reverse: reverse leaves the frame rate unset and xfade refuses it
+                            "[0:v]scale=512:512,setsar=1,reverse,setpts=PTS-STARTPTS,fps=24[a];"
+                            "[1:v]scale=512:512,setsar=1,setpts=PTS-STARTPTS,fps=24[b];"
+                            f"[a][b]xfade=transition=fade:duration={fade}:offset={a_len - fade:.3f}[v]",
                             "-map", "[v]", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", str(raw)],
                            check=True, timeout=300)
             LAST.update(source="ltx", shots=[c.stem for c in shots])
-            print(f"  [motion] ltx {n} shots: {', '.join(c.stem for c in shots)}")
+            print(f"  [motion] ltx 2 moves joined at the photo: {shots[0].stem} (reversed) -> {shots[1].stem}")
         elif wan_clip(Path(photo), raw):
             LAST["source"] = "wan"
         elif parallax_clip(Path(photo), raw, key or headline, dur):

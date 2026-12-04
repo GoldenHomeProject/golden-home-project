@@ -9,11 +9,10 @@
   }
  ],
  "motion": {
-  "voice": "en-US-AndrewNeural",
+  "voice": "en-US-EmmaNeural",
   "source": "ltx",
   "shots": [
    "pull_back",
-   "dolly",
    "crane"
   ]
  },
