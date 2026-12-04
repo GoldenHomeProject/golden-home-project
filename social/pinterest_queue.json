@@ -12447,7 +12447,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-04-B0F3DPXQP1-gift.png",
     "queued_at": "2026-12-04T11:11:43.364261Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "yankee candle balsam & cedar scented can",
@@ -12455,7 +12455,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "magazine",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-04T14:41:30Z"
   },
   {
     "id": "pin-2026-12-04-B0FB7RPM1G-gift",
