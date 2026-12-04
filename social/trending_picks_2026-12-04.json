@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-04",
+  "category": "Home Storage",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-storage-bins.html",
+  "picks": [
+    {
+      "asin": "B0711RQMNF",
+      "name": "Amazon Basics Collapsible Fabric Storage Cubes Organizer with Handles",
+      "price": "$15.14",
+      "rating": 4.7,
+      "reviews": 121087,
+      "rank": 1
+    },
+    {
+      "asin": "B0GPS742LV",
+      "name": "IRIS USA 6-Pack 32.5 Quart Clip Box with Latching Lid",
+      "price": "$44.09",
+      "rating": 4.4,
+      "reviews": 27111,
+      "rank": 4
+    },
+    {
+      "asin": "B08KSDJWC3",
+      "name": "MAGNA-TILES Storage Bin & Interactive Play-Mat",
+      "price": "$24.99",
+      "rating": 4.8,
+      "reviews": 7191,
+      "rank": 15
+    },
+    {
+      "asin": "B001RCUNJ8",
+      "name": "Sterilite Ultra Latch Box with Lids for Home and Office",
+      "price": "$64.98",
+      "rating": 4.5,
+      "reviews": 13388,
+      "rank": 20
+    },
+    {
+      "asin": "B08M9HGY74",
+      "name": "Goodpick Woven Storage Basket for Shelves",
+      "price": "$16.99",
+      "rating": 4.7,
+      "reviews": 3159,
+      "rank": 31
+    },
+    {
+      "asin": "B086WNKLTM",
+      "name": "TICONN 6 Pack Extra Large Moving Bags Heavy Duty with Zippers & Carryi",
+      "price": "$20.21",
+      "rating": 4.8,
+      "reviews": 47126,
+      "rank": 2
+    }
+  ]
+}
