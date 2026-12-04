@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-04T06:34:45.048006Z",
+  "date": "2026-12-04",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop buying pillowcases that slide off by morning.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Morning light on an unmade bed, a pillow half out of its pillowcase with the corner gaping open",
+      "on_screen_text": "why it keeps slipping",
+      "voiceover": "Stop buying pillowcases that slide off by morning.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of hands tugging a cotton pillowcase back over a pillow that's bunched at one end",
+      "on_screen_text": "no closure, no staying power",
+      "voiceover": "Most pillowcases are just an open pocket. As you move at night, the pillow shifts and the corner pops open, so you wake up with it bunched at one end.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands zipping a pillowcase closed along the edge of a pillow on a made bed",
+      "on_screen_text": "look for a real closure",
+      "voiceover": "What actually helps is a case that closes all the way around the pillow, in a fabric that glides instead of gripping your hair and skin.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a blush satin pillowcase on a pillow with a visible zipper pull along the seam",
+      "on_screen_text": "satin plus zipper closure",
+      "voiceover": "This is a satin pillowcase with a zipper, in blush, rated 4.6 stars across more than 31,000 reviews.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Wide shot of a made bed in morning light with the blush pillow sitting neatly in place, case fully zipped",
+      "on_screen_text": "comment KITSCH for the link",
+      "voiceover": "Comment pillow and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop buying pillowcases that slide off by morning.\n\nMost pillowcases are just an open pocket with no closure. As you move in your sleep, the pillow shifts inside the fabric, the corner gaps open, and by morning the case has bunched up at one end instead of covering the pillow.\n\nThis one closes with an actual zipper, so the pillow stays sealed inside instead of sliding loose, and it's made of satin instead of regular cotton. It's rated 4.6 stars across more than 31,000 reviews.\n\nA pillowcase that stays put and glides smoother against skin and hair overnight, for under $20.\n\nComment KITSCH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one closes with an actual zipper, so the pillow stays sealed inside instead of sliding loose, and it's made of satin instead of regular cotton. It's rated 4.6 stars across more than 31,000 review",
+  "affiliate_strategy": {
+    "primary_product": "Kitsch Satin Pillowcase With Zipper - Standard Size, Blush | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow ",
+    "dm_keyword": "KITSCH",
+    "amazon_asin": "B07Y3TN3NP",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B07Y3TN3NP?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

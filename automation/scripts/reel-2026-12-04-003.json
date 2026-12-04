@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-04T06:34:45.100664Z",
+  "date": "2026-12-04",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop buying a separate chopper, dicer, and spiralizer.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Hands opening a cluttered kitchen drawer full of mismatched plastic gadgets and lids",
+      "on_screen_text": "Stop buying separate choppers",
+      "voiceover": "Stop buying a separate chopper, dicer, and spiralizer."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand pulling out three different single-use kitchen tools from a packed drawer",
+      "on_screen_text": "One gadget per job adds up",
+      "voiceover": "One for dicing, one for slicing, one for spiralizing, and each one just takes up its own spot until the drawer won't close."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand pressing down a vegetable chopper over a clear plastic container on a kitchen counter, with interchangeable blades laid out beside it",
+      "on_screen_text": "One container, swappable blades",
+      "voiceover": "This one container comes with interchangeable blades that chop, dice, and spiralize, so it's one tool instead of four."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of the chopper container sitting on a counter next to a stack of cutting boards being put away",
+      "on_screen_text": "Rated 4.5 stars by thousands",
+      "voiceover": "It's sitting at four and a half stars from around a hundred and twenty thousand reviews, so plenty of kitchens have tested it out."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand closing a now-tidy kitchen drawer with just one container visible inside",
+      "on_screen_text": "Comment ORIGINAL for the link",
+      "voiceover": "One tool, one spot in the drawer, under thirty dollars. Comment ORIGINAL and I'll send the link."
+    }
+  ],
+  "caption": "Stop buying a separate chopper, dicer, and spiralizer.\n\nMost kitchen drawers end up with three or four single-job gadgets: one for dicing onions, one for slicing cucumbers, one for making noodles out of zucchini. Each one does its own small job, then takes up its own slot in a drawer that's already full.\n\nThis is one container with interchangeable blades that chop, dice, and spiralize, so it replaces that whole lineup with one tool. It's rated 4.5 stars across roughly 122,000 reviews, which is a lot of people putting it through dinner prep.\n\nInstead of digging through a drawer for the right gadget, you reach for one container and swap a blade. It sits under $30.\n\nComment ORIGINAL and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is one container with interchangeable blades that chop, dice, and spiralize, so it replaces that whole lineup with one tool. It's rated 4.5 stars across roughly 122,000 reviews, which is a lot of",
+  "affiliate_strategy": {
+    "primary_product": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Containe",
+    "dm_keyword": "ORIGINAL",
+    "amazon_asin": "B0764HS4SL",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0764HS4SL?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
