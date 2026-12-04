@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-04 (Strategy & Outreach 9am)
+# Last updated: 2026-12-04 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -6845,3 +6845,86 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 - `noreply@ads.google.com` (thread 1a23d45d004751fd): "Your ads aren't running: Verify your account" — Google Ads account alert. For GHP marketing or LLC team.
 - `google-maps-platform-noreply@google.com` (thread 1a23c519bbd0fd3e): "Last chance to register: VP & GM Yael Maguire's 2027 Geospatial & AI briefing" — Google developer event. For LLC/apps team.
 - `tianhao-adsmarch@net.noxinfluencer.com` (thread 1a24060cd157496d): "STORKINGX {Paid Partnership}" — NoxInfluencer/MCN agency paid partnership pitch. STORKINGX is NOT an on-niche GHP home/kitchen brand. IAN: review and reply if relevant to another GHP business.
+
+### December 2026 Affiliate Updates (updated 2026-12-04 Affiliate Optimizer 10am):
+**Gmail post-Strategy scan (since ~14:00 UTC Dec 4):** 1 inbox thread — STORKINGX NoxInfluencer pitch (tianhao-adsmarch@net.noxinfluencer.com, thread 1a24060cd157496d) already logged by Strategy & Outreach Dec 4. NOT an on-niche GHP home/kitchen brand. No reply sent per SCOPE GUARD. Inbox otherwise CLEAN. Cold outreach PAUSED per Ian Sep 3 directive. 0 emails sent.
+
+**Platform Status (Christmas 21 DAYS):**
+
+*Amazon goldenhomep0a-20* — ACTIVE. goldenhomep06-20 OFFICIALLY CLOSED Nov 29. Active bounties: **Prime Video $6/signup no-opt-in through Jan 31** (140% increase — opportunistic for home theater / Christmas movie night content); **Merch on Demand +3% Dec 5–15 opt-in by Dec 12** (8 days — IAN: accept at Associates Central goldenhomep0a-20); $20 Audible/signup expires **Dec 15 (11 DAYS — script NOW)**; $12 Prime/signup through Dec 31; $0.25 Subscribe & Save.
+
+*Impact.com:*
+- Mamma Mia 24-30% — **DAY 89 UNBREAKABLE** ($13.23/sale, Christmas 21 DAYS = absolute peak revenue window, skirted sofa hook = freshest angle — script immediately)
+- Syruvia 20% — **DAY 37 ZERO LINKS** (~$214.60 TOTAL FORFEITED at $5.80/day × 37 days; Christmas gifting peak NOW — candle warmer + bamboo drawer dividers + rice dispenser)
+- Dreame 5%+ — **DAY 17 ZERO TRACKING LINKS** ($200-800 AOV, robot vacuums = #1 Christmas gift category, 21 days left — build Impact tracking link TODAY)
+- YEEDI — **DAY 32 ZERO TRACKING LINKS** (robot vacuum companion to Dreame, Christmas gifting peak)
+- Promeed 12% — **DAY 57 OVERDUE** (3× revenue vs Amazon; Christmas silk pillowcase gift; sample SAMPLE-IAN-COOL3-2026 in hand)
+- Best Choice 15% — 1-click pre-approved, unactioned
+- SmartWings 8% — BF sale EXPIRED Nov 30; evaluate regular program via Impact dashboard
+- HOROW paid collab — rate card sent Dec 2 12:13 UTC ($400 YouTube, $200 Reel, $550 bundle); await Duck@winfluenceagency.com; do NOT follow up yet
+- Nanoleaf / Riley Home / Campaign Logos — NEW unactioned; Nanoleaf = smart home ON-NICHE Dec gifting peak
+
+*CJ Affiliate:* AliExpress dormancy **DAY 66/90** — 24 days to Dec 30 PERMANENT EXPIRY. IAN: log into publishers.cj.com immediately.
+
+*Awin:*
+- Rewarx 50% recurring — **DAY 81 IAN-BLOCKED** (highest commission in portfolio; accept Advertiser ID 129153 via Awin browser dashboard NOW)
+- Homary $96/sale — **DAY 68 IAN-BLOCKED** (complete Awin express signup, send affiliate ID to Lauren at affiliate@homary.com)
+- Big Wall Decor US — **DAY 17 pending** IAN acceptance (ON-NICHE ~10%, $400 AOV, holiday bonus active — accept before invitation expires)
+- Promeed HerbalRX 20% / Tribesigns / SimpleProject / OKUN / CozySpiritStudio — pending IAN browser accepts
+
+*goldenhomeproject.com* — 🚨🚨🚨 5xx server errors **DAY 9** (started Nov 26, thread 1a2181e8f114665d) + 404 errors **DAY 17** (started Nov 19, thread 1a1f2e8063f1df6d). BOTH blocking Google indexing during Christmas peak. Fix IMMEDIATELY.
+
+**High-AOV Opportunity Scan (Dec 4 — Christmas 21 DAYS):**
+- 🤖 Robot vacuums ($100-350): **HIGHEST PRIORITY** — Dreame DAY 17 + YEEDI DAY 32 on Impact, both active, zero tracking links = zero revenue from #1 Christmas gift category with only 21 days remaining
+- 🛋️ Couch cover ($42-52): Mamma Mia DAY 89 UNBREAKABLE, 24-30%, skirted sofa hook = freshest angle yet, Christmas 21 DAYS = peak
+- 💰 Syruvia kitchen accessories (20%): Christmas gifting peak — candle warmer + drawer dividers + rice dispenser (~$214.60 forfeited)
+- 🛏️ Silk/linen bedding ($40-80): Promeed 12% DAY 57, sample in hand, Christmas gift for self angle
+- 🏠 Smart home (Nanoleaf): NEW Impact program, Dec Christmas gifting peak, evaluate immediately
+- 🪵 Homary home furniture ($96/sale DAY 68): blocked by IAN Awin signup — highest absolute dollar/sale
+- 🎀 Christmas Cabinet Bow Hack (satin ribbon ~$12-14): NEW from Strategy Dec 4 — TikTok/Lemon8/Instagram viral "every stylish kitchen this season", zero GHP, zero competitor, Amazon goldenhomep0a-20
+- 🌸 Faux Hydrangea Christmas Tree (stems ~$18-24): NEW from Strategy Dec 4 — Shea McGee-originated confirmed viral, cottagecore tree styling, high Pinterest save velocity, zero GHP
+- 📎 DIY Paper Chain Garland (cardstock ~$8-10): NEW from Strategy Dec 4 — TikTok holiday hero December 2026, Etsy DIY Christmas +8,500%, #diychristmas +80%+, nostalgia engagement, practically free, zero GHP
+
+**New Content Slots (Dec 4 — zero GHP, zero competitor coverage):**
+1. 🎀 Christmas Kitchen Cabinet Bow Hack — satin wired ribbon $12-14, TikTok/Lemon8/IG viral, renter-safe zero drilling, `goldenhomep0a-20`; hook: "Every cabinet handle. Same ribbon. Same kitchen. It looks like a present."
+2. 🌸 Faux Hydrangea Christmas Tree — stems $18-24, Shea McGee viral, cottagecore tree styling, `goldenhomep0a-20`; hook: "Hydrangeas in the Christmas tree. And it looks like a magazine cover."
+3. 📎 DIY Paper Chain Garland Revival — cardstock $8-10, TikTok holiday hero, +8,500% Etsy, nostalgia, `goldenhomep0a-20`; hook: "This is what every home account is hanging right now."
+
+**LESSONS LEARNED (Dec 4):**
+- Amazon Audible $20 bounty expires Dec 15 — ONLY 11 DAYS LEFT. Zero GHP content. If any upcoming script can place a "gift for the reader in your life" angle (a morning routine / home office / reading nook format), an Audible link via goldenhomep0a-20 earns 8× a typical product commission. This window closes before Christmas.
+- Paper Chain Garland + Cabinet Bow Hack are practically zero-cost content formats (sub-$15 Amazon products) with high nostalgia/comment engagement. Fast to script, easy to film, high Pinterest save velocity — these slots should displace any generic product roundup in the queue this week.
+- Dreame + YEEDI pattern is now 17 and 32 days in "active, zero tracking links." Christmas shipping cutoff for most carriers is Dec 20-22. That means the effective affiliate window for robot vacuums is ~15-17 more days, not 21. Urgency is higher than the calendar countdown suggests.
+
+**CONTENT PRIORITY STACK (Dec 4, rank order):**
+1. 🚨🚨🚨 Mamma Mia couch cover DAY 89 — skirted sofa hook, Christmas peak, $13.23/sale
+2. 🚨🚨🚨 Dreame/YEEDI robot vacuum — build Impact tracking links + script Christmas gift content (21 days / ~15 effective shipping days left)
+3. 🚨🚨 Syruvia kitchen accessories DAY 37 — candle warmer/dividers/rice dispenser, Christmas gifting, 20% (~$214.60 forfeited)
+4. 🚨🚨 Promeed silk pillowcase DAY 57 — Christmas gift for self, 12%, sample in hand
+5. 🎀 Christmas Cabinet Bow Hack — TikTok viral, $12-14, zero GHP, zero competitor (Gater DAY 48)
+6. 🌸 Faux Hydrangea Christmas Tree — Shea McGee viral, $18-24, zero GHP, zero competitor
+7. 📎 DIY Paper Chain Garland — TikTok holiday hero, $8-10, zero GHP, nostalgia engagement driver
+
+**IAN PRIORITY ACTION LIST (Dec 4 Affiliate Optimizer 10am — ranked by urgency):**
+  1. 🚨🚨🚨 Dreame: build Impact tracking link NOW (DAY 17, $200-800 AOV, 5%+, robot vacuums = #1 Christmas gift, ~15 effective days to shipping cutoff)
+  2. 🚨🚨🚨 Mamma Mia: Content Engine script skirted sofa hook (DAY 89, $13.23/sale, Christmas 21 DAYS = absolute peak)
+  3. 🚨🚨 Syruvia: build Impact tracking link (DAY 37, 20%, ~$214.60 forfeited; candle warmer + drawer dividers)
+  4. 🚨🚨 Amazon Audible $20/signup: build dedicated content NOW (expires Dec 15 — 11 DAYS LEFT, reading nook / home office angle)
+  5. 🚨🚨 Merch on Demand +3%: opt-in at Associates Central by Dec 12 (goldenhomep0a-20 — costs nothing, 8 days left)
+  6. 🚨🚨 goldenhomeproject.com: fix 5xx server errors (DAY 9, thread 1a2181e8f114665d) + 404 errors (DAY 17, thread 1a1f2e8063f1df6d) — blocking Google indexing Christmas traffic
+  7. 🚨 CJ AliExpress dormancy: log into publishers.cj.com (DAY 66/90, 24 days to Dec 30 PERMANENT EXPIRY)
+  8. 🚨 Promeed: log into Impact.com → Promeed program (DAY 57, 12%, Christmas gift bedding; sample in hand)
+  9. YEEDI: build Impact tracking link (DAY 32, robot vacuum companion to Dreame)
+  10. Rewarx: accept Advertiser ID 129153 via Awin browser dashboard (DAY 81, 50% recurring — highest rate)
+  11. Big Wall Decor US: accept via Awin browser dashboard (DAY 17 pending, ON-NICHE ~10%, $400 AOV, holiday bonus)
+  12. Homary: complete Awin express signup + send affiliate ID to Lauren (DAY 68, $96/sale)
+  13. Best Choice Products: click Join via Impact dashboard (1-click pre-approved, 15%)
+  14. Nanoleaf: evaluate via Impact dashboard (new program, smart home, Christmas gifting peak)
+  15. Content Engine: script Christmas Cabinet Bow Hack + Faux Hydrangea Tree + Paper Chain Garland (zero GHP, Gater DAY 48 open window)
+  16. Content Engine: script Dreame/YEEDI robot vacuum Christmas gift format (once tracking link built)
+  17. Amazon Prime Video $6 bounty (no opt-in, through Jan 31): place in any home theater / Christmas movie night content
+  18. Accept Promeed HerbalRX (Awin 100833) + Tribesigns + SimpleProject + OKUN + CozySpiritStudio via Awin browser
+  19. HOROW: await Duck@winfluenceagency.com campaign brief — do NOT follow up yet
+  20. Pinterest Festive Challenge — $300 prize (thread 1a209955673c608b) — IAN: check and enter
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 4, Affiliate Optimizer 10am):**
+- STORKINGX (tianhao-adsmarch@net.noxinfluencer.com, thread 1a24060cd157496d): NoxInfluencer/MCN paid partnership pitch. STORKINGX is NOT an on-niche GHP home/kitchen/decor brand. Already logged by Strategy & Outreach Dec 4. No action by GHP agents. IAN: review and reply if relevant to another GHP business.
