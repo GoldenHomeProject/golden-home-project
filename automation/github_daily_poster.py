@@ -702,7 +702,7 @@ def main():
     description = build_description(title, products, tag, channel="yt")
     # CC BY 3.0 music beds need a credit (YouTube + Facebook use this description)
     import music_credit
-    credit_needed = music_credit.needed(video_file)
+    credit_needed = music_credit.needed(video_file, video_path)   # CC0-tagged renders need none
     if credit_needed:
         description = music_credit.add(description)
     pin_comment = build_pin_comment(products, tag, channel="yt")

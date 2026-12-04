@@ -27,7 +27,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 HF_PY = Path.home() / ".ghp-presenter" / "venv" / "bin" / "python"
-MUSIC = ROOT / "social" / "music"
+# Public-domain (CC0) beds since 2026-12-04: 8 tracks instead of 2, no credit line needed
+# (social/music/cc0/LICENSE.md). Outputs are tagged so music_credit.needed() can tell.
+MUSIC = ROOT / "social" / "music" / "cc0"
 SPACE = "zerogpu-aoti/wan2-2-fp8da-aoti-faster"
 
 WAN = r'''
@@ -202,20 +204,28 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
         if not used:
             return None
         beds = sorted(MUSIC.glob("*.mp3"))
-        if beds and vo_s:
-            bed = random.Random(key or headline).choice(beds)
+        bed = None
+        if beds:   # least-recently-used track, so consecutive videos don't share a song
+            st = _state()
+            hist = st.get("_beds", [])
+            bed = sorted(beds, key=lambda b: (hist[::-1].index(b.name) * -1 if b.name in hist else -99,
+                                              random.Random(key + b.name).random()))[0]
+            st["_beds"] = (hist + [bed.name])[-6:]
+            _save_state(st)
+            LAST["music"] = bed.name
+        tag = ["-metadata", "comment=ghp_music=cc0"] if bed and MUSIC.name == "cc0" else []
+        if bed and vo_s:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(bed), "-i", str(vo),
                             "-filter_complex", f"[1:a]atrim=0:{dur},volume=0.10,afade=t=in:d=0.6,"
                             f"afade=t=out:st={dur - 1.2}:d=1.2[m];[2:a]adelay=400|400,volume=1.0[v];"
                             "[m][v]amix=inputs=2:duration=first:normalize=0[a]", "-map", "0:v", "-map", "[a]",
-                            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest",
+                            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", *tag,
                             "-movflags", "+faststart", str(out)], check=True, timeout=120)
-        elif beds:
-            bed = random.Random(key or headline).choice(beds)
+        elif bed:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(bed),
                             "-filter_complex", f"[1:a]atrim=0:{dur},volume=0.55,afade=t=in:d=0.6,"
                             f"afade=t=out:st={dur - 1.2}:d=1.2[a]", "-map", "0:v", "-map", "[a]",
-                            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest",
+                            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", *tag,
                             "-movflags", "+faststart", str(out)], check=True, timeout=120)
         else:
             Path(out).write_bytes(silent.read_bytes())
