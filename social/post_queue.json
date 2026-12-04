@@ -11596,10 +11596,10 @@
   },
   {
     "name": "reel_2026-12-04_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-04-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-001.mp4",
     "caption": "Stop microwaving leftovers in the container they came in\n\nThin plastic containers stain from tomato sauce, trap odors, and warp the first time they go in the microwave. The lids stop snapping shut after a few washes, so the fridge smell gets out and the leftovers dry up.\n\nThese are glass, so they go from fridge to microwave to a 450-degree oven without swapping containers, and the lids seal airtight and leakproof. The set has almost 15,000 reviews averaging 4.6 stars.\n\nNine containers that stack, seal, and reheat without an extra dish, for under $100.\n\nComment RUBBERMAID and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -11616,7 +11616,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop microwaving leftovers in the container they came in"
+    "hook": "Stop microwaving leftovers in the container they came in",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-001.mp4"
   },
   {
     "name": "reel_2026-12-04_002",

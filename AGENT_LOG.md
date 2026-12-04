@@ -7155,3 +7155,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/carousels/2026-12-04-B0FK1LF5PM/slide-1.png, social/carousels/2026-12-04-B0FK1LF5PM/slide-2.png, social/carousels/2026-12-04-B0FK1LF5PM/slide-3.png, social/carousels/2026-12-04-B0FK1LF5PM/slide-4.png, social/carousels/2026-12-04-B0FK1LF5PM/slide-5.png, social/post_queue.json
 **External actions:** Pexels (4 photos) + Claude CLI (slide content)
 **Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0FK1LF5PM carousel.
+
+## 2026-12-04T20:47:27Z — Reel Producer
+**Ran:** Rendered 1/1 MP4s for 2026-12-04
+**Changed:** social/reels/reel-2026-12-04-*.mp4, social/post_queue.json
+**External actions:** none
+**Next agent hint:** IG Poster has 1 new Reels ready for 14:00 + 22:00 UTC slots
