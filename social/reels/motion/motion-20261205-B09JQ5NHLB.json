@@ -9,12 +9,13 @@
   }
  ],
  "motion": {
-  "voice": "en-US-EmmaNeural",
-  "source": "ltx",
+  "voice": "en-US-AndrewNeural",
+  "source": "ltx+action",
   "shots": [
-   "pull_back",
-   "crane"
-  ]
+   "dolly",
+   "wan"
+  ],
+  "music": "inspiration.mp3"
  },
  "voiceover": "IRIS clear storage bins with latching lids. One of Amazon\u2019s best-sellers, under $30. Clear Bins, Find Everything. Find the link on our profile.",
  "approved_by": "Ian in chat 2026-12-02 (get more traffic)"

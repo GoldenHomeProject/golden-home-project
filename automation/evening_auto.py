@@ -109,7 +109,9 @@ def write_copy(item: dict) -> dict | None:
         ' "hook": "first caption line, max 10 words, ends with one fitting emoji",'
         ' "tags": ["#tag1", "#tag2", "#tag3"],'
         ' "action": "one sentence for an AI video model: a gentle, realistic motion of THIS product '
-        'being used or settling in place, no people, no hands, static camera"}')
+        'being used or settling in place, no people, no hands, static camera. Only mechanisms the '
+        'title states (a lid lifts OFF unless the title says hinged; no lights, buttons or moving '
+        'parts it does not mention). Fabric drapes, settles, ripples; containers fill; covers smooth."}')
     m = re.search(r"\{.*\}", out, re.S)
     try:
         c = json.loads(m.group()) if m else None
@@ -215,8 +217,17 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
         out = MOTION / f"{stem}.mp4"
         MOTION.mkdir(parents=True, exist_ok=True)
         voice = vo_script(e) if voiced_next(sched, e["date"]) else ""
+        # the product actually doing something (Ian 2026-12-04: "shouldnt just be photo pans"):
+        # one Wan 2.2 action clip from the free HF quota, joined to an LTX camera move
+        act = LTX_CLIPS / e["asin"] / "action" / "wan.mp4"
+        if not act.exists() and e.get("action"):
+            act.parent.mkdir(parents=True, exist_ok=True)
+            if not motion_post.wan_clip(REFS / f"{e['asin']}.jpg", act,
+                                        e["action"].rstrip(". ") + "." + motion_post.ACTION_KEEP):
+                act.unlink(missing_ok=True)
         used = motion_post.make(REFS / f"{e['asin']}.jpg", out, e["head"], e["sub"], key=e["asin"],
-                                kind="reel_evening", dur=10.0, kicker="Golden Home picks", voice=voice)
+                                kind="reel_evening", dur=10.0, kicker="Golden Home picks", voice=voice,
+                                action=act if act.exists() else None)
         info = dict(motion_post.LAST)
         print(f"  [render] {d} {e['asin']} layout={used} {info}")
         if not used:

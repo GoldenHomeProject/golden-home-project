@@ -48,11 +48,18 @@ PROMPT = ("slow smooth camera push-in toward the product, soft natural light shi
           "colour, realistic home video, no people, no hands, no text")
 
 
-def wan_clip(photo: Path, out: Path) -> bool:
+ACTION_KEEP = (" The product keeps exactly the same size, shape, colour and design throughout. "
+               "Static camera, realistic home video, no people, no hands, no text.")
+
+
+def wan_clip(photo: Path, out: Path, prompt: str = PROMPT) -> bool:
+    """Wan 2.2 i2v on the free ZeroGPU Space (~2 clips/day). With an `action` prompt it shows
+    the product actually doing something (lid opening, blanket settling): LTX on the Mac
+    can't — its action tests morphed the product (2026-12-04)."""
     if not HF_PY.exists():
         return False
     try:
-        r = subprocess.run([str(HF_PY), "-c", WAN, SPACE, str(photo), str(out), PROMPT],
+        r = subprocess.run([str(HF_PY), "-c", WAN, SPACE, str(photo), str(out), prompt],
                            capture_output=True, text=True, timeout=420)
         ok = r.returncode == 0 and out.exists() and out.stat().st_size > 50_000
         if not ok:
@@ -87,7 +94,7 @@ def ltx_shots(key: str, n: int = 3) -> list[Path]:
     """Up to n different camera moves of this product from the Mac's LTX pool, the
     least-used first, so the same product posted twice gets a different cut."""
     clips = [c for c in sorted((LTX_DIR / "clips" / key).glob("*.mp4")) if c.stat().st_size > 50_000]
-    if len(clips) < 2:
+    if len(clips) < min(n, 2):
         return []
     st = _state()
     used = st.get(key, [])
@@ -142,13 +149,15 @@ def parallax_clip(photo: Path, out: Path, key: str, dur: float = 8.0) -> bool:
 
 def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
          kind: str = "ig_motion", dur: float = 8.0, kicker: str = "",
-         clip: Path | None = None, voice: str = "",
+         clip: Path | None = None, voice: str = "", action: Path | None = None,
          options: tuple[str, ...] = ("arch", "poster")) -> str | None:
     """Returns the layout used, or None (caller falls back to the still post).
     `clip`: a ready-made motion clip (e.g. the Mac's depth-parallax render) used
     instead of asking the Wan Space — no ZeroGPU quota spent.
     Source order: the Mac's LTX pool (2-3 camera moves cut together) -> Wan (HF quota)
-    -> Pi depth parallax. `voice`: optional voiceover text (music drops under it)."""
+    -> Pi depth parallax. `voice`: optional voiceover text (music drops under it).
+    `action`: a Wan clip of the product in use; it follows one LTX camera move (reversed,
+    so both meet on the photo frame): the camera glides in, then the product moves."""
     import studio
     LAST.clear()
     with tempfile.TemporaryDirectory() as td:
@@ -157,10 +166,16 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
         vo_s = voiceover(voice, vo, key or headline) if voice else 0.0
         if vo_s:
             dur = min(max(dur, vo_s + 1.6), 15.0)
-        shots = [] if clip else ltx_shots(key or headline, 2)
+        action = Path(action) if action and Path(action).exists() else None
+        shots = [] if clip else ltx_shots(key or headline, 1 if action else 2)
+        if action and shots:
+            shots = [shots[0], action]
         if clip:
             raw = Path(clip)
             LAST["source"] = "given"
+        elif action and len(shots) < 2:
+            raw = action
+            LAST["source"] = "action"
         elif shots:
             # Every LTX clip STARTS on the product photo and moves away from it, so hard cuts
             # snapped back to the start pose each time (Ian 2026-12-03: "harsh and jerky and
@@ -175,12 +190,15 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
                             "-filter_complex",
                             # fps AFTER reverse: reverse leaves the frame rate unset and xfade refuses it
                             "[0:v]scale=512:512,setsar=1,reverse,setpts=PTS-STARTPTS,fps=24[a];"
-                            "[1:v]scale=512:512,setsar=1,setpts=PTS-STARTPTS,fps=24[b];"
+                            "[1:v]scale=512:512,setsar=1,setpts=PTS-STARTPTS,"
+                            + ("minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+                               if action else "fps=24") + "[b];"
                             f"[a][b]xfade=transition=fade:duration={fade}:offset={a_len - fade:.3f}[v]",
                             "-map", "[v]", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", str(raw)],
                            check=True, timeout=300)
-            LAST.update(source="ltx", shots=[c.stem for c in shots])
-            print(f"  [motion] ltx 2 moves joined at the photo: {shots[0].stem} (reversed) -> {shots[1].stem}")
+            LAST.update(source="ltx+action" if action else "ltx", shots=[c.stem for c in shots])
+            print(f"  [motion] joined at the photo: {shots[0].stem} (reversed) -> {shots[1].stem}"
+                  f"{' (Wan action)' if action else ''}")
         elif wan_clip(Path(photo), raw):
             LAST["source"] = "wan"
         elif parallax_clip(Path(photo), raw, key or headline, dur):
@@ -195,7 +213,11 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
                                    text=True).stdout.strip() or 4)
         k = min(max(0.8, dur / max(src, 1)), 2.5) if shots else max(1.0, dur / max(src, 1))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-vf",
-                        f"setpts={k:.3f}*PTS,fps=30,scale=1080:-2:flags=lanczos", "-an",
+                        # slowed clips get real in-between frames (motion interpolation), not
+                        # duplicated ones: Wan is 16 fps and stepped visibly when slowed (12/4)
+                        f"setpts={k:.3f}*PTS,"
+                        + ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+                           if k > 1.05 else "fps=30") + ",scale=1080:-2:flags=lanczos", "-an",
                         "-c:v", "libvpx-vp9", "-g", "1", "-crf", "28", "-b:v", "0",
                         "-deadline", "realtime", "-cpu-used", "8", str(webm)], check=True, timeout=300)
         used = studio.render_varied(kind, Path(photo), silent, headline, subline, fmt="story",
