@@ -9260,7 +9260,7 @@
   },
   {
     "name": "reel_2026-11-04_001",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-04-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-04-001.mp4",
