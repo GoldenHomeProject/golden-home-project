@@ -4,12 +4,12 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "2026-12-04-1338-pi",
+    "last_session": "comments-2026-12-04T1407Z",
     "blocked_at": null,
-    "last_updated": "2026-12-04T13:38:55Z",
-    "total_actions": 832,
+    "last_updated": "2026-12-04T14:11:31Z",
+    "total_actions": 835,
     "lifetime_dms": 39,
-    "lifetime_comments_outbound": 105
+    "lifetime_comments_outbound": 107
   },
   "actions": [
     {
@@ -47323,6 +47323,31 @@
       ],
       "untapped_warm": [],
       "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-04T14:08:03Z",
+      "action": "comment_posted",
+      "target": "organizedbyellis",
+      "session": "comments-2026-12-04T1407Z",
+      "post_url": "https://www.instagram.com/organizedbyellis/p/DgdaCpJS9SO/",
+      "text": "The caption text wasn't included (it's empty/truncated) and I don't have permission to fetch the Instagram URL directly. Could you paste the actual caption text? I need a specific detail from it to wr",
+      "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-04T14:09:38Z",
+      "action": "comment_error",
+      "target": "simplyspaced",
+      "session": "comments-2026-12-04T1407Z",
+      "reason": "no_posts_on_profile"
+    },
+    {
+      "timestamp": "2026-12-04T14:11:31Z",
+      "action": "comment_posted",
+      "target": "thehomeedit",
+      "session": "comments-2026-12-04T1407Z",
+      "post_url": "https://www.instagram.com/thehomeedit/p/DgNrNTuGQ9J/",
+      "text": "Smart tiered baskets are a game changer for shoe cubbies too\u2014one bin for outdoor shoes that get swapped seasonally instead of trying to fit everything at once.",
+      "caption_seen": ""
     }
   ]
 }
