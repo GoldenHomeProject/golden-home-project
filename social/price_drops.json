@@ -1,4 +1,135 @@
 {
-  "drops": [],
-  "tracked_asins": 358
+  "drops": [
+    {
+      "asin": "B0GVM8N2CK",
+      "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Bright Backlit Display, Waterproof for Food,",
+      "rating": 4.7,
+      "reviews": 4032,
+      "was": 15.98,
+      "now": 9.97,
+      "pct": 37.6,
+      "basis": "14-day median",
+      "observed_from": "2026-11-30",
+      "observed_to": "2026-12-04",
+      "days_tracked": 4
+    },
+    {
+      "asin": "B0C2C9NHZW",
+      "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill & Clean, Quiet Cool Mist Air Humi",
+      "rating": 4.4,
+      "reviews": 64931,
+      "was": 39.99,
+      "now": 29.77,
+      "pct": 25.6,
+      "basis": "14-day median",
+      "observed_from": "2026-11-30",
+      "observed_to": "2026-12-04",
+      "days_tracked": 4
+    },
+    {
+      "asin": "B082PJN8BD",
+      "title": "Rubbermaid Cleverstore Clear 32 Qt, 6 Pack Stackable Plastic Storage Bins with Lids, Great for Closet and Laundry Storag",
+      "rating": 4.5,
+      "reviews": 2971,
+      "was": 79.99,
+      "now": 65.02,
+      "pct": 18.7,
+      "basis": "14-day median",
+      "observed_from": "2026-11-30",
+      "observed_to": "2026-12-04",
+      "days_tracked": 4
+    },
+    {
+      "asin": "B092VC7VK2",
+      "title": "Rabenda Rug Tape Gripper for Hardwood Floors No Damage, 12 Pcs Carpet Tape | Double Sided Rug Stickers for Wood Floor, N",
+      "rating": 4.4,
+      "reviews": 42554,
+      "was": 11.2,
+      "now": 9.98,
+      "pct": 10.9,
+      "basis": "14-day median",
+      "observed_from": "2026-11-30",
+      "observed_to": "2026-12-04",
+      "days_tracked": 4
+    },
+    {
+      "asin": "B08616PS69",
+      "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Polyester, Reduces Hair Frizz & Skin Frictio",
+      "rating": 4.5,
+      "reviews": 324099,
+      "was": 7.99,
+      "now": 7.19,
+      "pct": 10.0,
+      "basis": "last seen",
+      "observed_from": "2026-12-02",
+      "observed_to": "2026-12-04",
+      "days_tracked": 4
+    },
+    {
+      "asin": "B0D7W2J7P2",
+      "title": "OlarHike 144QT Storage Bins with Lids for Closets, Office, Home, 3 Pack | Multi-Lid, Lockable Cabinet, Doors & Wheels, F",
+      "rating": 4.6,
+      "reviews": 1675,
+      "was": 99.99,
+      "now": 89.99,
+      "pct": 10.0,
+      "basis": "14-day median",
+      "observed_from": "2026-11-30",
+      "observed_to": "2026-12-04",
+      "days_tracked": 4
+    },
+    {
+      "asin": "B0F3DR5YWF",
+      "title": "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, ",
+      "rating": 4.6,
+      "reviews": 1161,
+      "was": 14.99,
+      "now": 13.99,
+      "pct": 6.7,
+      "basis": "last seen",
+      "observed_from": "2026-12-01",
+      "observed_to": "2026-12-04",
+      "days_tracked": 3
+    },
+    {
+      "asin": "B0F3DPXQP1",
+      "title": "Yankee Candle Balsam & Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Las",
+      "rating": 4.6,
+      "reviews": 3105,
+      "was": 14.99,
+      "now": 13.99,
+      "pct": 6.7,
+      "basis": "last seen",
+      "observed_from": "2026-12-01",
+      "observed_to": "2026-12-04",
+      "days_tracked": 3
+    },
+    {
+      "asin": "B0714K41PB",
+      "title": "Utopia Bedding Throw Pillows, Decorative 18x18 pillow inserts, Set of 4 | Down alternative pillow insert with plush fluf",
+      "rating": 4.6,
+      "reviews": 129589,
+      "was": 25.49,
+      "now": 24.21,
+      "pct": 5.0,
+      "basis": "14-day median",
+      "observed_from": "2026-11-21",
+      "observed_to": "2026-12-04",
+      "days_tracked": 34
+    },
+    {
+      "asin": "B07MFN8FRT",
+      "title": "Contour Legacy Leg & Knee Foam Support Pillow for Side Sleepers Soothing Relief for Back, Hips, Knees, Joints, Nerves & ",
+      "rating": 4.3,
+      "reviews": 44474,
+      "was": 32.95,
+      "now": 31.3,
+      "pct": 5.0,
+      "basis": "14-day median",
+      "observed_from": "2026-11-30",
+      "observed_to": "2026-12-04",
+      "days_tracked": 4
+    }
+  ],
+  "tracked_asins": 367
 }
