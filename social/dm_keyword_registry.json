@@ -1911,6 +1911,51 @@
       "source": "chart",
       "keyword": "ORIGINAL",
       "promoted_at": "2026-12-03T13:21:09Z"
+    },
+    {
+      "asin": "B0FK1LF5PM",
+      "product_name": "Owala FreeSip Stainless Steel Water Bottle 32 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$28.00",
+      "verified_stars": "4.6",
+      "verified_reviews": 155269,
+      "source": "chart",
+      "keyword": "CHERRY",
+      "promoted_at": "2026-12-04T13:20:26Z"
+    },
+    {
+      "asin": "B0BPLB81LX",
+      "product_name": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts f",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$15.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 29790,
+      "source": "chart",
+      "keyword": "CHRISTMAS",
+      "promoted_at": "2026-12-04T13:21:01Z"
+    },
+    {
+      "asin": "B0DF472VMZ",
+      "product_name": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Fr",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$24.98",
+      "verified_stars": "4.6",
+      "verified_reviews": 16789,
+      "source": "chart",
+      "keyword": "SMOOTHSIP",
+      "promoted_at": "2026-12-04T13:21:21Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -4339,22 +4384,6 @@
       "discovery_source": "harvest_catalogue"
     },
     {
-      "asin": "B0DF472VMZ",
-      "product_name": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Fr",
-      "categories": [
-        "kitchen",
-        "Kitchen Storage"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DF472VMZ?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-09-01",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$24.98",
-      "verified_stars": "4.6",
-      "verified_reviews": 14415,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
       "asin": "B08CVVNQ1G",
       "product_name": "Bentgo Chill Kids 4-Compartment Bento Box Leakproof Lunch Box | Built-In Ice Pack, 3.3 Cup Capacity, BPA-Free, Microwave",
       "categories": [
@@ -4951,22 +4980,6 @@
       "verified_price": "$6.49",
       "verified_stars": "4.5",
       "verified_reviews": 45418,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
-      "asin": "B0BPLB81LX",
-      "product_name": "Bedsure GentleSoft White Throw Blanket for Couch - Halloween Fall Decorations for Home Living Room Decor, Cozy Fleece Fa",
-      "categories": [
-        "home",
-        "Home & Kitchen"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BPLB81LX?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-09-13",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$13.48",
-      "verified_stars": "4.6",
-      "verified_reviews": 26879,
       "discovery_source": "harvest_catalogue"
     },
     {

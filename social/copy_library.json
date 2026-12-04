@@ -6496,6 +6496,157 @@
         ],
         "reel_format": "problem_fix"
       }
+    ],
+    "CHERRY": [
+      {
+        "hook_category": "scene",
+        "hook": "You take one sip and it spills down your shirt.",
+        "beat1": "Most bottles make you pick one way to drink and stick with it. A straw lid is fine at a desk but awkward at the gym, and a flip lid that isn't actually locked tips over in a bag and soaks everything next to it.",
+        "turn": "The Owala FreeSip 32 oz switches between a straw-style sip and a wider swig opening with one push-button spout, and it's built to stay leakproof once that spout is locked down. It's also sitting at 4.6 stars across over 155,000 reviews.",
+        "result": "One bottle that works at your desk, in the car, and at the gym without a swap, for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand tilting a stainless steel water bottle to drink from it on the go, water dripping down onto a shirt, soft natural light, candid everyday moment",
+            "on_screen_text": "When your water bottle fights you",
+            "voiceover": "You take one sip and it spills down your shirt."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hand holding a basic water bottle with a single straw lid on a kitchen counter, looking slightly frustrated trying to drink quickly",
+            "on_screen_text": "Only works one way to drink",
+            "voiceover": "Some bottles only give you a straw, so a quick gulp turns into a struggle."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A water bottle lying on its side inside an open gym bag with a small wet patch spreading on the fabric beneath it",
+            "on_screen_text": "Leaks the second it tips over",
+            "voiceover": "And if the lid isn't really locked, it leaks the moment your bag gets tossed around."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand pressing a push-button spout on a black cherry colored stainless steel water bottle, switching the opening with one thumb",
+            "on_screen_text": "Needs two hands just to open",
+            "voiceover": "This one's a push-button spout, so you can switch between a sip and a swig with one hand, and lock it shut when you're done."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Person clipping a black cherry stainless steel water bottle onto a backpack strap before heading out the door",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "It's a 32 ounce stainless bottle built for both, under $30. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "CHRISTMAS": [
+      {
+        "hook_category": "confrontation",
+        "hook": "Everyone buys another candle for Christmas. That's backwards.",
+        "beat1": "Small holiday gifts like candles and ornaments get unwrapped, admired for a minute, then packed away in a drawer. They rarely double as something the room actually keeps using.",
+        "turn": "This Bedsure GentleSoft white throw blanket is made to drape over a couch as both a gift and home decor, and it holds a 4.6 star rating from nearly 30,000 reviews.",
+        "result": "That makes it a gift that keeps earning its spot on the couch long after Christmas, for under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands wrapping a small candle box with ribbon under a lit Christmas tree, soft warm light",
+            "on_screen_text": "Another candle, again",
+            "voiceover": "Everyone buys another candle for Christmas. That's backwards.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a stack of wrapped small gift boxes and ornament tins under a tree",
+            "on_screen_text": "Nice for about five minutes",
+            "voiceover": "Most small gifts are candles or ornaments, something to unwrap and set aside.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A candle box pushed to the back of a cluttered closet shelf, dusty and forgotten",
+            "on_screen_text": "Then it just sits there",
+            "voiceover": "They look sweet for a moment, then end up on a shelf for the rest of the year.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands draping a white throw blanket over the arm of a couch, blurred Christmas lights in the background",
+            "on_screen_text": "A throw that decorates too",
+            "voiceover": "This GentleSoft white throw blanket is rated 4.6 stars from nearly 30,000 reviews, and it's decorating the room the moment it's unwrapped.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Wide shot of a cozy living room couch with the white throw folded neatly, Christmas decor visible around the room",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If you want a gift that's still getting used in January, this one's worth it, under $20. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "SMOOTHSIP": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop switching cups every time your drink changes temperature.",
+        "beat1": "Most people keep one mug for hot coffee and a separate cup for iced, so the cabinet fills up and one of them always ends up dirty right when you need it. Juggling two drinkware pieces means more dishes and more guessing about which one is actually clean.",
+        "turn": "A slider lid on an insulated stainless tumbler means one cup can go from a hot coffee commute to an iced refill later without a swap. It's rated 4.6 stars across almost 17,000 reviews, which is a lot of people reaching for the same single cup both ways.",
+        "result": "One tumbler covers the hot morning and the iced afternoon refill instead of two separate pieces to wash and track, and it lands under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A kitchen counter with two different drink cups sitting side by side, one with condensation, one steaming, cluttering the small space near the sink",
+            "on_screen_text": "Two cups, one problem",
+            "voiceover": "Stop switching cups every time your drink changes temperature.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands opening an overstuffed cabinet shelf full of mismatched mugs and tumblers, a few tipping forward",
+            "on_screen_text": "More cups, more dishes",
+            "voiceover": "Keeping a separate mug for hot and a separate cup for iced just means more pieces to wash and more guessing about which one's clean.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A hand placing a single insulated tumbler on a counter next to a coffee pot and an ice tray, both within reach",
+            "on_screen_text": "One cup, either way",
+            "voiceover": "Instead of owning two, one cup that handles both hot and iced cuts the clutter down to a single piece.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand sliding a lid mechanism on a stainless steel tumbler while sunlight comes through a kitchen window",
+            "on_screen_text": "Slider lid, one tumbler",
+            "voiceover": "The Owala SmoothSip Slider is an insulated stainless tumbler with a sliding lid, so the same BPA-free cup carries hot coffee or iced coffee.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A hand carrying the tumbler out the front door toward a car in early morning light",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "One cup for every coffee mood. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
     ]
   },
   "hashtag_pools": {
