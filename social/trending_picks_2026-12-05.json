@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-05",
+  "category": "Home D\u00e9cor",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-home-decor-finds.html",
+  "picks": [
+    {
+      "asin": "B0F3DQSZKT",
+      "name": "Yankee Candle MidSummer's Night Scented Candle",
+      "price": "$13.99",
+      "rating": 4.6,
+      "reviews": 2512,
+      "rank": 2
+    },
+    {
+      "asin": "B0BQR2BQYZ",
+      "name": "upsimples 11x14 Picture Frame",
+      "price": "$6.28",
+      "rating": 4.4,
+      "reviews": 45742,
+      "rank": 3
+    },
+    {
+      "asin": "B0CTJGJL2T",
+      "name": "GODONLIF Candle Warmer Lamp with Timer",
+      "price": "$17.99",
+      "rating": 4.6,
+      "reviews": 12733,
+      "rank": 6
+    },
+    {
+      "asin": "B0BFC7WQ6R",
+      "name": "Amazon Echo Spot",
+      "price": "$109.99",
+      "rating": 4.5,
+      "reviews": 47677,
+      "rank": 7
+    },
+    {
+      "asin": "B0CFGYFCYL",
+      "name": "OLANLY Bathroom Rugs 30x20",
+      "price": "$8.98",
+      "rating": 4.4,
+      "reviews": 57267,
+      "rank": 8
+    },
+    {
+      "asin": "B01NBNDC1T",
+      "name": "Utopia Bedding 18x18 pillow inserts",
+      "price": "$16.89",
+      "rating": 4.6,
+      "reviews": 220497,
+      "rank": 10
+    }
+  ]
+}
