@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T08:15",
+ "updated": "2026-12-05T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 20,
+   "reels": 21,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 8,
+   "reels": 9,
    "like_count": 0.1,
    "comments_count": 0.1,
    "link_replies": 0.0
@@ -504,6 +504,24 @@
   },
   {
    "date": "2026-12-04",
+   "variant": "v1",
+   "title": "Stop buying a separate chopper, dicer, and spiralizer",
+   "ig_media": "18147988804592376",
+   "youtube": "P_BJ5y4ryy4",
+   "length_s": 20.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dgi6FfKhffZ/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-04",
    "variant": "v2",
    "title": "The white sheet set topping Amazon's home chart",
    "ig_media": "18005660976046710",
@@ -512,6 +530,24 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DghndMzTXy5/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-04",
+   "variant": "v2",
+   "title": "The storage cubes topping Amazon's home storage chart",
+   "ig_media": "18115809491217848",
+   "youtube": "Dl2oYs7Fr6Y",
+   "length_s": 11.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dgjb4Q2pnjX/",
    "plays": null,
    "saves": null,
    "shares": null,
