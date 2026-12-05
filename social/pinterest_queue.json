@@ -12470,7 +12470,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-04-B0FB7RPM1G-gift.png",
     "queued_at": "2026-12-04T11:13:41.699066Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "stanley quencher h2.0 flow state tumbler",
@@ -12478,7 +12478,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "spotlight",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-05T02:16:15Z"
   },
   {
     "id": "pin-2026-12-04-B0DR9PRNDS-gift",
