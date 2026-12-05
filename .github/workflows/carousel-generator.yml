@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # dispatch pages.yml after pushing slides (see last step)
 
 jobs:
   generate-carousel:
@@ -68,3 +69,13 @@ jobs:
             git stash pop --quiet 2>/dev/null || true
             sleep 5
           done
+
+      # A push made with GITHUB_TOKEN never triggers another workflow, so pages.yml did NOT
+      # run after the commit above. Slides only went live if some later PAT push happened
+      # to deploy. On 2026-12-04 the carousel ran late (15:29Z), nothing deployed after
+      # it, and the IG poster failed: Meta "Only photo or video can be accepted" = slide 404.
+      # workflow_dispatch IS allowed from GITHUB_TOKEN.
+      - name: Publish the new slides (deploy Pages)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref main
