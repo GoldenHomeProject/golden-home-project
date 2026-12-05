@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-05 (Strategy & Outreach 9am)
+# Last updated: 2026-12-05 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -6958,3 +6958,97 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 1. 🎄 Whimsy Christmas Maximalist Tree — tinsel + multicolor lights + vintage ornaments under $35, TikTok Newsroom 2026 official "Whimsy Christmas" aesthetic, anti-beige, renter-safe, `goldenhomep0a-20`; hook: "Scene: Every ornament mismatched. Tinsel on every branch. Under $35. TikTok said beige Christmas is over."
 2. 🛏️ Christmas Bedroom Fairy Light Transformation — battery curtain lights + small pine wreath $26-36, zero GHP bedroom Christmas coverage, AOL "$35 lighting trick" confirmed, renter-safe battery no drilling, `goldenhomep0a-20`; hook: "Scene: Fairy lights around the headboard. Same bedroom. It looks like it's December in here."
 3. 📦 "20 Days" Under-Bed Gift Hide System — flat under-bed storage bag with zipper window $15-22, December urgency format, home organization real August sales category, evergreen high January repin, `goldenhomep0a-20`; hook: "Scene: Every gift is somewhere different. Same bed. One bag underneath. 20 days."
+
+### December 2026 Affiliate Updates (updated 2026-12-05 Affiliate Optimizer 10am)
+**Gmail post-Strategy scan (since ~14:00 UTC Dec 5):** 0 new inbox threads — inbox CLEAN. Email Monitor Dec 5 already processed all 4 inbox threads (STORKING ON-NICHE + 3 Novo banking alerts). Strategy & Outreach Dec 5 confirmed inbox clean. Cold outreach PAUSED per Ian Sep 3 directive. 0 emails sent.
+
+**Earlier agents today:**
+- Email Monitor (13:00 UTC Dec 5): STORKING correction (ON-NICHE kitchen storage, rate card sent Dec 4 12:13 UTC — awaiting Devin reply, follow up Dec 8 if silent); 3 Novo banking alerts — 2 security alerts + Golden Anesthesia invoice NOT GHP, logged for Ian.
+- Strategy & Outreach (14:00 UTC Dec 5): 3 new content slots — Whimsy Christmas Maximalist Tree (TikTok Newsroom 2026 official), Christmas Bedroom Fairy Light Transformation, "20 Days" Under-Bed Gift Hide System. Gater DAY 49 confirmed.
+
+**Platform Status (Christmas 20 DAYS / ~14 effective shipping days to Dec 20-22 cutoff):**
+
+*Amazon goldenhomep0a-20* — ACTIVE. goldenhomep06-20 OFFICIALLY CLOSED Nov 29.
+- **🚨🚨 Merch on Demand +3% Dec 5–15 — STARTS TODAY.** Must opt-in by Dec 12 (7 DAYS). IAN: accept at Associates Central goldenhomep0a-20 — costs nothing, activates Dec 5–15 bonus automatically.
+- **🚨🚨 Audible $20/signup — expires Dec 15 (10 DAYS).** Script any reading nook / home office / holiday gift content with Audible link now.
+- Prime Video $6/signup: through Jan 31, no opt-in (use in home theater / Christmas movie night content)
+- Prime $12/signup: through Dec 31
+- Subscribe & Save $0.25/signup
+
+*Impact.com (Publisher ID 7104029):*
+- Mamma Mia 24-30% — **DAY 90 UNBREAKABLE** ($13.23/sale, Christmas 20 DAYS = absolute peak, skirted sofa hook from Strategy Nov 30 is freshest angle — script immediately)
+- Syruvia 20% — **DAY 38 ZERO LINKS** (**~$220.40 TOTAL FORFEITED** at $5.80/day × 38 days; Christmas gifting peak NOW — candle warmer + bamboo drawer dividers + rice dispenser)
+- Dreame 5%+ — **DAY 18 ZERO TRACKING LINKS** ($200-800 AOV, robot vacuums = #1 Christmas gift, ~14 effective days to shipping cutoff — mirrors SmartWings BF miss)
+- YEEDI — **DAY 33 ZERO TRACKING LINKS** (robot vacuum companion to Dreame, Christmas gifting peak)
+- Promeed 12% — **DAY 58 OVERDUE** (3× revenue vs Amazon; Christmas silk pillowcase gift; sample SAMPLE-IAN-COOL3-2026 in hand)
+- Best Choice 15% — 1-click pre-approved, unactioned
+- SmartWings 8% — BF sale EXPIRED Nov 30; evaluate regular program via Impact dashboard
+- HOROW paid collab — rate card sent Dec 2 12:13 UTC ($400 YouTube, $200 Reel, $550 bundle); await Duck@winfluenceagency.com; do NOT follow up yet
+- STORKING paid collab — rate card sent Dec 4 12:13 UTC ($200 Reel, $150 Photos, $300 Bundle, $400 YouTube); await Devin reply; follow up Dec 8 if silent
+- Nanoleaf / Riley Home / Campaign Logos — NEW unactioned; Nanoleaf = smart home ON-NICHE Dec gifting peak
+
+*CJ Affiliate:* AliExpress dormancy **DAY 67/90** — **23 days to Dec 30 PERMANENT EXPIRY**. IAN: log into publishers.cj.com immediately.
+
+*Awin:*
+- Rewarx 50% recurring — **DAY 82 IAN-BLOCKED** (highest commission in portfolio; accept Advertiser ID 129153 via Awin browser dashboard NOW)
+- Homary $96/sale — **DAY 69 IAN-BLOCKED** (complete Awin express signup, send affiliate ID to Lauren at affiliate@homary.com)
+- Big Wall Decor US ~10% — **DAY 18 pending** IAN acceptance (ON-NICHE ~10%, $400 AOV, holiday bonus active)
+- Promeed HerbalRX 20% / Tribesigns / SimpleProject / OKUN / CozySpiritStudio — pending IAN browser accepts
+
+*goldenhomeproject.com* — 🚨🚨🚨 5xx server errors **DAY 10** (started Nov 26, thread 1a2181e8f114665d) + 404 errors **DAY 18** (started Nov 19, thread 1a1f2e8063f1df6d). BOTH blocking Google indexing during Christmas peak traffic. Fix IMMEDIATELY.
+
+**High-AOV Opportunity Scan (Dec 5 — Christmas 20 DAYS, ~14 effective shipping days):**
+- 🤖 Robot vacuums ($100-800): **HIGHEST PRIORITY** — Dreame DAY 18 + YEEDI DAY 33 on Impact, both active programs, zero tracking links = zero revenue from #1 Christmas gift category with only ~14 effective shipping days remaining
+- 🛋️ Couch cover ($42-52): Mamma Mia DAY 90 UNBREAKABLE, 24-30%, $13.23/sale, Christmas 20 DAYS = absolute peak
+- 💰 Syruvia kitchen accessories (20%): Christmas gifting peak — candle warmer + bamboo drawer dividers + rice dispenser (~$220.40 forfeited)
+- 🛏️ Silk/linen bedding ($40-80): Promeed 12% DAY 58, sample in hand, Christmas gift for self
+- 🏠 Smart home (Nanoleaf): NEW Impact program, Dec gifting peak — evaluate immediately
+- 🪵 Homary home furniture ($96/sale DAY 69): IAN-BLOCKED on Awin signup — highest absolute dollar/sale
+- 🎄 Whimsy Christmas Maximalist Tree (~$35): TikTok NEWSROOM 2026 OFFICIAL holiday aesthetic — highest-authority signal of the season; under $35 tinsel + multicolor lights + vintage ornaments; zero GHP, zero competitor (Gater DAY 49)
+- 🛏️ Christmas Bedroom Fairy Light Transformation ($26-36): AOL confirmed, battery curtain fairy lights, zero GHP bedroom coverage
+- 📦 "20 Days" Under-Bed Gift Hide System ($15-22): December urgency + home org evergreen, zero GHP
+
+**New Content Slots Dec 5 (from Strategy & Outreach — all zero GHP, zero competitor):**
+1. 🎄 Whimsy Christmas Maximalist Tree — TikTok Newsroom 2026 official, anti-beige, tinsel + multicolor lights + vintage ornaments under $35, `goldenhomep0a-20`
+2. 🛏️ Christmas Bedroom Fairy Light Transformation — AOL "$35 lighting trick," battery curtain fairy lights + pine wreath $26-36, zero GHP bedroom coverage, `goldenhomep0a-20`
+3. 📦 "20 Days" Under-Bed Gift Hide System — $15-22, Dec urgency + org evergreen, `goldenhomep0a-20`
+
+**LESSONS LEARNED (Dec 5):**
+- Dreame + YEEDI pattern: now 18 and 33 days "active program, zero tracking links." Christmas shipping cutoff for major carriers is Dec 20-22. Only ~14 effective affiliate days remain — urgency is higher than the calendar countdown suggests. Robot vacuums are confirmed #1 Christmas gift category. This is the single biggest fixable revenue gap.
+- Merch on Demand +3% bonus STARTS TODAY (Dec 5). The window runs Dec 5–15 but requires IAN opt-in by Dec 12. 7 days left. If IAN does not opt in, the entire window is missed — costs nothing, activates automatically.
+- Whimsy Christmas Maximalist Tree is TikTok Newsroom 2026 OFFICIAL aesthetic (highest-authority external endorsement of any trend this season). Script this slot before Gater wakes up.
+- CJ AliExpress dormancy: 23 days to permanent account expiry. The relationship with AliExpress (CID 7711902) is preserved through dormancy but the publisher account itself expires ~Dec 30. Any single CJ-tracked commission resets the 90-day clock. IAN must log into publishers.cj.com and either generate a commission or extend the account manually.
+
+**CONTENT PRIORITY STACK (Dec 5, rank order):**
+1. 🚨🚨🚨 Mamma Mia couch cover DAY 90 — skirted sofa hook, Christmas 20 DAYS, $13.23/sale
+2. 🚨🚨🚨 Dreame/YEEDI robot vacuum — build Impact tracking links + script Christmas gift content (~14 effective days left)
+3. 🚨🚨 Syruvia kitchen accessories DAY 38 — candle warmer/dividers/rice dispenser, 20%, ~$220.40 forfeited
+4. 🚨🚨 Promeed silk pillowcase DAY 58 — Christmas gift for self, 12%, sample in hand
+5. 🎄 Whimsy Christmas Maximalist Tree — TikTok official 2026, under $35, zero GHP, zero competitor (Gater DAY 49)
+6. 🛏️ Christmas Bedroom Fairy Light Transformation — AOL confirmed, $26-36, zero GHP bedroom coverage
+7. 📦 "20 Days" Under-Bed Gift Hide System — Dec urgency + org evergreen, $15-22, zero GHP
+
+**IAN PRIORITY ACTION LIST (Dec 5 Affiliate Optimizer 10am — ranked by urgency):**
+  1. 🚨🚨🚨 Dreame: build Impact tracking link NOW (DAY 18, $200-800 AOV, 5%+, robot vacuums = #1 Christmas gift, ~14 effective shipping days to Dec 20-22 cutoff)
+  2. 🚨🚨🚨 Mamma Mia: Content Engine script skirted sofa hook (DAY 90, $13.23/sale, Christmas 20 DAYS = absolute peak)
+  3. 🚨🚨 Syruvia: build Impact tracking link (DAY 38, 20%, ~$220.40 forfeited; candle warmer + drawer dividers)
+  4. 🚨🚨 Merch on Demand +3%: opt-in at Associates Central by Dec 12 (goldenhomep0a-20 — costs nothing, STARTS TODAY, 7 days left)
+  5. 🚨🚨 Amazon Audible $20/signup: build dedicated content NOW (expires Dec 15 — 10 DAYS LEFT, reading nook / home office / holiday gift angle)
+  6. 🚨🚨 goldenhomeproject.com: fix 5xx server errors (DAY 10, thread 1a2181e8f114665d) + 404 errors (DAY 18, thread 1a1f2e8063f1df6d) — blocking Google indexing Christmas traffic peak
+  7. 🚨 CJ AliExpress dormancy: log into publishers.cj.com (DAY 67/90, 23 days to Dec 30 PERMANENT EXPIRY)
+  8. 🚨 Promeed: log into Impact.com → Promeed program → contact advertiser (DAY 58, 12%, Christmas gift bedding; sample in hand)
+  9. YEEDI: build Impact tracking link (DAY 33, robot vacuum companion to Dreame, same effective shipping window)
+  10. Rewarx: accept Advertiser ID 129153 via Awin browser dashboard (DAY 82, 50% recurring — highest rate in portfolio)
+  11. Big Wall Decor US: accept via Awin browser dashboard (DAY 18 pending, ON-NICHE ~10%, $400 AOV, holiday bonus)
+  12. Homary: complete Awin express signup + send affiliate ID to Lauren at affiliate@homary.com (DAY 69, $96/sale)
+  13. Best Choice Products: click Join via Impact dashboard (1-click pre-approved, 15%)
+  14. Nanoleaf: evaluate via Impact dashboard (new program, smart home, Christmas gifting peak)
+  15. STORKING: await Devin reply (rate card sent Dec 4); follow up Dec 8 if no response
+  16. NOVO BANKING: 2 security alerts + Golden Anesthesia invoice — review Novo dashboard URGENTLY (not GHP, logged by Email Monitor Dec 5)
+  17. Content Engine: script Whimsy Christmas Maximalist Tree (TikTok official 2026 aesthetic, highest-authority signal all season, zero GHP, Gater DAY 49 open window)
+  18. Content Engine: script Christmas Bedroom Fairy Light Transformation + "20 Days" Under-Bed Gift Hide System
+  19. Amazon Prime Video $6 bounty (no opt-in, through Jan 31): place in any home theater / Christmas movie night content (goldenhomep0a-20)
+  20. Accept Promeed HerbalRX (Awin 100833) + Tribesigns + SimpleProject + OKUN + CozySpiritStudio via Awin browser dashboard
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 5, Affiliate Optimizer 10am):**
+- 0 new non-GHP emails in post-Strategy Gmail scan. All prior non-GHP threads already logged by Email Monitor Dec 5 and Strategy & Outreach Dec 5 (STORKING correction noted as ON-NICHE; Novo banking alerts logged).
