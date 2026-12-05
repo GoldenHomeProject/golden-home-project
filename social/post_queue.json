@@ -9447,7 +9447,7 @@
   },
   {
     "name": "reel_2026-11-06_003",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-06-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-06-003.mp4",
