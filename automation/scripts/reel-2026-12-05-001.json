@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-05T14:54:21.733437Z",
+  "date": "2026-12-05",
+  "seq": 1,
+  "hook_category": "scene",
+  "hook": "You take one sip and it spills down your shirt.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand tilting a stainless steel water bottle to drink from it on the go, water dripping down onto a shirt, soft natural light, candid everyday moment",
+      "on_screen_text": "When your water bottle fights you",
+      "voiceover": "You take one sip and it spills down your shirt."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hand holding a basic water bottle with a single straw lid on a kitchen counter, looking slightly frustrated trying to drink quickly",
+      "on_screen_text": "Only works one way to drink",
+      "voiceover": "Some bottles only give you a straw, so a quick gulp turns into a struggle."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A water bottle lying on its side inside an open gym bag with a small wet patch spreading on the fabric beneath it",
+      "on_screen_text": "Leaks the second it tips over",
+      "voiceover": "And if the lid isn't really locked, it leaks the moment your bag gets tossed around."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand pressing a push-button spout on a black cherry colored stainless steel water bottle, switching the opening with one thumb",
+      "on_screen_text": "Needs two hands just to open",
+      "voiceover": "This one's a push-button spout, so you can switch between a sip and a swig with one hand, and lock it shut when you're done."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person clipping a black cherry stainless steel water bottle onto a backpack strap before heading out the door",
+      "on_screen_text": "Comment CHERRY for the link",
+      "voiceover": "It's a 32 ounce stainless bottle built for both, under $30. Comment CHERRY and I'll send the link."
+    }
+  ],
+  "caption": "You take one sip and it spills down your shirt.\n\nMost bottles make you pick one way to drink and stick with it. A straw lid is fine at a desk but awkward at the gym, and a flip lid that isn't actually locked tips over in a bag and soaks everything next to it.\n\nThe Owala FreeSip 32 oz switches between a straw-style sip and a wider swig opening with one push-button spout, and it's built to stay leakproof once that spout is locked down. It's also sitting at 4.6 stars across over 155,000 reviews.\n\nOne bottle that works at your desk, in the car, and at the gym without a swap, for under $30.\n\nComment CHERRY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Owala FreeSip 32 oz switches between a straw-style sip and a wider swig opening with one push-button spout, and it's built to stay leakproof once that spout is locked down. It's also sitting at 4.",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Stainless Steel Water Bottle 32 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-",
+    "dm_keyword": "CHERRY",
+    "amazon_asin": "B0FK1LF5PM",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FK1LF5PM?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

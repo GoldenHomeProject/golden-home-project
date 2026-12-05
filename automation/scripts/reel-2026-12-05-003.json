@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-05T14:54:21.756838Z",
+  "date": "2026-12-05",
+  "seq": 3,
+  "hook_category": "confrontation",
+  "hook": "Everyone buys another candle for Christmas. That's backwards.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands wrapping a small candle box with ribbon under a lit Christmas tree, soft warm light",
+      "on_screen_text": "Another candle, again",
+      "voiceover": "Everyone buys another candle for Christmas. That's backwards.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a stack of wrapped small gift boxes and ornament tins under a tree",
+      "on_screen_text": "Nice for about five minutes",
+      "voiceover": "Most small gifts are candles or ornaments, something to unwrap and set aside.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A candle box pushed to the back of a cluttered closet shelf, dusty and forgotten",
+      "on_screen_text": "Then it just sits there",
+      "voiceover": "They look sweet for a moment, then end up on a shelf for the rest of the year.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands draping a white throw blanket over the arm of a couch, blurred Christmas lights in the background",
+      "on_screen_text": "A throw that decorates too",
+      "voiceover": "This GentleSoft white throw blanket is rated 4.6 stars from nearly 30,000 reviews, and it's decorating the room the moment it's unwrapped.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Wide shot of a cozy living room couch with the white throw folded neatly, Christmas decor visible around the room",
+      "on_screen_text": "Comment CHRISTMAS for the link",
+      "voiceover": "If you want a gift that's still getting used in January, this one's worth it, under $20. Comment CHRISTMAS and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Everyone buys another candle for Christmas. That's backwards.\n\nSmall holiday gifts like candles and ornaments get unwrapped, admired for a minute, then packed away in a drawer. They rarely double as something the room actually keeps using.\n\nThis Bedsure GentleSoft white throw blanket is made to drape over a couch as both a gift and home decor, and it holds a 4.6 star rating from nearly 30,000 reviews.\n\nThat makes it a gift that keeps earning its spot on the couch long after Christmas, for under $20.\n\nComment CHRISTMAS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This Bedsure GentleSoft white throw blanket is made to drape over a couch as both a gift and home decor, and it holds a 4.6 star rating from nearly 30,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts f",
+    "dm_keyword": "CHRISTMAS",
+    "amazon_asin": "B0BPLB81LX",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BPLB81LX?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

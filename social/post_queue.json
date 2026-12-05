@@ -11708,5 +11708,77 @@
     "keyword": "CHERRY",
     "queued_at": "2026-12-04T15:33:19.670120Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-05_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-05-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "You take one sip and it spills down your shirt.\n\nMost bottles make you pick one way to drink and stick with it. A straw lid is fine at a desk but awkward at the gym, and a flip lid that isn't actually locked tips over in a bag and soaks everything next to it.\n\nThe Owala FreeSip 32 oz switches between a straw-style sip and a wider swig opening with one push-button spout, and it's built to stay leakproof once that spout is locked down. It's also sitting at 4.6 stars across over 155,000 reviews.\n\nOne bottle that works at your desk, in the car, and at the gym without a swap, for under $30.\n\nComment CHERRY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala FreeSip Stainless Steel Water Bottle 32 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-",
+      "dm_keyword": "CHERRY",
+      "amazon_asin": "B0FK1LF5PM",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0FK1LF5PM?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "You take one sip and it spills down your shirt."
+  },
+  {
+    "name": "reel_2026-12-05_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-05-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop switching cups every time your drink changes temperature.\n\nMost people keep one mug for hot coffee and a separate cup for iced, so the cabinet fills up and one of them always ends up dirty right when you need it. Juggling two drinkware pieces means more dishes and more guessing about which one is actually clean.\n\nA slider lid on an insulated stainless tumbler means one cup can go from a hot coffee commute to an iced refill later without a swap. It's rated 4.6 stars across almost 17,000 reviews, which is a lot of people reaching for the same single cup both ways.\n\nOne tumbler covers the hot morning and the iced afternoon refill instead of two separate pieces to wash and track, and it lands under $30.\n\nComment SMOOTHSIP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Fr",
+      "dm_keyword": "SMOOTHSIP",
+      "amazon_asin": "B0DF472VMZ",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0DF472VMZ?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop switching cups every time your drink changes temperature."
+  },
+  {
+    "name": "reel_2026-12-05_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-05-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Everyone buys another candle for Christmas. That's backwards.\n\nSmall holiday gifts like candles and ornaments get unwrapped, admired for a minute, then packed away in a drawer. They rarely double as something the room actually keeps using.\n\nThis Bedsure GentleSoft white throw blanket is made to drape over a couch as both a gift and home decor, and it holds a 4.6 star rating from nearly 30,000 reviews.\n\nThat makes it a gift that keeps earning its spot on the couch long after Christmas, for under $20.\n\nComment CHRISTMAS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts f",
+      "dm_keyword": "CHRISTMAS",
+      "amazon_asin": "B0BPLB81LX",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0BPLB81LX?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Everyone buys another candle for Christmas. That's backwards."
   }
 ]
