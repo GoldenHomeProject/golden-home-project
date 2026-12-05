@@ -12618,5 +12618,21 @@
   "source": "generate_howto_pins",
   "format": "howto",
   "variant": "A"
+ },
+ {
+  "id": "gift_guide-2026-12-05",
+  "asin": "B0F3DPXQP1",
+  "board": "Gifts Under $25 for the Home",
+  "title": "Stocking Stuffers For Adults: Stocking Stuffers for the Home Under $15",
+  "description": "Stocking Stuffers for the Home Under $15: Scented Candle, String Lights, Breakfast Tea, Pot Holder Set, Cup Sleeve, Picture Frame. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery. Order by mid-December for the best chance of Christmas delivery. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://goldenhomeproject.com/blog/posts/stocking-stuffers-for-the-home-under-15.html?v=B",
+  "image_path": "social/pinterest/gift_guide-2026-12-05.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-12-05.png",
+  "queued_at": "2026-12-05T11:20:02.457484Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "gift_guide",
+  "variant": "B",
+  "guide": "stocking-stuffers-for-the-home-under-15"
  }
 ]
