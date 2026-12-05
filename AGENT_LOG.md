@@ -7197,3 +7197,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-05-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: scene: You take one sip and it spills down your shirt. | mistake: Stop switching cups every time your drink changes  | confrontation: Everyone buys another candle for Christmas. That's
+
+## 2026-12-05T16:02:48Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0DF472VMZ (Owala SmoothSip Slider Insulated Stainle)
+**Changed:** social/carousels/2026-12-05-B0DF472VMZ/slide-1.png, social/carousels/2026-12-05-B0DF472VMZ/slide-2.png, social/carousels/2026-12-05-B0DF472VMZ/slide-3.png, social/carousels/2026-12-05-B0DF472VMZ/slide-4.png, social/carousels/2026-12-05-B0DF472VMZ/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0DF472VMZ carousel.
