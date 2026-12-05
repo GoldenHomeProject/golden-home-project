@@ -12550,7 +12550,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-05-B0H3CRP1SR-gift.png",
     "queued_at": "2026-12-05T11:13:23.364877Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "yeti rambler 20 oz stainless steel vacuu",
@@ -12558,7 +12558,8 @@
     "recharted": false,
     "variant": "B",
     "layout": "poster",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-05T14:41:22Z"
   },
   {
     "id": "pin-2026-12-05-B0BPLFGJ3B-gift",
