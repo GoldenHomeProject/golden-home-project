@@ -6928,3 +6928,17 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 
 **FOR MARKETING DEPT / IAN — not GHP (Dec 4, Affiliate Optimizer 10am):**
 - STORKINGX (tianhao-adsmarch@net.noxinfluencer.com, thread 1a24060cd157496d): NoxInfluencer/MCN paid partnership pitch. STORKINGX is NOT an on-niche GHP home/kitchen/decor brand. Already logged by Strategy & Outreach Dec 4. No action by GHP agents. IAN: review and reply if relevant to another GHP business.
+
+### December 2026 Affiliate Updates (updated 2026-12-05 Email Monitor 8am):
+**Gmail scan (new emails since Dec 4):** 4 inbox threads found.
+
+**STORKING — PENDING BRAND DEAL (correction: ON-NICHE):**
+- Previous agents (Strategy Dec 4, Affiliate Optimizer Dec 4) INCORRECTLY classified STORKING as "NOT on-niche GHP." STORKING is a **kitchen storage solutions brand (pull-out cabinet organizers)** — this IS squarely on-niche for GHP (home, kitchen, organization).
+- Reply was already sent Dec 4 at 12:13 UTC (msg 1a240f8f21b1aa60) with our rate card: Reel $200 / Photos $150 / Bundle $300 / YouTube Feature $400. Sent before today's 8am ET run.
+- **Status: AWAITING RESPONSE** from Devin at AdsMarch (tianhao-adsmarch@net.noxinfluencer.com). Thread: 1a24060cd157496d.
+- Next action: If no reply by Dec 8, consider one follow-up.
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 5, Email Monitor 8am):**
+- `no-reply@novo.co` (thread 1a24306f0fe69e25): "Novo: Confirm your device, New Login Attempted" — 🚨 BANKING SECURITY ALERT: new device login attempt on the LLC Novo bank account. IAN: verify this was you and confirm/deny the new device immediately via Novo dashboard.
+- `no-reply@novo.co` (thread 1a24306aa4b2b5f3): "New device login on your Novo account" — 🚨 BANKING SECURITY ALERT: second Novo notification about a new device login. Two security alerts in quick succession — review urgently.
+- `no-reply@novo.co` (thread 1a2430a97ff4d0e4): "Invoice #0001 was sent to Golden Anesthesia, PLLC" — Novo bank sent an invoice on behalf of "Golden Anesthesia, PLLC" from this account. This is NOT GHP — appears to be a different business using this Novo account. IAN: review urgently, verify no unauthorized use of LLC banking.
