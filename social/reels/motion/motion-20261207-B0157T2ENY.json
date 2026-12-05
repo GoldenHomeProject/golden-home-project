@@ -11,9 +11,10 @@
  "motion": {
   "source": "ltx",
   "shots": [
-   "push_in",
-   "dolly"
-  ]
+   "dolly",
+   "push_in"
+  ],
+  "music": "shining_stars.mp3"
  },
  "voiceover": "",
  "approved_by": "Ian in chat 2026-12-02 (get more traffic)"
