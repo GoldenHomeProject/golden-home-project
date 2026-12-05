@@ -1,97 +1,72 @@
 {
-  "generated_at": "2026-12-04T05:45:08.889327Z",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T14:01:45.299593Z",
+  "date": "2026-12-05",
   "opportunities": [
     {
       "rank": 1,
-      "product_category": "over-the-toilet storage",
-      "specific_product": "bamboo over-the-toilet ladder shelf with woven baskets",
-      "brand": "Amazon generic",
-      "target_price": "$39",
-      "transformation_hook": "Turned a cluttered bathroom into a boutique spa for $39",
-      "before_state": "narrow bathroom with towels piled on the floor and toiletries crowding the sink",
-      "after_state": "vertical ladder shelf with neat baskets, folded towels, calm spa-like look",
+      "product_category": "couch/sofa covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$42",
+      "transformation_hook": "Hid the pet-hair couch for $42 before holiday guests arrived",
+      "before_state": "Faded, pet-hair-covered, stained couch nobody wants guests to see",
+      "after_state": "Crisp, hotel-neutral stretch cover transforms the couch in under 5 minutes",
       "buyer_intent_keywords": [
-        "over the toilet storage",
-        "small bathroom organization ideas",
-        "bathroom shelf no drilling",
-        "space saving bathroom storage",
-        "bathroom ladder shelf"
+        "couch cover for pets",
+        "waterproof sofa cover",
+        "stretch slipcover sectional",
+        "couch cover dog hair",
+        "sofa cover for holiday guests"
       ],
       "scores": {
         "trend": 8,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 9
+      },
+      "composite_score": 36,
+      "why_now": "December hosting-prep pins (apttherapy, realsimple) are spiking right as holiday guest season peaks, and a pet-hair couch is a top 'embarrassed before guests' pain point, plus Mamma Mia pays 24-30% commission."
+    },
+    {
+      "rank": 2,
+      "product_category": "carpet/upholstery spot cleaner",
+      "specific_product": "Portable stain-removing spot cleaner machine",
+      "brand": "Amazon generic",
+      "target_price": "$89",
+      "transformation_hook": "Lifted year-old wine stains for $89 before Christmas guests arrive",
+      "before_state": "Dingy, stained carpet and upholstery with visible pet and wine stains",
+      "after_state": "Bright, stain-free carpet and furniture ready for holiday foot traffic",
+      "buyer_intent_keywords": [
+        "carpet stain remover",
+        "portable spot cleaner",
+        "pet stain carpet cleaner",
+        "upholstery cleaner machine",
+        "wine stain remover carpet"
+      ],
+      "scores": {
+        "trend": 7,
         "transformation": 9,
         "affiliate": 10,
         "intent": 8
       },
-      "composite_score": 35,
-      "why_now": "HGTV just pinned over-the-toilet storage fixes and a 2027 bathroom trend report (circulating this week via RealSimple) says bathrooms are going bigger and smarter, reviving search interest in small-bath storage solutions."
-    },
-    {
-      "rank": 2,
-      "product_category": "couch/sofa covers",
-      "specific_product": "Mamma Mia waterproof stretch sofa cover",
-      "brand": "Mamma Mia Covers",
-      "target_price": "$52",
-      "transformation_hook": "Covered a stained $52 couch and it looked brand new in 10 minutes",
-      "before_state": "worn, pet-hair-covered, stained couch nobody wants guests to sit on",
-      "after_state": "clean, tailored-looking slipcovered sofa ready for holiday company",
-      "buyer_intent_keywords": [
-        "couch cover for pet hair",
-        "waterproof stretch sofa cover",
-        "couch cover for dogs",
-        "slipcover for reclining sofa",
-        "cheap way to update old couch"
-      ],
-      "scores": {
-        "trend": 7,
-        "transformation": 10,
-        "affiliate": 9,
-        "intent": 8
-      },
       "composite_score": 34,
-      "why_now": "Apartment Therapy's denim-sofa trend pin plus holiday hosting prep (3 weeks out) is spiking searches for instant couch refreshes, and Mamma Mia pays the highest commission (24-30%) of any home category we track."
+      "why_now": "apttherapy's 'make your home sparkle before holiday hosting' pin (Hoover AllOut Lux mention) shows spot-cleaning content actively surging pre-Christmas."
     },
     {
       "rank": 3,
-      "product_category": "coffee bar / hosting cart",
-      "specific_product": "Best Choice Products rolling bar cart with storage",
-      "brand": "Best Choice Products",
-      "target_price": "$89",
-      "transformation_hook": "Built an $89 coffee bar corner every holiday guest asks about",
-      "before_state": "empty awkward corner or counter cluttered with scattered coffee supplies",
-      "after_state": "styled rolling cart coffee/cocoa station with mugs and syrups on display",
-      "buyer_intent_keywords": [
-        "coffee bar cart",
-        "holiday hosting essentials",
-        "coffee station ideas",
-        "bar cart for small space",
-        "christmas hosting setup"
-      ],
-      "scores": {
-        "trend": 8,
-        "transformation": 8,
-        "affiliate": 9,
-        "intent": 7
-      },
-      "composite_score": 32,
-      "why_now": "BHG's hosting-essentials pin highlighting coffee bars is landing right as holiday guest season peaks, and Best Choice Products furniture carries a strong 15% commission."
-    },
-    {
-      "rank": 4,
-      "product_category": "entryway/mudroom storage",
-      "specific_product": "storage bench with coat hooks and shoe cubbies",
+      "product_category": "bathroom storage",
+      "specific_product": "Over-the-toilet ladder storage shelf",
       "brand": "Amazon generic",
-      "target_price": "$74",
-      "transformation_hook": "Fixed our $74 entryway chaos before guests walked in",
-      "before_state": "pile of winter coats, boots, and bags dumped by the door",
-      "after_state": "bench with hooks and cubbies, coats hung, boots tucked into baskets",
+      "target_price": "$38",
+      "transformation_hook": "Turned a cramped 43 sq ft bathroom into a storage-smart retreat for $38",
+      "before_state": "Cramped bathroom with towels and toiletries piled on the floor and counter",
+      "after_state": "Tall ladder shelf over the toilet creates a styled, spa-like storage wall",
       "buyer_intent_keywords": [
-        "mudroom storage bench",
-        "entryway organization ideas",
-        "shoe storage bench",
-        "small entryway solutions",
-        "winter coat storage"
+        "over the toilet storage",
+        "bathroom ladder shelf",
+        "small bathroom organization",
+        "space above toilet ideas",
+        "bathroom storage rack"
       ],
       "scores": {
         "trend": 6,
@@ -100,23 +75,23 @@
         "intent": 7
       },
       "composite_score": 30,
-      "why_now": "HGTV's mudroom/laundry combo pin is circulating just as winter gear piles up at entryways nationwide, a classic pre-holiday organization pain point."
+      "why_now": "HGTV's pin on filling the empty space above the toilet and RealSimple's 2027 bathroom trend report (bigger, smarter, more luxurious) both signal bathroom storage/upgrade content trending into the new year."
     },
     {
-      "rank": 5,
-      "product_category": "kitchen tool organization",
-      "specific_product": "Syruvia stackable kitchen drawer organizer set",
+      "rank": 4,
+      "product_category": "kitchen counter organization",
+      "specific_product": "Syruvia countertop utensil crock organizer",
       "brand": "Syruvia",
-      "target_price": "$29",
-      "transformation_hook": "Fixed our chaotic $29 kitchen drawer and it's oddly satisfying",
-      "before_state": "jumbled utensil drawer with mismatched, colorful kitchen gadgets",
-      "after_state": "neatly stacked, color-coordinated tools in labeled organizer bins",
+      "target_price": "$24",
+      "transformation_hook": "Cleared messy counter clutter for $24 with one utensil crock",
+      "before_state": "Cluttered kitchen counter with loose utensils and gadgets everywhere",
+      "after_state": "Clean counter with a single Syruvia organizer holding everything in reach",
       "buyer_intent_keywords": [
-        "kitchen drawer organizer",
-        "kitchen gadget organization",
-        "colorful kitchen tools",
-        "kitchen cabinet organization ideas",
-        "satisfying kitchen organization"
+        "kitchen counter organizer",
+        "utensil crock holder",
+        "kitchen gadget organizer",
+        "countertop organization ideas",
+        "small kitchen organization"
       ],
       "scores": {
         "trend": 6,
@@ -125,7 +100,32 @@
         "intent": 7
       },
       "composite_score": 28,
-      "why_now": "HGTV's colorful-kitchen pin is fueling renewed interest in kitchen gadget organization, and Syruvia's kitchen tools carry a 20% affiliate commission."
+      "why_now": "RealSimple names the messy kitchen counter as a top organizing challenge just as BHG's holiday baking/casserole content drives extra counter clutter, and Syruvia pays 20% commission on kitchen tools."
+    },
+    {
+      "rank": 5,
+      "product_category": "side-sleeper neck pillow",
+      "specific_product": "Eli & Elm cervical support side-sleeper pillow",
+      "brand": "Eli & Elm",
+      "target_price": "$35",
+      "transformation_hook": "Fixed guest-room neck pain with a $35 side-sleeper pillow swap",
+      "before_state": "Flat, mismatched pillows and guest complaints about neck pain",
+      "after_state": "Hotel-style pillow stack with proper neck support for side sleepers",
+      "buyer_intent_keywords": [
+        "side sleeper pillow",
+        "neck pain pillow",
+        "cervical support pillow",
+        "best pillow for neck pain",
+        "guest room pillow upgrade"
+      ],
+      "scores": {
+        "trend": 5,
+        "transformation": 6,
+        "affiliate": 8,
+        "intent": 7
+      },
+      "composite_score": 26,
+      "why_now": "Cozy guest-room and 'hosting made easier' content (realsimple, apttherapy) is trending ahead of overnight holiday guests, and pillows are a top low-cost December gifting/upgrade item; Eli & Elm pays 20% commission."
     }
   ],
   "raw_signal_count": 85,
