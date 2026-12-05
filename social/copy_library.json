@@ -6647,6 +6647,147 @@
         ],
         "reel_format": "mistake"
       }
+    ],
+    "CROCK": [
+      {
+        "hook_category": "scene",
+        "hook": "You start dinner before leaving for work, not after.",
+        "beat1": "Weekday mornings are already tight, and by six at night nobody wants to stand over a stove. Most dinners need someone home to watch them, stir them, or time them right.",
+        "turn": "This oval stainless steel slow cooker just has a manual high or low setting, so you load it before leaving and walk away. At a 7-quart size it holds enough for 8 or more people, and it's rated 4.6 stars across over 63,000 reviews.",
+        "result": "Dinner is ready when you walk back in, no stove to babysit, and it sits under $50.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Hands setting a stainless steel oval slow cooker on a kitchen counter in early morning light, coat and keys visible nearby by the door",
+            "on_screen_text": "Dinner starts before you leave",
+            "voiceover": "You start dinner before leaving for work, not after."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of hands placing raw vegetables and a cut of meat into the stainless steel oval insert on the counter",
+            "on_screen_text": "No stove to watch all day",
+            "voiceover": "No one's home to stir a pot or watch a timer all day."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand turning the manual dial on the slow cooker to the high or low setting, lid on, steam faintly visible at the seam",
+            "on_screen_text": "Just high or low, then go",
+            "voiceover": "The oval stainless cooker just has two settings, high or low, then you're out the door."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Wide shot of a dinner table with several full plates being served from the same stainless steel oval cooker, multiple people seated",
+            "on_screen_text": "Big enough for a full table",
+            "voiceover": "It holds enough for eight or more, so dinner is ready for everyone when you're home."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand lifting the lid off the stainless steel oval slow cooker on the counter, steam rising, kitchen in evening light",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "UPSIMPLES": [
+      {
+        "hook_category": "scene",
+        "hook": "That one wall above the couch is still bare",
+        "beat1": "Phones fill up with hundreds of photos that never make it onto a wall. Printing one and finding a frame that fits feels like its own project, so the wall just stays empty. Weeks turn into months and nothing changes.",
+        "turn": "The upsimples 11x14 picture frame is sized to hold a standard print and ready to hang as soon as the photo is in it. It's rated 4.5 stars across more than 41,000 reviews.",
+        "result": "One photo, one frame, and that empty spot on the wall finally has something in it, all for well under $10.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A living room wall above a couch, bare and unadorned, soft natural light coming through a nearby window",
+            "on_screen_text": "This wall is still bare",
+            "voiceover": "That one wall above the couch is still bare."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand scrolling through dozens of photos on a phone screen while sitting on a couch",
+            "on_screen_text": "Hundreds of photos, none on the wall",
+            "voiceover": "Phones fill up with photos that never make it onto a wall, because finding a frame that fits feels like its own project."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands placing a printed photo into an 11x14 picture frame on a table",
+            "on_screen_text": "One frame, already the right size",
+            "voiceover": "The upsimples 11x14 frame is already sized for a standard print, so there's no measuring or guessing."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A hand holding the filled frame up against the blank wall to check placement",
+            "on_screen_text": "Over 41,000 reviews, 4.5 stars",
+            "voiceover": "It's rated 4.5 stars across more than 41,000 reviews, so it's a safe pick for a simple wall fix."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "The frame now hanging on the wall above the couch, photo visible, room looking more finished",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "That empty spot finally has something in it, for well under ten dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "CLASSIC": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop wrestling with a can opener that slips.",
+        "beat1": "Most drawer can openers use a dull wheel that catches halfway through the lid, so you end up forcing it, restarting the cut, or finishing the job with a knife. The same drawer usually has a separate bottle opener too, because the can opener was never built to double up.",
+        "turn": "The KitchenAid Classic Multifunction Can Opener and Bottle Opener uses a razor sharp stainless steel cutting wheel for a single smooth pass, and the same tool opens bottles. It's rated 4.6 stars from over ninety-three thousand reviews.",
+        "result": "One tool in the drawer instead of two, with cleaner lid edges and less twisting to get through a can, for under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand pulling open a cluttered kitchen utensil drawer, several mismatched can openers tangled together",
+            "on_screen_text": "That drawer full of openers",
+            "voiceover": "Stop wrestling with a can opener that slips."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of hands holding an open can with a jagged, torn metal lid edge on a kitchen counter",
+            "on_screen_text": "Jagged lid edges every time",
+            "voiceover": "Third sign: the lid comes off jagged instead of clean."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand mid-motion cranking a can opener, wrist angled and tense, on a kitchen counter",
+            "on_screen_text": "Wrist tired halfway through",
+            "voiceover": "Second sign: your wrist is sore before you're even done."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a stainless steel can opener wheel catching and skipping on a can groove, hand repositioning it",
+            "on_screen_text": "It skips, you start over",
+            "voiceover": "First sign: it skips a groove and you have to start the cut over. A sharp stainless steel wheel that cuts in one pass, and opens bottles too, fixes all three."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand setting a single can and bottle opener tool into a now-tidy kitchen drawer, closing it",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "One tool, under twenty dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
     ]
   },
   "hashtag_pools": {
