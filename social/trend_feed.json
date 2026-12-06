@@ -1,72 +1,97 @@
 {
-  "generated_at": "2026-12-05T14:01:45.299593Z",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06T14:10:34.679946Z",
+  "date": "2026-12-06",
   "opportunities": [
     {
       "rank": 1,
-      "product_category": "couch/sofa covers",
-      "specific_product": "Mamma Mia waterproof stretch sofa cover",
-      "brand": "Mamma Mia Covers",
-      "target_price": "$42",
-      "transformation_hook": "Hid the pet-hair couch for $42 before holiday guests arrived",
-      "before_state": "Faded, pet-hair-covered, stained couch nobody wants guests to see",
-      "after_state": "Crisp, hotel-neutral stretch cover transforms the couch in under 5 minutes",
+      "product_category": "closet organization",
+      "specific_product": "stackable modular closet storage bins with label system",
+      "brand": "Amazon generic",
+      "target_price": "$34",
+      "transformation_hook": "Turned a chaotic closet into hotel-level storage for $34 before holiday guests",
+      "before_state": "Overflowing closet with clothes piled on shelves, mismatched boxes, nothing visible or findable",
+      "after_state": "Color-coded stackable bins, folded clothes in neat rows, labeled sections, everything visible at a glance",
       "buyer_intent_keywords": [
-        "couch cover for pets",
-        "waterproof sofa cover",
-        "stretch slipcover sectional",
-        "couch cover dog hair",
-        "sofa cover for holiday guests"
+        "closet organizer small space",
+        "closet storage bins",
+        "bedroom closet organization ideas",
+        "closet makeover on a budget",
+        "space saving closet system"
       ],
       "scores": {
         "trend": 8,
-        "transformation": 10,
+        "transformation": 9,
         "affiliate": 9,
         "intent": 9
       },
-      "composite_score": 36,
-      "why_now": "December hosting-prep pins (apttherapy, realsimple) are spiking right as holiday guest season peaks, and a pet-hair couch is a top 'embarrassed before guests' pain point, plus Mamma Mia pays 24-30% commission."
+      "composite_score": 35,
+      "why_now": "Real Simple pinned two closet-organization pieces this week \u2014 2027 closet trends and professional space-saving tips \u2014 right as holiday guest season peaks demand for fast closet fixes."
     },
     {
       "rank": 2,
-      "product_category": "carpet/upholstery spot cleaner",
-      "specific_product": "Portable stain-removing spot cleaner machine",
-      "brand": "Amazon generic",
-      "target_price": "$89",
-      "transformation_hook": "Lifted year-old wine stains for $89 before Christmas guests arrive",
-      "before_state": "Dingy, stained carpet and upholstery with visible pet and wine stains",
-      "after_state": "Bright, stain-free carpet and furniture ready for holiday foot traffic",
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$52",
+      "transformation_hook": "Hid a pet-stained couch under a $52 stretch cover before Christmas guests arrive",
+      "before_state": "Worn, pet-haired, stained sofa fabric that looks embarrassing next to holiday decor",
+      "after_state": "Crisp, tailored-looking covered sofa in a neutral/denim tone staged for holiday photos",
       "buyer_intent_keywords": [
-        "carpet stain remover",
-        "portable spot cleaner",
-        "pet stain carpet cleaner",
-        "upholstery cleaner machine",
-        "wine stain remover carpet"
+        "couch cover for pets",
+        "waterproof sofa slipcover",
+        "stretch couch cover",
+        "pet hair couch cover",
+        "denim sofa look"
       ],
       "scores": {
         "trend": 7,
         "transformation": 9,
-        "affiliate": 10,
+        "affiliate": 9,
         "intent": 8
       },
-      "composite_score": 34,
-      "why_now": "apttherapy's 'make your home sparkle before holiday hosting' pin (Hoover AllOut Lux mention) shows spot-cleaning content actively surging pre-Christmas."
+      "composite_score": 33,
+      "why_now": "Apartment Therapy's viral denim-sofa styling pin plus the ramp-up in holiday hosting content is pushing couch-cover searches as pet owners rush to hide wear before guests arrive."
     },
     {
       "rank": 3,
-      "product_category": "bathroom storage",
-      "specific_product": "Over-the-toilet ladder storage shelf",
+      "product_category": "carpet & upholstery cleaner",
+      "specific_product": "portable spot carpet and upholstery cleaner",
       "brand": "Amazon generic",
-      "target_price": "$38",
-      "transformation_hook": "Turned a cramped 43 sq ft bathroom into a storage-smart retreat for $38",
-      "before_state": "Cramped bathroom with towels and toiletries piled on the floor and counter",
-      "after_state": "Tall ladder shelf over the toilet creates a styled, spa-like storage wall",
+      "target_price": "$39",
+      "transformation_hook": "$39 spot cleaner erased years of carpet stains before hosting family",
+      "before_state": "Dingy, stained carpet with visible pet and traffic marks ahead of holiday guests",
+      "after_state": "Bright, stain-free carpet patch shown mid-clean with the machine still in frame",
+      "buyer_intent_keywords": [
+        "portable carpet cleaner",
+        "pet stain remover carpet",
+        "upholstery cleaner machine",
+        "deep clean carpet before guests",
+        "carpet spot cleaner"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 8,
+        "intent": 8
+      },
+      "composite_score": 31,
+      "why_now": "Apartment Therapy's holiday-hosting pin specifically name-drops the Hoover AllOut Lux for pre-guest carpet refreshes, signaling a seasonal spike in deep-cleaning searches."
+    },
+    {
+      "rank": 4,
+      "product_category": "bathroom storage",
+      "specific_product": "over-the-toilet ladder storage shelf",
+      "brand": "Amazon generic",
+      "target_price": "$45",
+      "transformation_hook": "Turned a cramped bathroom into a spa shelfie for $45",
+      "before_state": "Tiny bathroom with bare wall above the toilet and clutter on the counter",
+      "after_state": "Styled ladder shelf with folded towels, plants and baskets filling the dead space",
       "buyer_intent_keywords": [
         "over the toilet storage",
-        "bathroom ladder shelf",
-        "small bathroom organization",
-        "space above toilet ideas",
-        "bathroom storage rack"
+        "small bathroom organization ideas",
+        "bathroom shelf space saver",
+        "tiny bathroom makeover",
+        "bathroom storage ladder shelf"
       ],
       "scores": {
         "trend": 6,
@@ -75,23 +100,23 @@
         "intent": 7
       },
       "composite_score": 30,
-      "why_now": "HGTV's pin on filling the empty space above the toilet and RealSimple's 2027 bathroom trend report (bigger, smarter, more luxurious) both signal bathroom storage/upgrade content trending into the new year."
+      "why_now": "HGTV's pin on filling the empty space above the toilet is resurfacing right alongside this week's 'grand and moody' small-bathroom makeover content."
     },
     {
-      "rank": 4,
-      "product_category": "kitchen counter organization",
-      "specific_product": "Syruvia countertop utensil crock organizer",
+      "rank": 5,
+      "product_category": "kitchen tools",
+      "specific_product": "Syruvia coffee bar caddy and gadget organizer set",
       "brand": "Syruvia",
-      "target_price": "$24",
-      "transformation_hook": "Cleared messy counter clutter for $24 with one utensil crock",
-      "before_state": "Cluttered kitchen counter with loose utensils and gadgets everywhere",
-      "after_state": "Clean counter with a single Syruvia organizer holding everything in reach",
+      "target_price": "$28",
+      "transformation_hook": "Built a $28 coffee bar guests think is from a cafe",
+      "before_state": "Cluttered counter with loose coffee pods, mugs and syrups with no system",
+      "after_state": "Styled coffee station with organized caddy, labeled syrups and mugs lined up cafe-style",
       "buyer_intent_keywords": [
-        "kitchen counter organizer",
-        "utensil crock holder",
+        "coffee bar essentials",
+        "coffee station organizer",
+        "home coffee bar setup",
         "kitchen gadget organizer",
-        "countertop organization ideas",
-        "small kitchen organization"
+        "hosting coffee bar ideas"
       ],
       "scores": {
         "trend": 6,
@@ -100,32 +125,7 @@
         "intent": 7
       },
       "composite_score": 28,
-      "why_now": "RealSimple names the messy kitchen counter as a top organizing challenge just as BHG's holiday baking/casserole content drives extra counter clutter, and Syruvia pays 20% commission on kitchen tools."
-    },
-    {
-      "rank": 5,
-      "product_category": "side-sleeper neck pillow",
-      "specific_product": "Eli & Elm cervical support side-sleeper pillow",
-      "brand": "Eli & Elm",
-      "target_price": "$35",
-      "transformation_hook": "Fixed guest-room neck pain with a $35 side-sleeper pillow swap",
-      "before_state": "Flat, mismatched pillows and guest complaints about neck pain",
-      "after_state": "Hotel-style pillow stack with proper neck support for side sleepers",
-      "buyer_intent_keywords": [
-        "side sleeper pillow",
-        "neck pain pillow",
-        "cervical support pillow",
-        "best pillow for neck pain",
-        "guest room pillow upgrade"
-      ],
-      "scores": {
-        "trend": 5,
-        "transformation": 6,
-        "affiliate": 8,
-        "intent": 7
-      },
-      "composite_score": 26,
-      "why_now": "Cozy guest-room and 'hosting made easier' content (realsimple, apttherapy) is trending ahead of overnight holiday guests, and pillows are a top low-cost December gifting/upgrade item; Eli & Elm pays 20% commission."
+      "why_now": "Real Simple's 'hosting easier' finds and Apartment Therapy's coffee-bar-adjacent hosting pins this week point to a pre-holiday surge in kitchen-staging purchases."
     }
   ],
   "raw_signal_count": 85,
