@@ -11798,5 +11798,77 @@
     "keyword": "SMOOTHSIP",
     "queued_at": "2026-12-05T16:02:48.538515Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-06_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-06-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does your water bottle sweat all over your desk?\n\nA plain plastic bottle has no insulation, so cold water pulls moisture from the air and leaves a ring on every surface it touches. Ice melts fast, water goes warm by afternoon, and you end up refilling more than you'd like.\n\nThis is a triple wall insulated bottle with a flip straw lid and a leak-resistant build, so condensation and spills aren't part of the routine. It's rated 4.6 stars across over 22,000 reviews.\n\nA bottle that stays dry on the outside and sealed when it's knocked over, for under $25.\n\nComment TRAVELER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistan",
+      "dm_keyword": "TRAVELER",
+      "amazon_asin": "B0CQVWW5QK",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0CQVWW5QK?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does your water bottle sweat all over your desk?"
+  },
+  {
+    "name": "reel_2026-12-06_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-06-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop carrying a backup bottle everywhere you go.\n\nPeople end up with one bottle for sipping coffee at a desk and a separate bottle for chugging water at the gym. That means washing two lids, keeping track of two bottles, and almost always leaving one behind in a bag or the car.\n\nThe Owala FreeSip switches between a straw for slow sipping and a push-button spout for a quick swig, all on one stainless steel bottle. It's rated 4.6 stars across roughly 150,000 reviews.\n\nOne bottle covers the desk and the gym bag, and it stays under $50.\n\nComment VERY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cu",
+      "dm_keyword": "VERY",
+      "amazon_asin": "B085DTZQNZ",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B085DTZQNZ?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop carrying a backup bottle everywhere you go."
+  },
+  {
+    "name": "reel_2026-12-06_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-06-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does the fitted sheet always pop off the same corner?\n\nThin or stiff fitted sheets often have shallow elastic that can't hold a mattress corner through a full night of tossing. By morning the corner has slipped loose and the sheet is bunched at the foot of the bed.\n\nThis Amazon Basics set is a lightweight, breathable, brushed microfiber 3 piece bed sheet set made to resist wrinkles. It's rated 4.5 stars across roughly 484,000 reviews.\n\nA softer, smoother bed with less corner-chasing at bedtime, all for under $15.\n\nComment LIGHTWEIGHT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brushed Microfiber 3 Piece Bed Sheet Set wit",
+      "dm_keyword": "LIGHTWEIGHT",
+      "amazon_asin": "B014I8B3LE",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B014I8B3LE?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does the fitted sheet always pop off the same corner?"
   }
 ]

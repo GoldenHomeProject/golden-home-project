@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-06T14:53:54.045716Z",
+  "date": "2026-12-06",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop carrying a backup bottle everywhere you go.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand pulling two different water bottles out of a gym bag on a kitchen counter.",
+      "on_screen_text": "one bottle, two jobs",
+      "voiceover": "Stop carrying a backup bottle everywhere you go.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A hand reaching into a packed gym bag for a water bottle, phone and keys nearby.",
+      "on_screen_text": "double the lids, double hassle",
+      "voiceover": "One bottle for sipping at your desk, another for gulping at the gym means double the washing and one left behind in the car.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A person at a kitchen counter holding a single water bottle, car keys resting beside it.",
+      "on_screen_text": "one spout, two speeds",
+      "voiceover": "Instead, look for one bottle that switches between a straw for sipping and a wide spout for swigging.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of fingers flipping open the spout lid on a dark stainless steel water bottle on a counter.",
+      "on_screen_text": "locks shut, sip or swig",
+      "voiceover": "The Owala FreeSip is a 24 ounce stainless steel bottle with that same 2-in-1 sip or swig spout, built to stay leakproof when it's locked.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A water bottle resting in a car cupholder next to a phone and keys.",
+      "on_screen_text": "Comment VERY for the link",
+      "voiceover": "Comment VERY and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop carrying a backup bottle everywhere you go.\n\nPeople end up with one bottle for sipping coffee at a desk and a separate bottle for chugging water at the gym. That means washing two lids, keeping track of two bottles, and almost always leaving one behind in a bag or the car.\n\nThe Owala FreeSip switches between a straw for slow sipping and a push-button spout for a quick swig, all on one stainless steel bottle. It's rated 4.6 stars across roughly 150,000 reviews.\n\nOne bottle covers the desk and the gym bag, and it stays under $50.\n\nComment VERY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Owala FreeSip switches between a straw for slow sipping and a push-button spout for a quick swig, all on one stainless steel bottle. It's rated 4.6 stars across roughly 150,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cu",
+    "dm_keyword": "VERY",
+    "amazon_asin": "B085DTZQNZ",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B085DTZQNZ?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

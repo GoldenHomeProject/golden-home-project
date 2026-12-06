@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-06T14:53:54.029248Z",
+  "date": "2026-12-06",
+  "seq": 1,
+  "hook_category": "question",
+  "hook": "Why does your water bottle sweat all over your desk?",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close shot of a hand lifting a sweaty plastic water bottle off a wooden desk, leaving a wet ring behind",
+      "on_screen_text": "That wet ring on your desk",
+      "voiceover": "Why does your water bottle sweat all over your desk?",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Someone grabbing a basic single-wall bottle from a gym bag and setting it on a car cupholder",
+      "on_screen_text": "The usual bottle",
+      "voiceover": "Most people just grab a basic bottle and toss in some ice.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close up of melted ice and lukewarm water being poured out of a bottle onto grass",
+      "on_screen_text": "Warm by afternoon",
+      "voiceover": "No insulation means the ice melts fast and the water warms up, with condensation dripping everywhere in between.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand carrying a cream insulated bottle by its built-in handle through a doorway, sipping from a flip straw lid",
+      "on_screen_text": "Triple wall, flip straw, handle",
+      "voiceover": "This one's triple wall insulated with a flip straw lid and a leak-resistant seal, carried right by the handle.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Bottle sitting upright on a kitchen counter next to a bag ready for the day, no condensation on the outside",
+      "on_screen_text": "Comment TRAVELER for the link",
+      "voiceover": "Good fit if you're tired of sweaty bottles and warm water by noon. Comment TRAVELER and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Why does your water bottle sweat all over your desk?\n\nA plain plastic bottle has no insulation, so cold water pulls moisture from the air and leaves a ring on every surface it touches. Ice melts fast, water goes warm by afternoon, and you end up refilling more than you'd like.\n\nThis is a triple wall insulated bottle with a flip straw lid and a leak-resistant build, so condensation and spills aren't part of the routine. It's rated 4.6 stars across over 22,000 reviews.\n\nA bottle that stays dry on the outside and sealed when it's knocked over, for under $25.\n\nComment TRAVELER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is a triple wall insulated bottle with a flip straw lid and a leak-resistant build, so condensation and spills aren't part of the routine. It's rated 4.6 stars across over 22,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistan",
+    "dm_keyword": "TRAVELER",
+    "amazon_asin": "B0CQVWW5QK",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CQVWW5QK?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
