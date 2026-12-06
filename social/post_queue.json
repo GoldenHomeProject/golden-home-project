@@ -11849,10 +11849,10 @@
   },
   {
     "name": "reel_2026-12-06_003",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-06-003.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-06-003.mp4",
     "caption": "Why does the fitted sheet always pop off the same corner?\n\nThin or stiff fitted sheets often have shallow elastic that can't hold a mattress corner through a full night of tossing. By morning the corner has slipped loose and the sheet is bunched at the foot of the bed.\n\nThis Amazon Basics set is a lightweight, breathable, brushed microfiber 3 piece bed sheet set made to resist wrinkles. It's rated 4.5 stars across roughly 484,000 reviews.\n\nA softer, smoother bed with less corner-chasing at bedtime, all for under $15.\n\nComment LIGHTWEIGHT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -11869,7 +11869,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Why does the fitted sheet always pop off the same corner?"
+    "hook": "Why does the fitted sheet always pop off the same corner?",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-06-003.mp4"
   },
   {
     "id": "carousel-2026-12-06-B0CQVWW5QK",
