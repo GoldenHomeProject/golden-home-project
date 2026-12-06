@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-06",
+  "category": "Home",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-home-organization-products.html",
+  "picks": [
+    {
+      "asin": "B00FXNAAW2",
+      "name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers",
+      "price": "$17.99",
+      "rating": 4.8,
+      "reviews": 240576,
+      "rank": 4
+    },
+    {
+      "asin": "B076ZRRFD4",
+      "name": "Command Clear Indoor Mini Light Clips Value Pack",
+      "price": "$11.90",
+      "rating": 4.4,
+      "reviews": 59543,
+      "rank": 5
+    },
+    {
+      "asin": "B0B2F55P76",
+      "name": "Adhesive Wall Hooks No Drill Clear Heavy Duty",
+      "price": "$12.99",
+      "rating": 4.5,
+      "reviews": 52007,
+      "rank": 9
+    },
+    {
+      "asin": "B08C7YS3YW",
+      "name": "Frost Buddy Universal Buddy Insulated Can Cooler",
+      "price": "$35.46",
+      "rating": 4.7,
+      "reviews": 12289,
+      "rank": 16
+    },
+    {
+      "asin": "B079M8FPTW",
+      "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free",
+      "price": "$32.48",
+      "rating": 4.7,
+      "reviews": 19090,
+      "rank": 17
+    },
+    {
+      "asin": "B0BNL5MBMY",
+      "name": "pickpiff 13LB Strong Stick-on Hooks for Coat & Towel",
+      "price": "$8.49",
+      "rating": 4.4,
+      "reviews": 8129,
+      "rank": 21
+    }
+  ]
+}
