@@ -2001,6 +2001,51 @@
       "source": "chart",
       "keyword": "CLASSIC",
       "promoted_at": "2026-12-05T13:22:02Z"
+    },
+    {
+      "asin": "B0CQVWW5QK",
+      "product_name": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistan",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$23.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 22267,
+      "source": "chart",
+      "keyword": "TRAVELER",
+      "promoted_at": "2026-12-06T13:20:17Z"
+    },
+    {
+      "asin": "B085DTZQNZ",
+      "product_name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cu",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$29.97",
+      "verified_stars": "4.6",
+      "verified_reviews": 149593,
+      "source": "chart",
+      "keyword": "VERY",
+      "promoted_at": "2026-12-06T13:20:57Z"
+    },
+    {
+      "asin": "B014I8B3LE",
+      "product_name": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brushed Microfiber 3 Piece Bed Sheet Set wit",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$10.58",
+      "verified_stars": "4.5",
+      "verified_reviews": 483936,
+      "source": "chart",
+      "keyword": "LIGHTWEIGHT",
+      "promoted_at": "2026-12-06T13:21:15Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -2572,16 +2617,6 @@
       "discovery_source": "asin_discoverer_auto",
       "status": "live",
       "verified_method": "revalidate_vetted/dp"
-    },
-    {
-      "asin": "B085DTZQNZ",
-      "product_name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very",
-      "categories": [],
-      "status": "live",
-      "verified_price": "$29.97",
-      "verified_stars": "4.6",
-      "verified_reviews": 132633,
-      "source": "trending"
     },
     {
       "asin": "B08NCVT244",
