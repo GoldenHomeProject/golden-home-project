@@ -7070,3 +7070,87 @@ Publish 3 videos using the exact "relatable household callout + question" hook s
 
 **FOR MARKETING DEPT / IAN — not GHP (Dec 6, Strategy & Outreach 9am):**
 - Inbox CLEAN per Email Monitor Dec 6 13:00 UTC. No new non-GHP emails. All prior Novo banking threads (new device login, device confirmation ×2, Golden Anesthesia invoice) already logged Dec 5 — no new activity today. No action needed beyond what Email Monitor Dec 6 noted.
+
+### December 2026 Affiliate Updates (updated 2026-12-06 Affiliate Optimizer 10am):
+**Last updated:** 2026-12-06 Affiliate Optimizer 10am ET
+
+**Gmail post-Strategy & Outreach scan (since ~14:00 UTC Dec 6):** 0 inbox threads — inbox CLEAN. 0 new on-niche GHP emails, 0 affiliate platform notifications. Cold outreach PAUSED per Ian Sep 3 directive. 0 emails sent.
+
+**Platform Status (Christmas 19 DAYS / ~13 effective shipping days to Dec 20-22 cutoff):**
+
+**Amazon goldenhomep0a-20 ACTIVE** (goldenhomep06-20 OFFICIALLY CLOSED):
+- Merch on Demand +3% Dec 5–15: opt-in by Dec 12 — **6 DAYS LEFT** (Associates Central, goldenhomep0a-20, costs nothing)
+- Audible $20 bounty: expires Dec 15 — **9 DAYS LEFT** (8× typical product commission; reading nook / home office / holiday gift for bookworm angle)
+- Prime Video $6 bounty: through Jan 31, no opt-in
+- Prime $12 membership bounty: through Dec 31
+
+**Impact.com:**
+- Mamma Mia: 24-30% — **DAY 91 UNBREAKABLE** ($13.23/sale, Christmas 19 DAYS = absolute peak, zero content in 91 days — skirted sofa hook + cabinet bow kitchen crossover angles available)
+- Syruvia Syrups: 20% — **DAY 39 ZERO LINKS** (~$226.20 TOTAL FORFEITED at $5.80/day, Christmas gifting peak)
+- Dreame: 5%+ — **DAY 19 ZERO TRACKING LINKS** ($200-800 AOV, #1 Christmas gift category, ~13 effective shipping days — mirrors SmartWings BF miss)
+- YEEDI: **DAY 35 zero links** (robot vacuum companion to Dreame, same effective shipping window)
+- Promeed silk pillowcase: 12% — **DAY 59 overdue** (Christmas gift for self / her angle, sample in hand)
+- Best Choice Products: 15% — 1-click pre-approved, unactioned
+- STORKING: paid collab pending Devin reply (rate card sent Dec 4 — follow up Dec 8 if silent)
+- HOROW: pending brief from Duck@winfluenceagency.com
+- Nanoleaf, Riley Home, Campaign Logos: NEW unactioned (evaluate via Impact dashboard)
+- SmartWings: 8% regular program (BF promo expired Nov 30 — evaluate regular program via Impact dashboard)
+
+**CJ Affiliate:**
+- AliExpress (CID 7711902): dormancy **DAY 68/90** — **22 DAYS TO DEC 30 PERMANENT EXPIRY** (CRITICAL: log in to publishers.cj.com and generate 1+ click to reset dormancy)
+
+**Awin:**
+- Rewarx: 50% — **DAY 83 IAN-BLOCKED** (highest rate in portfolio; accept Advertiser ID 129153 via Awin browser dashboard)
+- Homary: $96/sale — **DAY 70 IAN-BLOCKED** (complete Awin express signup + share affiliate ID with Lauren at affiliate@homary.com)
+- Big Wall Decor US: **DAY 20 pending** (ON-NICHE ~10%, $400 AOV, holiday bonus active)
+- Promeed (HerbalRX 100833/Tribesigns/SimpleProject 99013/OKUN/CozySpiritStudio): various pending (accept ON-NICHE via Awin browser dashboard)
+- FED Fitness US, CICYBELL, HealSend, Everblog US: OFF-NICHE — pending IAN decline via Awin browser dashboard
+
+**goldenhomeproject.com**: 5xx server errors **DAY 11** (thread 1a2181e8f114665d) + 404 errors **DAY 19** (thread 1a1f2e8063f1df6d) — both blocking Google indexing during Christmas peak traffic
+
+**High-AOV Opportunity Scan (Dec 6 — built on Strategy & Outreach 3 new content slots):**
+- **Kitchen Cabinet Bow Hack** ($8-14 velvet bow set, TikTok confirmed viral "every stylish kitchen this season" per LivingEtc/AOL/Homes&Gardens, zero GHP kitchen Christmas coverage, Gater DAY 50 open window, `goldenhomep0a-20` Amazon 4-8%)
+- **Christmas Bathroom Holiday Swap** ($12-18 holiday hand towels + $10-14 pine candle = under $30, Ideal Home UK "this year's surprise festive hit," zero GHP bathroom Christmas coverage, `goldenhomep0a-20`)
+- **Kitchen Window Tension Rod Garland Hack** ($6-10 tension rod + $12-16 garland = under $25, Ideal Home "goes viral every year," renter-safe zero drilling, pairs with cabinet bow as "2 kitchen things $25 total" arc, `goldenhomep0a-20`)
+- Dreame robot vacuum ($200-800 AOV, 5%+ = $10-40/sale, #1 Christmas gift, ZERO TRACKING LINKS DAY 19)
+- Mamma Mia couch cover ($45 AOV, $13.23/sale at 24-30%, DAY 91 UNBREAKABLE)
+- Syruvia syrups + kitchen accessories ($29-80 AOV, 20%, DAY 39 ZERO LINKS)
+
+**Priority content stack (Dec 6):**
+1. 🚨🚨🚨 Mamma Mia couch cover DAY 91 — Christmas 19 DAYS, $13.23/sale, Trend Scout Dec 4+5 signal confirmed
+2. 🚨🚨🚨 Dreame/YEEDI robot vacuum — build Impact tracking links + script Christmas gift content (~13 effective days left)
+3. 🚨🚨 Syruvia DAY 39 — candle warmer/dividers/rice dispenser, 20%, ~$226.20 forfeited
+4. 🚨🚨 Audible $20 — 9-day deadline (Dec 15), reading nook / holiday gift angle
+5. 🎀 Kitchen Cabinet Bow Hack — TikTok viral LivingEtc/AOL confirmed, under $14, Gater DAY 50 open
+6. 🛁 Christmas Bathroom Holiday Swap — "surprise festive hit," under $30, zero competitor
+7. 🪟 Kitchen Window Tension Rod Garland Hack — Ideal Home "goes viral every year," under $25, renter-safe
+
+**IAN PRIORITY ACTION LIST (Dec 6 Affiliate Optimizer 10am — ranked by urgency):**
+  1. 🚨🚨🚨 Dreame: build Impact tracking link NOW (DAY 19, $200-800 AOV, 5%+, robot vacuums = #1 Christmas gift, ~13 effective shipping days — Dec 20-22 cutoff)
+  2. 🚨🚨🚨 Mamma Mia: Content Engine script (DAY 91, $13.23/sale, Christmas 19 DAYS — skirted sofa hook; also kitchen cabinet bow crossover angle available for Dec 6+ window)
+  3. 🚨🚨 Merch on Demand +3%: opt-in at Associates Central by Dec 12 (goldenhomep0a-20 — costs nothing, 6 DAYS LEFT)
+  4. 🚨🚨 Amazon Audible $20/signup: script content NOW (expires Dec 15 — 9 DAYS, reading nook / home office / holiday gift angle, 8× typical commission)
+  5. 🚨🚨 Syruvia: build Impact tracking link (DAY 39, 20%, ~$226.20 total forfeited; candle warmer + drawer dividers)
+  6. 🚨 CJ AliExpress dormancy: log into publishers.cj.com (DAY 68/90, 22 days to Dec 30 PERMANENT EXPIRY)
+  7. 🚨 goldenhomeproject.com: fix 5xx (DAY 11, thread 1a2181e8f114665d) + 404 (DAY 19, thread 1a1f2e8063f1df6d) — blocking Christmas SEO traffic
+  8. 🚨 YEEDI: build Impact tracking link (DAY 35, robot vacuum, same effective shipping window as Dreame)
+  9. STORKING: await Devin reply; follow up Dec 8 if silent (rate card sent Dec 4: $200 Reel / $150 Photos / $300 Bundle)
+  10. Best Choice Products: click Join via Impact dashboard (1-click pre-approved, 15%)
+  11. Rewarx: accept Advertiser ID 129153 via Awin browser dashboard (DAY 83, 50% — highest rate in portfolio)
+  12. Big Wall Decor US: accept via Awin browser dashboard (DAY 20 pending, ~10%, $400 AOV, holiday bonus)
+  13. Homary: complete Awin express signup + send affiliate ID to Lauren (DAY 70, $96/sale)
+  14. Awin: accept OKUN (ON-NICHE home improvement), SimpleProject 99013 (eco-friendly bathroom ON-NICHE), CozySpiritStudio, Tribesigns
+  15. Awin: decline FED Fitness US, CICYBELL, HealSend, Everblog US (all off-niche — via Awin browser dashboard only)
+  16. Impact: evaluate Nanoleaf, Riley Home, Campaign Logos, Chime Mattress (ID 56440), SmartWings regular 8% program
+  17. Content Engine: script Kitchen Cabinet Bow Hack (TikTok viral, Gater DAY 50, under $14) — Dec 6 priority window
+  18. Content Engine: script Christmas Bathroom Holiday Swap (under $30, zero competitor, Dec peak) + Kitchen Window Tension Rod Garland Hack (under $25, renter-safe)
+  19. Amazon Prime Video $6 bounty (no opt-in, through Jan 31): place in any home theater / Christmas movie night content
+  20. NOVO BANKING: 2 security alerts + Golden Anesthesia invoice — review Novo dashboard URGENTLY (not GHP, logged Dec 5 Email Monitor)
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 6, Affiliate Optimizer 10am):**
+- Inbox CLEAN per post-Strategy Gmail scan (newer_than:1d returned 0 results). No new non-GHP emails. All prior Novo banking threads (new device login ×2, device confirmation, Golden Anesthesia PLLC Invoice #0001) already logged Dec 5. No action needed.
+
+**LESSONS LEARNED (Dec 6):**
+- Dreame + YEEDI pattern: now DAY 19 and DAY 35 "active Impact program, zero tracking links." Christmas shipping cutoff for major carriers is Dec 20-22. Only ~13 effective affiliate days remain. The tracking links take minutes to build in the Impact dashboard — no new content required initially. This is the single biggest fixable revenue gap in the entire portfolio.
+- Kitchen Cabinet Bow Hack represents a new content arc: a $14 single-product renter-safe transformation that pairs with the Kitchen Window Garland Hack ($25 total "2 kitchen things") for high affiliate density per post. This "pairing arc" format (2 related hacks = 2 Amazon links, 1 Reel each) should be used as a template for future low-AOV product clusters.
+- CJ AliExpress dormancy counter at DAY 68 of 90 is now inside the final-month window. Any day without a click advances the permanent expiry clock. A single login to publishers.cj.com to generate a click costs under 2 minutes and resets the counter.
