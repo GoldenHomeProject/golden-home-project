@@ -10947,11 +10947,12 @@
     "image_path": "social/pinterest/problem_fix-2026-11-17.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/problem_fix-2026-11-17.png",
     "queued_at": "2026-11-17T11:20:51.388441Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "problem_fix",
     "variant": "B",
-    "guide": null
+    "guide": null,
+    "posted_at": "2026-12-07T02:16:25Z"
   },
   {
     "id": "pin-2026-11-18-B08J8H7BQG",
