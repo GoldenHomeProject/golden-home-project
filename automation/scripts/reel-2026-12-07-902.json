@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-12-07T22:24:13.271805Z",
+  "date": "2026-12-07",
+  "seq": 902,
+  "source": "repurpose",
+  "hook": "The $35 piece doing more than the $28 caddy.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Syrup bottles standing loose on a counter leaving faint sticky rings behind",
+      "on_screen_text": "The thing nobody talks about",
+      "voiceover": "Nobody shows the sticky rings these syrup bottles leave on the counter."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a 2-tier chrome sliding basket organizer being pulled out independently from a cabinet",
+      "on_screen_text": "2-Tier Sliding Basket \u2014 $34.97",
+      "voiceover": "This is built for under-sink cabinets, but it's the exact right shape for syrup bottles."
+    },
+    {
+      "n": 3,
+      "duration_sec": 3,
+      "visual_prompt": "Hand pulling the back tier out to grab a bottle without disturbing the front tier",
+      "on_screen_text": "Pulls out independently",
+      "voiceover": "Two sliding tiers mean you reach the back bottle without knocking over the front ones."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Before and after split screen: counter with three visible bottles vs counter with zero bottles",
+      "on_screen_text": "3 bottles on the counter \u2192 0",
+      "voiceover": "This is the single most expensive piece in the whole setup, and it's doing the most visual work."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Hand closing the cabinet door on the fully loaded sliding basket, counter now clear",
+      "on_screen_text": "Counter space: reclaimed",
+      "voiceover": "It's the difference between a counter with bottles on it and a counter with none."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Text card with price comparison, caddy $28 vs basket $34.97",
+      "on_screen_text": "This costs more than the caddy. It matters more.",
+      "voiceover": "Full breakdown of every piece is linked below."
+    }
+  ],
+  "caption": "The $28 caddy gets all the attention but the piece actually clearing your counter costs $34.97 and isn't even sold as a coffee product. Full price-per-piece list on the blog.",
+  "hashtags": [
+    "#coffeebar",
+    "#syruvia",
+    "#cabinetorganization",
+    "#amazonhomefinds",
+    "#kitchenhacks",
+    "#coffeestation",
+    "#underthesink"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-07T22:24:13.272017Z",
+  "date": "2026-12-07",
+  "seq": 905,
+  "source": "repurpose",
+  "hook": "Cheapest real coffee bar: $34, not $28, not $100.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Text card listing all five pieces with prices crossed out one by one until two remain",
+      "on_screen_text": "$100 setup \u2192 what can you skip?",
+      "voiceover": "The full cafe coffee bar look runs about a hundred dollars across five pieces. Here's the cut-down version."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Crossing out the sliding basket organizer, $34.97, on a price list graphic",
+      "on_screen_text": "Skip: sliding basket ($34.97)",
+      "voiceover": "Skip the sliding basket organizer \u2014 thirty-five dollars saved, bottles just go back in the cabinet."
+    },
+    {
+      "n": 3,
+      "duration_sec": 3,
+      "visual_prompt": "Crossing out the 33-piece utensil set, $19.99",
+      "on_screen_text": "Skip: utensil crock ($19.99)",
+      "voiceover": "Skip the utensil crock too \u2014 it's purely photo staging, not function."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Hand placing sorted bins into a cabinet and sticking adhesive hooks on the wall, the two remaining items",
+      "on_screen_text": "Keep: bins ($13.99) + hooks ($19.99)",
+      "voiceover": "What's left is the storage bins and the wall hooks \u2014 about thirty-four dollars total."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Finished minimal coffee station: pods sorted, mugs hung, no bottle rack, no utensil crock",
+      "on_screen_text": "Core look: $33.98",
+      "voiceover": "That gets you the core pod-organization and mug-display look without the extras."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Text card comparing three budget tiers: $28, $34, $97",
+      "on_screen_text": "Pick your price point",
+      "voiceover": "Full breakdown of all three price points is on the blog."
+    }
+  ],
+  "caption": "You don't have to spend $97 to get this look. If you're working with a tighter budget, the bins and the wall hooks alone get you most of the visual payoff for about $34. Full math on the blog.",
+  "hashtags": [
+    "#budgetorganization",
+    "#coffeebar",
+    "#amazonfinds",
+    "#dormroomideas",
+    "#smallspaceliving",
+    "#kitchenorganization"
+  ]
+}

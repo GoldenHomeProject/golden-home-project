@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-12-07T22:24:13.271950Z",
+  "date": "2026-12-07",
+  "seq": 904,
+  "source": "repurpose",
+  "hook": "Skip the caddy, buy the $11 scale first.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Scooping coffee grounds with a plastic scoop, visibly eyeballing the amount",
+      "on_screen_text": "Guessing with a scoop",
+      "voiceover": "None of the organizing pieces in a coffee bar change how the coffee actually tastes."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Amazon Basics Digital Kitchen Scale on the counter, carafe placed on top, display reading zero after tare",
+      "on_screen_text": "Amazon Basics Digital Scale \u2014 $11.14",
+      "voiceover": "This eleven dollar scale has a tare function that zeros out the carafe before you add grounds."
+    },
+    {
+      "n": 3,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of LCD display switching from grams to ounces",
+      "on_screen_text": "4.7 stars, 120,509 ratings",
+      "voiceover": "It's got more total reviews than the other four products in this breakdown combined."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Pour-over setup with filter and grounds being weighed precisely before hot water is added",
+      "on_screen_text": "Weight, not guesswork",
+      "voiceover": "Coffee-to-water ratio by weight is the difference between consistently good coffee and guessing."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Side-by-side: styled caddy and mug wall vs the plain scale sitting next to the machine",
+      "on_screen_text": "Cheapest item here. Biggest upgrade.",
+      "voiceover": "It's the cheapest thing on the list, so skipping it saves you the least money relative to what it improves."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Text card: full price breakdown, blog post preview on a phone",
+      "on_screen_text": "Full list in bio",
+      "voiceover": "If you actually brew, start here, then build the rest of the station around it."
+    }
+  ],
+  "caption": "Everyone's styling the counter before they fix the coffee. If you brew pour-over or French press, the $11.14 scale changes more than the $28 caddy ever will. Full breakdown on the blog.",
+  "hashtags": [
+    "#pourovercoffee",
+    "#coffeescale",
+    "#homebarista",
+    "#coffeegear",
+    "#amazonbasics",
+    "#coffeebar",
+    "#frenchpress"
+  ]
+}

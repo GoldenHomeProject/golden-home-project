@@ -11984,5 +11984,92 @@
     "keyword": "YANKEE",
     "queued_at": "2026-12-07T20:25:21.974553Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_repurpose_2026-12-07_901",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-901.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "I bought the $28 caddy everyone's been posting. It's real, it works, and it's also not the whole story. Broke down what the full cafe-style counter actually costs, piece by piece, with review counts so you're not guessing. Link in bio for the full list.",
+    "hashtags": [
+      "#coffeebarmakeover",
+      "#coffeestationideas",
+      "#amazonfinds",
+      "#kitchenorganization",
+      "#rentalfriendly",
+      "#coffeecorner"
+    ],
+    "hook": "That $28 coffee bar caddy? It's missing $72 of pieces."
+  },
+  {
+    "name": "reel_repurpose_2026-12-07_902",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-902.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The $28 caddy gets all the attention but the piece actually clearing your counter costs $34.97 and isn't even sold as a coffee product. Full price-per-piece list on the blog.",
+    "hashtags": [
+      "#coffeebar",
+      "#syruvia",
+      "#cabinetorganization",
+      "#amazonhomefinds",
+      "#kitchenhacks",
+      "#coffeestation",
+      "#underthesink"
+    ],
+    "hook": "The $35 piece doing more than the $28 caddy."
+  },
+  {
+    "name": "reel_repurpose_2026-12-07_903",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-903.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "You do not need a drill for the mug wall. This adhesive hook set has 50,463 ratings holding at 4.4 stars, which is a bigger flex than any star rating alone. Full coffee bar cost breakdown linked in bio.",
+    "hashtags": [
+      "#renterfriendly",
+      "#nodrill",
+      "#apartmenttherapy",
+      "#coffeebar",
+      "#amazonfinds",
+      "#smallkitchenideas"
+    ],
+    "hook": "Mug wall for $19.99, zero drill holes, rental-safe."
+  },
+  {
+    "name": "reel_repurpose_2026-12-07_904",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-904.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Everyone's styling the counter before they fix the coffee. If you brew pour-over or French press, the $11.14 scale changes more than the $28 caddy ever will. Full breakdown on the blog.",
+    "hashtags": [
+      "#pourovercoffee",
+      "#coffeescale",
+      "#homebarista",
+      "#coffeegear",
+      "#amazonbasics",
+      "#coffeebar",
+      "#frenchpress"
+    ],
+    "hook": "Skip the caddy, buy the $11 scale first."
+  },
+  {
+    "name": "reel_repurpose_2026-12-07_905",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-905.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "You don't have to spend $97 to get this look. If you're working with a tighter budget, the bins and the wall hooks alone get you most of the visual payoff for about $34. Full math on the blog.",
+    "hashtags": [
+      "#budgetorganization",
+      "#coffeebar",
+      "#amazonfinds",
+      "#dormroomideas",
+      "#smallspaceliving",
+      "#kitchenorganization"
+    ],
+    "hook": "Cheapest real coffee bar: $34, not $28, not $100."
   }
 ]

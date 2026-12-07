@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-07T22:24:13.271887Z",
+  "date": "2026-12-07",
+  "seq": 903,
+  "source": "repurpose",
+  "hook": "Mug wall for $19.99, zero drill holes, rental-safe.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Renter standing in a rental kitchen looking at a bare wall near the coffee maker, hesitant",
+      "on_screen_text": "Want the mug wall but can't drill?",
+      "voiceover": "The lined-up mug wall is the most copied part of these coffee bar photos \u2014 and the one renters assume they can't have."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Package reveal: EUDELE adhesive shower caddy set, 5-pack, rustproof hooks and small shelf",
+      "on_screen_text": "EUDELE Adhesive Caddy \u2014 $19.99 for 5",
+      "voiceover": "This is sold as a shower caddy, but it's just an adhesive hook-and-shelf set, no screws, no anchors."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Adhesive strip pressed firmly onto the wall, held for the recommended time, then a hook clicked on",
+      "on_screen_text": "4.4 stars, 50,463 ratings",
+      "voiceover": "Fifty thousand people have mounted this somewhere and reported back, and it held at 4.4 stars."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Mugs hung handle-out in a neat row under the mounted hooks, small shelf above holding saucers",
+      "on_screen_text": "Mugs hung handle-out, cafe style",
+      "voiceover": "Mounted at counter height, the hooks hang mugs handle-out and the shelf holds your saucers."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Text overlay showing math: 5 hooks, use 2, repurpose 3 elsewhere in the apartment",
+      "on_screen_text": "Cost per mug rail: ~$4-8",
+      "voiceover": "You get five units for twenty dollars \u2014 use two near the coffee station, repurpose the rest."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Final wide shot of the styled coffee bar with the mug wall as the centerpiece",
+      "on_screen_text": "No drill. No deposit risk.",
+      "voiceover": "Full list of what else goes into this look is on the blog."
+    }
+  ],
+  "caption": "You do not need a drill for the mug wall. This adhesive hook set has 50,463 ratings holding at 4.4 stars, which is a bigger flex than any star rating alone. Full coffee bar cost breakdown linked in bio.",
+  "hashtags": [
+    "#renterfriendly",
+    "#nodrill",
+    "#apartmenttherapy",
+    "#coffeebar",
+    "#amazonfinds",
+    "#smallkitchenideas"
+  ]
+}

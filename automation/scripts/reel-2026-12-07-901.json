@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-07T22:24:13.271562Z",
+  "date": "2026-12-07",
+  "seq": 901,
+  "source": "repurpose",
+  "hook": "That $28 coffee bar caddy? It's missing $72 of pieces.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up pan across a cluttered counter: loose K-cups, three half-empty syrup bottles, mismatched mugs stacked",
+      "on_screen_text": "POV: you bought the $28 caddy",
+      "voiceover": "I bought the viral $28 coffee bar caddy thinking it would fix this."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "The Syruvia caddy sitting on the counter, pods and gadgets neat inside it, but bottles and mugs still scattered around it",
+      "on_screen_text": "Caddy: $28 \u2014 solves ONE problem",
+      "voiceover": "It holds pods and gadgets. That's it. The syrup and the mugs are still a mess."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand sliding syrup bottles into a 2-tier chrome sliding basket organizer mounted inside a cabinet",
+      "on_screen_text": "+ $34.97 sliding basket",
+      "voiceover": "A 2-tier sliding basket gets the bottles off the counter completely for $34.97."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Adhesive hooks pressed onto a kitchen wall, no drill in sight, mugs hung handle-out cafe style",
+      "on_screen_text": "+ $19.99 no-drill mug wall",
+      "voiceover": "Adhesive hooks hang the mugs cafe-style, no drill, and 50,000-plus ratings back it up."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Hand tucking small labeled bins into a cabinet, pods in one, sugar packets in another",
+      "on_screen_text": "+ $13.99 sorted bins",
+      "voiceover": "Sorted bins keep the pods and sugar packets from pooling in a drawer."
+    },
+    {
+      "n": 6,
+      "duration_sec": 4,
+      "visual_prompt": "Wide shot of the finished styled coffee bar with a price tally overlay stacking up on screen",
+      "on_screen_text": "Real total: $96.95",
+      "voiceover": "Add it up and the real look runs about ninety-seven dollars, not twenty-eight."
+    },
+    {
+      "n": 7,
+      "duration_sec": 3,
+      "visual_prompt": "Text card on a clean background, blog post title visible on a phone screen",
+      "on_screen_text": "Full breakdown on the blog",
+      "voiceover": "The full price-per-piece breakdown is on the blog, link's in bio."
+    }
+  ],
+  "caption": "I bought the $28 caddy everyone's been posting. It's real, it works, and it's also not the whole story. Broke down what the full cafe-style counter actually costs, piece by piece, with review counts so you're not guessing. Link in bio for the full list.",
+  "hashtags": [
+    "#coffeebarmakeover",
+    "#coffeestationideas",
+    "#amazonfinds",
+    "#kitchenorganization",
+    "#rentalfriendly",
+    "#coffeecorner"
+  ]
+}
