@@ -12650,7 +12650,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-06-B082SHCSH6-gift.png",
     "queued_at": "2026-12-06T11:12:11.421113Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "searoomy burrito tortilla blanket, funny",
@@ -12658,7 +12658,8 @@
     "recharted": false,
     "variant": "B",
     "layout": "spotlight",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-07T02:15:26Z"
   },
   {
     "id": "pin-2026-12-06-B0CQVWW5QK",
