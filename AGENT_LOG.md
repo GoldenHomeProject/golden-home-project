@@ -7304,3 +7304,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-07-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop buying candles that vanish in a week. | scene: That one wall above the couch is still bare | scene: You start dinner before leaving for work, not afte
+
+## 2026-12-07T20:25:21Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0F3DQSZKT (Yankee Candle MidSummer's Night Scented )
+**Changed:** social/carousels/2026-12-07-B0F3DQSZKT/slide-1.png, social/carousels/2026-12-07-B0F3DQSZKT/slide-2.png, social/carousels/2026-12-07-B0F3DQSZKT/slide-3.png, social/carousels/2026-12-07-B0F3DQSZKT/slide-4.png, social/carousels/2026-12-07-B0F3DQSZKT/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0F3DQSZKT carousel.
