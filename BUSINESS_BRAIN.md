@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-07 (Strategy & Outreach 9am)
+# Last updated: 2026-12-07 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -7209,3 +7209,63 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 
 **FOR MARKETING DEPT / IAN — not GHP (Dec 7, Strategy & Outreach 9am):**
 - Email Monitor Dec 7 13:00 UTC confirmed inbox CLEAN — 0 new emails since Dec 6 scan. No non-GHP emails. No new Novo banking threads. No action needed beyond prior logged items.
+
+### December 2026 Affiliate Updates Dec 7 (updated 2026-12-07 Affiliate Optimizer 10am):
+- **GMAIL POST-STRATEGY SCAN (Dec 7 Affiliate Optimizer 10am):** Direct Gmail audit since Strategy & Outreach 14:00 UTC Dec 7. `in:inbox newer_than:1d` → 0 results — inbox COMPLETELY CLEAN. Zero new affiliate/brand emails, zero commission change notices, zero platform invitations, zero partnership replies. Inbox clean through 15:00 UTC Dec 7.
+- **NOTE — Dec 6 Affiliate Optimizer gap:** No Dec 6 Affiliate Optimizer entry in AGENT_LOG (not found in last-50-entries scan). Day counters advanced +2 from Dec 5 Affiliate Optimizer baseline.
+- **AMAZON goldenhomep0a-20 ACTIVE (Christmas 18 DAYS / ~12 effective shipping days):**
+  - 🚨🚨 Merch on Demand +3% (Dec 5–15 promotion) — **opt-in by Dec 12 = 5 DAYS** at Associates Central goldenhomep0a-20
+  - 🚨🚨 Audible $20 bounty — expires **Dec 15 = 8 DAYS** (Bookshelf-as-Mantel/reading nook/home office content is natural triple tie-in)
+  - Prime Video $6 bounty — through Jan 31, no opt-in needed
+  - Prime $12/signup — through Dec 31
+  - Subscribe & Save $0.25/signup — always active
+  - goldenhomep06-20 OFFICIALLY CLOSED Nov 29; goldenhomep0a-20 is ONLY active tag
+- **IMPACT.COM AUDIT (Dec 7):** No new email invitations (inbox clean). Status:
+  - Mamma Mia 24-30% — **DAY 92 UNBREAKABLE** ($13.23/sale, Christmas peak, skirted sofa = freshest angle, every day without a link is highest-commission opportunity in portfolio forfeited)
+  - Syruvia 20% — **DAY 40 ZERO LINKS** (~$232.00 TOTAL FORFEITED at $5.80/day — $5.80 more added today)
+  - Dreame 5%+ — **DAY 20 ZERO TRACKING LINKS** ($200-800 AOV, #1 Christmas gift category, ~12 effective days to Dec 20-22 shipping cutoff; mirrors SmartWings BF miss)
+  - YEEDI — DAY 35 zero links
+  - Promeed 12% — DAY 60 overdue (silk pillowcase/CoolRest, sample SAMPLE-IAN-COOL3-2026 in hand)
+  - Best Choice 15% — 1-click pre-approved, unjoined since April
+  - SmartWings regular 8% — BF promo expired Nov 30, regular program unevaluated
+  - STORKING paid collab — awaiting Devin reply; **Strategy & Outreach Dec 8 to follow up if still silent**
+  - HOROW paid collab — awaiting Duck@winfluenceagency.com campaign brief
+  - Nanoleaf / Riley Home / Campaign Logos — NEW, unactioned
+- **CJ AFFILIATE AUDIT (Dec 7) — DORMANCY DAY 69/90:** AliExpress (CID 7711902). **21 days to Dec 30 PERMANENT EXPIRY.** Any CJ commission before Dec 30 reactivates the account. Advertiser relationship preserved. Content Engine embedding AliExpress links in scripts — IAN log in to verify.
+- **AWIN AUDIT (Dec 7):**
+  - Rewarx 50% recurring — **DAY 84 IAN-BLOCKED** (highest commission in portfolio, every day = permanent recurring revenue loss)
+  - Homary $96/sale — **DAY 71 IAN-BLOCKED**
+  - Big Wall Decor US — **DAY 21 pending** IAN acceptance (ON-NICHE ~10%, $400 AOV, holiday bonus active)
+  - Promeed HerbalRX / Tribesigns / SimpleProject / OKUN / CozySpiritStudio — all pending IAN browser accept
+- **WEBSITE STATUS:** goldenhomeproject.com 5xx server errors **DAY 12** (thread 1a2181e8f114665d) + 404 errors **DAY 20** (thread 1a1f2e8063f1df6d) — both blocking Google indexing during Christmas peak traffic window. CRITICAL — fix immediately.
+- **HIGH-AOV OPPORTUNITY SCAN (Dec 7, Christmas 18 DAYS):**
+  - **Robot vacuums ($100-350):** Dreame DAY 20 zero tracking links — ACTIVE 5%+ program, $200-800 AOV × 5% = $10-40/sale, zero revenue captured during #1 Christmas gift season. Dec 20-22 shipping cutoff = effective window closing. IAN: Impact dashboard → Dreame → build deep links TODAY.
+  - **Air purifiers ($50-150):** Amazon fallback goldenhomep0a-20 — Winix A231 ($99, 4%), Levoit Core 300 ($89, 4%). No new platform partners.
+  - **Silk/linen bedding ($40-80):** Syruvia 20% DAY 40 zero links — $232.00 forfeited. Christmas gifting peak is now. Every day = $5.80 more forfeited.
+  - **Standing desk/home office:** Tribesigns Awin pending IAN accept.
+  - **Kitchen appliances ($30-120):** Syruvia 20% (bamboo drawer dividers $12-22, rice dispenser $28-40, candle warmer $29) — all zero content. Christmas kitchen content spike live now.
+  - **Smart home ($20-80):** Amazon goldenhomep0a-20 fallback. Dreame robot vac = highest-AOV smart home product with active program.
+- **NEW CONTENT SLOTS FROM STRATEGY & OUTREACH DEC 7 (all zero GHP, zero competitor, Gater DAY 51):**
+  1. 🍽️ Christmas Dining Table Wrapping Paper Tablecloth Hack — $18-22, multi-source TikTok/Pinterest/Instagram viral, zero GHP dining table coverage
+  2. 📚 Bookshelf-as-Mantel Christmas Garland ("Renter's Fireplace") — $22-28 pre-lit faux garland, H&G + Ideal Home confirmed, zero GHP bookshelf coverage, Audible $20 triple tie-in
+  3. ✨ Overhead Floating Dining Garland — $24-28 garland + Command hooks, pairs with wrapping paper as "$46 dining arc"
+- **LESSONS LEARNED (Dec 7):** Bookshelf-as-Mantel content (Audible $20 triple tie-in) must be scripted by Dec 10 at the latest to allow rendering + posting before Audible $20 expires Dec 15. Pairing two dining hacks into a "$46 total dining room transformation" arc increases average order value per post.
+- **CONTENT PRIORITY STACK (Dec 7):**
+  1. 🏆 Mamma Mia skirted sofa — DAY 92, highest commission, Christmas peak NOW
+  2. 🤖 Dreame robot vac — DAY 20 zero links, $200-800 AOV, Dec 20-22 shipping cutoff
+  3. 📚 Bookshelf-as-Mantel Garland — Audible $20 tie-in, expires Dec 15 (8 days)
+  4. 🍽️ Christmas Dining Table Wrapping Paper Hack — TikTok/Pinterest viral, zero competitor
+  5. ✨ Overhead Floating Dining Garland — pairs with #4 as $46 dining arc
+  6. 💊 Syruvia 20% kitchen content — DAY 40 zero links, $232 forfeited
+- **IAN PRIORITY ACTION LIST (Dec 7, Affiliate Optimizer — ranked by urgency/revenue):**
+  1. 🚨🚨 **MERCH ON DEMAND +3% — opt-in by Dec 12 (5 DAYS)** at Associates Central goldenhomep0a-20
+  2. 🚨🚨 **Build Audible $20 content / Bookshelf-as-Mantel** — expires Dec 15 (8 DAYS); natural tie-in with Dec 7 bookshelf garland trend slot
+  3. 🚨🚨 **Impact dashboard → Dreame → build tracking links NOW** — DAY 20 zero links, $200-800 AOV, ~12 effective days to Dec 20-22 shipping cutoff
+  4. 🚨🚨 **STORKING follow up Dec 8 (TOMORROW)** if Devin still silent — Strategy & Outreach agent handles Dec 8 email scan
+  5. 🚨 **Fix goldenhomeproject.com 5xx errors** — DAY 12 blocking Google indexing during Christmas peak
+  6. 🚨 **CJ AliExpress — log in by Dec 30** (21 days) or account permanently expires; any commission reactivates
+  7. 🚨 **Awin browser login** — accept Big Wall Decor US (DAY 21, holiday bonus active), Rewarx (DAY 84, 50%), Homary (DAY 71, $96/sale), Tribesigns/SimpleProject/OKUN/CozySpiritStudio
+  8. **Mamma Mia skirted sofa content** — DAY 92 UNBREAKABLE, Christmas peak
+  9. **Impact → Best Choice Products** — 1-click pre-approved 15%, unjoined since April
+  10. **Impact → Promeed** — DAY 60, silk pillowcase sample in hand, verify tracking links (12% vs 4% Amazon)
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 7 Affiliate Optimizer 10am):** Inbox completely clean — no non-GHP emails to log.
