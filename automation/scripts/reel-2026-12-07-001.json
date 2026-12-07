@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-07T17:50:32.817612Z",
+  "date": "2026-12-07",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop buying candles that vanish in a week.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand lifting the lid off a nearly empty candle jar on a living room side table, low wax visible at the bottom",
+      "on_screen_text": "Stop buying candles that vanish",
+      "voiceover": "Stop buying candles that disappear in a week."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a small thin candle jar with just a sliver of wax left next to a lighter on a coffee table",
+      "on_screen_text": "Thin jars burn out fast",
+      "voiceover": "Smaller candles look like a deal, but the wax burns down fast and the scent fades before you're even halfway through."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand placing a large 22oz candle jar on a cozy living room shelf next to books and a lamp, warm evening light",
+      "on_screen_text": "22oz jar, up to 150 hours",
+      "voiceover": "This one's a 22 ounce jar built for up to 150 hours of burn time, with a scent strong enough to fill the whole room."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a lit candle flame on the shelf with soft bokeh of a cozy room in the background",
+      "on_screen_text": "4.6 stars, thousands of reviews",
+      "voiceover": "It's sitting at four point six stars from around two thousand five hundred reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Wide shot of the candle glowing on a living room shelf at dusk, room softly lit, cozy atmosphere",
+      "on_screen_text": "Comment YANKEE for the link",
+      "voiceover": "One jar, weeks of scent, still under twenty dollars. Comment YANKEE and I'll send the link."
+    }
+  ],
+  "caption": "Stop buying candles that vanish in a week.\n\nSmaller candles look like a deal until the wax disappears after a handful of nights. Thin jars burn fast and the scent fades before the candle is even half gone, so you end up restocking constantly.\n\nThe Yankee Candle MidSummer's Night comes in a 22oz large jar built for up to 150 hours of burn time, so the room-filling scent sticks around instead of quitting early. It holds 4.6 stars across roughly 2,500 reviews.\n\nOne jar covers weeks of actual use instead of days, and it stays under $20.\n\nComment YANKEE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Yankee Candle MidSummer's Night comes in a 22oz large jar built for up to 150 hours of burn time, so the room-filling scent sticks around instead of quitting early. It holds 4.6 stars across rough",
+  "affiliate_strategy": {
+    "primary_product": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-",
+    "dm_keyword": "YANKEE",
+    "amazon_asin": "B0F3DQSZKT",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0F3DQSZKT?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

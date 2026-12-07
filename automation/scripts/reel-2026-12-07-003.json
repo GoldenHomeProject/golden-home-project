@@ -1,0 +1,63 @@
+{
+  "created_at": "2026-12-07T17:50:32.841411Z",
+  "date": "2026-12-07",
+  "seq": 3,
+  "hook_category": "scene",
+  "hook": "You start dinner before leaving for work, not after.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Hands setting a stainless steel oval slow cooker on a kitchen counter in early morning light, coat and keys visible nearby by the door",
+      "on_screen_text": "Dinner starts before you leave",
+      "voiceover": "You start dinner before leaving for work, not after."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of hands placing raw vegetables and a cut of meat into the stainless steel oval insert on the counter",
+      "on_screen_text": "No stove to watch all day",
+      "voiceover": "No one's home to stir a pot or watch a timer all day."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand turning the manual dial on the slow cooker to the high or low setting, lid on, steam faintly visible at the seam",
+      "on_screen_text": "Just high or low, then go",
+      "voiceover": "The oval stainless cooker just has two settings, high or low, then you're out the door."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Wide shot of a dinner table with several full plates being served from the same stainless steel oval cooker, multiple people seated",
+      "on_screen_text": "Big enough for a full table",
+      "voiceover": "It holds enough for eight or more, so dinner is ready for everyone when you're home."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand lifting the lid off the stainless steel oval slow cooker on the counter, steam rising, kitchen in evening light",
+      "on_screen_text": "Comment CROCK for the link",
+      "voiceover": "Comment CROCK and I'll send the link."
+    }
+  ],
+  "caption": "You start dinner before leaving for work, not after.\n\nWeekday mornings are already tight, and by six at night nobody wants to stand over a stove. Most dinners need someone home to watch them, stir them, or time them right.\n\nThis oval stainless steel slow cooker just has a manual high or low setting, so you load it before leaving and walk away. At a 7-quart size it holds enough for 8 or more people, and it's rated 4.6 stars across over 63,000 reviews.\n\nDinner is ready when you walk back in, no stove to babysit, and it sits under $50.\n\nComment CROCK and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#kitchenupgrade",
+    "#smallkitchenstorage",
+    "#kitchenorganization"
+  ],
+  "specific_falsifiable_detail": "This oval stainless steel slow cooker just has a manual high or low setting, so you load it before leaving and walk away. At a 7-quart size it holds enough for 8 or more people, and it's rated 4.6 sta",
+  "affiliate_strategy": {
+    "primary_product": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings",
+    "dm_keyword": "CROCK",
+    "amazon_asin": "B003OAJGJO",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B003OAJGJO?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B003OAJGJO?tag=goldenhomep0a-20"
+  }
+}

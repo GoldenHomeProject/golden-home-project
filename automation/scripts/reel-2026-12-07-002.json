@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-07T17:50:32.829785Z",
+  "date": "2026-12-07",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "That one wall above the couch is still bare",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A living room wall above a couch, bare and unadorned, soft natural light coming through a nearby window",
+      "on_screen_text": "This wall is still bare",
+      "voiceover": "That one wall above the couch is still bare."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand scrolling through dozens of photos on a phone screen while sitting on a couch",
+      "on_screen_text": "Hundreds of photos, none on the wall",
+      "voiceover": "Phones fill up with photos that never make it onto a wall, because finding a frame that fits feels like its own project."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands placing a printed photo into an 11x14 picture frame on a table",
+      "on_screen_text": "One frame, already the right size",
+      "voiceover": "The upsimples 11x14 frame is already sized for a standard print, so there's no measuring or guessing."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A hand holding the filled frame up against the blank wall to check placement",
+      "on_screen_text": "Over 41,000 reviews, 4.5 stars",
+      "voiceover": "It's rated 4.5 stars across more than 41,000 reviews, so it's a safe pick for a simple wall fix."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "The frame now hanging on the wall above the couch, photo visible, room looking more finished",
+      "on_screen_text": "Comment UPSIMPLES for the link",
+      "voiceover": "That empty spot finally has something in it, for well under ten dollars. Comment UPSIMPLES and I'll send the link."
+    }
+  ],
+  "caption": "That one wall above the couch is still bare\n\nPhones fill up with hundreds of photos that never make it onto a wall. Printing one and finding a frame that fits feels like its own project, so the wall just stays empty. Weeks turn into months and nothing changes.\n\nThe upsimples 11x14 picture frame is sized to hold a standard print and ready to hang as soon as the photo is in it. It's rated 4.5 stars across more than 41,000 reviews.\n\nOne photo, one frame, and that empty spot on the wall finally has something in it, all for well under $10.\n\nComment UPSIMPLES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The upsimples 11x14 picture frame is sized to hold a standard print and ready to hang as soon as the photo is in it. It's rated 4.5 stars across more than 41,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "upsimples 11x14 Picture Frame",
+    "dm_keyword": "UPSIMPLES",
+    "amazon_asin": "B0BQR2BQYZ",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BQR2BQYZ?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

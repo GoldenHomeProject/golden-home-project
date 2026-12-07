@@ -7298,3 +7298,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/trends/2026-12-07.json, social/trend_feed.json
 **External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
 **Next agent hint:** Content Engine: today's top-3 opportunities are: Turned my cluttered bathroom corner into, Hid my pet-hair-covered couch under a $4, Fixed my chaotic junk drawer for $24 usi
+
+## 2026-12-07T17:50:32Z — Content Engine
+**Ran:** Generated 3 Reel scripts from 5 trend opportunities
+**Changed:** automation/scripts/reel-2026-12-07-*.json, social/post_queue.json
+**External actions:** none
+**Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop buying candles that vanish in a week. | scene: That one wall above the couch is still bare | scene: You start dinner before leaving for work, not afte

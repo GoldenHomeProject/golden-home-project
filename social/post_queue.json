@@ -11895,5 +11895,78 @@
     },
     "hook": "Why does the fitted sheet always pop off the same corner?",
     "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-06-003.mp4"
+  },
+  {
+    "name": "reel_2026-12-07_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying candles that vanish in a week.\n\nSmaller candles look like a deal until the wax disappears after a handful of nights. Thin jars burn fast and the scent fades before the candle is even half gone, so you end up restocking constantly.\n\nThe Yankee Candle MidSummer's Night comes in a 22oz large jar built for up to 150 hours of burn time, so the room-filling scent sticks around instead of quitting early. It holds 4.6 stars across roughly 2,500 reviews.\n\nOne jar covers weeks of actual use instead of days, and it stays under $20.\n\nComment YANKEE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-",
+      "dm_keyword": "YANKEE",
+      "amazon_asin": "B0F3DQSZKT",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0F3DQSZKT?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying candles that vanish in a week."
+  },
+  {
+    "name": "reel_2026-12-07_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "That one wall above the couch is still bare\n\nPhones fill up with hundreds of photos that never make it onto a wall. Printing one and finding a frame that fits feels like its own project, so the wall just stays empty. Weeks turn into months and nothing changes.\n\nThe upsimples 11x14 picture frame is sized to hold a standard print and ready to hang as soon as the photo is in it. It's rated 4.5 stars across more than 41,000 reviews.\n\nOne photo, one frame, and that empty spot on the wall finally has something in it, all for well under $10.\n\nComment UPSIMPLES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "upsimples 11x14 Picture Frame",
+      "dm_keyword": "UPSIMPLES",
+      "amazon_asin": "B0BQR2BQYZ",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0BQR2BQYZ?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "That one wall above the couch is still bare"
+  },
+  {
+    "name": "reel_2026-12-07_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-07-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "You start dinner before leaving for work, not after.\n\nWeekday mornings are already tight, and by six at night nobody wants to stand over a stove. Most dinners need someone home to watch them, stir them, or time them right.\n\nThis oval stainless steel slow cooker just has a manual high or low setting, so you load it before leaving and walk away. At a 7-quart size it holds enough for 8 or more people, and it's rated 4.6 stars across over 63,000 reviews.\n\nDinner is ready when you walk back in, no stove to babysit, and it sits under $50.\n\nComment CROCK and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#kitchenupgrade",
+      "#smallkitchenstorage",
+      "#kitchenorganization"
+    ],
+    "affiliate": {
+      "primary_product": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings",
+      "dm_keyword": "CROCK",
+      "amazon_asin": "B003OAJGJO",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B003OAJGJO?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": "https://www.amazon.com/dp/B003OAJGJO?tag=goldenhomep0a-20"
+    },
+    "hook": "You start dinner before leaving for work, not after."
   }
 ]
