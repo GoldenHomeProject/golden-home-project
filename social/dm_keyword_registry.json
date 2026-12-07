@@ -2046,6 +2046,51 @@
       "source": "chart",
       "keyword": "LIGHTWEIGHT",
       "promoted_at": "2026-12-06T13:21:15Z"
+    },
+    {
+      "asin": "B0F3DQSZKT",
+      "product_name": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$13.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 2516,
+      "source": "chart",
+      "keyword": "YANKEE",
+      "promoted_at": "2026-12-07T13:20:19Z"
+    },
+    {
+      "asin": "B0G67239QQ",
+      "product_name": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
+      "categories": [
+        "home",
+        "Top Kitchen"
+      ],
+      "status": "live",
+      "verified_price": "$28.00",
+      "verified_stars": "4.8",
+      "verified_reviews": 184536,
+      "source": "chart",
+      "keyword": "YETI",
+      "promoted_at": "2026-12-07T13:20:52Z"
+    },
+    {
+      "asin": "B0C1NM42PN",
+      "product_name": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Brea",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$23.98",
+      "verified_stars": "4.6",
+      "verified_reviews": 30689,
+      "source": "chart",
+      "keyword": "BEDLORE",
+      "promoted_at": "2026-12-07T13:21:16Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -5050,22 +5095,6 @@
       "verified_price": "$8.99",
       "verified_stars": "4.7",
       "verified_reviews": 10024,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
-      "asin": "B0C1NM42PN",
-      "product_name": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Brea",
-      "categories": [
-        "home",
-        "Home & Kitchen"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C1NM42PN?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-09-14",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$23.99",
-      "verified_stars": "4.6",
-      "verified_reviews": 26294,
       "discovery_source": "harvest_catalogue"
     },
     {
