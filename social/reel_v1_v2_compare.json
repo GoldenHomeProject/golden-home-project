@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-06T08:15",
+ "updated": "2026-12-07T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 22,
+   "reels": 23,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 10,
+   "reels": 11,
    "like_count": 0.1,
    "comments_count": 0.1,
    "link_replies": 0.0
@@ -584,6 +584,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/Dgl9ezHB0DR/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-06",
+   "variant": "v1",
+   "title": "Why does the fitted sheet always pop off the same corner?",
+   "ig_media": "18015557625004129",
+   "youtube": "4aG4VyocSRU",
+   "length_s": 20.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dgn_mSmMydC/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-06",
+   "variant": "v2",
+   "title": "The satin pillowcases on Amazon's best-seller list",
+   "ig_media": "17951937378069870",
+   "youtube": "m_N-8cbUgGk",
+   "length_s": 11.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgokWTTzQ3R/",
    "plays": null,
    "saves": null,
    "shares": null,
