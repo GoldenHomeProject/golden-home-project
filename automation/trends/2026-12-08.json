@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-08T16:13:14.466330Z",
+  "date": "2026-12-08",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "couch/sofa covers",
+      "specific_product": "Mamma Mia Covers waterproof stretch sofa slipcover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$54",
+      "transformation_hook": "Stained, pet-hair-covered couch becomes holiday-guest-ready for $54",
+      "before_state": "Faded sofa covered in pet hair, visible stains, and worn armrests days before holiday guests arrive",
+      "after_state": "Crisp tailored slipcover turns the same couch into a magazine-ready centerpiece in under 10 minutes",
+      "buyer_intent_keywords": [
+        "couch cover for pets",
+        "waterproof sofa slipcover",
+        "stretch couch cover",
+        "pet hair proof couch cover",
+        "holiday ready sofa cover"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 35,
+      "why_now": "Apartment Therapy's top pin today is pre-holiday-hosting home refresh (carpet/upholstery cleaning), and couch covers hit the same hosting-prep urgency while carrying Mamma Mia's 24-30% commission."
+    },
+    {
+      "rank": 2,
+      "product_category": "closet & pantry storage bins",
+      "specific_product": "stackable clear storage bins with label system",
+      "brand": "Amazon generic",
+      "target_price": "$29",
+      "transformation_hook": "Chaotic junk closet turns into a fully labeled system for $29",
+      "before_state": "Overstuffed closet with mismatched boxes and 'just in case' clutter spilling off shelves",
+      "after_state": "Uniform stacked bins with visible labels and categorized, grid-like order",
+      "buyer_intent_keywords": [
+        "closet organizer bins",
+        "stackable storage bins with lids",
+        "pantry organization bins",
+        "new year declutter",
+        "clear storage containers"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 34,
+      "why_now": "Real Simple and HGTV pins are both pushing 'what to declutter before the new year' content right now, right as January-resolution organizing searches start climbing."
+    },
+    {
+      "rank": 3,
+      "product_category": "budget bathroom refresh accessories",
+      "specific_product": "LED backlit vanity mirror + acrylic counter organizer set",
+      "brand": "Amazon generic",
+      "target_price": "$89",
+      "transformation_hook": "Dated bathroom corner gets a moody, grand-feeling upgrade for $89",
+      "before_state": "Cramped, dim bathroom corner with harsh lighting and cluttered counter",
+      "after_state": "Backlit mirror and styled acrylic organizer create a moody, boutique-hotel-like vanity",
+      "buyer_intent_keywords": [
+        "small bathroom makeover ideas",
+        "LED vanity mirror",
+        "bathroom counter organizer",
+        "budget bathroom remodel",
+        "moody bathroom decor"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 9,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "Apartment Therapy's viral pin today is a $1,825 'grand and moody' 43-sq-ft bathroom DIY \u2014 viewers want that look without the full renovation budget."
+    },
+    {
+      "rank": 4,
+      "product_category": "living room seating/storage",
+      "specific_product": "Best Choice Products storage ottoman bench",
+      "brand": "Best Choice Products",
+      "target_price": "$79",
+      "transformation_hook": "Empty, awkward living room corner becomes cozy seating plus hidden storage for $79",
+      "before_state": "Bare corner with no extra seating and clutter piled on the floor",
+      "after_state": "Styled storage ottoman doubling as extra seating with clutter tucked out of sight",
+      "buyer_intent_keywords": [
+        "storage ottoman bench",
+        "floor pouf seating",
+        "living room extra seating ideas",
+        "ottoman with storage",
+        "cozy living room decor"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 9,
+        "intent": 7
+      },
+      "composite_score": 31,
+      "why_now": "HGTV's pin today specifically calls out floor pillows, poufs, and ottomans as the trending living room seating swap, matching Best Choice Products' catalog."
+    },
+    {
+      "rank": 5,
+      "product_category": "winter weatherproofing kit",
+      "specific_product": "door draft stopper + window insulation film kit",
+      "brand": "Amazon generic",
+      "target_price": "$19",
+      "transformation_hook": "Drafty, cold doorway gets fully sealed for $19",
+      "before_state": "Visible gap under the door and foggy single-pane window letting in cold air",
+      "after_state": "Sealed draft stopper and clear insulation film keep the room warm and draft-free",
+      "buyer_intent_keywords": [
+        "door draft stopper",
+        "window insulation kit",
+        "weatherstripping tape",
+        "winterize home cheap",
+        "stop cold air under door"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 6,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 30,
+      "why_now": "HGTV's home-maintenance pin today lists insulating pipes and installing weatherstripping as this week's easy winter projects, right as early-December cold snaps drive weatherproofing searches."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
