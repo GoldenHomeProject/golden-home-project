@@ -2091,6 +2091,57 @@
       "source": "chart",
       "keyword": "BEDLORE",
       "promoted_at": "2026-12-07T13:21:16Z"
+    },
+    {
+      "asin": "B0CJZW65R3",
+      "product_name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Tra",
+      "categories": [
+        "kitchen",
+        "Kitchen"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-08",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$22.50",
+      "verified_stars": "4.7",
+      "verified_reviews": 209085,
+      "discovery_source": "harvest_catalogue",
+      "keyword": "QUENCHER",
+      "promoted_at": "2026-12-08T13:20:23Z"
+    },
+    {
+      "asin": "B0CPLVLFK2",
+      "product_name": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigger Variable Speed, Emulsion Stick Mixer ",
+      "categories": [
+        "kitchen",
+        "Kitchen"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CPLVLFK2?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-08",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$35.95",
+      "verified_stars": "4.5",
+      "verified_reviews": 8762,
+      "discovery_source": "harvest_catalogue",
+      "keyword": "TURELAR",
+      "promoted_at": "2026-12-08T13:20:52Z"
+    },
+    {
+      "asin": "B0CTJGJL2T",
+      "product_name": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer w",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$17.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 12833,
+      "source": "chart",
+      "keyword": "LAMP",
+      "promoted_at": "2026-12-08T13:21:40Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -3181,16 +3232,6 @@
       "verified_price": "$9.99",
       "verified_stars": "4.5",
       "verified_reviews": 6856,
-      "source": "trending"
-    },
-    {
-      "asin": "B0CTJGJL2T",
-      "product_name": "GODONLIF Candle Warmer Lamp with Timer",
-      "categories": [],
-      "status": "live",
-      "verified_price": "$19.99",
-      "verified_stars": "4.6",
-      "verified_reviews": 10175,
       "source": "trending"
     },
     {
@@ -9712,22 +9753,6 @@
       "discovery_source": "back_to_college_2026"
     },
     {
-      "asin": "B0CJZW65R3",
-      "product_name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Tra",
-      "categories": [
-        "kitchen",
-        "Kitchen"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-12-08",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$22.50",
-      "verified_stars": "4.7",
-      "verified_reviews": 209085,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
       "asin": "B071WT3ZK8",
       "product_name": "Silver Christmas Tree Ornament Hooks - Metal Wire Decoration Hanging 300 Pk",
       "categories": [
@@ -9741,22 +9766,6 @@
       "verified_price": "$7.89",
       "verified_stars": "4.6",
       "verified_reviews": 10595,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
-      "asin": "B0CPLVLFK2",
-      "product_name": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigger Variable Speed, Emulsion Stick Mixer ",
-      "categories": [
-        "kitchen",
-        "Kitchen"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CPLVLFK2?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-12-08",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$35.95",
-      "verified_stars": "4.5",
-      "verified_reviews": 8762,
       "discovery_source": "harvest_catalogue"
     },
     {

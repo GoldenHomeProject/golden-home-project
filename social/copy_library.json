@@ -7085,6 +7085,152 @@
         ],
         "reel_format": "versus"
       }
+    ],
+    "QUENCHER": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying water bottles that don't fit your cup holder.",
+        "beat1": "Most bottles get picked for looks, not for the car. Then they wobble in the cup holder, tip over at a red light, or end up rolling on the floor mat, so the bottle stops coming with you and the water stays in the kitchen.",
+        "turn": "The Stanley Quencher H2.0 Flow State Tumbler is a 40 oz tumbler built with a handle, a straw, and a 3-position lid, and it's made to work with a standard cup holder for travel. It holds 4.7 stars across 209,085 reviews.",
+        "result": "A bottle that actually rides along in the car is a bottle you refill without thinking about it, and this one sits under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand reaching toward a car cup holder where a tall, wobbly water bottle leans at an angle, about to tip",
+            "on_screen_text": "This bottle doesn't belong there",
+            "voiceover": "Stop buying water bottles that don't fit your cup holder.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A bottle rolling off a car seat onto the floor mat as the car turns a corner, shot from the passenger side",
+            "on_screen_text": "So it ends up on the floor",
+            "voiceover": "It looked good in the store, but it's too wide for the holder, so it tips, rolls, and stops coming with you at all.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A hand setting a tumbler with a handle down into a car cup holder, where it sits flush and steady",
+            "on_screen_text": "Pick one built for the holder",
+            "voiceover": "Instead, look for something sized to actually sit in a cup holder and sturdy enough to stay there over bumps.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close up of a hand carrying the tumbler by its handle, straw visible at the top, lid clearly in three positions",
+            "on_screen_text": "Handle, straw, lid that locks",
+            "voiceover": "The Stanley Quencher is a 40 ounce tumbler with a handle, a straw, and a 3-position lid, built to be cup holder compatible for travel.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A hand typing a comment on a phone while the tumbler sits nearby on a kitchen counter",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If you want a bottle that actually rides along, comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "TURELAR": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop pouring hot soup into a blender jar",
+        "beat1": "Ladling hot soup or sauce out of the pot and into a blender jar is where most burns and spills happen. It also means washing the pot, the jar, and the blade separately every time.",
+        "turn": "This handheld immersion blender is corded with a trigger for variable speed, so it works straight in the pot instead. It comes as a 5-in-1 set and holds 4.5 stars across 8,762 reviews.",
+        "result": "Fewer dishes, no transferring hot liquid, and it sits under $40.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand holding a ladle over a steaming pot of soup on the stove, about to pour it into a blender jar on the counter",
+            "on_screen_text": "POV: soup stays in the pot",
+            "voiceover": "POV: you stop moving hot soup into a blender jar."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a pot of soup on the stove, steam rising, a hand setting the ladle aside instead of lifting the pot",
+            "on_screen_text": "No pot-to-jar transfer",
+            "voiceover": "You don't have to lift anything hot across the kitchen."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand gripping a corded immersion blender, thumb on the trigger, blending directly inside the pot of soup",
+            "on_screen_text": "Trigger speed, right in the pot",
+            "voiceover": "It's corded, with a trigger for variable speed, blending right where the soup already is."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Kitchen counter with the immersion blender base next to its attachments, a whisk head and a small chopper cup, laid out next to the pot",
+            "on_screen_text": "Five attachments, one base",
+            "voiceover": "The set swaps between a whisk and a chopper attachment for other jobs in the kitchen."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand resting the immersion blender against the side of the pot, smooth blended soup visible, kitchen counter in soft daylight",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "LAMP": [
+      {
+        "hook_category": "question",
+        "hook": "Why keep blowing out a candle you just lit?",
+        "beat1": "A lit candle means you can't leave the room, let alone fall asleep next to it. So most candles end up half burned, sitting unused on a shelf because nobody wants to babysit an open flame.",
+        "turn": "This candle warmer lamp melts the wax with gentle heat instead of a flame, and the 24 hour cycle timer lets it turn on and off on its own schedule. It's dimmable too, and at 4.6 stars from nearly 13,000 reviews, the timer is the detail people bring up most.",
+        "result": "You get the scent and the glow without standing guard over a flame, for under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand pausing mid-air over a lit candle on a nightstand, about to pinch it out, bedroom softly lit at night",
+            "on_screen_text": "Why blow it out?",
+            "voiceover": "Why do you keep blowing out a candle you just lit?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a candle burning low and uneven on a dresser, room dim around it, no one nearby",
+            "on_screen_text": "Can't leave it burning",
+            "voiceover": "A lit candle means you can't leave the room, so most candles sit half burned and ignored."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A warm lamp-style candle warmer glowing on a nightstand, wax dish melting under the bulb, no flame visible",
+            "on_screen_text": "Heat melts it, no flame",
+            "voiceover": "This candle warmer lamp melts the wax with gentle heat instead of fire, and a timer lets it run on its own cycle."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand turning a small dial on the base of the lamp to set the timer, soft glow in the background",
+            "on_screen_text": "Nearly 13,000 reviews in",
+            "voiceover": "At 4.6 stars from nearly 13,000 reviews, the timer is the detail people keep mentioning."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Wide shot of a bedroom at night with the lamp glowing warmly on the nightstand, person reading in bed nearby",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Set it once and get the glow every night without watching a flame, all under $20. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
     ]
   },
   "hashtag_pools": {
