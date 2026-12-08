@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-07T08:15",
+ "updated": "2026-12-08T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 23,
+   "reels": 24,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 11,
+   "reels": 12,
    "like_count": 0.1,
    "comments_count": 0.1,
    "link_replies": 0.0
@@ -620,6 +620,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DgokWTTzQ3R/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-08",
+   "variant": "v1",
+   "title": "Stop switching cups every time your drink changes temperature",
+   "ig_media": "18206711233389783",
+   "youtube": "77kPkhag790",
+   "length_s": 20.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgrQ2heoZNj/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-08",
+   "variant": "v2",
+   "title": "The fleece blanket Amazon shoppers grab for winter",
+   "ig_media": "18124550137959212",
+   "youtube": "8uEhqkWWke4",
+   "length_s": 10.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgrkXkPimRv/",
    "plays": null,
    "saves": null,
    "shares": null,
