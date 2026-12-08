@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-07 (Affiliate Optimizer 10am)
+# Last updated: 2026-12-08 (Email Monitor 8am)
 # ============================================================
 
 ---
@@ -7269,3 +7269,8 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
   9. **Impact → Best Choice Products** — 1-click pre-approved 15%, unjoined since April
   10. **Impact → Promeed** — DAY 60, silk pillowcase sample in hand, verify tracking links (12% vs 4% Amazon)
 - **FOR MARKETING DEPT / IAN — not GHP (Dec 7 Affiliate Optimizer 10am):** Inbox completely clean — no non-GHP emails to log.
+
+### December 2026 Affiliate Updates Dec 8 (updated 2026-12-08 Email Monitor 8am):
+- **GMAIL SCAN (Dec 8 Email Monitor 8am):** `in:inbox newer_than:2d` → 1 thread found.
+- **PIT BOSS GRILLS — AFFILIATE PROGRAM CLOSING DEC 30, 2026 (Impact.com notification):** Received Dec 7 20:00 UTC from notifications@outreach.impact.com (Pit Boss Affiliate Team / affiliates@wcbradley.com). Pit Boss Grills affiliate program on Impact.com closing effective **December 30, 2026**. Key details: (1) No pending payouts will be canceled — locked actions still earn current commission rate. (2) All contracts canceled Dec 30; links stop tracking and earning on Dec 30. (3) Images/logos/banners/deals/links being removed from impact.com immediately. **ACTION REQUIRED (IAN):** Audit all GHP content (site, YouTube descriptions, IG posts, Pinterest pins) for any Pit Boss affiliate links and remove before Dec 30. If none exist (Pit Boss was likely a dormant/inactive enrollment — not in active partnerships list), no action needed beyond noting the closure. No reply sent (automated Impact.com notification, no reply expected or appropriate). This closure does NOT affect any active GHP revenue — Pit Boss was not an active commission-generating partner.
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 8 Email Monitor 8am):** No non-GHP emails in inbox scan.
