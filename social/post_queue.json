@@ -12004,10 +12004,10 @@
   },
   {
     "name": "reel_repurpose_2026-12-07_902",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-07-902.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-902.mp4",
     "caption": "The $28 caddy gets all the attention but the piece actually clearing your counter costs $34.97 and isn't even sold as a coffee product. Full price-per-piece list on the blog.",
     "hashtags": [
       "#coffeebar",
@@ -12018,14 +12018,15 @@
       "#coffeestation",
       "#underthesink"
     ],
-    "hook": "The $35 piece doing more than the $28 caddy."
+    "hook": "The $35 piece doing more than the $28 caddy.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-902.mp4"
   },
   {
     "name": "reel_repurpose_2026-12-07_903",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-07-903.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-903.mp4",
     "caption": "You do not need a drill for the mug wall. This adhesive hook set has 50,463 ratings holding at 4.4 stars, which is a bigger flex than any star rating alone. Full coffee bar cost breakdown linked in bio.",
     "hashtags": [
       "#renterfriendly",
@@ -12035,7 +12036,8 @@
       "#amazonfinds",
       "#smallkitchenideas"
     ],
-    "hook": "Mug wall for $19.99, zero drill holes, rental-safe."
+    "hook": "Mug wall for $19.99, zero drill holes, rental-safe.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-903.mp4"
   },
   {
     "name": "reel_repurpose_2026-12-07_904",
