@@ -17,7 +17,7 @@
    "source": "bestsellers",
    "listing": "TICONN 6 Pack Extra Large Moving Bags Heavy Duty with Zippers & Carrying Handles, Durable Storage Bags Moving Boxes for "
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-10",
@@ -36,6 +36,26 @@
    "rank": 11,
    "source": "bestsellers",
    "listing": "Utopia Bedding 18x18 pillow inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts"
+  },
+  "status": "rendered"
+ },
+ {
+  "date": "2026-12-11",
+  "asin": "B0F6SZF9XM",
+  "head": "Cloud Bubble Throw Blanket",
+  "sub": "Amazon Best-Seller · Under $20",
+  "name": "Pink Cloud Bubble Throw Blanket",
+  "say": "the pink cloud bubble throw blanket",
+  "band": "under $20",
+  "title": "Bedsure Pink Cloud Bubble Throw Blanket Christmas Decor",
+  "cap": "A cozy pink throw blanket for the holidays 🎄\n\nPink Cloud Bubble Throw Blanket is on Amazon's Bedding best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": true,
+  "action": "A soft pink cloud bubble throw blanket settles and drapes gently over a surface, its lightweight fabric rippling softly into place, static camera, no people or hands visible.",
+  "chart": {
+   "category": "Bedding",
+   "rank": 11,
+   "source": "bestsellers",
+   "listing": "Bedsure Cloud Bubble Throw Blanket, Pink Christmas Decor Gifts, 50\"×60\" | Lightweight Decorative, Christmas Birthday Gif"
   },
   "status": "queued"
  }

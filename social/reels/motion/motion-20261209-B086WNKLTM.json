@@ -1,0 +1,28 @@
+{
+ "format": "motion_showcase",
+ "hook": "Extra Large Moving Bags",
+ "items": [
+  {
+   "asin": "B086WNKLTM",
+   "name": "Extra Large Heavy Duty Moving Bags",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "ukulele_song.mp3"
+ },
+ "voiceover": "Heavy Duty Moving Bags With Zippers. One of Amazon\u2019s best-sellers, under $25. Extra Large Moving Bags. Find the link on our profile.",
+ "chart": {
+  "category": "Home Storage",
+  "rank": 2,
+  "source": "bestsellers",
+  "listing": "TICONN 6 Pack Extra Large Moving Bags Heavy Duty with Zippers & Carrying Handles, Durable Storage Bags Moving Boxes for "
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}

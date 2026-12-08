@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Plush White Pillow Inserts",
+ "items": [
+  {
+   "asin": "B01NBNDC1T",
+   "name": "White 18x18 Pillow Inserts, 2 Pack",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "funshine.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Home D\u00e9cor",
+  "rank": 11,
+  "source": "bestsellers",
+  "listing": "Utopia Bedding 18x18 pillow inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}

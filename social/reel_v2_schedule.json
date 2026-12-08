@@ -280,5 +280,41 @@
   "source": "social/reels/motion/motion-20261207-B0157T2ENY.json",
   "variant": "motion",
   "slot": "evening"
+ },
+ "2026-12-09 evening": {
+  "date": "2026-12-09",
+  "title": "Heavy Duty Extra Large Moving Bags With Zippers",
+  "video_file": "motion/motion-20261209-B086WNKLTM.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Extra Large Heavy Duty Moving Bags",
+    "price": "under $25",
+    "asin": "B086WNKLTM"
+   }
+  ],
+  "caption_override": "Heavy duty moving bags built to hold it all 📦\n\nExtra Large Heavy Duty Moving Bags is on Amazon's Home Storage best-seller list right now, under $25.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261209-B086WNKLTM.json",
+  "variant": "motion_voice",
+  "slot": "evening"
+ },
+ "2026-12-10 evening": {
+  "date": "2026-12-10",
+  "title": "White 18x18 Pillow Inserts, 2-Pack | Couch Throw Pillows",
+  "video_file": "motion/motion-20261210-B01NBNDC1T.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "White 18x18 Pillow Inserts, 2 Pack",
+    "price": "under $20",
+    "asin": "B01NBNDC1T"
+   }
+  ],
+  "caption_override": "Soft white inserts ready to plump up your couch ✨\n\nWhite 18x18 Pillow Inserts, 2 Pack is on Amazon's Home Décor best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261210-B01NBNDC1T.json",
+  "variant": "motion",
+  "slot": "evening"
  }
 }
