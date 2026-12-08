@@ -12039,10 +12039,10 @@
   },
   {
     "name": "reel_repurpose_2026-12-07_904",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-07-904.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-904.mp4",
     "caption": "Everyone's styling the counter before they fix the coffee. If you brew pour-over or French press, the $11.14 scale changes more than the $28 caddy ever will. Full breakdown on the blog.",
     "hashtags": [
       "#pourovercoffee",
@@ -12053,14 +12053,15 @@
       "#coffeebar",
       "#frenchpress"
     ],
-    "hook": "Skip the caddy, buy the $11 scale first."
+    "hook": "Skip the caddy, buy the $11 scale first.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-904.mp4"
   },
   {
     "name": "reel_repurpose_2026-12-07_905",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-07-905.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-905.mp4",
     "caption": "You don't have to spend $97 to get this look. If you're working with a tighter budget, the bins and the wall hooks alone get you most of the visual payoff for about $34. Full math on the blog.",
     "hashtags": [
       "#budgetorganization",
@@ -12070,6 +12071,7 @@
       "#smallspaceliving",
       "#kitchenorganization"
     ],
-    "hook": "Cheapest real coffee bar: $34, not $28, not $100."
+    "hook": "Cheapest real coffee bar: $34, not $28, not $100.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-905.mp4"
   }
 ]
