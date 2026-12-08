@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-08T17:26:38.689923Z",
+  "date": "2026-12-08",
+  "seq": 1,
+  "hook_category": "question",
+  "hook": "Why does every waterproof cover sound like a chip bag?",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand pressing down on a plastic-covered mattress corner in a bedroom, light catching the sheen of the plastic.",
+      "on_screen_text": "That plastic crinkle sound",
+      "voiceover": "Why does every waterproof cover sound like a chip bag?",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Someone unfolding a thin vinyl mattress cover and smoothing it over a bare mattress.",
+      "on_screen_text": "Thin plastic, loud every night",
+      "voiceover": "Most waterproof protectors are just a thin plastic layer stretched over the mattress.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A fitted cover corner slipping loose off a thick mattress edge, shown from the side of the bed.",
+      "on_screen_text": "Every shift, every crinkle",
+      "voiceover": "That layer crinkles with every move, and shallow pockets slip off a taller mattress by morning.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands smoothing a soft mattress pad over a queen bed corner, tucking a deep pocket snugly around the mattress edge.",
+      "on_screen_text": "Noiseless, deep pockets, soft top",
+      "voiceover": "This one is built to stay waterproof without the noise, with deep pockets that fit mattresses from six to eighteen inches, rated 4.6 stars by about thirty thousand reviewers.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Wide shot of a made queen bed in a calm, tidy bedroom with morning light.",
+      "on_screen_text": "Comment BEDLORE for the link",
+      "voiceover": "Worth it if you want a waterproof queen protector that won't crinkle or slide off a deep mattress, for under $30. Comment BEDLORE and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Why does every waterproof cover sound like a chip bag?\n\nMost mattress protectors use a thin plastic layer for waterproofing, and that layer crinkles with every roll and shift in the night. Shallow pockets also stretch thin over anything taller than a standard mattress, so corners pop loose by morning.\n\nThis one is a queen waterproof protector built with deep pockets sized for 6 to 18 inch mattresses and a soft top layer. It holds 4.6 stars across roughly thirty thousand reviews.\n\nFor a queen bed that needs waterproofing without the crinkle or the slipping corners, this fits the gap, and it lands under $30.\n\nComment BEDLORE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one is a queen waterproof protector built with deep pockets sized for 6 to 18 inch mattresses and a soft top layer. It holds 4.6 stars across roughly thirty thousand reviews.",
+  "affiliate_strategy": {
+    "primary_product": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Brea",
+    "dm_keyword": "BEDLORE",
+    "amazon_asin": "B0C1NM42PN",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0C1NM42PN?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

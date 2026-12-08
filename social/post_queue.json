@@ -12088,5 +12088,78 @@
     ],
     "hook": "Cheapest real coffee bar: $34, not $28, not $100.",
     "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-905.mp4"
+  },
+  {
+    "name": "reel_2026-12-08_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-08-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does every waterproof cover sound like a chip bag?\n\nMost mattress protectors use a thin plastic layer for waterproofing, and that layer crinkles with every roll and shift in the night. Shallow pockets also stretch thin over anything taller than a standard mattress, so corners pop loose by morning.\n\nThis one is a queen waterproof protector built with deep pockets sized for 6 to 18 inch mattresses and a soft top layer. It holds 4.6 stars across roughly thirty thousand reviews.\n\nFor a queen bed that needs waterproofing without the crinkle or the slipping corners, this fits the gap, and it lands under $30.\n\nComment BEDLORE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Brea",
+      "dm_keyword": "BEDLORE",
+      "amazon_asin": "B0C1NM42PN",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0C1NM42PN?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does every waterproof cover sound like a chip bag?"
+  },
+  {
+    "name": "reel_2026-12-08_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-08-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying water bottles that don't fit your cup holder.\n\nMost bottles get picked for looks, not for the car. Then they wobble in the cup holder, tip over at a red light, or end up rolling on the floor mat, so the bottle stops coming with you and the water stays in the kitchen.\n\nThe Stanley Quencher H2.0 Flow State Tumbler is a 40 oz tumbler built with a handle, a straw, and a 3-position lid, and it's made to work with a standard cup holder for travel. It holds 4.7 stars across 209,085 reviews.\n\nA bottle that actually rides along in the car is a bottle you refill without thinking about it, and this one sits under $25.\n\nComment QUENCHER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#kitchenupgrade",
+      "#smallkitchenstorage",
+      "#kitchenorganization"
+    ],
+    "affiliate": {
+      "primary_product": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Tra",
+      "dm_keyword": "QUENCHER",
+      "amazon_asin": "B0CJZW65R3",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?tag=goldenhomep0a-20"
+    },
+    "hook": "Stop buying water bottles that don't fit your cup holder."
+  },
+  {
+    "name": "reel_2026-12-08_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-08-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does your desk get a sweat ring every afternoon?\n\nCheap tumblers aren't insulated enough to stop the outside from sweating once a cold drink sits for an hour. That condensation ends up pooling under the cup and soaking into whatever papers or keyboard are nearby. Meanwhile the ice inside is already melting just as fast as the water outside is forming.\n\nThis tumbler is stainless steel and vacuum insulated, with a MagSlider lid that slides open instead of popping off in a bag. It holds a 4.8 star rating across more than 184,000 reviews.\n\nA drink that stays cold and a lid that stays closed, for under $50.\n\nComment YETI and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
+      "dm_keyword": "YETI",
+      "amazon_asin": "B0G67239QQ",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0G67239QQ?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does your desk get a sweat ring every afternoon?"
   }
 ]

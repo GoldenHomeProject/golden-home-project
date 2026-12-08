@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-12-08T17:26:38.706715Z",
+  "date": "2026-12-08",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop buying water bottles that don't fit your cup holder.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand reaching toward a car cup holder where a tall, wobbly water bottle leans at an angle, about to tip",
+      "on_screen_text": "This bottle doesn't belong there",
+      "voiceover": "Stop buying water bottles that don't fit your cup holder.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A bottle rolling off a car seat onto the floor mat as the car turns a corner, shot from the passenger side",
+      "on_screen_text": "So it ends up on the floor",
+      "voiceover": "It looked good in the store, but it's too wide for the holder, so it tips, rolls, and stops coming with you at all.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A hand setting a tumbler with a handle down into a car cup holder, where it sits flush and steady",
+      "on_screen_text": "Pick one built for the holder",
+      "voiceover": "Instead, look for something sized to actually sit in a cup holder and sturdy enough to stay there over bumps.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close up of a hand carrying the tumbler by its handle, straw visible at the top, lid clearly in three positions",
+      "on_screen_text": "Handle, straw, lid that locks",
+      "voiceover": "The Stanley Quencher is a 40 ounce tumbler with a handle, a straw, and a 3-position lid, built to be cup holder compatible for travel.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A hand typing a comment on a phone while the tumbler sits nearby on a kitchen counter",
+      "on_screen_text": "Comment QUENCHER for the link",
+      "voiceover": "If you want a bottle that actually rides along, comment QUENCHER and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop buying water bottles that don't fit your cup holder.\n\nMost bottles get picked for looks, not for the car. Then they wobble in the cup holder, tip over at a red light, or end up rolling on the floor mat, so the bottle stops coming with you and the water stays in the kitchen.\n\nThe Stanley Quencher H2.0 Flow State Tumbler is a 40 oz tumbler built with a handle, a straw, and a 3-position lid, and it's made to work with a standard cup holder for travel. It holds 4.7 stars across 209,085 reviews.\n\nA bottle that actually rides along in the car is a bottle you refill without thinking about it, and this one sits under $25.\n\nComment QUENCHER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#kitchenupgrade",
+    "#smallkitchenstorage",
+    "#kitchenorganization"
+  ],
+  "specific_falsifiable_detail": "The Stanley Quencher H2.0 Flow State Tumbler is a 40 oz tumbler built with a handle, a straw, and a 3-position lid, and it's made to work with a standard cup holder for travel. It holds 4.7 stars acro",
+  "affiliate_strategy": {
+    "primary_product": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Tra",
+    "dm_keyword": "QUENCHER",
+    "amazon_asin": "B0CJZW65R3",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B0CJZW65R3?tag=goldenhomep0a-20"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-08T17:26:38.757316Z",
+  "date": "2026-12-08",
+  "seq": 3,
+  "hook_category": "question",
+  "hook": "Why does your desk get a sweat ring every afternoon?",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A close-up of a condensation ring left on a wooden desk next to a laptop and papers, office light",
+      "on_screen_text": "The desk sweat ring",
+      "voiceover": "Why does your desk get a sweat ring every afternoon?"
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A hand lifting a sweating cup off a desk, water droplets running down onto a stack of papers",
+      "on_screen_text": "Condensation soaking your papers",
+      "voiceover": "Your cold drink is sweating through the cup and onto everything around it."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A kitchen counter shot looking down into a cup where the ice has mostly melted, midday light through a window",
+      "on_screen_text": "Ice gone by lunch",
+      "voiceover": "By lunch the ice is gone and the drink is already warm."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Inside a tote bag, a loose lid has popped off a tumbler and tipped over near keys and a notebook",
+      "on_screen_text": "A lid that slides not pops",
+      "voiceover": "And a lid that pops off in your bag instead of sliding shut \u2014 that's what a stainless, vacuum insulated tumbler with a sliding lid is built to fix."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A hand setting a stainless steel tumbler on a clean, dry desk with no condensation ring underneath",
+      "on_screen_text": "Comment YETI for the link",
+      "voiceover": "Stainless steel, vacuum insulated, under fifty dollars. Comment YETI and I'll send the link."
+    }
+  ],
+  "caption": "Why does your desk get a sweat ring every afternoon?\n\nCheap tumblers aren't insulated enough to stop the outside from sweating once a cold drink sits for an hour. That condensation ends up pooling under the cup and soaking into whatever papers or keyboard are nearby. Meanwhile the ice inside is already melting just as fast as the water outside is forming.\n\nThis tumbler is stainless steel and vacuum insulated, with a MagSlider lid that slides open instead of popping off in a bag. It holds a 4.8 star rating across more than 184,000 reviews.\n\nA drink that stays cold and a lid that stays closed, for under $50.\n\nComment YETI and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This tumbler is stainless steel and vacuum insulated, with a MagSlider lid that slides open instead of popping off in a bag. It holds a 4.8 star rating across more than 184,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
+    "dm_keyword": "YETI",
+    "amazon_asin": "B0G67239QQ",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0G67239QQ?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
