@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-08 (Email Monitor 8am)
+# Last updated: 2026-12-08 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -7274,3 +7274,65 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 - **GMAIL SCAN (Dec 8 Email Monitor 8am):** `in:inbox newer_than:2d` → 1 thread found.
 - **PIT BOSS GRILLS — AFFILIATE PROGRAM CLOSING DEC 30, 2026 (Impact.com notification):** Received Dec 7 20:00 UTC from notifications@outreach.impact.com (Pit Boss Affiliate Team / affiliates@wcbradley.com). Pit Boss Grills affiliate program on Impact.com closing effective **December 30, 2026**. Key details: (1) No pending payouts will be canceled — locked actions still earn current commission rate. (2) All contracts canceled Dec 30; links stop tracking and earning on Dec 30. (3) Images/logos/banners/deals/links being removed from impact.com immediately. **ACTION REQUIRED (IAN):** Audit all GHP content (site, YouTube descriptions, IG posts, Pinterest pins) for any Pit Boss affiliate links and remove before Dec 30. If none exist (Pit Boss was likely a dormant/inactive enrollment — not in active partnerships list), no action needed beyond noting the closure. No reply sent (automated Impact.com notification, no reply expected or appropriate). This closure does NOT affect any active GHP revenue — Pit Boss was not an active commission-generating partner.
 - **FOR MARKETING DEPT / IAN — not GHP (Dec 8 Email Monitor 8am):** No non-GHP emails in inbox scan.
+
+### December 2026 Affiliate Updates Dec 8 (updated 2026-12-08 Affiliate Optimizer 10am):
+- **GMAIL POST-STRATEGY SCAN (Dec 8 Affiliate Optimizer 10am):** Strategy & Outreach Dec 8 has NOT logged yet as of this run (expected 14:00 UTC; I ran at ~15:00 UTC). Building on Email Monitor Dec 8 13:00 UTC baseline. `in:inbox newer_than:1d` → 1 thread found: same Pit Boss Grills program closure notification (notifications@outreach.impact.com) already logged by Email Monitor Dec 8. Inbox otherwise CLEAN. Zero new on-niche GHP affiliate/brand emails. Cold outreach PAUSED per Ian Sep 3 directive. 0 emails sent.
+- **STORKING UPDATE (Dec 8):** Thread 1a24060cd157496d (tianhao-adsmarch@net.noxinfluencer.com, "STORKINGX {Paid Partnership}") — still 1 message, NO reply from Devin as of 15:00 UTC Dec 8. Follow-up was flagged for today; Strategy & Outreach Dec 8 to handle if they run. If Strategy does not run today, **IAN: reply to thread 1a24060cd157496d** with follow-up on rate card sent Dec 4.
+- **NEW INBOX THREADS FOR IAN — not actioned by this agent (SCOPE GUARD / unsure = not GHP):**
+  - duck@mcn.noxinfluencer.com | "Partnership opportunity: HOROW x Golden Home Project" (thread 1a231eb74524c357) — HOROW is a smart toilet/bathroom fixture brand via NoxInfluencer agency. Bathroom = possibly on-niche but HOROW makes plumbing fixtures, not decor. Not clearly a GHP home-content brand. Flagged for IAN to decide reply vs. decline. This may be the same "Duck" previously tracked at Duck@winfluenceagency.com — confirm before replying.
+  - noxemail@mcn.noxinfluencer.com | "Paid Collaboration with Vakkerlight | Home Lighting Partnership" (thread 1a03df13de8d434d) — Vakkerlight = home lighting brand. Potentially on-niche (lighting is home decor), but insufficient info to confirm it's a GHP home-content brand vs. smart/tech lighting. Flagged for IAN.
+  - ostationrosie@mcn.noxinfluencer.com | "Collab with Olight: Level up your gaming setup" (thread 1a21296676760304) — Olight + gaming = NOT GHP. No reply per SCOPE GUARD.
+  - skiwarrior@net.noxinfluencer.com | "Offer to Excellent Creator: Product Exchange Collaboration" (thread 1a12f19c1b135b93) — NoxInfluencer agency, niche unclear. No reply per SCOPE GUARD until brand confirmed on-niche.
+- **AMAZON goldenhomep0a-20 ACTIVE (Christmas 17 DAYS / ~11 effective shipping days):**
+  - 🚨🚨 Merch on Demand +3% (Dec 5–15 promotion) — **opt-in by Dec 12 = 4 DAYS** at Associates Central goldenhomep0a-20
+  - 🚨🚨 Audible $20 bounty — expires **Dec 15 = 7 DAYS** (Bookshelf-as-Mantel/reading nook triple tie-in; script must be live by Dec 11-12 to earn before expiry)
+  - Prime Video $6 bounty — through Jan 31, no opt-in needed
+  - Prime $12/signup — through Dec 31
+  - goldenhomep06-20 OFFICIALLY CLOSED Nov 29; goldenhomep0a-20 is ONLY active tag
+- **IMPACT.COM AUDIT (Dec 8):** Pit Boss closure logged by Email Monitor (dormant program, no active GHP content). No new partnership invitations. Status:
+  - Mamma Mia 24-30% — **DAY 93 UNBREAKABLE** ($13.23/sale, Christmas peak, 17 days to Dec 25; skirted sofa = freshest angle)
+  - Syruvia 20% — **DAY 41 ZERO LINKS** (~$237.80 TOTAL FORFEITED at $5.80/day — $5.80 added today; bamboo drawer dividers/rice dispenser = Christmas kitchen gift angle, NOW is peak)
+  - Dreame 5%+ — **DAY 21 ZERO TRACKING LINKS** ($200-800 AOV, #1 Christmas gift category, ~11 effective days to Dec 20-22 shipping cutoff; CRITICAL — Impact dashboard → Dreame → build links today)
+  - YEEDI — DAY 36 zero links
+  - Promeed 12% — DAY 61 overdue (sample SAMPLE-IAN-COOL3-2026 in hand)
+  - Best Choice 15% — 1-click pre-approved, unjoined since April
+  - STORKING paid collab — awaiting Devin reply (follow up Dec 8 today; thread 1a24060cd157496d)
+  - HOROW — awaiting campaign brief (duck@mcn.noxinfluencer.com thread 1a231eb74524c357 — confirm on-niche before replying)
+  - Nanoleaf / Riley Home / Campaign Logos — NEW, unactioned
+  - Pit Boss Grills — CLOSING DEC 30 (dormant program, audit GHP content for stray links)
+- **CJ AFFILIATE AUDIT (Dec 8) — DORMANCY DAY 70/90:** AliExpress (CID 7711902). **20 days to Dec 30 PERMANENT EXPIRY.** Same expiry date as Pit Boss closure. Any CJ commission before Dec 30 reactivates the account. Christmas kitchen org content = natural AliExpress link slot.
+- **AWIN AUDIT (Dec 8):**
+  - Rewarx 50% recurring — **DAY 85 IAN-BLOCKED** (highest commission in portfolio; IAN: Awin browser login to accept)
+  - Homary $96/sale — **DAY 72 IAN-BLOCKED** (IAN: Awin browser login to accept)
+  - Big Wall Decor US — **DAY 22 pending** IAN acceptance (ON-NICHE ~10%, $400 AOV, holiday bonus active)
+  - Promeed HerbalRX / Tribesigns / SimpleProject / OKUN / CozySpiritStudio — all pending IAN browser accept
+- **WEBSITE STATUS:** goldenhomeproject.com 5xx server errors **DAY 13** + 404 errors **DAY 21** — blocking Google indexing during Christmas peak traffic window. CRITICAL — fix immediately.
+- **HIGH-AOV OPPORTUNITY SCAN (Dec 8, Christmas 17 DAYS):**
+  - **Robot vacuums ($100-350+):** Dreame DAY 21 zero links, $200-800 AOV, Dec 20-22 shipping cutoff = window closing NOW. Impact → Dreame → build links immediately.
+  - **Silk/linen bedding ($40-80):** Syruvia 20% DAY 41 zero links — $237.80 forfeited. Christmas gifting peak. Every day = $5.80 more forfeited.
+  - **Kitchen appliances ($30-120):** Syruvia 20% (bamboo dividers/rice dispenser) = zero content. Christmas kitchen gift angle live now.
+  - **Smart home ($20-80):** Nanoleaf (Impact, NEW unactioned) — holiday lighting, natural GHP content.
+  - **High-AOV furniture:** Homary $96/sale DAY 72 IAN-BLOCKED; Tribesigns Awin pending.
+- **CONTENT PRIORITY STACK (Dec 8, Christmas 17 DAYS):**
+  1. 🏆 Mamma Mia skirted sofa — DAY 93, $13.23/sale, Christmas peak NOW
+  2. 🤖 Dreame robot vac — DAY 21 zero links, $200-800 AOV, Dec 20-22 shipping cutoff (~11 days)
+  3. 📚 Bookshelf-as-Mantel Garland — Audible $20 tie-in, expires Dec 15 (7 days — script by Dec 10)
+  4. 🍽️ Christmas Dining Table Wrapping Paper Hack — TikTok/Pinterest viral, $18-22, zero competitor
+  5. ✨ Overhead Floating Dining Garland — Command hooks, $24-28, pairs with #4 as "$46 dining arc"
+  6. 💊 Syruvia 20% kitchen content — DAY 41 zero links, $237.80 forfeited
+  7. 💡 Vakkerlight home lighting — IAN confirm on-niche before actioning
+- **LESSONS LEARNED (Dec 8):** Pit Boss closure confirms: dormant Impact.com programs still need periodic audits for link cleanup before expiry. CJ AliExpress and Pit Boss both expire Dec 30 — same deadline, now 20 days. Bookshelf-as-Mantel content must be scripted this week (by Dec 10) to allow render + post before Audible $20 expires Dec 15.
+- **IAN PRIORITY ACTION LIST (Dec 8, Affiliate Optimizer — ranked by urgency/revenue):**
+  1. 🚨🚨 **MERCH ON DEMAND +3% — opt-in by Dec 12 (4 DAYS)** at Associates Central goldenhomep0a-20
+  2. 🚨🚨 **Build Audible $20 content / Bookshelf-as-Mantel Garland** — expires Dec 15 (7 DAYS); script by Dec 10 latest
+  3. 🚨🚨 **Impact dashboard → Dreame → build tracking links NOW** — DAY 21, $200-800 AOV, ~11 effective days to Dec 20-22 shipping cutoff
+  4. 🚨 **STORKING thread 1a24060cd157496d — follow up if Devin still silent** (Strategy & Outreach Dec 8 handles; if they don't run today, IAN follow up directly)
+  5. 🚨 **Fix goldenhomeproject.com 5xx errors** — DAY 13 blocking Christmas indexing
+  6. 🚨 **CJ AliExpress — any commission before Dec 30** (20 days) or account permanently expires
+  7. 🚨 **Pit Boss audit** — check GHP content for stray Pit Boss links (likely none), remove before Dec 30
+  8. 🚨 **Awin browser login** — accept Big Wall Decor US (DAY 22 holiday bonus), Rewarx (DAY 85, 50%), Homary (DAY 72, $96/sale), Tribesigns/SimpleProject/OKUN/CozySpiritStudio
+  9. **IAN: Confirm HOROW (thread 1a231eb74524c357) on-niche?** — smart toilet/bathroom brand via NoxInfluencer; if GHP-compatible, reply; if not, no reply per SCOPE GUARD
+  10. **IAN: Confirm Vakkerlight (thread 1a03df13de8d434d) on-niche?** — home lighting via NoxInfluencer; confirm before replying
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 8 Affiliate Optimizer 10am):**
+  - ostationrosie@mcn.noxinfluencer.com | "Collab with Olight: Level up your gaming setup" (thread 1a21296676760304) — Olight gaming = NOT GHP. No reply.
+  - skiwarrior@net.noxinfluencer.com | "Offer to Excellent Creator: Product Exchange Collaboration" (thread 1a12f19c1b135b93) — niche unclear, NoxInfluencer agency. No reply until brand confirmed.
