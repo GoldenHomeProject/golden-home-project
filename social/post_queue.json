@@ -11910,10 +11910,10 @@
   },
   {
     "name": "reel_2026-12-07_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-07-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-002.mp4",
     "caption": "That one wall above the couch is still bare\n\nPhones fill up with hundreds of photos that never make it onto a wall. Printing one and finding a frame that fits feels like its own project, so the wall just stays empty. Weeks turn into months and nothing changes.\n\nThe upsimples 11x14 picture frame is sized to hold a standard print and ready to hang as soon as the photo is in it. It's rated 4.5 stars across more than 41,000 reviews.\n\nOne photo, one frame, and that empty spot on the wall finally has something in it, all for well under $10.\n\nComment UPSIMPLES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -11930,7 +11930,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "That one wall above the couch is still bare"
+    "hook": "That one wall above the couch is still bare",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-002.mp4"
   },
   {
     "name": "reel_2026-12-07_003",
