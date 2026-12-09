@@ -11910,10 +11910,10 @@
   },
   {
     "name": "reel_2026-12-07_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-07-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-001.mp4",
     "caption": "Stop buying candles that vanish in a week.\n\nSmaller candles look like a deal until the wax disappears after a handful of nights. Thin jars burn fast and the scent fades before the candle is even half gone, so you end up restocking constantly.\n\nThe Yankee Candle MidSummer's Night comes in a 22oz large jar built for up to 150 hours of burn time, so the room-filling scent sticks around instead of quitting early. It holds 4.6 stars across roughly 2,500 reviews.\n\nOne jar covers weeks of actual use instead of days, and it stays under $20.\n\nComment YANKEE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -11930,7 +11930,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop buying candles that vanish in a week."
+    "hook": "Stop buying candles that vanish in a week.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-001.mp4"
   },
   {
     "name": "reel_2026-12-07_002",
@@ -12091,10 +12092,10 @@
   },
   {
     "name": "reel_2026-12-08_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-08-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-08-001.mp4",
     "caption": "Why does every waterproof cover sound like a chip bag?\n\nMost mattress protectors use a thin plastic layer for waterproofing, and that layer crinkles with every roll and shift in the night. Shallow pockets also stretch thin over anything taller than a standard mattress, so corners pop loose by morning.\n\nThis one is a queen waterproof protector built with deep pockets sized for 6 to 18 inch mattresses and a soft top layer. It holds 4.6 stars across roughly thirty thousand reviews.\n\nFor a queen bed that needs waterproofing without the crinkle or the slipping corners, this fits the gap, and it lands under $30.\n\nComment BEDLORE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12111,7 +12112,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Why does every waterproof cover sound like a chip bag?"
+    "hook": "Why does every waterproof cover sound like a chip bag?",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-08-001.mp4"
   },
   {
     "name": "reel_2026-12-08_002",
