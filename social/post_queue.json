@@ -8824,7 +8824,7 @@
   },
   {
     "name": "reel_2026-10-25_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-10-25-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-10-25-002.mp4",
@@ -8849,7 +8849,7 @@
   },
   {
     "name": "reel_2026-10-25_003",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-10-25-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-10-25-003.mp4",
@@ -9232,7 +9232,7 @@
   },
   {
     "name": "reel_2026-11-02_002",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-02-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-02-002.mp4",
@@ -9446,7 +9446,7 @@
   },
   {
     "name": "reel_2026-11-06_001",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-06-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-06-001.mp4",
@@ -9570,7 +9570,7 @@
   },
   {
     "name": "reel_2026-11-08_001",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-08-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-08-001.mp4",
@@ -9595,7 +9595,7 @@
   },
   {
     "name": "reel_2026-11-08_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-08-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-08-002.mp4",
@@ -9620,7 +9620,7 @@
   },
   {
     "name": "reel_2026-11-08_003",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-08-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-08-003.mp4",
@@ -9828,7 +9828,7 @@
   },
   {
     "name": "reel_2026-11-10_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-10-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-10-001.mp4",
@@ -9943,7 +9943,7 @@
   },
   {
     "name": "reel_2026-11-11_003",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-11-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-11-003.mp4",
@@ -10033,7 +10033,7 @@
   },
   {
     "name": "reel_2026-11-12_003",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-12-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-12-003.mp4",
@@ -10221,7 +10221,7 @@
   },
   {
     "name": "reel_2026-11-16_002",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-16-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-16-002.mp4",
@@ -10406,7 +10406,7 @@
   },
   {
     "name": "reel_2026-11-17_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-17-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-17-002.mp4",
@@ -10634,7 +10634,7 @@
   },
   {
     "name": "reel_2026-11-21_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-21-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-21-002.mp4",
@@ -10920,7 +10920,7 @@
   },
   {
     "name": "reel_2026-11-24_003",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-24-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-24-003.mp4",
@@ -11084,7 +11084,7 @@
   },
   {
     "name": "reel_2026-11-26_003",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-26-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-26-003.mp4",
@@ -11109,7 +11109,7 @@
   },
   {
     "name": "reel_2026-11-27_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-27-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-27-001.mp4",
@@ -11198,7 +11198,7 @@
   },
   {
     "name": "reel_2026-11-28_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-28-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-28-001.mp4",
