@@ -2142,6 +2142,54 @@
       "source": "chart",
       "keyword": "LAMP",
       "promoted_at": "2026-12-08T13:21:40Z"
+    },
+    {
+      "asin": "B0CP9Z56SW",
+      "product_name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compat",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$22.50",
+      "verified_stars": "4.7",
+      "verified_reviews": 209174,
+      "source": "chart",
+      "keyword": "FLOW",
+      "promoted_at": "2026-12-09T13:20:26Z"
+    },
+    {
+      "asin": "B0BYB99QZQ",
+      "product_name": "Sok It JavaSok Iced Coffee & Cold Soda Insulated Neoprene Cup Sleeve (Like Fine China, Medium: 22-28oz)",
+      "categories": [
+        "kitchen",
+        "Kitchen Storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BYB99QZQ?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-09-14",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$16.99",
+      "verified_stars": "4.8",
+      "verified_reviews": 34332,
+      "discovery_source": "harvest_catalogue",
+      "keyword": "JAVASOK",
+      "promoted_at": "2026-12-09T13:21:03Z"
+    },
+    {
+      "asin": "B0C6FCKQML",
+      "product_name": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34dB Quiet, 12H Timer, 5 Mo",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$35.12",
+      "verified_stars": "4.6",
+      "verified_reviews": 22762,
+      "source": "chart",
+      "keyword": "DREO",
+      "promoted_at": "2026-12-09T13:21:34Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -5184,22 +5232,6 @@
       "verified_price": "$7.98",
       "verified_stars": "4.5",
       "verified_reviews": 8891,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
-      "asin": "B0BYB99QZQ",
-      "product_name": "Sok It JavaSok Iced Coffee & Cold Soda Insulated Neoprene Cup Sleeve (Like Fine China, Medium: 22-28oz)",
-      "categories": [
-        "kitchen",
-        "Kitchen Storage"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BYB99QZQ?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-09-14",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$16.99",
-      "verified_stars": "4.8",
-      "verified_reviews": 34332,
       "discovery_source": "harvest_catalogue"
     },
     {
