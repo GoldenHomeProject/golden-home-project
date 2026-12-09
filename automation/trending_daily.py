@@ -177,9 +177,9 @@ OFF_BRAND_BLOCK = re.compile(
     r"\b("
     r"creatine|magnesium|melatonin|collagen|probiotic|vitamin|supplement|multivitamin|"
     r"protein powder|pre-?workout|electrolyte|ashwagandha|fish oil|biotin|"
-    r"eye drop|nasal|allergy relief|ibuprofen|acetaminophen|antacid|laxative|"
-    r"serum|retinol|hyaluronic|glycolic|salicylic|niacinamide|toner pad|"
-    r"moisturizer|sunscreen|acne|wrinkle|lash|mascara|foundation|concealer"
+    r"eye drop|nasal|allergy relief|ibuprofen|acetaminophen|antacid|laxative"
+    # 2026-12-09: skincare/cosmetics unblocked (Ian: promote anything that sells). Only
+    # supplements and OTC drugs stay out: AI-written copy next to them risks health claims.
     r")e?s?\b",
     re.I,
 )

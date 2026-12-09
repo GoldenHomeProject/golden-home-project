@@ -597,7 +597,8 @@ def registry_entries(reg: dict) -> list[dict]:
 def board_for(entry: dict) -> tuple[str, str]:
     cats = [c.lower() for c in (entry.get("categories") or [])]
     name = (entry.get("product_name") or "").lower()
-    if TREND_CHARTS & set(cats):
+    # any "top <department>" chart (chart_scan WHOLE_STORE, 2026-12-09) is a trend pick too
+    if TREND_CHARTS & set(cats) or any(c.startswith("top ") for c in cats):
         return TREND_BOARD
     # 2026-11-29: Amazon titles list every use after the product type ("Moving Bags ...
     # for Clothes, Bedding, Pantry"), so a list-order match filed moving bags under

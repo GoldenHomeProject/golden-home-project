@@ -43,12 +43,10 @@ MOTION = SOCIAL / "reels" / "motion"
 LTX_CLIPS = Path.home() / ".ghp-ltx" / "clips"
 LEAD = 3            # prepare this many days ahead (the Mac needs one night for LTX clips)
 REPEAT_DAYS = 45
-# Products whose real look depends on brand-specific details AI gets wrong (memory: FLUX
-# put handles on Owala cups), or that are electronics. Generic-looking home goods only.
-AVOID = re.compile(r"(?i)\b(tumbler|bottle|mug|cup|stanley|owala|yeti|hydro ?jug|echo|kindle|"
-                   r"alexa|ring|blink|charger|phone|tv|speaker|ninja|dyson|vacuum|blender|"
-                   r"air fryer|keurig|nespresso|coffee maker|kettle|scale|thermometer|"
-                   r"ornaments?|scented|candle|spray|wipes|pods|detergent)\b")
+# 2026-12-09: the AVOID list (drinkware, electronics, appliances, candles...) is gone.
+# Ian: "GHP should promote anything that is selling to make money" / "find any trending
+# products". Those were exactly the top sellers. product_pin_ai's Claude judge still
+# rejects a render that doesn't look like the product, and captions say "styled render".
 DIS = ("\n\nShown here as a styled render; check the listing for details.\n\n"
        "#ad As an Amazon Associate we earn from qualifying purchases.\n\n")
 
@@ -65,7 +63,8 @@ def band(price: str) -> str:
         v = float(re.sub(r"[^\d.]", "", price))
     except ValueError:
         return ""
-    for cap in (10, 15, 20, 25, 30, 35, 40, 50):
+    # any price (Ian 2026-11-30): bands go past $50 instead of dropping the product
+    for cap in (10, 15, 20, 25, 30, 35, 40, 50, 75, 100, 150, 200, 300, 500, 1000, 1500):
         if v < cap:
             return f"under ${cap}"
     return ""
@@ -83,15 +82,11 @@ def recent_asins(sched: dict, queue: list, today: date) -> set:
 def candidates(today: date, sched: dict, queue: list) -> list[dict]:
     items = _load(CHART, {}).get("items", [])
     seen = recent_asins(sched, queue, today)
-    ok = [i for i in items if i.get("asin") and i["asin"] not in seen and band(i.get("price", ""))
-          and not AVOID.search(i.get("name", ""))]
-    # charted best-sellers in our sub-categories first, then the whole-store chart; by rank
-    order = {"Bedding": 0, "Home Storage": 0, "Home Décor": 0, "Window Treatments": 0,
-             "Cleaning": 1, "Top Home": 1, "Top Kitchen": 2}
-    # variety: a category used by either of the last two queued videos drops to the back
+    ok = [i for i in items if i.get("asin") and i["asin"] not in seen and band(i.get("price", ""))]
+    # Best rank on ANY chart wins (no home-first ordering since 2026-12-09); variety: a
+    # category used by either of the last two queued videos drops to the back.
     last = [q["chart"]["category"] for q in sorted(queue, key=lambda q: q["date"])[-2:]]
-    return sorted(ok, key=lambda i: (i.get("category") in last, order.get(i.get("category"), 3),
-                                     i.get("rank", 99)))
+    return sorted(ok, key=lambda i: (i.get("category") in last, i.get("rank", 99)))
 
 
 def write_copy(item: dict) -> dict | None:
@@ -131,7 +126,8 @@ def write_copy(item: dict) -> dict | None:
 def entry_for(d: date, item: dict, c: dict) -> dict:
     b = band(item["price"])
     best = item.get("source") in ("bestsellers", "top")
-    where = {"Top Home": "Home & Kitchen", "Top Kitchen": "Kitchen"}.get(item["category"], item["category"])
+    where = {"Top Home": "Home & Kitchen", "Top Kitchen": "Kitchen"}.get(
+        item["category"], item["category"].removeprefix("Top "))
     sub = f"{'Amazon Best-Seller' if best else 'Trending on Amazon'} · {b.title()}"
     fact = (f"{c['short']} is on Amazon's {where} best-seller list right now, {b}." if best
             else f"{c['short']} is climbing Amazon's {where} charts right now, {b}.")

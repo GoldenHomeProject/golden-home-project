@@ -41,6 +41,20 @@ WHOLE_STORE = [
     ("Top Home", "home", "https://www.amazon.com/gp/bestsellers/home-garden/"),
     ("Top Kitchen", "kitchen", "https://www.amazon.com/gp/bestsellers/kitchen/"),
     ("New Home", "home", "https://www.amazon.com/gp/new-releases/home-garden/"),
+    # 2026-12-09 (Ian: "GHP should promote anything that is selling to make money",
+    # "I've told you multiple times to find any trending products"): every big Amazon
+    # department's best-seller chart, not just Home & Kitchen. Labels start with "Top "
+    # so downstream code treats them as whole-store trend charts (pinterest_pipeline
+    # board_for, evening_auto copy "Amazon's <dept> best-seller list").
+    ("Top Electronics", "all", "https://www.amazon.com/gp/bestsellers/electronics/"),
+    ("Top Toys", "all", "https://www.amazon.com/gp/bestsellers/toys-and-games/"),
+    ("Top Beauty", "all", "https://www.amazon.com/gp/bestsellers/beauty/"),
+    ("Top Fashion", "all", "https://www.amazon.com/gp/bestsellers/fashion/"),
+    ("Top Sports", "all", "https://www.amazon.com/gp/bestsellers/sporting-goods/"),
+    ("Top Pet Supplies", "all", "https://www.amazon.com/gp/bestsellers/pet-supplies/"),
+    ("Top Tools", "all", "https://www.amazon.com/gp/bestsellers/hi/"),
+    ("Top Baby", "all", "https://www.amazon.com/gp/bestsellers/baby-products/"),
+    ("Top Video Games", "all", "https://www.amazon.com/gp/bestsellers/videogames/"),
 ]
 UNCHECKED = {"Movers"} | {n for n, _, _ in WHOLE_STORE}
 # Commodities that slip past trending_daily's 60-char head check ("13 Gallon Flextra
