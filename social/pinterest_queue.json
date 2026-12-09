@@ -10556,11 +10556,12 @@
     "image_path": "social/pinterest/size_guide-2026-11-12.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/size_guide-2026-11-12.png",
     "queued_at": "2026-11-12T11:20:02.564828Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "size_guide",
     "variant": "B",
-    "guide": null
+    "guide": null,
+    "posted_at": "2026-12-09T02:16:25Z"
   },
   {
     "id": "pin-2026-11-13-B0881QG5WK",
