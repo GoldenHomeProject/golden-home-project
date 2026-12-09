@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-09",
+  "category": "Bedding",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-bedding-essentials.html",
+  "picks": [
+    {
+      "asin": "B0C1NM42PN",
+      "name": "BEDLORE Waterproof Mattress Protector",
+      "price": "$23.98",
+      "rating": 4.6,
+      "reviews": 30800,
+      "rank": 3
+    },
+    {
+      "asin": "B0BPLB81LX",
+      "name": "Bedsure GentleSoft White Throw Blanket for Couch",
+      "price": "$17.99",
+      "rating": 4.5,
+      "reviews": 30130,
+      "rank": 4
+    },
+    {
+      "asin": "B08616PS69",
+      "name": "Bedsure Satin Pillowcases Queen Set of 2",
+      "price": "$7.19",
+      "rating": 4.5,
+      "reviews": 324368,
+      "rank": 5
+    },
+    {
+      "asin": "B07S651GSW",
+      "name": "THE COMFY Original",
+      "price": "$39.99",
+      "rating": 4.8,
+      "reviews": 94476,
+      "rank": 11
+    },
+    {
+      "asin": "B0714K41PB",
+      "name": "Utopia Bedding Throw Pillows",
+      "price": "$22.48",
+      "rating": 4.6,
+      "reviews": 129729,
+      "rank": 17
+    },
+    {
+      "asin": "B08YYVRXLM",
+      "name": "Momcozy Pregnancy Pillow for Sleeping",
+      "price": "$44.99",
+      "rating": 4.5,
+      "reviews": 22346,
+      "rank": 32
+    }
+  ]
+}
