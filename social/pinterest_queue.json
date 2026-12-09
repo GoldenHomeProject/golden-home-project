@@ -11340,11 +11340,12 @@
     "image_path": "social/pinterest/size_guide-2026-11-21.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/size_guide-2026-11-21.png",
     "queued_at": "2026-11-21T11:20:03.186258Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "size_guide",
     "variant": "B",
-    "guide": null
+    "guide": null,
+    "posted_at": "2026-12-09T02:15:33Z"
   },
   {
     "id": "pin-2026-11-22-B086WNKLTM",
