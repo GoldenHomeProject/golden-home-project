@@ -7400,3 +7400,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-09-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: question: Why does your water bottle never fit the cup holde | scene: Your iced coffee cup sweats all over your desk. | question: Why keep blowing out a candle you just lit?
+
+## 2026-12-09T21:57:21Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B085DTZQNZ (Owala FreeSip Stainless Steel Water Bott)
+**Changed:** social/carousels/2026-12-09-B085DTZQNZ/slide-1.png, social/carousels/2026-12-09-B085DTZQNZ/slide-2.png, social/carousels/2026-12-09-B085DTZQNZ/slide-3.png, social/carousels/2026-12-09-B085DTZQNZ/slide-4.png, social/carousels/2026-12-09-B085DTZQNZ/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B085DTZQNZ carousel.
