@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-09T18:42:39.176813Z",
+  "date": "2026-12-09",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "couch/sofa covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$42",
+      "transformation_hook": "Transformed this thrifted couch into holiday-ready in under 5 min \u2014 $42",
+      "before_state": "Stained, pet-hair-covered sofa that guests will see over the holidays",
+      "after_state": "Crisp, tailored-looking slipcover that hides stains and pet hair instantly",
+      "buyer_intent_keywords": [
+        "couch cover for pets",
+        "waterproof sofa cover",
+        "stretch slipcover sofa",
+        "sofa cover for dogs",
+        "cheap couch makeover"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 9
+      },
+      "composite_score": 36,
+      "why_now": "Holiday-hosting content (Apartment Therapy's 'home sparkles before guests' pin) is spiking searches for fast no-sew sofa refreshes ahead of Christmas/NYE gatherings, and Mamma Mia pays 24-30% commission."
+    },
+    {
+      "rank": 2,
+      "product_category": "holiday entryway lighting",
+      "specific_product": "warm-white LED garland string lights with timer",
+      "brand": "Amazon generic",
+      "target_price": "$24",
+      "transformation_hook": "Turned a bare staircase into a magazine entry for $24 in lights",
+      "before_state": "Plain, dark staircase and mantle with zero holiday warmth",
+      "after_state": "Glowing garland-wrapped staircase ready for Christmas photos",
+      "buyer_intent_keywords": [
+        "staircase christmas lights",
+        "garland lights for stairs",
+        "cheap holiday decorating ideas",
+        "christmas entryway decor",
+        "budget christmas decorations"
+      ],
+      "scores": {
+        "trend": 9,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 35,
+      "why_now": "HGTV's 'decorate for the holidays on a budget' roundup is actively circulating on Pinterest just two weeks before Christmas, the peak window for last-minute decor searches."
+    },
+    {
+      "rank": 3,
+      "product_category": "pantry/closet organization",
+      "specific_product": "stackable clear pantry bins with labels",
+      "brand": "Amazon generic",
+      "target_price": "$29",
+      "transformation_hook": "Chaotic pantry shelf turned Pinterest-perfect for $29",
+      "before_state": "Cluttered, mismatched boxes and bags falling off shelves",
+      "after_state": "Uniform labeled bins with everything visible and grabbable",
+      "buyer_intent_keywords": [
+        "pantry organization bins",
+        "closet organizer ideas",
+        "declutter before new year",
+        "clear storage bins kitchen",
+        "organized pantry on a budget"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 33,
+      "why_now": "Pinterest's 'what to donate' decluttering content plus the early-starting New Year organizing wave are already lifting search volume in early December."
+    },
+    {
+      "rank": 4,
+      "product_category": "winter weatherproofing",
+      "specific_product": "pipe insulation sleeves + weatherstripping tape kit",
+      "brand": "Amazon generic",
+      "target_price": "$19",
+      "transformation_hook": "Sealed every drafty gap in this house for under $20",
+      "before_state": "Cold drafts, exposed pipes at frost risk, climbing heating bill",
+      "after_state": "Sealed windows and doors with insulated pipes, warm and leak-proof",
+      "buyer_intent_keywords": [
+        "pipe insulation sleeves",
+        "weatherstripping tape",
+        "stop drafts windows",
+        "winterize house cheap",
+        "prevent frozen pipes"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 6,
+        "affiliate": 8,
+        "intent": 8
+      },
+      "composite_score": 29,
+      "why_now": "HGTV's weatherproofing-before-winter pin is live right as early-December cold snaps hit, driving urgent 'frozen pipe' and draft-sealing searches."
+    },
+    {
+      "rank": 5,
+      "product_category": "kitchen tool organization",
+      "specific_product": "Syruvia expandable drawer organizer + gadget set",
+      "brand": "Syruvia",
+      "target_price": "$27",
+      "transformation_hook": "Cluttered junk drawer to chef-ready kitchen for $27",
+      "before_state": "Jumbled utensils and tangled gadgets eating counter space",
+      "after_state": "Every tool sorted and visible, counters clear for holiday baking",
+      "buyer_intent_keywords": [
+        "kitchen drawer organizer",
+        "kitchen gadgets set",
+        "small kitchen tools organizer",
+        "holiday baking tools",
+        "kitchen island organization"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 7,
+        "affiliate": 8,
+        "intent": 7
+      },
+      "composite_score": 28,
+      "why_now": "Real Simple's 2027 kitchen-island trend piece plus peak holiday baking season are pushing searches for kitchen tool organization, and Syruvia pays 20% commission."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
