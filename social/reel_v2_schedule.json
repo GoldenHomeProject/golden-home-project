@@ -316,5 +316,23 @@
   "source": "social/reels/motion/motion-20261210-B01NBNDC1T.json",
   "variant": "motion",
   "slot": "evening"
+ },
+ "2026-12-11 evening": {
+  "date": "2026-12-11",
+  "title": "Bedsure Pink Cloud Bubble Throw Blanket Christmas Decor",
+  "video_file": "motion/motion-20261211-B0F6SZF9XM.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Pink Cloud Bubble Throw Blanket",
+    "price": "under $20",
+    "asin": "B0F6SZF9XM"
+   }
+  ],
+  "caption_override": "A cozy pink throw blanket for the holidays 🎄\n\nPink Cloud Bubble Throw Blanket is on Amazon's Bedding best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261211-B0F6SZF9XM.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

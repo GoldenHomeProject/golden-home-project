@@ -1,0 +1,28 @@
+{
+ "format": "motion_showcase",
+ "hook": "Cloud Bubble Throw Blanket",
+ "items": [
+  {
+   "asin": "B0F6SZF9XM",
+   "name": "Pink Cloud Bubble Throw Blanket",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "lovely_piano_song.mp3"
+ },
+ "voiceover": "the pink cloud bubble throw blanket. One of Amazon\u2019s best-sellers, under $20. Cloud Bubble Throw Blanket. Find the link on our profile.",
+ "chart": {
+  "category": "Bedding",
+  "rank": 11,
+  "source": "bestsellers",
+  "listing": "Bedsure Cloud Bubble Throw Blanket, Pink Christmas Decor Gifts, 50\"\u00d760\" | Lightweight Decorative, Christmas Birthday Gif"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
