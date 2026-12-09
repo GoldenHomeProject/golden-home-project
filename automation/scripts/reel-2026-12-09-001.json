@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-09T19:38:51.618508Z",
+  "date": "2026-12-09",
+  "seq": 1,
+  "hook_category": "question",
+  "hook": "Why does your water bottle never fit the cup holder?",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up inside a car, a hand pushing a wide tumbler down into a cup holder that's clearly too narrow for it",
+      "on_screen_text": "Cup holders were never the problem",
+      "voiceover": "Why does your water bottle never fit the cup holder?"
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hand twisting an entire bottle cap off at a kitchen counter, setting the loose cap down to drink",
+      "on_screen_text": "Twisting the whole cap off",
+      "voiceover": "So many lids make you unscrew the entire cap just to take one sip."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand awkwardly cradling a tall bottle with no handle while walking out a front door, bag on the other shoulder",
+      "on_screen_text": "No handle, no easy grip",
+      "voiceover": "And with no handle, carrying it one-handed turns into a balancing act."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a rose quartz tumbler on a counter, a hand flipping the lid between straw and sip positions, handle visible on the side",
+      "on_screen_text": "Handle, straw, three lid settings",
+      "voiceover": "This one has a handle, a straw, and a lid that switches between sip, straw, and chug without ever coming off."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Tumbler sliding smoothly into a car cup holder, hand giving it a satisfied pat on top",
+      "on_screen_text": "Comment FLOW for the link",
+      "voiceover": "And it still drops right into your cup holder. Comment FLOW and I'll send the link."
+    }
+  ],
+  "caption": "Why does your water bottle never fit the cup holder?\n\nMost tumblers are built wide for capacity, not for the car. That means an elbow in the ribs every time you reach for a drink, and a cap that has to be twisted all the way off before you can take a sip at a red light.\n\nThe STANLEY Quencher H2.0 Flow State in Rose Quartz 2.0 is a 40 oz tumbler with a handle, a straw, and a 3-position lid, and it's rated cup holder compatible. It's rated 4.7 stars from nearly 209,000 reviews.\n\nThat's one lid for sipping, straw, or a full chug, carried by the handle and still dropped straight into your cup holder, for under $25.\n\nComment FLOW and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The STANLEY Quencher H2.0 Flow State in Rose Quartz 2.0 is a 40 oz tumbler with a handle, a straw, and a 3-position lid, and it's rated cup holder compatible. It's rated 4.7 stars from nearly 209,000 ",
+  "affiliate_strategy": {
+    "primary_product": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compat",
+    "dm_keyword": "FLOW",
+    "amazon_asin": "B0CP9Z56SW",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CP9Z56SW?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

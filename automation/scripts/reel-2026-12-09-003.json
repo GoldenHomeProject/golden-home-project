@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-09T19:38:51.737162Z",
+  "date": "2026-12-09",
+  "seq": 3,
+  "hook_category": "question",
+  "hook": "Why keep blowing out a candle you just lit?",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand pausing mid-air over a lit candle on a nightstand, about to pinch it out, bedroom softly lit at night",
+      "on_screen_text": "Why blow it out?",
+      "voiceover": "Why do you keep blowing out a candle you just lit?"
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a candle burning low and uneven on a dresser, room dim around it, no one nearby",
+      "on_screen_text": "Can't leave it burning",
+      "voiceover": "A lit candle means you can't leave the room, so most candles sit half burned and ignored."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A warm lamp-style candle warmer glowing on a nightstand, wax dish melting under the bulb, no flame visible",
+      "on_screen_text": "Heat melts it, no flame",
+      "voiceover": "This candle warmer lamp melts the wax with gentle heat instead of fire, and a timer lets it run on its own cycle."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand turning a small dial on the base of the lamp to set the timer, soft glow in the background",
+      "on_screen_text": "Nearly 13,000 reviews in",
+      "voiceover": "At 4.6 stars from nearly 13,000 reviews, the timer is the detail people keep mentioning."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Wide shot of a bedroom at night with the lamp glowing warmly on the nightstand, person reading in bed nearby",
+      "on_screen_text": "Comment LAMP for the link",
+      "voiceover": "Set it once and get the glow every night without watching a flame, all under $20. Comment LAMP and I'll send the link."
+    }
+  ],
+  "caption": "Why keep blowing out a candle you just lit?\n\nA lit candle means you can't leave the room, let alone fall asleep next to it. So most candles end up half burned, sitting unused on a shelf because nobody wants to babysit an open flame.\n\nThis candle warmer lamp melts the wax with gentle heat instead of a flame, and the 24 hour cycle timer lets it turn on and off on its own schedule. It's dimmable too, and at 4.6 stars from nearly 13,000 reviews, the timer is the detail people bring up most.\n\nYou get the scent and the glow without standing guard over a flame, for under $20.\n\nComment LAMP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This candle warmer lamp melts the wax with gentle heat instead of a flame, and the 24 hour cycle timer lets it turn on and off on its own schedule. It's dimmable too, and at 4.6 stars from nearly 13,0",
+  "affiliate_strategy": {
+    "primary_product": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer w",
+    "dm_keyword": "LAMP",
+    "amazon_asin": "B0CTJGJL2T",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CTJGJL2T?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

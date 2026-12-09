@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-12-09T19:38:51.668048Z",
+  "date": "2026-12-09",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "Your iced coffee cup sweats all over your desk.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand holding a clear plastic iced coffee cup with condensation dripping onto a wood kitchen counter, leaving a wet ring",
+      "on_screen_text": "The wet ring strikes again",
+      "voiceover": "Your iced coffee cup sweats all over your desk.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hand wrapping a folded paper napkin around a cold drink cup on a kitchen counter",
+      "on_screen_text": "Everyone's go-to fix",
+      "voiceover": "Most people just wrap a napkin or paper towel around the cup.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a damp, torn paper napkin falling apart around a cold cup, with wet shreds on the counter",
+      "on_screen_text": "Mush within minutes",
+      "voiceover": "Napkins turn to mush, and a can koozie never fits a tall cold cup.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand sliding a neoprene insulated cup sleeve over a medium-sized iced coffee cup on a kitchen counter",
+      "on_screen_text": "Built for the tall cups",
+      "voiceover": "This neoprene sleeve is sized for medium cups, 22 to 28 ounces, so it slips over iced coffee or cold soda cups instead.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person walking through a kitchen holding an iced coffee cup wrapped in the sleeve, hand dry, no condensation visible",
+      "on_screen_text": "Comment JAVASOK for the link",
+      "voiceover": "If your counter always ends up with a wet ring, this is worth it, under 20 dollars. Comment JAVASOK and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Your iced coffee cup sweats all over your desk.\n\nCold cups condense fast, and that moisture ends up as a puddle on the counter or a cold hand around the glass. Paper towels and napkins are the default fix, but they're not made to hold up against steady condensation. A standard can koozie doesn't help either since it's built for cans, not a tall iced coffee or soda cup.\n\nThis is a neoprene cup sleeve sized for medium cups, 22 to 28 ounces, made to slip over iced coffee and cold soda cups. It's rated 4.8 stars across over 34,000 reviews.\n\nThe wet ring and the cold grip both go away, and it's an easy add to a coffee routine for under $20.\n\nComment JAVASOK and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#kitchenupgrade",
+    "#smallkitchenstorage",
+    "#kitchenorganization"
+  ],
+  "specific_falsifiable_detail": "This is a neoprene cup sleeve sized for medium cups, 22 to 28 ounces, made to slip over iced coffee and cold soda cups. It's rated 4.8 stars across over 34,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Sok It JavaSok Iced Coffee & Cold Soda Insulated Neoprene Cup Sleeve (Like Fine China, Medium: 22-28oz)",
+    "dm_keyword": "JAVASOK",
+    "amazon_asin": "B0BYB99QZQ",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BYB99QZQ?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B0BYB99QZQ?tag=goldenhomep0a-20"
+  }
+}
