@@ -41,11 +41,18 @@ WHOLE_STORE = [
     ("Top Home", "home", "https://www.amazon.com/gp/bestsellers/home-garden/"),
     ("Top Kitchen", "kitchen", "https://www.amazon.com/gp/bestsellers/kitchen/"),
     ("New Home", "home", "https://www.amazon.com/gp/new-releases/home-garden/"),
-    # 2026-12-09 (Ian: "GHP should promote anything that is selling to make money",
-    # "I've told you multiple times to find any trending products"): every big Amazon
-    # department's best-seller chart, not just Home & Kitchen. Labels start with "Top "
-    # so downstream code treats them as whole-store trend charts (pinterest_pipeline
-    # board_for, evening_auto copy "Amazon's <dept> best-seller list").
+]
+# 2026-12-09 (Ian: "GHP should promote anything that is selling to make money",
+# "I've told you multiple times to find any trending products"): every big Amazon
+# department's best-seller chart, not just Home & Kitchen. Labels start with "Top "
+# so downstream code treats them as whole-store trend charts (pinterest_pipeline
+# board_for, evening_auto copy "Amazon's <dept> best-seller list").
+# Reading all 9 on top of the ~13 home charts in one run got about half the pages back
+# EMPTY (Amazon slows a burst of loads), so DEPT_PER_DAY rotate daily and each
+# department's products are carried for CARRY_DAYS: every department stays in the feed.
+DEPT_PER_DAY = 3
+CARRY_DAYS = 3
+DEPARTMENTS = [
     ("Top Electronics", "all", "https://www.amazon.com/gp/bestsellers/electronics/"),
     ("Top Toys", "all", "https://www.amazon.com/gp/bestsellers/toys-and-games/"),
     ("Top Beauty", "all", "https://www.amazon.com/gp/bestsellers/beauty/"),
@@ -56,14 +63,45 @@ WHOLE_STORE = [
     ("Top Baby", "all", "https://www.amazon.com/gp/bestsellers/baby-products/"),
     ("Top Video Games", "all", "https://www.amazon.com/gp/bestsellers/videogames/"),
 ]
-UNCHECKED = {"Movers"} | {n for n, _, _ in WHOLE_STORE}
+UNCHECKED = {"Movers"} | {n for n, _, _ in WHOLE_STORE + DEPARTMENTS}
 # Commodities that slip past trending_daily's 60-char head check ("13 Gallon Flextra
 # Strength Tall Kitchen Drawstring..." is trash bags): pennies of commission, no pin appeal.
-LOW_VALUE = re.compile(r"\b(trash|garbage|drawstring bags?|gallon .*bags?)\b", re.I)
+# Service plans ("Blink Plus Plan with monthly auto-renewal", #1 on Tools 2026-12-09) are
+# not a product anyone can be shown.
+LOW_VALUE = re.compile(r"\b(trash|garbage|drawstring bags?|gallon .*bags?|"
+                       r"plan with|subscription|auto-renewal|gift cards?|egift)\b", re.I)
+
+
+def todays_departments(today) -> list:
+    k = today.toordinal() * DEPT_PER_DAY
+    return [DEPARTMENTS[(k + i) % len(DEPARTMENTS)] for i in range(DEPT_PER_DAY)]
+
+
+def carried(scraped_labels: set, today) -> list:
+    """Yesterday's products for every chart that returned nothing today (not scanned in
+    this rotation, or an empty page), if seen within CARRY_DAYS."""
+    try:
+        old = json.loads(OUT.read_text())
+    except (OSError, ValueError):
+        return []
+    base = (old.get("captured_at") or "")[:10]
+    out = []
+    for i in old.get("items", []):
+        seen = i.get("seen") or base
+        try:
+            age = (today - datetime.fromisoformat(seen).date()).days
+        except ValueError:
+            continue
+        if i.get("category") not in scraped_labels and age <= CARRY_DAYS:
+            out.append({**i, "seen": seen})
+    return out
 
 
 def main() -> int:
-    nodes = WHOLE_STORE + list(CATEGORY_ROTATION) + [MOVERS]
+    today = datetime.now(timezone.utc).date()
+    depts = todays_departments(today)
+    print("[chart-scan] departments today:", ", ".join(n for n, _, _ in depts))
+    nodes = WHOLE_STORE + depts + list(CATEGORY_ROTATION) + [MOVERS]
     items = scrape_bestsellers(nodes)
     keep = []
     for it in qualify(items):
@@ -76,10 +114,16 @@ def main() -> int:
             "asin": it["asin"], "name": title, "price": it.get("price"),
             "rating": it.get("rating"), "reviews": it.get("reviews"), "rank": it.get("rank"),
             "category": cat, "source": "movers" if cat == "Movers" else ("top" if cat in UNCHECKED else "bestsellers"),
+            "seen": today.isoformat(),
         })
     if len(keep) < 5:   # a blocked or broken scrape must not wipe yesterday's good feed
         print(f"[chart-scan] only {len(keep)} qualified of {len(items)} scraped — keeping old file")
         return 1
+    got = {i.get("cat_label") for i in items}
+    have = {k["asin"] for k in keep}
+    carry = [c for c in carried(got, today) if c["asin"] not in have]
+    print(f"[chart-scan] carried {len(carry)} products from charts not read today")
+    keep += carry
     now = datetime.now(timezone.utc)
     OUT.write_text(json.dumps({"captured_at": now.isoformat(timespec="seconds"),
                                "items": keep}, indent=1))
