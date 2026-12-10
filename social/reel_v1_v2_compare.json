@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-09T08:15",
+ "updated": "2026-12-10T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 25,
+   "reels": 26,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 13,
+   "reels": 14,
    "like_count": 0.1,
    "comments_count": 0.1,
    "link_replies": 0.0
@@ -692,6 +692,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DguFWI5hfj0/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-10",
+   "variant": "v1",
+   "title": "Why keep blowing out a candle you just lit?",
+   "ig_media": "17909363604602917",
+   "youtube": "pMvHk5zWVAw",
+   "length_s": 20.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgwhamruWdS/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-10",
+   "variant": "v2",
+   "title": "Heavy Duty Extra Large Moving Bags With Zippers",
+   "ig_media": "17867865876695968",
+   "youtube": "E9ifSmpPk9w",
+   "length_s": 11.6,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgxC8pSgQYG/",
    "plays": null,
    "saves": null,
    "shares": null,
