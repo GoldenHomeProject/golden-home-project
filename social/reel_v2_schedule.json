@@ -334,5 +334,23 @@
   "source": "social/reels/motion/motion-20261211-B0F6SZF9XM.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-12 evening": {
+  "date": "2026-12-12",
+  "title": "IRIS 6-Pack Clear Latching Clip Storage Bins",
+  "video_file": "motion/motion-20261212-B0GPS742LV.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Clear 32.5-Quart Latching Clip Storage Bins",
+    "price": "under $50",
+    "asin": "B0GPS742LV"
+   }
+  ],
+  "caption_override": "Clear bins with latching lids for secure storage 📦\n\nClear 32.5-Quart Latching Clip Storage Bins is on Amazon's Home Storage best-seller list right now, under $50.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261212-B0GPS742LV.json",
+  "variant": "motion",
+  "slot": "evening"
  }
 }

@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Clear Latching Storage Bins",
+ "items": [
+  {
+   "asin": "B0GPS742LV",
+   "name": "Clear 32.5-Quart Latching Clip Storage Bins",
+   "band": "Under $50"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "inspiration.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Home Storage",
+  "rank": 4,
+  "source": "bestsellers",
+  "listing": "IRIS USA 6-Pack 32.5 Quart Clip Box with Latching Lid | 18.5\"L x 15.13\"W x 9.38\"H, Clear storage bin with secure latchin"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
