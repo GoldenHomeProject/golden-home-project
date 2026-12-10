@@ -9959,6 +9959,23 @@
       "verified_stars": "4.8",
       "verified_reviews": 4332,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0D3KNHBZV",
+      "product_name": "Vtopmart 3 Tier Clear Makeup Organizer with 2 Drawers",
+      "categories": [
+        "dorm",
+        "college",
+        "organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D3KNHBZV?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-10",
+      "verified_method": "source_dorm/search+dp",
+      "verified_price": "$16.99",
+      "verified_stars": "4.8",
+      "verified_reviews": 2018,
+      "discovery_source": "back_to_college_2026"
     }
   ]
 }
