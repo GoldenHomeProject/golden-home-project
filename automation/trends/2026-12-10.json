@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-10T20:33:49.832854Z",
+  "date": "2026-12-10",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover (pet hair resistant)",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "I hid a stained, pet-hair-covered couch for $47 before the holiday guests arrived",
+      "before_state": "Stained, sagging sofa covered in pet hair and scratches right before holiday hosting",
+      "after_state": "Smooth, tailored, fresh-looking sofa in a clean neutral that looks brand new",
+      "buyer_intent_keywords": [
+        "waterproof couch cover",
+        "pet hair couch cover",
+        "stretch sofa slipcover",
+        "couch cover for dogs",
+        "sofa cover holiday refresh"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 37,
+      "why_now": "Holiday hosting season is peaking and Apt Therapy and Real Simple pins push fast, budget-friendly living room refreshes, while the high 24-30% commission makes this the top pick."
+    },
+    {
+      "rank": 2,
+      "product_category": "pillows",
+      "specific_product": "Eli & Elm cotton cool-gel side sleeper pillow",
+      "brand": "Eli & Elm",
+      "target_price": "$55",
+      "transformation_hook": "I swapped my flat pillow for a $55 side sleeper pillow and woke up with no neck pain",
+      "before_state": "Flat, lumpy pillows stacked on a rumpled bed, with neck pain and a sagging look",
+      "after_state": "A styled, hotel-look bed with supportive pillows, plus a rested, pain-free morning",
+      "buyer_intent_keywords": [
+        "side sleeper pillow",
+        "pillow for neck pain",
+        "best pillow for side sleepers",
+        "cooling pillow",
+        "hotel style pillows"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 34,
+      "why_now": "Gift-season shopping and the year-end 'splurge on what matters' design advice from Real Simple are pushing bedroom comfort upgrades."
+    },
+    {
+      "rank": 3,
+      "product_category": "skirted furniture and accent seating",
+      "specific_product": "Best Choice Products skirted accent chair or ottoman",
+      "brand": "Best Choice Products",
+      "target_price": "$129",
+      "transformation_hook": "I gave a dead corner a $129 skirted accent chair and it now looks designer-styled",
+      "before_state": "Empty, awkward corner with no seating and a bare, unfinished look",
+      "after_state": "Cozy styled reading nook with a skirted accent chair, a throw and a lamp",
+      "buyer_intent_keywords": [
+        "skirted accent chair",
+        "small space accent chair",
+        "reading nook chair",
+        "upholstered accent chair",
+        "cozy corner chair"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 8,
+        "affiliate": 8,
+        "intent": 7
+      },
+      "composite_score": 31,
+      "why_now": "BHG is spotlighting skirted furniture as a fresh decorating trend, and Best Choice Products pays a 15% commission on furniture."
+    },
+    {
+      "rank": 4,
+      "product_category": "kitchen tools and organization",
+      "specific_product": "Syruvia kitchen tool set with countertop organizer",
+      "brand": "Syruvia",
+      "target_price": "$35",
+      "transformation_hook": "I turned a cluttered counter into a clean holiday-baking station for $35",
+      "before_state": "Crowded counter with tools jammed in drawers and no space for baking",
+      "after_state": "Clear counter with tools organized in a crock and on a rack, ready for baking",
+      "buyer_intent_keywords": [
+        "kitchen utensil set",
+        "countertop organizer",
+        "baking tools set",
+        "kitchen gadgets gift",
+        "utensil holder"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 9,
+        "intent": 7
+      },
+      "composite_score": 31,
+      "why_now": "BHG and Real Simple holiday baking and hosting content is driving kitchen prep interest, and Syruvia pays 20%."
+    },
+    {
+      "rank": 5,
+      "product_category": "weatherproofing and winter home prep",
+      "specific_product": "Amazon generic weatherstripping and pipe insulation kit",
+      "brand": "Amazon generic",
+      "target_price": "$28",
+      "transformation_hook": "I stopped winter drafts and cut cold-room chill for just $28 in an afternoon",
+      "before_state": "Drafty doors and windows with bare exposed pipes and a cold room",
+      "after_state": "Sealed doors and windows with insulated pipes, and a warmer, quieter room",
+      "buyer_intent_keywords": [
+        "weatherstripping door seal",
+        "pipe insulation foam",
+        "draft stopper",
+        "window insulation kit",
+        "winter home prep"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 7,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 31,
+      "why_now": "HGTV is pushing easy pre-winter weatherproofing projects as temperatures drop in December."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
