@@ -4,12 +4,12 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "2026-12-10-1331-pi",
+    "last_session": "comments-2026-12-10T1408Z",
     "blocked_at": null,
-    "last_updated": "2026-12-10T13:31:50Z",
-    "total_actions": 860,
+    "last_updated": "2026-12-10T14:11:03Z",
+    "total_actions": 862,
     "lifetime_dms": 40,
-    "lifetime_comments_outbound": 112
+    "lifetime_comments_outbound": 114
   },
   "actions": [
     {
@@ -48809,6 +48809,24 @@
       ],
       "untapped_warm": [],
       "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-10T14:09:01Z",
+      "action": "comment_posted",
+      "target": "lifeinjeneral",
+      "session": "comments-2026-12-10T1408Z",
+      "post_url": "https://www.instagram.com/lifeinjeneral/p/DdDP3EWFCz0/",
+      "text": "I love that you flagged the bin liners under the sink \u2014 if you label them with the bin's name (not just \"bags\"), it saves so much time when you're restocking after a deep clean.",
+      "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-10T14:11:03Z",
+      "action": "comment_posted",
+      "target": "breathing.room.home",
+      "session": "comments-2026-12-10T1408Z",
+      "post_url": "https://www.instagram.com/breathing.room.home/p/DgGArqwTyWZ/",
+      "text": "Charming place with a soft cottage mornings vibe \u2014 do you drop a dehumidifier anywhere in there, or does the plant collection handle humidity fine on its own?",
+      "caption_seen": ""
     }
   ]
 }
