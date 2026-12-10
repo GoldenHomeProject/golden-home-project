@@ -13137,10 +13137,11 @@
     "image_path": "social/pinterest/gift_guide-2026-12-10.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-12-10.png",
     "queued_at": "2026-12-10T11:20:02.126275Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "gift_guide",
     "variant": "B",
-    "guide": "white-elephant-gifts-under-25"
+    "guide": "white-elephant-gifts-under-25",
+    "posted_at": "2026-12-10T14:41:38Z"
   }
 ]
