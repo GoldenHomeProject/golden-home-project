@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-10 (Strategy & Outreach 9am)
+# Last updated: 2026-12-10 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -7395,3 +7395,92 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 
 **FOR MARKETING DEPT / IAN — not GHP (Dec 10, Strategy & Outreach 9am):**
 - Gmail post-Email Monitor scan `in:inbox newer_than:1d` → 3 threads (same threads Email Monitor processed at 13:00 UTC: Impact Daily Digest 1a25e639d121389e, Amazon Merch on Demand 1a25bd637de37261, Facebook 1a25e755ac10af7c). 0 new on-niche GHP emails arrived since Email Monitor's scan. Inbox CLEAN for GHP purposes.
+
+### December 2026 Affiliate Updates Dec 10 (updated 2026-12-10 Affiliate Optimizer 10am):
+**Gmail post-Strategy scan `in:inbox newer_than:1d` → 3 threads** — all already processed by Email Monitor 13:00 UTC and Strategy & Outreach 14:00 UTC today (Impact Daily Digest 1a25e639d121389e, Amazon Merch on Demand 1a25bd637de37261, Facebook 1a25e755ac10af7c). 0 new on-niche GHP affiliate/brand emails. Inbox COMPLETELY CLEAN. 0 emails sent. Cold outreach PAUSED per Ian Sep 3 directive.
+
+**Earlier agents today:**
+- Email Monitor (13:00 UTC): Sent corrected PROMEED reply to amelia.avery@promeed.com (20% code + Christmas assets); Amazon Merch on Demand +3% opt-in deadline Dec 12 = 2 DAYS; Impact "1 Advertiser Terms Updated" flagged.
+- Strategy & Outreach (14:00 UTC): 3 new content slots — Beaded Tinsel Garland (Ideal Home UK viral), Cozy Christmas Bedroom Vignette (Pinterest peak save), Guest Bathroom Christmas Refresh (under $20, quick-ship). Gater DAY 54 LONGEST 2026 GAP EVER confirmed.
+
+**Platform Status (Christmas 15 DAYS / ~10 effective shipping days to Dec 20-22 cutoff):**
+
+*Amazon goldenhomep0a-20* — ACTIVE.
+- 🚨🚨 **Merch on Demand +3% Dec 5–15 — OPT-IN DEADLINE DEC 12 = 2 DAYS.** IAN: Accept at Associates Central goldenhomep0a-20 NOW — costs nothing.
+- 🚨🚨 **Audible $20/signup — expires Dec 15 = 5 DAYS.** Script bookshelf-as-mantel / reading nook content by Dec 12-13.
+- Prime Video $6/signup: through Jan 31, no opt-in
+- Prime $12/signup: through Dec 31
+
+*Impact.com (Publisher ID 7104029):*
+- Mamma Mia 24-30% — **DAY 95 UNBREAKABLE** ($13.23/sale, Christmas 15 DAYS = absolute peak)
+- Syruvia 20% — **DAY 43 ZERO LINKS** (~$249.40 TOTAL FORFEITED at $5.80/day × 43 days; candle warmer/drawer dividers/rice dispenser = Christmas gifting NOW)
+- Dreame 5%+ — **DAY 23 ZERO TRACKING LINKS** ($200-800 AOV, #1 Christmas gift, ~10 effective days to Dec 20-22 shipping cutoff — CRITICAL)
+- YEEDI — zero tracking links (robot vacuum companion to Dreame)
+- Promeed 12% — **DAY 63 — corrected email sent today Dec 10 to amelia.avery@promeed.com** (awaiting 20% follower code + Christmas assets; silk pillowcase/comforter, sample SAMPLE-IAN-COOL3-2026 in hand)
+- Best Choice 15% — 1-click pre-approved, unactioned
+- STORKING — awaiting Devin reply (rate card sent Dec 4; 6 days no response; cold outreach pause applies — IAN decision needed on follow-up)
+- HOROW — pending Duck@winfluenceagency.com campaign brief; do NOT follow up yet
+- Pit Boss — CLOSING DEC 30 (dormant, 20 days to close — same date as CJ; audit GHP content for stray links)
+- 🚨 **1 Advertiser Terms Updated** (Impact Daily Digest Dec 10, thread 1a25e639d121389e) — IAN: check Impact.com Notifications → Terms Updated section (could affect pay)
+- Nanoleaf / Riley Home / Campaign Logos — NEW unactioned
+
+*CJ Affiliate:* AliExpress dormancy **DAY 72/90** — **20 days to Dec 30 PERMANENT EXPIRY** (same date as Pit Boss closure). Any CJ commission resets the clock.
+
+*Awin:*
+- Rewarx 50% recurring — **DAY 87 IAN-BLOCKED** (highest commission in entire portfolio; accept Advertiser ID 129153 via Awin browser dashboard)
+- Homary $96/sale — **DAY 74 IAN-BLOCKED** (highest absolute dollar/sale; complete Awin express signup, send affiliate ID to Lauren at affiliate@homary.com)
+- Big Wall Decor US ~10% — **DAY 24 pending** IAN acceptance (ON-NICHE ~10%, $400 AOV, holiday bonus active)
+- Promeed HerbalRX 20% / Tribesigns / SimpleProject / OKUN / CozySpiritStudio — pending IAN browser accepts
+
+*goldenhomeproject.com* — 🚨🚨🚨 5xx server errors **DAY 15** + 404 errors **DAY 23**. BOTH blocking Google indexing during Christmas peak. IAN FIX IMMEDIATELY.
+
+**High-AOV Opportunity Scan (Dec 10 — Christmas 15 DAYS, ~10 effective shipping days):**
+- 🤖 Robot vacuums ($100-800): **HIGHEST PRIORITY** — Dreame DAY 23 + YEEDI on Impact, zero tracking links = zero revenue from #1 Christmas gift with only ~10 effective shipping days. After Dec 20-22, shipping cutoffs hit — this window is essentially closing NOW.
+- 🛋️ Couch cover ($42-52): Mamma Mia DAY 95, 24-30%, $13.23/sale — Christmas peak = max buyer urgency.
+- 💰 Syruvia kitchen accessories (20%): DAY 43, ~$249.40 forfeited — candle warmer + drawer dividers = ideal $25-45 Christmas gift range.
+- 🛏️ Silk/linen bedding ($40-80): Promeed DAY 63, 12%→20% (Amelia offer today) — awaiting Christmas assets; silk pillowcase perfect stocking stuffer format.
+- 🏠 Smart home: Nanoleaf NEW on Impact — Dec gifting peak; evaluate immediately.
+- 🪵 Homary home furniture ($96/sale DAY 74): IAN-BLOCKED on Awin — highest absolute dollar/sale.
+- 🌟 Beaded Tinsel Garland ($8-15): Ideal Home UK viral confirmed Dec 10, Whimsy Christmas 2026, zero GHP, Gater DAY 54.
+- 🛏️ Cozy Christmas Bedroom Vignette (under $45): Pinterest peak save Dec 2026, zero GHP bedroom Christmas coverage.
+- 🛁 Guest Bathroom Christmas Refresh (under $20): quick-ship, last-minute gift + decor, zero GHP.
+
+**New Content Slots Dec 10 (from Strategy & Outreach — all zero GHP, zero competitor, Gater DAY 54):**
+1. 🌟 Beaded Tinsel Garland — Ideal Home UK viral "unexpected Christmas trend taking over social media," $8-15, Whimsy Christmas 2026, `goldenhomep0a-20`; hook: "Scene: Same cheap tree. $12 of metallic beaded tinsel. Same corner. It looks like it costs $400."
+2. 🛏️ Cozy Christmas Bedroom Vignette — Pinterest Christmas bedroom boards peak Dec 2026, plaid throw + tabletop tree + fairy lights under $45, `goldenhomep0a-20`; hook: "Scene: Same bedroom. Plaid throw. Tiny tree. Warm lights. Under $45. Feels like Christmas morning."
+3. 🛁 Guest Bathroom Christmas Refresh — last-minute gift + decor, holiday hand towels + diffuser under $20, quick-ship ~10 effective days, `goldenhomep0a-20`; hook: "Scene: Same guest bathroom. Christmas towels. Under $20. Guests keep asking where you got them."
+
+**LESSONS LEARNED (Dec 10):**
+- Dreame + YEEDI pattern: 23 days "active program, zero tracking links." With ~10 effective shipping days, GHP is forfeiting #1 Christmas gift category entirely. This is the same SmartWings BF miss pattern. Robot vacuums are $200-800 AOV at 5%+ = $10-40 per sale — vs. $1.88 Amazon on a $47 couch cover product. One Dreame sale = 5-21 Amazon commission equivalents.
+- PROMEED Amelia upgrade: 20% follower code (from 15%) + Christmas video assets in-bound. This should be used to launch first Promeed content IMMEDIATELY — 20% on $60-120 bedding/pillowcase = $12-24/sale vs $1.88 Amazon. Awaiting amelia's email reply.
+- Beaded tinsel garland is Ideal Home UK's "unexpected trend of 2026" with Cox & Cox brand endorsement — this is the same credibility tier as the Sept bowmania trend. Script by Dec 11-12 to clear ~10-day affiliate cookie window before Dec 25.
+
+**CONTENT PRIORITY STACK (Dec 10, rank order):**
+1. 🚨🚨🚨 Mamma Mia couch cover DAY 95 — Christmas peak, $13.23/sale, UNBREAKABLE MANDATE
+2. 🚨🚨🚨 Dreame/YEEDI robot vacuum — build Impact tracking links + script Christmas gift content (~10 effective days left — CLOSING WINDOW)
+3. 🚨🚨 Syruvia kitchen accessories DAY 43 — candle warmer/dividers/rice dispenser, 20%, ~$249.40 forfeited
+4. 🚨🚨 Promeed silk pillowcase DAY 63 — awaiting 20% code + Christmas assets from Amelia; script immediately on receipt
+5. 🌟 Beaded Tinsel Garland — Ideal Home UK viral confirmed, under $15, zero GHP, Gater DAY 54
+6. 🛏️ Cozy Christmas Bedroom Vignette — Pinterest peak save, under $45, zero GHP
+7. 🛁 Guest Bathroom Christmas Refresh — under $20, quick-ship, last-minute gift + decor, zero GHP
+
+**IAN PRIORITY ACTION LIST (Dec 10 Affiliate Optimizer 10am — ranked by urgency):**
+  1. 🚨🚨 **MERCH ON DEMAND +3% — OPT-IN BY DEC 12 = 2 DAYS** at Associates Central goldenhomep0a-20 (costs nothing)
+  2. 🚨🚨 **Build Audible $20 content** — expires Dec 15 = 5 DAYS; Bookshelf-as-Mantel garland = natural triple tie-in; script LIVE by Dec 12-13
+  3. 🚨🚨 **Impact dashboard → Dreame → build tracking links NOW** — DAY 23, $200-800 AOV, ~10 effective days = CLOSING WINDOW
+  4. 🚨 **Check Impact.com Terms Updated notification** — 1 advertiser terms updated (thread 1a25e639d121389e); could affect pay
+  5. 🚨 **Fix goldenhomeproject.com 5xx errors** — DAY 15 blocking Christmas indexing
+  6. 🚨 **CJ AliExpress — any commission before Dec 30** (20 days) or account permanently expires
+  7. 🚨 **Monitor amelia.avery@promeed.com reply** (corrected PROMEED email sent Dec 10; on receipt, script silk pillowcase Christmas gift IMMEDIATELY using 20% code)
+  8. STORKING thread 1a24060cd157496d — no Devin reply in 6 days; cold outreach pause applies — IAN: decide whether to send 1 follow-up or close
+  9. **Awin browser login** — Rewarx (DAY 87, 50%), Homary (DAY 74, $96/sale), Big Wall Decor US (DAY 24 holiday bonus), Tribesigns/SimpleProject/OKUN/CozySpiritStudio
+  10. **Content Engine:** script Beaded Tinsel Garland + Cozy Christmas Bedroom Vignette + Guest Bathroom Christmas Refresh (all zero GHP, zero competitor, Gater DAY 54)
+  11. Dreame/YEEDI: script Christmas gift content once tracking link built
+  12. YEEDI: build Impact tracking link (robot vacuum companion to Dreame)
+  13. Nanoleaf: evaluate via Impact dashboard (new program, smart home, Christmas gifting peak)
+  14. Best Choice Products: click Join via Impact dashboard (1-click pre-approved, 15%)
+  15. Homary: complete Awin express signup + send affiliate ID to Lauren at affiliate@homary.com (DAY 74, $96/sale)
+  16. Pit Boss: audit GHP content for any stray Pit Boss links — remove before Dec 30
+
+**FOR MARKETING DEPT / IAN — not GHP (Dec 10 Affiliate Optimizer 10am):**
+- Gmail post-Strategy scan: 3 inbox threads (Impact Daily Digest 1a25e639d121389e, Amazon Merch on Demand 1a25bd637de37261, Facebook 1a25e755ac10af7c) — all previously processed by Email Monitor and Strategy & Outreach Dec 10. No new non-GHP emails requiring Marketing attention since last logged.
