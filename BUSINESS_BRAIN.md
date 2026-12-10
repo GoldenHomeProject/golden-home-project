@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-09 (Strategy & Outreach 9am)
+# Last updated: 2026-12-10 (Email Monitor 8am)
 # ============================================================
 
 ---
@@ -7358,3 +7358,22 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 - notifications@outreach.impact.com | "Program Closure" (thread 1a25217ab83ef54e): Pit Boss Grills closure — DUPLICATE of Dec 8 Email Monitor log. No new action.
 - pinmail@marketing.pinterest.com | "Pinterest Predicts™ 2027: Your next campaign starts here" (thread 1a2561011aa432e5, Dec 8 14:29 UTC): Pinterest marketing newsletter announcing 21 trend predictions for 2027 campaign planning. Useful forward-planning resource for Ian and Strategy team — no immediate action required.
 - 🚨 PROMEED REPLY ALERT (thread 1a25974ee5c81af6): Amelia at PROMEED (via notifications@outreach.impact.com) wrote Dec 9 06:19 UTC offering to upgrade GHP's follower discount code from 15% to 20% OFF and provide Christmas video clips and visuals. A reply was sent from goldenhomeprojectllc@gmail.com at 12:13 UTC Dec 9 (BEFORE this Strategy & Outreach run) replying to notifications@outreach.impact.com (the automated send address, NOT Amelia's direct email). This reply will likely NOT reach Amelia. **IAN ACTION: Email amelia.avery@promeed.com directly** to request the 20% follower discount code and Christmas video assets. Promeed is ACTIVE 12% partner (DAY 62, silk pillowcase/comforter, sample SAMPLE-IAN-COOL3-2026 in hand). An upgraded follower discount code during Christmas peak = higher conversion on first Promeed content piece. Thread 1a25974ee5c81af6 for reference.
+
+### December 2026 Affiliate Updates (Dec 10 — Email Monitor 8am):
+- **Gmail scan `in:inbox newer_than:2d` → 7 threads.** 0 new on-niche brand deal offers. 1 email sent (PROMEED corrected reply).
+- **PROMEED corrected reply SENT Dec 10 13:00 UTC to amelia.avery@promeed.com.** Previous reply (Dec 9 12:13 UTC) went to notifications@outreach.impact.com (wrong/automated address). Today sent direct email requesting the 20% follower discount code and Christmas video assets. Christmas 15 days away — awaiting Amelia's reply.
+- **🚨🚨 AMAZON MERCH ON DEMAND +3% — OPT-IN DEADLINE DEC 12 = 2 DAYS.** Amazon sent a reminder email Dec 9 17:24 UTC (to goldenhomep06-20 closed tag — but offer likely extends to goldenhomep0a-20 active account). IAN: log into Associates Central with goldenhomep0a-20 and click "Accept Offer" NOW. After Dec 12, offer expires. Commission promotion runs Dec 5–15 on Merch on Demand tees and fleece.
+- **Impact Daily Digest (Dec 10, thread 1a25e639d121389e): "1 Advertiser Terms Updated" — could affect pay.** IAN: log into Impact.com and check Notifications → Terms Updated section. No reply needed (automated notification); but this action item is flagged as affecting payouts.
+- **Facebook notification (Dec 10, thread 1a25e755ac10af7c):** "Changes to message requests and Marketplace chats" addressed to Wayne McWherter — inactive Marketplace chats may be deleted starting Apr 5, 2027. NOT GHP. Logged for IAN. No reply.
+- **Abrand Jeans Updates Digest (Dec 9, thread 1a25a4d47e1fc672), Daily Digests, Pinterest Predicts 2027:** Already logged Dec 9 by Strategy & Outreach. No new action.
+- **IAN PRIORITY ACTION LIST (Dec 10 Email Monitor — ranked by urgency):**
+  1. 🚨🚨 **MERCH ON DEMAND +3% — OPT-IN BY DEC 12 = 2 DAYS** at Associates Central goldenhomep0a-20
+  2. 🚨🚨 **Build Audible $20 content** — expires Dec 15 (5 DAYS); script must be LIVE by Dec 12-13
+  3. 🚨🚨 **Impact dashboard → Dreame → build tracking links NOW** — DAY 22, $200-800 AOV, ~10 effective days to Dec 20-22 shipping cutoff
+  4. 🚨 **Check Impact.com Terms Updated notification** — 1 advertiser terms updated (could affect pay)
+  5. 🚨 **Fix goldenhomeproject.com 5xx errors** — DAY 14 blocking Christmas indexing
+  6. 🚨 **CJ AliExpress — any commission before Dec 30** (20 days) or account permanently expires
+  7. 🚨 **Awin browser login** — Rewarx (DAY 86, 50%), Homary (DAY 73, $96/sale), Big Wall Decor US (DAY 23 holiday bonus), Tribesigns/SimpleProject/OKUN/CozySpiritStudio
+  8. **Monitor amelia.avery@promeed.com reply** — corrected PROMEED email sent today; Christmas assets + 20% code incoming
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 10, Email Monitor 8am):**
+  - noreply@facebookmail.com | "Changes to message requests and Marketplace chats" (thread 1a25e755ac10af7c, Dec 10 05:37 UTC) — Facebook platform policy change, Marketplace chats to be deleted after inactivity starting Apr 5, 2027. Addressed to Wayne McWherter. Not GHP brand deal. No reply sent.
