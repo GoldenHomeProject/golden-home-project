@@ -7382,6 +7382,147 @@
         ],
         "reel_format": "mistake"
       }
+    ],
+    "SWAY": [
+      {
+        "hook_category": "constraint",
+        "hook": "Your water bottle never fits in the cup holder.",
+        "beat1": "Most insulated bottles are built wide for grip and ice, which is exactly why they jam in a standard cup holder. So the bottle ends up riding loose in the passenger seat or tipping over at every turn.",
+        "turn": "The Owala FreeSip Sway is a 30 oz stainless steel bottle built cup holder friendly, with a 2-in-1 spout so you can sip through a straw or swig it open, and it is leakproof. It holds 4.6 stars across 15,524 reviews.",
+        "result": "You get a bottle that actually rides in the car with you instead of next to you, for under $50.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand lowering a bulky stainless water bottle toward a car cup holder, the bottle visibly too wide to drop all the way in.",
+            "on_screen_text": "Nothing fits this cup holder",
+            "voiceover": "Your water bottle never fits in the cup holder."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up inside a car of a wide insulated bottle sitting crooked and loose in the cup holder as the car turns.",
+            "on_screen_text": "So it rolls the whole drive",
+            "voiceover": "Most insulated bottles are too wide, so they wobble around or end up riding in the passenger seat instead."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand sliding a slim denim-blue stainless steel water bottle smoothly into a car cup holder, it drops flush into place.",
+            "on_screen_text": "This one just drops in",
+            "voiceover": "The Owala FreeSip Sway is a stainless steel bottle built cup holder friendly, so it sits flush instead of fighting the holder."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up on a kitchen counter of a hand flipping the spout on the denim-blue bottle between a straw sip opening and a wider swig opening.",
+            "on_screen_text": "Sip slow or swig fast",
+            "voiceover": "It has a two-in-one spout for sipping or swigging, and it is leakproof, so it can ride in the cup holder without a worry."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand reaching for the denim-blue bottle sitting neatly in a car cup holder at a stoplight, morning light through the windshield.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your cup holder has been empty for the wrong reason, comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "PURINA": [
+      {
+        "hook_category": "scene",
+        "hook": "Your cat hears the can opener and comes running.",
+        "beat1": "Cats can get bored of the same bowl of kibble fast, and a lot of dry food just sits there untouched by dinnertime. Wet food usually gets the better reaction, but buying one flavor at a time means you're back at the store every week.",
+        "turn": "This is a 30-pack of Fancy Feast Gravy Lovers wet cat food, mixing poultry and beef gourmet flavors in gravy so there's variety in every case. It holds a 4.7-star rating across over 56,000 reviews.",
+        "result": "That's a full rotation of flavors on hand without a weekly store run, for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A cat trotting into a kitchen toward a person kneeling by an open pantry cabinet full of canned food.",
+            "on_screen_text": "The can opener sound",
+            "voiceover": "Your cat hears the can opener and comes running."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a cat sniffing then walking away from a bowl of untouched dry kibble on a kitchen floor.",
+            "on_screen_text": "Same bowl, same flavor, ignored",
+            "voiceover": "The same food every day gets old fast, and a lot of dry kibble just sits there by dinnertime."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands lining up a stack of small wet cat food cans in different labeled varieties on a kitchen counter.",
+            "on_screen_text": "Thirty cans, mixed flavors",
+            "voiceover": "This is a thirty pack of gravy wet food, split between poultry and beef, so the flavor changes can after can."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A hand spooning wet cat food with visible gravy into a clean bowl, cat waiting nearby.",
+            "on_screen_text": "Rated 4.7 stars, 56,000+ reviews",
+            "voiceover": "It's sitting at four point seven stars across more than fifty six thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A cat eating contentedly from a bowl in a tidy kitchen corner, person's hand resting on the counter nearby.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "A full rotation of flavors on hand, no weekly store run, for under thirty dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "MEDICUBE": [
+      {
+        "hook_category": "question",
+        "hook": "Why does your skin feel bumpy under makeup?",
+        "beat1": "Dead skin and oil build up on the surface between washes, especially around the nose, chin, and cheeks. Regular cleanser doesn't always clear that buildup, so pores look bigger and the skin feels uneven by the end of the day.",
+        "turn": "These toner pads are dual-textured, with one side for exfoliating and one for smoothing, and use 4.5% AHA lactic acid to work on that surface buildup. Nearly 38,804 shoppers have rated them 4.6 stars.",
+        "result": "For a step you add right after cleansing, it's a small change to a routine, and the pads come in under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up in a bathroom mirror of a hand touching a cheek and chin, checking skin texture under soft daylight",
+            "on_screen_text": "that bumpy feeling under foundation",
+            "voiceover": "Why does your skin feel bumpy under makeup?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of fingertips pressing gently on the side of the nose near a bathroom mirror, late-afternoon light",
+            "on_screen_text": "pores look bigger by afternoon",
+            "voiceover": "Pores look bigger once oil and makeup sit there all day."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Macro shot of a cheek's skin texture catching window light, slightly uneven surface visible",
+            "on_screen_text": "still rough after the cleanser step",
+            "voiceover": "Even right after cleansing, the surface can still feel rough to the touch."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand holding a round dual-textured toner pad and swiping it across a cheek in front of a bathroom mirror",
+            "on_screen_text": "dual-textured pad, AHA lactic acid",
+            "voiceover": "This pad has two textured sides and 4.5% AHA lactic acid to work on that buildup."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Pad container sitting open on a bathroom counter next to a sink, hand reaching toward it",
+            "on_screen_text": "comment {KEYWORD} for the link",
+            "voiceover": "It's highly rated by tens of thousands of shoppers. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
     ]
   },
   "hashtag_pools": {
