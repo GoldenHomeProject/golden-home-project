@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-10T21:38:08.078306Z",
+  "date": "2026-12-10",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "Your cat hears the can opener and comes running.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A cat trotting into a kitchen toward a person kneeling by an open pantry cabinet full of canned food.",
+      "on_screen_text": "The can opener sound",
+      "voiceover": "Your cat hears the can opener and comes running."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a cat sniffing then walking away from a bowl of untouched dry kibble on a kitchen floor.",
+      "on_screen_text": "Same bowl, same flavor, ignored",
+      "voiceover": "The same food every day gets old fast, and a lot of dry kibble just sits there by dinnertime."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands lining up a stack of small wet cat food cans in different labeled varieties on a kitchen counter.",
+      "on_screen_text": "Thirty cans, mixed flavors",
+      "voiceover": "This is a thirty pack of gravy wet food, split between poultry and beef, so the flavor changes can after can."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A hand spooning wet cat food with visible gravy into a clean bowl, cat waiting nearby.",
+      "on_screen_text": "Rated 4.7 stars, 56,000+ reviews",
+      "voiceover": "It's sitting at four point seven stars across more than fifty six thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A cat eating contentedly from a bowl in a tidy kitchen corner, person's hand resting on the counter nearby.",
+      "on_screen_text": "Comment PURINA for the link",
+      "voiceover": "A full rotation of flavors on hand, no weekly store run, for under thirty dollars. Comment PURINA and I'll send the link."
+    }
+  ],
+  "caption": "Your cat hears the can opener and comes running.\n\nCats can get bored of the same bowl of kibble fast, and a lot of dry food just sits there untouched by dinnertime. Wet food usually gets the better reaction, but buying one flavor at a time means you're back at the store every week.\n\nThis is a 30-pack of Fancy Feast Gravy Lovers wet cat food, mixing poultry and beef gourmet flavors in gravy so there's variety in every case. It holds a 4.7-star rating across over 56,000 reviews.\n\nThat's a full rotation of flavors on hand without a weekly store run, for under $30.\n\nComment PURINA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is a 30-pack of Fancy Feast Gravy Lovers wet cat food, mixing poultry and beef gourmet flavors in gravy so there's variety in every case. It holds a 4.7-star rating across over 56,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Purina Fancy Feast Gravy Lovers Wet Cat Food, 3 oz Cans, 30-Pack | Variety Pack with poultry and beef grilled gourmet re",
+    "dm_keyword": "PURINA",
+    "amazon_asin": "B00JN9IWNG",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B00JN9IWNG?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

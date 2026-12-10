@@ -12278,5 +12278,77 @@
     "keyword": "VERY",
     "queued_at": "2026-12-09T21:57:21.128812Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-10_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-10-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your water bottle never fits in the cup holder.\n\nMost insulated bottles are built wide for grip and ice, which is exactly why they jam in a standard cup holder. So the bottle ends up riding loose in the passenger seat or tipping over at every turn.\n\nThe Owala FreeSip Sway is a 30 oz stainless steel bottle built cup holder friendly, with a 2-in-1 spout so you can sip through a straw or swig it open, and it is leakproof. It holds 4.6 stars across 15,524 reviews.\n\nYou get a bottle that actually rides in the car with you instead of next to you, for under $50.\n\nComment SWAY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly",
+      "dm_keyword": "SWAY",
+      "amazon_asin": "B0GPSKQN1D",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0GPSKQN1D?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your water bottle never fits in the cup holder."
+  },
+  {
+    "name": "reel_2026-12-10_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-10-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your cat hears the can opener and comes running.\n\nCats can get bored of the same bowl of kibble fast, and a lot of dry food just sits there untouched by dinnertime. Wet food usually gets the better reaction, but buying one flavor at a time means you're back at the store every week.\n\nThis is a 30-pack of Fancy Feast Gravy Lovers wet cat food, mixing poultry and beef gourmet flavors in gravy so there's variety in every case. It holds a 4.7-star rating across over 56,000 reviews.\n\nThat's a full rotation of flavors on hand without a weekly store run, for under $30.\n\nComment PURINA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Purina Fancy Feast Gravy Lovers Wet Cat Food, 3 oz Cans, 30-Pack | Variety Pack with poultry and beef grilled gourmet re",
+      "dm_keyword": "PURINA",
+      "amazon_asin": "B00JN9IWNG",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B00JN9IWNG?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your cat hears the can opener and comes running."
+  },
+  {
+    "name": "reel_2026-12-10_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-10-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does your skin feel bumpy under makeup?\n\nDead skin and oil build up on the surface between washes, especially around the nose, chin, and cheeks. Regular cleanser doesn't always clear that buildup, so pores look bigger and the skin feels uneven by the end of the day.\n\nThese toner pads are dual-textured, with one side for exfoliating and one for smoothing, and use 4.5% AHA lactic acid to work on that surface buildup. Nearly 38,804 shoppers have rated them 4.6 stars.\n\nFor a step you add right after cleansing, it's a small change to a routine, and the pads come in under $20.\n\nComment MEDICUBE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid",
+      "dm_keyword": "MEDICUBE",
+      "amazon_asin": "B09V7Z4TJG",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does your skin feel bumpy under makeup?"
   }
 ]

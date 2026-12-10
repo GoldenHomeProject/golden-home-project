@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-10T21:38:08.065446Z",
+  "date": "2026-12-10",
+  "seq": 1,
+  "hook_category": "constraint",
+  "hook": "Your water bottle never fits in the cup holder.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand lowering a bulky stainless water bottle toward a car cup holder, the bottle visibly too wide to drop all the way in.",
+      "on_screen_text": "Nothing fits this cup holder",
+      "voiceover": "Your water bottle never fits in the cup holder."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up inside a car of a wide insulated bottle sitting crooked and loose in the cup holder as the car turns.",
+      "on_screen_text": "So it rolls the whole drive",
+      "voiceover": "Most insulated bottles are too wide, so they wobble around or end up riding in the passenger seat instead."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand sliding a slim denim-blue stainless steel water bottle smoothly into a car cup holder, it drops flush into place.",
+      "on_screen_text": "This one just drops in",
+      "voiceover": "The Owala FreeSip Sway is a stainless steel bottle built cup holder friendly, so it sits flush instead of fighting the holder."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up on a kitchen counter of a hand flipping the spout on the denim-blue bottle between a straw sip opening and a wider swig opening.",
+      "on_screen_text": "Sip slow or swig fast",
+      "voiceover": "It has a two-in-one spout for sipping or swigging, and it is leakproof, so it can ride in the cup holder without a worry."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand reaching for the denim-blue bottle sitting neatly in a car cup holder at a stoplight, morning light through the windshield.",
+      "on_screen_text": "Comment SWAY for the link",
+      "voiceover": "If your cup holder has been empty for the wrong reason, comment SWAY and I'll send the link."
+    }
+  ],
+  "caption": "Your water bottle never fits in the cup holder.\n\nMost insulated bottles are built wide for grip and ice, which is exactly why they jam in a standard cup holder. So the bottle ends up riding loose in the passenger seat or tipping over at every turn.\n\nThe Owala FreeSip Sway is a 30 oz stainless steel bottle built cup holder friendly, with a 2-in-1 spout so you can sip through a straw or swig it open, and it is leakproof. It holds 4.6 stars across 15,524 reviews.\n\nYou get a bottle that actually rides in the car with you instead of next to you, for under $50.\n\nComment SWAY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Owala FreeSip Sway is a 30 oz stainless steel bottle built cup holder friendly, with a 2-in-1 spout so you can sip through a straw or swig it open, and it is leakproof. It holds 4.6 stars across 1",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly",
+    "dm_keyword": "SWAY",
+    "amazon_asin": "B0GPSKQN1D",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0GPSKQN1D?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
