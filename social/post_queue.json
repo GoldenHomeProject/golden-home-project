@@ -12202,10 +12202,10 @@
   },
   {
     "name": "reel_2026-12-09_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-09-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-09-002.mp4",
     "caption": "Your iced coffee cup sweats all over your desk.\n\nCold cups condense fast, and that moisture ends up as a puddle on the counter or a cold hand around the glass. Paper towels and napkins are the default fix, but they're not made to hold up against steady condensation. A standard can koozie doesn't help either since it's built for cans, not a tall iced coffee or soda cup.\n\nThis is a neoprene cup sleeve sized for medium cups, 22 to 28 ounces, made to slip over iced coffee and cold soda cups. It's rated 4.8 stars across over 34,000 reviews.\n\nThe wet ring and the cold grip both go away, and it's an easy add to a coffee routine for under $20.\n\nComment JAVASOK and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
     "hashtags": [
       "#amazonhomefinds",
@@ -12223,14 +12223,15 @@
       "affiliate_network": "amazon",
       "affiliate_url": "https://www.amazon.com/dp/B0BYB99QZQ?tag=goldenhomep0a-20"
     },
-    "hook": "Your iced coffee cup sweats all over your desk."
+    "hook": "Your iced coffee cup sweats all over your desk.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-09-002.mp4"
   },
   {
     "name": "reel_2026-12-09_003",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-09-003.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-09-003.mp4",
     "caption": "Why keep blowing out a candle you just lit?\n\nA lit candle means you can't leave the room, let alone fall asleep next to it. So most candles end up half burned, sitting unused on a shelf because nobody wants to babysit an open flame.\n\nThis candle warmer lamp melts the wax with gentle heat instead of a flame, and the 24 hour cycle timer lets it turn on and off on its own schedule. It's dimmable too, and at 4.6 stars from nearly 13,000 reviews, the timer is the detail people bring up most.\n\nYou get the scent and the glow without standing guard over a flame, for under $20.\n\nComment LAMP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12247,7 +12248,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Why keep blowing out a candle you just lit?"
+    "hook": "Why keep blowing out a candle you just lit?",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-09-003.mp4"
   },
   {
     "id": "carousel-2026-12-09-B085DTZQNZ",
