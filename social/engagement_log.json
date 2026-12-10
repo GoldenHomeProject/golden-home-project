@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-12-10T1408Z",
+    "last_session": "outreach-2026-12-10T1810Z",
     "blocked_at": null,
-    "last_updated": "2026-12-10T14:11:03Z",
-    "total_actions": 862,
-    "lifetime_dms": 40,
+    "last_updated": "2026-12-10T18:11:24Z",
+    "total_actions": 863,
+    "lifetime_dms": 41,
     "lifetime_comments_outbound": 114
   },
   "actions": [
@@ -48827,6 +48827,15 @@
       "post_url": "https://www.instagram.com/breathing.room.home/p/DgGArqwTyWZ/",
       "text": "Charming place with a soft cottage mornings vibe \u2014 do you drop a dehumidifier anywhere in there, or does the plant collection handle humidity fine on its own?",
       "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-10T18:11:24Z",
+      "action": "dm_sent",
+      "target": "iheartorganizing",
+      "session": "outreach-2026-12-10T1810Z",
+      "body_chars": 870,
+      "thread_url": "https://www.instagram.com/iheartorganizing/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
