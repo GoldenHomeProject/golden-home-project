@@ -2235,6 +2235,51 @@
       "source": "chart",
       "keyword": "MEDICUBE",
       "promoted_at": "2026-12-10T13:23:37Z"
+    },
+    {
+      "asin": "B0CRMWHW47",
+      "product_name": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony | Handle and Straw | 3-Position Lid | Cup Holder Compatible for T",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$20.00",
+      "verified_stars": "4.7",
+      "verified_reviews": 209347,
+      "source": "chart",
+      "keyword": "STATE",
+      "promoted_at": "2026-12-11T13:20:33Z"
+    },
+    {
+      "asin": "B0FJN3BTPV",
+      "product_name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup H",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$29.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 150350,
+      "source": "chart",
+      "keyword": "SWIG",
+      "promoted_at": "2026-12-11T13:20:58Z"
+    },
+    {
+      "asin": "B08KT2Z93D",
+      "product_name": "eos Shea Better Body Lotion- Vanilla Cashmere,  24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla ",
+      "categories": [
+        "home",
+        "Top Beauty"
+      ],
+      "status": "live",
+      "verified_price": "$9.97",
+      "verified_stars": "4.7",
+      "verified_reviews": 96365,
+      "source": "chart",
+      "keyword": "SHEA",
+      "promoted_at": "2026-12-11T13:21:16Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
