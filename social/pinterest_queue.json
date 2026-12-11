@@ -13060,7 +13060,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-10-B0BX92ZT75-gift.png",
     "queued_at": "2026-12-10T11:12:02.368576Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "touchat wearable blanket hoodie, oversiz",
@@ -13068,7 +13068,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "poster",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-11T02:16:36Z"
   },
   {
     "id": "pin-2026-12-10-B08JHCVHTY",
