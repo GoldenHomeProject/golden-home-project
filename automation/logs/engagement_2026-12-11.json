@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "agent": "engagement-monitor",
+  "metrics": {
+    "subscribers": 6660,
+    "total_views": 32507,
+    "total_videos": 301
+  },
+  "top_videos": [
+    {
+      "title": "Why does the fitted sheet always pop off the same corner? #s",
+      "views": 352,
+      "likes": 2,
+      "comments": 1
+    },
+    {
+      "title": "Stop switching cups every time your drink changes temperatur",
+      "views": 107,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "Heavy Duty Extra Large Moving Bags With Zippers #shorts #ama",
+      "views": 47,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why keep blowing out a candle you just lit? #shorts #amazonf",
+      "views": 32,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "The fleece blanket Amazon shoppers grab for winter #shorts #",
+      "views": 27,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "That one wall above the couch is still bare #shorts #amazonf",
+      "views": 24,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Hotel-style pillows for the guest room this holiday #shorts ",
+      "views": 12,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why does your skin feel bumpy under makeup? #shorts #amazonf",
+      "views": 3,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "The satin pillowcases on Amazon's best-seller list #shorts #",
+      "views": 1,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "8 Amazon Home Finds People Are Buying This Week (Dec 6)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    }
+  ],
+  "comments_responded": 0,
+  "actions_taken": [
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 medic",
+    "Updated BUSINESS_BRAIN.md metrics"
+  ]
+}
