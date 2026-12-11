@@ -52,6 +52,13 @@ def recent_videos() -> list[dict]:
         aff = s.get("affiliate_strategy") or {}
         asin = aff.get("amazon_asin")
         name = aff.get("primary_product") or s.get("product_name") or ""
+        # Evening motion/Canva reels (social/reels/{motion,canva}/*.json) carry the product
+        # as items[0], not affiliate_strategy. Until 2026-12-11 they were skipped, so 8 of
+        # 11 evening products since 12/02 were missing here while their voiceover said
+        # "the link is on our profile".
+        if not asin and isinstance(s.get("items"), list) and s["items"]:
+            it = s["items"][0] if isinstance(s["items"][0], dict) else {}
+            asin, name = it.get("asin"), it.get("name") or name
         if not asin or asin in seen or not re.fullmatch(r"[A-Z0-9]{10}", asin):
             continue
         seen.add(asin)
