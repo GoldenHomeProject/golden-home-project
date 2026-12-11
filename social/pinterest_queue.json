@@ -11890,14 +11890,15 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-11-27-B0BPLB81LX.png",
     "queued_at": "2026-11-27T11:12:13.299181Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": "2026-11-26",
     "gift_key": null,
     "overlay_hook": "Home Organization Ideas: Fleece Throw Blanket",
     "recharted": false,
     "variant": "A",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-11T02:17:39Z"
   },
   {
     "id": "deals-2026-11-27",
