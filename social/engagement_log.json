@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "2026-12-11-1336-pi",
+    "last_session": "outreach-2026-12-11T1801Z",
     "blocked_at": null,
-    "last_updated": "2026-12-11T13:36:56Z",
-    "total_actions": 865,
-    "lifetime_dms": 41,
+    "last_updated": "2026-12-11T18:02:09Z",
+    "total_actions": 866,
+    "lifetime_dms": 42,
     "lifetime_comments_outbound": 114
   },
   "actions": [
@@ -49062,6 +49062,15 @@
       ],
       "untapped_warm": [],
       "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-11T18:02:09Z",
+      "action": "dm_sent",
+      "target": "shiragill",
+      "session": "outreach-2026-12-11T1801Z",
+      "body_chars": 787,
+      "thread_url": "https://www.instagram.com/shiragill/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
