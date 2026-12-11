@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-11T22:40:07.831139Z",
+  "date": "2026-12-11",
+  "seq": 1,
+  "hook_category": "scene",
+  "hook": "Your elbows crack the second the heater turns on.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands rubbing dry, flaky knuckles together near a home radiator in winter light",
+      "on_screen_text": "POV: the heater just turned on",
+      "voiceover": "Your elbows crack the second the heater turns on."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Person scratching a dry forearm while sitting on a couch near a window with bare winter trees outside",
+      "on_screen_text": "dry skin by mid-afternoon",
+      "voiceover": "Indoor heat pulls the moisture right out of your skin, every winter, same as last year."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand squeezing a whipped body lotion from a bottle onto the palm in a bright bathroom",
+      "on_screen_text": "whipped shea butter, 24-hour moisture",
+      "voiceover": "This is a whipped shea butter and oil lotion made for twenty four hour moisture."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands smoothing lotion onto forearms and elbows in soft natural light near a bedroom window",
+      "on_screen_text": "vanilla cashmere scent",
+      "voiceover": "Vanilla cashmere scent, and it's sitting at four point seven stars from close to ninety six thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Bottle of lotion standing on a bathroom counter next to a folded towel, hand resting beside it",
+      "on_screen_text": "Comment SHEA for the link",
+      "voiceover": "No more lunchtime reapplying. Comment SHEA and I'll send the link."
+    }
+  ],
+  "caption": "Your elbows crack the second the heater turns on.\n\nIndoor heat in winter pulls moisture straight out of skin, so elbows, knees, and hands go dry and flaky within days. Most lotions sink in fast and you're reapplying by lunch.\n\nThis one is a whipped shea butter and oil formula built for 24-hour moisture, in a vanilla cashmere scent, so one application is meant to carry you through the day. It holds a 4.7 star rating across roughly 96,000 reviews.\n\nSkin that doesn't need a midday reapply, in a bottle sized for daily use, for under $15.\n\nComment SHEA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one is a whipped shea butter and oil formula built for 24-hour moisture, in a vanilla cashmere scent, so one application is meant to carry you through the day. It holds a 4.7 star rating across r",
+  "affiliate_strategy": {
+    "primary_product": "eos Shea Better Body Lotion- Vanilla Cashmere,  24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla ",
+    "dm_keyword": "SHEA",
+    "amazon_asin": "B08KT2Z93D",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B08KT2Z93D?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

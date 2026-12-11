@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-11T22:40:07.948403Z",
+  "date": "2026-12-11",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop assuming every oversized tumbler fits your cup holder.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up inside a car, a hand setting a large tumbler into the cup holder between the front seats, it sits too wide and leans against the rim",
+      "on_screen_text": "Not every tumbler fits here",
+      "voiceover": "Stop assuming every oversized tumbler fits your cup holder.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Kitchen counter, a hand picking up a bulky, wide-based tumbler off a shelf next to several other water bottles",
+      "on_screen_text": "Bigger tumbler, same cup holder",
+      "voiceover": "The usual move is just grabbing the biggest tumbler you can find for more water.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Inside a parked car, a wide tumbler tipping sideways in the cup holder as the car door closes, a small splash of water on the console",
+      "on_screen_text": "Then it won't sit flat",
+      "voiceover": "But a lot of those wider tumblers never actually sit flat in a standard cup holder.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand sliding a pink tumbler with a side handle smoothly into a car cup holder, a straw lid visible on top",
+      "on_screen_text": "Cup holder compatible, straw included",
+      "voiceover": "This one's made cup holder compatible, with a handle to carry it and a straw plus a 3-position lid.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Home desk setup, the pink tumbler sitting next to a laptop as someone sips from the straw",
+      "on_screen_text": "Comment STATE for the link",
+      "voiceover": "If you want one tumbler for the car, the desk, and the counter, comment STATE and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Stop assuming every oversized tumbler fits your cup holder.\n\nPeople upgrade to a bigger tumbler for more water during the day, but a lot of oversized tumblers are too wide for a standard car cup holder. So the tumbler ends up riding on the passenger seat, tipping over at every turn.\n\nThe Stanley Quencher H2.0 Flow State Tumbler is built cup holder compatible, with a handle for carrying and a straw plus a 3-position lid for switching how you drink. It holds a 4.7-star rating from over 209,000 reviews.\n\nFor anyone who wants one 30 oz tumbler that moves from the car to the desk without rolling around, it's a straightforward pickup under $25.\n\nComment STATE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Stanley Quencher H2.0 Flow State Tumbler is built cup holder compatible, with a handle for carrying and a straw plus a 3-position lid for switching how you drink. It holds a 4.7-star rating from o",
+  "affiliate_strategy": {
+    "primary_product": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony | Handle and Straw | 3-Position Lid | Cup Holder Compatible for T",
+    "dm_keyword": "STATE",
+    "amazon_asin": "B0CRMWHW47",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CRMWHW47?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

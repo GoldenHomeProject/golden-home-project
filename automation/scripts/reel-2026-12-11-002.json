@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-11T22:40:07.888485Z",
+  "date": "2026-12-11",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop buying two bottles for sipping and gulping.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A kitchen counter cluttered with several different half-empty water bottles, a hand reaching for one at random",
+      "on_screen_text": "Stop buying two bottles",
+      "voiceover": "Stop buying two bottles for sipping and gulping.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a gym bag being packed, a straw bottle swapped out for a bulkier wide-mouth bottle",
+      "on_screen_text": "One bottle, wrong mode",
+      "voiceover": "A straw bottle works at a desk but not at the gym, so you end up owning two, and only one is ever clean.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A hand turning a single water bottle over in natural light on a kitchen table, examining the lid",
+      "on_screen_text": "Look for a spout that switches",
+      "voiceover": "What actually helps is one bottle built to switch between a sip and a swig, so you're not choosing which one to grab.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up hands flipping the lid of a stainless steel water bottle, switching the spout from sip to open position, in a bright kitchen",
+      "on_screen_text": "Sip or swig, same lid",
+      "voiceover": "The Owala FreeSip has that two-in-one spout and locks leakproof when you're not drinking, rated 4.6 stars across roughly 150,000 reviews.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A hand sliding a stainless steel water bottle into a gym bag side pocket by the front door",
+      "on_screen_text": "Comment SWIG for the link",
+      "voiceover": "One bottle for the desk and the gym bag. Comment SWIG and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop buying two bottles for sipping and gulping.\n\nPeople end up with a straw bottle for sipping at a desk and a wide-mouth bottle for gulping at the gym. Neither one works for both, so bottles pile up on the counter and only one ever gets washed. You grab whichever is clean, not whichever fits the moment.\n\nOwala's FreeSip has a spout built for both, a push-button sip side and a flip-open swig side on the same lid. It's rated 4.6 stars across roughly 150,000 reviews.\n\nOne bottle covers the desk and the gym bag instead of two half-used ones, and it comes in under $30.\n\nComment SWIG and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Owala's FreeSip has a spout built for both, a push-button sip side and a flip-open swig side on the same lid. It's rated 4.6 stars across roughly 150,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Stainless Steel Water Bottle 24 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup H",
+    "dm_keyword": "SWIG",
+    "amazon_asin": "B0FJN3BTPV",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FJN3BTPV?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

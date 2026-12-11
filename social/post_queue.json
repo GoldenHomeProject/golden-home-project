@@ -12363,5 +12363,77 @@
     },
     "hook": "Why does your skin feel bumpy under makeup?",
     "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-10-003.mp4"
+  },
+  {
+    "name": "reel_2026-12-11_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-11-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your elbows crack the second the heater turns on.\n\nIndoor heat in winter pulls moisture straight out of skin, so elbows, knees, and hands go dry and flaky within days. Most lotions sink in fast and you're reapplying by lunch.\n\nThis one is a whipped shea butter and oil formula built for 24-hour moisture, in a vanilla cashmere scent, so one application is meant to carry you through the day. It holds a 4.7 star rating across roughly 96,000 reviews.\n\nSkin that doesn't need a midday reapply, in a bottle sized for daily use, for under $15.\n\nComment SHEA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "eos Shea Better Body Lotion- Vanilla Cashmere,  24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla ",
+      "dm_keyword": "SHEA",
+      "amazon_asin": "B08KT2Z93D",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B08KT2Z93D?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your elbows crack the second the heater turns on."
+  },
+  {
+    "name": "reel_2026-12-11_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-11-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying two bottles for sipping and gulping.\n\nPeople end up with a straw bottle for sipping at a desk and a wide-mouth bottle for gulping at the gym. Neither one works for both, so bottles pile up on the counter and only one ever gets washed. You grab whichever is clean, not whichever fits the moment.\n\nOwala's FreeSip has a spout built for both, a push-button sip side and a flip-open swig side on the same lid. It's rated 4.6 stars across roughly 150,000 reviews.\n\nOne bottle covers the desk and the gym bag instead of two half-used ones, and it comes in under $30.\n\nComment SWIG and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala FreeSip Stainless Steel Water Bottle 24 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup H",
+      "dm_keyword": "SWIG",
+      "amazon_asin": "B0FJN3BTPV",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0FJN3BTPV?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying two bottles for sipping and gulping."
+  },
+  {
+    "name": "reel_2026-12-11_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-11-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop assuming every oversized tumbler fits your cup holder.\n\nPeople upgrade to a bigger tumbler for more water during the day, but a lot of oversized tumblers are too wide for a standard car cup holder. So the tumbler ends up riding on the passenger seat, tipping over at every turn.\n\nThe Stanley Quencher H2.0 Flow State Tumbler is built cup holder compatible, with a handle for carrying and a straw plus a 3-position lid for switching how you drink. It holds a 4.7-star rating from over 209,000 reviews.\n\nFor anyone who wants one 30 oz tumbler that moves from the car to the desk without rolling around, it's a straightforward pickup under $25.\n\nComment STATE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony | Handle and Straw | 3-Position Lid | Cup Holder Compatible for T",
+      "dm_keyword": "STATE",
+      "amazon_asin": "B0CRMWHW47",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0CRMWHW47?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop assuming every oversized tumbler fits your cup holder."
   }
 ]
