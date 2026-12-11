@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-11",
+  "category": "Seasonal D\u00e9cor",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-seasonal-decor.html",
+  "picks": [
+    {
+      "asin": "B075LQ4WTF",
+      "name": "PREXTEX Christmas Lights Clear Outdoor and Indoor Lights",
+      "price": "$17.99",
+      "rating": 4.4,
+      "reviews": 34773,
+      "rank": 2
+    },
+    {
+      "asin": "B07H4HHNQK",
+      "name": "Sattiyrch 15 Inch Steel Wreath Hanger for Front Door",
+      "price": "$8.99",
+      "rating": 4.7,
+      "reviews": 30925,
+      "rank": 6
+    },
+    {
+      "asin": "B08D9RNB1D",
+      "name": "Leafeon 150 Pack Ornament Hooks for Christmas",
+      "price": "$7.99",
+      "rating": 4.6,
+      "reviews": 6299,
+      "rank": 8
+    },
+    {
+      "asin": "B09XK1KFYV",
+      "name": "Swarovski Annual Edition Ornament 2026",
+      "price": "$56.99",
+      "rating": 4.8,
+      "reviews": 8456,
+      "rank": 9
+    },
+    {
+      "asin": "B018FDYGVM",
+      "name": "Best Choice Products 6ft Unlit Artificial Christmas Tree",
+      "price": "$49.99",
+      "rating": 4.4,
+      "reviews": 22574,
+      "rank": 18
+    },
+    {
+      "asin": "B0070G7IS4",
+      "name": "Brite Star 1000 Strands 18 inch Icicles",
+      "price": "$7.94",
+      "rating": 4.6,
+      "reviews": 8281,
+      "rank": 21
+    }
+  ]
+}
