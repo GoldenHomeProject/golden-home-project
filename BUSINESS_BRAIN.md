@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-11 (Strategy & Outreach 9am)
+# Last updated: 2026-12-11 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -7422,4 +7422,63 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 - windgroovecollabs@net.noxinfluencer.com | "WindGroove Collaboration Invitation | Set the Mood with AirFi One" (thread 1a263e819149b89e, Dec 11 07:01 UTC): WindGroove pitching their AirFi One — a ceiling-mounted Hi-Fi sound + ambient lighting + cooling system. Home technology/smart home product. NOT GHP home decor/kitchen/organization/garden niche. No reply sent per SCOPE GUARD. Logged for Ian/Marketing.
 - 🚨 IAN ACTION: **PROMEED via AWIN** (thread 1a264163014422e9) — Amelia from Promeed pitched via Awin platform (12% CPA silk pillowcase). Check Awin portal for message; reply there OR await Dec 10 email reply once delivery delay clears.
 - 🚨🚨 IAN: **MERCH ON DEMAND +3% opt-in DEADLINE TOMORROW DEC 12** at Associates Central (goldenhomep0a-20).
+
+### December 2026 Affiliate Updates (Dec 11 — Affiliate Optimizer 10am):
+- **Gmail post-Strategy scan `in:inbox newer_than:1d` → 4 threads — all already processed by Strategy & Outreach 14:00 UTC Dec 11.** 0 new on-niche GHP affiliate/brand emails. 0 emails sent. Cold outreach PAUSED per Ian Sep 3 directive.
+- **PLATFORM STATUS (Christmas 14 DAYS / ~9 effective shipping days):**
+- **Amazon goldenhomep0a-20 ACTIVE:**
+  - 🚨🚨🚨 **MERCH ON DEMAND +3% — OPT-IN DEADLINE TOMORROW DEC 12** (runs Dec 5–15 on Merch on Demand tees/fleece). IAN: log into Associates Central with goldenhomep0a-20 NOW.
+  - 🚨🚨 **Audible $20/signup bounty expires DEC 15 — 4 DAYS.** Bookshelf-as-Mantel Christmas Garland ("Renter's Fireplace") = natural triple tie-in — script must be live by Dec 13-14.
+  - Prime Video $6 through Jan 31 (no opt-in).
+  - Prime $12 through Dec 31 (no opt-in).
+- **Impact.com:**
+  - Mamma Mia 24-30% — **DAY 96 UNBREAKABLE** ($13.23/sale, Christmas peak, zero content ever)
+  - Syruvia 20% — **DAY 44 ZERO LINKS** (~$255.20 TOTAL FORFEITED at $5.80/day)
+  - Dreame 5%+ — **DAY 24 ZERO TRACKING LINKS** ($200-800 AOV, #1 Christmas gift, ~9 effective days to Dec 20-22 shipping cutoff — WINDOW CLOSING NOW)
+  - YEEDI — **DAY 39** zero links
+  - Promeed — **DAY 64** overdue, 12% active; Amelia offering 20% follower code (PROMEED also on Awin Advertiser ID 100833, silk pillowcase 12% CPA, Dec 11 pitch via Awin portal — IAN reply via ui.awin.com; Dec 10 direct email to amelia.avery@promeed.com in delivery delay, still in transit)
+  - Best Choice 15% — 1-click unactioned
+  - STORKING — pending Devin reply (last logged Dec 8; check thread 1a24060cd157496d)
+  - HOROW — pending (duck@mcn.noxinfluencer.com thread 1a231eb74524c357 — confirm on-niche before actioning)
+  - 🚨 **1 Advertiser Terms Updated (Dec 10 Daily Digest)** — could affect pay. IAN: log into Impact.com dashboard → Notifications → Terms Updated section.
+  - Nanoleaf / Riley Home / Campaign Logos — NEW, unactioned
+  - Pit Boss Grills — CLOSING DEC 30 (dormant, audit GHP content for stray links, same date as CJ expiry)
+- **CJ AFFILIATE — DORMANCY DAY 73/90:** AliExpress (CID 7711902). **17 days to Dec 30 PERMANENT EXPIRY.** Same date as Pit Boss closure. Any CJ commission before Dec 30 reactivates the account.
+- **Awin:**
+  - Rewarx 50% recurring — **DAY 88 IAN-BLOCKED** (highest commission in portfolio; IAN: Awin browser login to accept)
+  - Homary $96/sale — **DAY 75 IAN-BLOCKED** (IAN: Awin browser login to accept)
+  - Big Wall Decor US — **DAY 25 pending** IAN acceptance (ON-NICHE ~10%, $400 AOV, holiday bonus active)
+  - PROMEED Advertiser ID 100833 — Amelia pitched via Awin platform Dec 11 (silk pillowcase 12% CPA); IAN reply via Awin portal
+  - Promeed HerbalRX / Tribesigns / SimpleProject / OKUN / CozySpiritStudio — all pending IAN browser accept
+- **WEBSITE STATUS:** goldenhomeproject.com 5xx server errors **DAY 16** + 404 errors **DAY 24** — blocking Google indexing during Christmas peak traffic window.
+- **HIGH-AOV OPPORTUNITY SCAN (Dec 11, Christmas 14 DAYS / ~9 effective shipping days):**
+  - **Robot vacuums ($100-350+):** Dreame DAY 24 zero links, $200-800 AOV, Dec 20-22 shipping cutoff = window CLOSING. Impact → Dreame → build links immediately.
+  - **Silk/linen bedding ($40-80):** Syruvia 20% DAY 44 zero links — $255.20 total forfeited. Christmas gifting peak NOW. PROMEED Awin 12% CPA silk pillowcase new channel confirmed. Every day = $5.80 more forfeited on Syruvia alone.
+  - **Kitchen appliances ($30-120):** Syruvia 20% (bamboo dividers/rice dispensers) = zero content, zero links. Christmas kitchen gift angle still live.
+  - **Smart home ($20-80):** Nanoleaf (Impact, NEW unactioned) — holiday lighting, natural GHP content slot.
+  - **High-AOV furniture:** Homary $96/sale DAY 75 IAN-BLOCKED; Tribesigns Awin pending.
+- **CONTENT PRIORITY STACK (Dec 11, Christmas 14 DAYS / ~9 effective shipping days):**
+  1. 🏆 Mamma Mia skirted sofa — DAY 96, $13.23/sale, Christmas peak NOW (highest revenue-per-script slot in GHP history, 96 consecutive unscripted days)
+  2. 🤖 Dreame robot vac — DAY 24 zero links, $200-800 AOV, Dec 20-22 shipping cutoff (~9 days — CLOSING FAST)
+  3. 📚 Bookshelf-as-Mantel Christmas Garland — Audible $20 tie-in expires Dec 15 (4 DAYS); script MUST be live by Dec 13-14
+  4. 🏡 Ralph Lauren Lodge Christmas room — TikTok+GMA+H&G+ABC News viral confirmed Dec 11, under $45, zero competitor, Gater DAY 55
+  5. 🎁 Christmas Cabinet Bow Hack — LivingEtc/Apartment Therapy viral "Netflix Christmas kitchen," $8-12, 5 min, zero GHP
+  6. 🎄 Maximalist Christmas Revival — TikTok permission content "beige Christmas is over," retro ornaments under $20, high share rate
+  7. 💊 Syruvia 20% kitchen content — DAY 44 zero links, $255.20 forfeited
+- **LESSONS LEARNED (Dec 11):** PROMEED is now confirmed on TWO channels: Impact.com (existing, 12% CPA, Amelia offering 20% follower code — email delayed) AND Awin (new, Advertiser ID 100833, 12% CPA silk pillowcase, pitch via platform Dec 11). Treat as one brand, two earning channels. Awin platform portal is fastest path to reply since direct email is delayed. Dec 30 is now a triple-threat deadline: CJ AliExpress permanent expiry + Pit Boss program closure + (likely) end-of-year dormancy checks.
+- **IAN PRIORITY ACTION LIST (Dec 11, Affiliate Optimizer — ranked by urgency/revenue):**
+  1. 🚨🚨🚨 **MERCH ON DEMAND +3% — OPT-IN DEADLINE TOMORROW DEC 12** at Associates Central goldenhomep0a-20 (after Dec 12, offer expires forever)
+  2. 🚨🚨🚨 **Impact dashboard → Dreame → build tracking links NOW** — DAY 24, $200-800 AOV, ~9 effective days to Dec 20-22 shipping cutoff (window closing this weekend)
+  3. 🚨🚨 **Build Audible $20 content / Bookshelf-as-Mantel Garland** — expires Dec 15 (4 DAYS); script/post by Dec 13-14 latest
+  4. 🚨🚨 **Syruvia — build 20% affiliate links** — DAY 44, $255.20 total forfeited, $5.80/day ongoing
+  5. 🚨 **Check Impact.com Terms Updated notification** — 1 advertiser terms updated (could affect pay)
+  6. 🚨 **PROMEED Awin portal reply** (ui.awin.com, Advertiser ID 100833) — Amelia pitched 12% CPA silk pillowcase Dec 11; also monitor amelia.avery@promeed.com reply once delivery delay clears
+  7. 🚨 **Fix goldenhomeproject.com 5xx errors** — DAY 16 blocking Christmas indexing
+  8. 🚨 **CJ AliExpress — any commission before Dec 30** (17 days) or account permanently expires
+  9. 🚨 **Awin browser login** — accept Rewarx (DAY 88, 50%), Homary (DAY 75, $96/sale), Big Wall Decor US (DAY 25 holiday bonus), Promeed HerbalRX / Tribesigns / SimpleProject / OKUN / CozySpiritStudio
+  10. **IAN: Confirm HOROW (thread 1a231eb74524c357) on-niche?** — smart toilet/bathroom fixtures; if GHP-compatible, reply; if not, no reply per SCOPE GUARD
+  11. **IAN: Check STORKING** — thread 1a24060cd157496d; confirm Devin replied or follow up directly
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 11, Affiliate Optimizer 10am):**
+  - windgroovecollabs@net.noxinfluencer.com | "WindGroove Collaboration Invitation | Set the Mood with AirFi One" (thread 1a263e819149b89e, Dec 11 07:01 UTC) — AirFi One ceiling-mounted Hi-Fi sound + lighting + cooling system; home tech, NOT GHP home decor/kitchen/org niche. No reply per SCOPE GUARD.
+  - creators@notifications.pinterest.com | "Final days: Make your Festive Pin for a chance to win $300" (thread 1a2608cda0638b64) — Pinterest platform contest, not a brand deal. No reply.
 
