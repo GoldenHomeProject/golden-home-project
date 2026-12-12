@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-12-12T1400Z",
+    "last_session": "outreach-2026-12-12T1812Z",
     "blocked_at": null,
-    "last_updated": "2026-12-12T14:04:38Z",
-    "total_actions": 871,
-    "lifetime_dms": 42,
+    "last_updated": "2026-12-12T18:13:11Z",
+    "total_actions": 872,
+    "lifetime_dms": 43,
     "lifetime_comments_outbound": 116
   },
   "actions": [
@@ -49322,6 +49322,15 @@
       "post_url": "https://www.instagram.com/thehomeedit/p/DgdUmvEkkbt/",
       "text": "Gridded bins for shoes are great, but I've found labeling the bin itself (not just a shelf tag) saves re-sorting when kids put things back wrong.",
       "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-12T18:13:11Z",
+      "action": "dm_sent",
+      "target": "lifeinjeneral",
+      "session": "outreach-2026-12-12T1812Z",
+      "body_chars": 749,
+      "thread_url": "https://www.instagram.com/lifeinjeneral/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
