@@ -38,6 +38,7 @@ sys.path.insert(0, str(ROOT / "automation"))
 SCHED = SOCIAL / "reel_v2_schedule.json"
 QUEUE = SOCIAL / "evening_queue.json"
 CHART = SOCIAL / "chart_now.json"
+CC = SOCIAL / "creator_connections.json"
 REFS = SOCIAL / "video_refs"
 MOTION = SOCIAL / "reels" / "motion"
 LTX_CLIPS = Path.home() / ".ghp-ltx" / "clips"
@@ -79,8 +80,21 @@ def recent_asins(sched: dict, queue: list, today: date) -> set:
     return out
 
 
+def campaign_items(today: date) -> list[dict]:
+    """Accepted Creator Connections campaigns (social/creator_connections.json) still
+    running, as chart-shaped items with rank 0 so they go first. Ian 2026-12-11: "join it
+    and use it to earn revenue" -- these pay an extra campaign commission on top of the
+    normal rate. Only proven sellers are added there (1,000+ reviews, same bar as charts)."""
+    out = []
+    for c in _load(CC, {}).get("campaigns", []):
+        if c.get("asin") and c.get("ends", "") >= today.isoformat():
+            out.append({"asin": c["asin"], "name": c["name"], "price": c["price"],
+                        "category": c.get("category", "Gifts"), "rank": 0, "source": "campaign"})
+    return out
+
+
 def candidates(today: date, sched: dict, queue: list) -> list[dict]:
-    items = _load(CHART, {}).get("items", [])
+    items = campaign_items(today) + _load(CHART, {}).get("items", [])
     seen = recent_asins(sched, queue, today)
     ok = [i for i in items if i.get("asin") and i["asin"] not in seen and band(i.get("price", ""))]
     # Best rank on ANY chart wins (no home-first ordering since 2026-12-09); variety: a
@@ -131,6 +145,9 @@ def entry_for(d: date, item: dict, c: dict) -> dict:
     sub = f"{'Amazon Best-Seller' if best else 'Trending on Amazon'} · {b.title()}"
     fact = (f"{c['short']} is on Amazon's {where} best-seller list right now, {b}." if best
             else f"{c['short']} is climbing Amazon's {where} charts right now, {b}.")
+    if item.get("source") == "campaign":   # not on a chart: make no chart claim
+        sub = f"Gift Pick · {b.title()}"
+        fact = f"{c['short']}, {b} on Amazon."
     tags = " ".join((c["tags"] + ["#amazonfinds", "#amazonhome"])[:5])
     return {"date": d.isoformat(), "asin": item["asin"], "head": c["head"], "sub": sub,
             "name": c["short"], "say": c["say"], "band": b, "title": c["title"],

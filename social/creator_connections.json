@@ -1,0 +1,31 @@
+{
+  "_note": "Accepted Amazon Creator Connections campaigns (Associates Central > Promotions > Creator Connections, store goldenhomep0a-20). evening_auto.py posts these first while they run. Only proven sellers (1,000+ reviews). Campaign rule: upload each post's content link to the campaign before 'ends' or the campaign bonus commission can be forfeited; every post needs the #ad disclosure.",
+  "campaigns": [
+    {
+      "asin": "B0753C54L2",
+      "brand": "LOVERY",
+      "campaign_id": "amzn1.campaign.19OEPMLOFSZKV",
+      "rate": "20%",
+      "accepted": "2026-12-11",
+      "ends": "2027-03-03",
+      "reviews": 1574,
+      "price": "$40.10",
+      "category": "Gifts",
+      "name": "Gifts for Her, Spa Gift Basket, Luxury 9pc Bath & Body Set For Women & Men, Lavender & Jasmine Scent With Shower Gel, Bubble Bath, Lotion, Bath Salt, Body Scrub, Massage Oil, Loofah & Basket",
+      "content_links_uploaded": []
+    },
+    {
+      "asin": "B0B5H197LX",
+      "brand": "JIDI",
+      "campaign_id": "amzn1.campaign.13BVX9L90IIUI",
+      "rate": "10%",
+      "accepted": "2026-12-11",
+      "ends": "2027-12-04",
+      "reviews": 1067,
+      "price": "$28.99",
+      "category": "Gifts",
+      "name": "JIDI Whiskey Smoker Kit with Torch & Wood Chips, Old Fashioned Cocktail Smoker Kit, Bourbon Cocktail Smoker Kit, Ideal Gift for Men, Dad & Whiskey Lovers (No Butane)",
+      "content_links_uploaded": []
+    }
+  ]
+}
