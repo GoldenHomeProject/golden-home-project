@@ -1,6 +1,32 @@
 {
-  "_note": "Accepted Amazon Creator Connections campaigns (Associates Central > Promotions > Creator Connections, store goldenhomep0a-20). evening_auto.py posts these first while they run. Only proven sellers (1,000+ reviews). Campaign rule: upload each post's content link to the campaign before 'ends' or the campaign bonus commission can be forfeited; every post needs the #ad disclosure.",
+  "_note": "Accepted Amazon Creator Connections campaigns (Associates Central > Promotions > Creator Connections, store goldenhomep0a-20). evening_auto.py posts these first while they run, in this order. Only proven sellers (1,000+ reviews). Campaign rule: upload each post's content link to the campaign before 'ends' or the campaign bonus commission can be forfeited; every post needs the #ad disclosure.",
   "campaigns": [
+    {
+      "asin": "B08BNL9HXF",
+      "brand": "Mirakel",
+      "campaign_id": "amzn1.campaign.3A5F3FAB70V0E",
+      "rate": "20%",
+      "accepted": "2026-12-11",
+      "ends": "2027-01-03",
+      "reviews": 33334,
+      "price": "$39.99",
+      "category": "Gifts",
+      "name": "Shiatsu Neck Back & Shoulder Massager with Heat for Pain Relief Deep Tissue | Christmas Ideal Gifts",
+      "content_links_uploaded": []
+    },
+    {
+      "asin": "B0D6X5LGS8",
+      "brand": "Chef'n",
+      "campaign_id": "amzn1.campaign.3I4YVIJXJR8IB",
+      "rate": "15%",
+      "accepted": "2026-12-11",
+      "ends": "2027-01-06",
+      "reviews": 15655,
+      "price": "$34.15",
+      "category": "Kitchen",
+      "name": "Chef'n FreshForce Handheld Lemon Squeezer Juicer, Collard Green | Extracts Up to 20% More Juice, Traps Seeds & Pulp of Lemons & Limes, Top-Rack Dishwasher Safe",
+      "content_links_uploaded": []
+    },
     {
       "asin": "B0753C54L2",
       "brand": "LOVERY",
@@ -15,6 +41,32 @@
       "content_links_uploaded": []
     },
     {
+      "asin": "B0D38CSTX3",
+      "brand": "BugMD",
+      "campaign_id": "amzn1.campaign.1H8E648H03MP1",
+      "rate": "25%",
+      "accepted": "2026-12-11",
+      "ends": "2027-02-01",
+      "reviews": 1593,
+      "price": "$19.97",
+      "category": "Home",
+      "name": "BugMD No Buzz Zone Fruit Fly Trap for Indoors with UV Light | Plug in Gnat Catcher and Mosquito Killer for House, Honey Scent Bait | 1 Device + 1 Refill",
+      "content_links_uploaded": []
+    },
+    {
+      "asin": "B002XOHZWC",
+      "brand": "Chef'n",
+      "campaign_id": "amzn1.campaign.3I4YVIJXJR8IB",
+      "rate": "15%",
+      "accepted": "2026-12-11",
+      "ends": "2027-01-06",
+      "reviews": 15225,
+      "price": "$6.35",
+      "category": "Kitchen",
+      "name": "Chef'n Strawberry Huller Stem Remover Fruit Corer Tool Red | Removes leafy tops & pale cores quickly, minimizes fruit waste, easy berry prep, dishwasher safe tool",
+      "content_links_uploaded": []
+    },
+    {
       "asin": "B0B5H197LX",
       "brand": "JIDI",
       "campaign_id": "amzn1.campaign.13BVX9L90IIUI",
@@ -25,6 +77,19 @@
       "price": "$28.99",
       "category": "Gifts",
       "name": "JIDI Whiskey Smoker Kit with Torch & Wood Chips, Old Fashioned Cocktail Smoker Kit, Bourbon Cocktail Smoker Kit, Ideal Gift for Men, Dad & Whiskey Lovers (No Butane)",
+      "content_links_uploaded": []
+    },
+    {
+      "asin": "B01B5SOUF6",
+      "brand": "Chef'n",
+      "campaign_id": "amzn1.campaign.3I4YVIJXJR8IB",
+      "rate": "15%",
+      "accepted": "2026-12-11",
+      "ends": "2027-01-06",
+      "reviews": 9206,
+      "price": "$8.62",
+      "category": "Kitchen",
+      "name": "Chef'n Cob Corn Stripper and Kernel Remover Tool, Yellow, Compact | Strips Corn Kernels in Seconds, Safe Family-Friendly Corn Prep, Top-Rack Dishwasher Safe",
       "content_links_uploaded": []
     }
   ]
