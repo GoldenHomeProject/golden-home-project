@@ -12390,10 +12390,10 @@
   },
   {
     "name": "reel_2026-12-11_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-11-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-11-002.mp4",
     "caption": "Stop buying two bottles for sipping and gulping.\n\nPeople end up with a straw bottle for sipping at a desk and a wide-mouth bottle for gulping at the gym. Neither one works for both, so bottles pile up on the counter and only one ever gets washed. You grab whichever is clean, not whichever fits the moment.\n\nOwala's FreeSip has a spout built for both, a push-button sip side and a flip-open swig side on the same lid. It's rated 4.6 stars across roughly 150,000 reviews.\n\nOne bottle covers the desk and the gym bag instead of two half-used ones, and it comes in under $30.\n\nComment SWIG and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12410,7 +12410,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop buying two bottles for sipping and gulping."
+    "hook": "Stop buying two bottles for sipping and gulping.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-11-002.mp4"
   },
   {
     "name": "reel_2026-12-11_003",
