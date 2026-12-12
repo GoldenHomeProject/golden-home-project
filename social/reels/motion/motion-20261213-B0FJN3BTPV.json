@@ -1,0 +1,28 @@
+{
+ "format": "motion_showcase",
+ "hook": "Sip Or Swig Spout",
+ "items": [
+  {
+   "asin": "B0FJN3BTPV",
+   "name": "Black Cherry Stainless Steel Water Bottle",
+   "band": "Under $30"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-BrianNeural",
+  "source": "ltx+action",
+  "shots": [
+   "dolly",
+   "wan"
+  ],
+  "music": "be_chillin.mp3"
+ },
+ "voiceover": "Owala FreeSip Stainless Steel Water Bottle. One of Amazon\u2019s best-sellers, under $30. Sip Or Swig Spout. Find the link on our profile.",
+ "chart": {
+  "category": "Top Sports",
+  "rank": 1,
+  "source": "top",
+  "listing": "Owala FreeSip Stainless Steel Water Bottle 24 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup H"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}

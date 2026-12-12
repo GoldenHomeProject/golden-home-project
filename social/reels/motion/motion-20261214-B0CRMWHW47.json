@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Peony Flow State Tumbler",
+ "items": [
+  {
+   "asin": "B0CRMWHW47",
+   "name": "Peony 30 oz Flow State Tumbler",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "ukulele_song.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Top Home",
+  "rank": 1,
+  "source": "top",
+  "listing": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony | Handle and Straw | 3-Position Lid | Cup Holder Compatible for T"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}

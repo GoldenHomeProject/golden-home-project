@@ -352,5 +352,41 @@
   "source": "social/reels/motion/motion-20261212-B0GPS742LV.json",
   "variant": "motion",
   "slot": "evening"
+ },
+ "2026-12-13 evening": {
+  "date": "2026-12-13",
+  "title": "Owala FreeSip Water Bottle: Sip or Swig, Leakproof",
+  "video_file": "motion/motion-20261213-B0FJN3BTPV.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Black Cherry Stainless Steel Water Bottle",
+    "price": "under $30",
+    "asin": "B0FJN3BTPV"
+   }
+  ],
+  "caption_override": "One bottle, two ways to drink 🍒\n\nBlack Cherry Stainless Steel Water Bottle is on Amazon's Sports best-seller list right now, under $30.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261213-B0FJN3BTPV.json",
+  "variant": "motion_voice",
+  "slot": "evening"
+ },
+ "2026-12-14 evening": {
+  "date": "2026-12-14",
+  "title": "Stanley Quencher Flow State Tumbler in Peony",
+  "video_file": "motion/motion-20261214-B0CRMWHW47.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Peony 30 oz Flow State Tumbler",
+    "price": "under $25",
+    "asin": "B0CRMWHW47"
+   }
+  ],
+  "caption_override": "Meet the Stanley Quencher tumbler in Peony 🩷\n\nPeony 30 oz Flow State Tumbler is on Amazon's Home & Kitchen best-seller list right now, under $25.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261214-B0CRMWHW47.json",
+  "variant": "motion",
+  "slot": "evening"
  }
 }
