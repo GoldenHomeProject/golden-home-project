@@ -107,20 +107,44 @@ def write_copy(item: dict) -> dict | None:
     """Copy from the listing title ONLY (facts gate): no stats, features or claims the
     title does not state. Validated before use."""
     from pinterest_pipeline import _claude_text
-    out = _claude_text(
+    # 2026-12-12: Shorts whose title opens on an everyday problem ("Why does the fitted sheet
+    # always pop off?", "Stop buying thin curtains...") got a median 149 views over the last 30
+    # Shorts; product-name titles ("Bedsure Pink Cloud Throw...") got 49. 84% of Shorts-feed
+    # viewers swipe in the first second, so the opening line has to be the viewer's problem.
+    prompt = (
         "Amazon listing title:\n" + item["name"] + "\n\nWrite copy for a 10-second home-decor "
         "product video. Use ONLY facts in the title; no statistics, no prices, no claims about "
-        "reviews, no invented features. Reply with ONLY JSON:\n"
-        '{"head": "2-5 word on-screen headline, Title Case, no numbers",'
+        "reviews, no invented features or results. The video must OPEN on the small everyday "
+        "problem this product is plainly for (cold couch nights, cluttered counters, a sheet that "
+        "won't stay on), never on the product or brand name. Take the problem from a feature the "
+        "title STATES (Leakproof -> leaks, Deep Pocket -> sheets popping off) or else from the "
+        "plain situation the product is for (a blanket -> a cold couch). Never imply durability, "
+        "performance or a result the title does not state. Reply with ONLY JSON:\n"
+        '{"head": "2-6 word on-screen opener naming that problem, as a question or a Stop line, '
+        'Title Case, no numbers, e.g. Cold Couch Every Night? or Stop Losing Your Lids",'
         ' "short": "plain product name, max 7 words, e.g. Clear 6-Quart Storage Bins",'
         ' "say": "how a narrator names it, max 8 words, words not symbols (no \\"Qt\\", \\"in\\", \\"pk\\")",'
-        ' "title": "YouTube Shorts title, max 60 chars, no price",'
-        ' "hook": "first caption line, max 10 words, ends with one fitting emoji",'
+        ' "title": "YouTube Shorts title, max 60 chars, no price, no brand. Opens with the problem as '
+        'a question (Why does..., Ever..., Still...) or a Stop line, e.g. Why does the fitted sheet '
+        'always pop off the corner?",'
+        ' "hook": "first caption line, max 10 words, the same problem in other words, ends with one fitting emoji",'
         ' "tags": ["#tag1", "#tag2", "#tag3"],'
         ' "action": "one sentence for an AI video model: a gentle, realistic motion of THIS product '
         'being used or settling in place, no people, no hands, static camera. Only mechanisms the '
         'title states (a lid lifts OFF unless the title says hinged; no lights, buttons or moving '
         'parts it does not mention). Fabric drapes, settles, ripples; containers fill; covers smooth."}')
+    for _try in range(2):
+        c = _parse_copy(_claude_text(prompt), item)
+        if c:
+            return c
+    return None
+
+
+_PROBLEM_OPENER = re.compile(r"^(why|ever|still|stop|tired|sick|no more|how|is|are|does|do|can|"
+                             r"your|that|the reason|quit|hate)\b|\?", re.I)
+
+
+def _parse_copy(out: str, item: dict) -> dict | None:
     m = re.search(r"\{.*\}", out, re.S)
     try:
         c = json.loads(m.group()) if m else None
@@ -133,6 +157,11 @@ def write_copy(item: dict) -> dict | None:
             return None
     if re.search(r"\$|\d+%|\bstars?\b|reviews?", c["head"] + c["title"] + c["hook"] + c["say"], re.I):
         return None
+    brand = (item.get("name") or "").split()[:1]
+    for k in ("title", "head"):
+        if not _PROBLEM_OPENER.search(c[k]) or (brand and c[k].lower().startswith(brand[0].lower())):
+            print(f"  [copy] {k} is not a problem opener: {c[k]!r}")
+            return None
     c["tags"] = [t for t in c.get("tags", []) if isinstance(t, str) and re.fullmatch(r"#[a-z0-9]+", t)][:3]
     return c
 
@@ -196,10 +225,13 @@ def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
 
 
 def vo_script(e: dict) -> str:
-    t = [f"{e['head']}. {e['say']}{', a best-seller on Amazon right now' if e['best'] else ''}, "
+    # Both variants open on the problem line (2026-12-12): the old second variant opened on
+    # the product name, the pattern that loses the swipe.
+    head = e["head"].rstrip(".!") + ("" if e["head"].rstrip().endswith("?") else ".")
+    t = [f"{head} {e['say']}{', a best-seller on Amazon right now' if e['best'] else ''}, "
          f"{e['band']}. The link is on our profile.",
-         f"{e['say']}. {'One of Amazon’s best-sellers, ' if e['best'] else ''}{e['band']}. "
-         f"{e['head']}. Find the link on our profile."]
+         f"{head} Try {e['say']}. {'One of Amazon’s best-sellers, ' if e['best'] else ''}{e['band']}. "
+         f"Find the link on our profile."]
     return t[sum(map(ord, e["asin"])) % len(t)]
 
 

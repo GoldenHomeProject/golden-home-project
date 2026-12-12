@@ -294,7 +294,15 @@ CHECKLIST_JOBS = {
 
 def build_checklist(items, pin_id, v, out):
     by = _by_cat(items)
-    cat = random.choice([c for c in by if c in CHECKLIST_JOBS] or list(by))
+    # A checklist now runs daily (2026-12-12), so rotate to the job used least recently:
+    # a repeated topic is not a fresh pin to Pinterest.
+    used = {}
+    for e in json.loads(QUEUE_PATH.read_text()):
+        if e.get("format") == "checklist" and e.get("guide"):
+            used[e["guide"]] = max(used.get(e["guide"], ""), str(e.get("queued_at") or ""))
+    cats = [c for c in by if c in CHECKLIST_JOBS] or list(by)
+    random.shuffle(cats)
+    cat = min(cats, key=lambda c: used.get(CHECKLIST_JOBS.get(c, "a room refresh"), ""))
     it = by[cat][0]
     job = CHECKLIST_JOBS.get(cat, "a room refresh")
     board = pp.board_for({"product_name": it["name"]})[0]
@@ -308,7 +316,8 @@ def build_checklist(items, pin_id, v, out):
         return None
     _draw(pf.checklist, v, job, got["headline"], got["items"], out)
     return dict(asin=it["asin"], board=board, title=got["title"],
-                desc=got["headline"] + ": " + "; ".join(got["items"]) + ".", tag="cl", ai=False)
+                desc=got["headline"] + ": " + "; ".join(got["items"]) + ".", tag="cl", ai=False,
+                guide=job)
 
 
 LAST_DRAW: dict = {}
@@ -383,6 +392,12 @@ def holiday_note() -> str:
     return " Order by mid-December for the best chance of Christmas delivery." if d.month == 12 and d.day <= 18 else ""
 
 
+def last_minute() -> bool:
+    """Dec 10-20: the last-minute gift week. Framing only, never a delivery promise."""
+    d = datetime.now()
+    return d.month == 12 and 10 <= d.day <= 20
+
+
 def gift_season() -> bool:
     d = datetime.now()
     return (d.month == 11) or (d.month == 12 and d.day <= 20)
@@ -414,6 +429,8 @@ def build_gift_guide(items, pin_id, v, out):
     tiles = [{"type": p["type"], "why": brand_ab.tape_text(p["name"]) or f"{p['rating']} stars on Amazon",
               "band": price_band(str(p.get("price") or ""))} for p in picks]
     headline = gd["title"]
+    if last_minute() and "last" not in headline.lower():
+        headline = f"Last-Minute {headline}"
     if sum(1 for e in q if e.get("format") == "gift_guide") % 2 == 0:
         _draw(_gift_collage, v, headline, tiles, out)     # replayable at IG size
     else:
@@ -475,6 +492,10 @@ def main() -> int:
     queue = json.loads(QUEUE_PATH.read_text())
     last = used_recently(queue)
     order = [args.only] if args.only else sorted(FORMATS, key=lambda f: last.get(f, ""))
+    if not args.only:
+        # 2026-12-12: checklist and collage pins earn the views (checklist 140, collage 75 avg
+        # vs 53 for a single-product pin, 0 saves anywhere), so they lead every day.
+        order = ["checklist", "collage"] + [f for f in order if f not in ("checklist", "collage")]
     if not args.only and gift_season():
         order = ["gift_guide"] + order          # Q4: one of each day's slots is a gift guide
     if not args.only and deals_window():

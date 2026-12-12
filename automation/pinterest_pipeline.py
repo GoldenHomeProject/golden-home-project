@@ -540,6 +540,16 @@ def trending_entries(days: int = 21) -> list[dict]:
 DROPS: dict = {}
 
 
+def _last_minute_title(title: str, gift: bool) -> str:
+    """Dec 10-20 gift pins lead with "Last-Minute Gift Idea", a phrase people search that
+    week. Framing only: no delivery promise (we can't verify one per product)."""
+    now = datetime.now()
+    if not gift or not (now.month == 12 and 10 <= now.day <= 20) or "last" in title.lower():
+        return title
+    rest = title.split(":", 1)[1].strip() if ":" in title else title
+    return "Last-Minute Gift Idea: " + _fit(rest, 98 - len("Last-Minute Gift Idea: "))
+
+
 def _drop_title(title: str, drop: dict | None) -> str:
     """Front-load a REAL, observed price drop. Never invent or round it up."""
     if not drop:
@@ -1707,7 +1717,7 @@ def main() -> int:
             "id": f"pin-{date_str}-{asin}" + ("-gift" if gift else ""),
             "asin": asin,
             "board": board,
-            "title": scrub_prices(_drop_title(copy["title"], DROPS.get(asin)))[:100],
+            "title": _last_minute_title(scrub_prices(_drop_title(copy["title"], DROPS.get(asin))), gift)[:100],
             "description": (scrub_prices(_drop_desc(copy["description"], DROPS.get(asin)))[:430]
                             + (" Order by mid-December for the best chance of Christmas delivery."
                                if datetime.now().month == 12 and datetime.now().day <= 18 else "")),
