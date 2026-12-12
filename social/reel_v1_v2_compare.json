@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11T08:15",
+ "updated": "2026-12-12T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 27,
+   "reels": 28,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 15,
+   "reels": 16,
    "like_count": 0.1,
    "comments_count": 0.1,
    "link_replies": 0.0
@@ -764,6 +764,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/Dgzs8iiv_RC/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-12",
+   "variant": "v1",
+   "title": "Stop buying two bottles for sipping and gulping",
+   "ig_media": "18121822537819214",
+   "youtube": "ZioDaSpMwJY",
+   "length_s": 20.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dg147S7sD4d/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-12",
+   "variant": "v2",
+   "title": "Bedsure Pink Cloud Bubble Throw Blanket Christmas Decor",
+   "ig_media": "17956234356051559",
+   "youtube": "5y8AWfko0P8",
+   "length_s": 10.5,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dg2TRn_hwcK/",
    "plays": null,
    "saves": null,
    "shares": null,
