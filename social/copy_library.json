@@ -7674,6 +7674,152 @@
         ],
         "reel_format": "pov"
       }
+    ],
+    "PLAYSTATION": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying a separate controller for every screen.",
+        "beat1": "A console controller for the TV, a different one for the PC, then your phone just uses whatever's charged. Each one lives in a different drawer, and none of them talk to each other.",
+        "turn": "This DualSense pairs with PS5, PC, Mac, and mobile, so it's the one controller that moves with you between setups. It sits at 4.7 stars across roughly 53,700 reviews.",
+        "result": "One controller, every screen in the house, for under $100.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Hands sorting through a messy drawer full of tangled controller cables and mismatched controllers near a TV stand",
+            "on_screen_text": "One controller for every screen",
+            "voiceover": "Stop buying a separate controller for every screen."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A living room with a console controller on the couch and a laptop open on a desk nearby with its own controller beside it",
+            "on_screen_text": "Different device, different controller",
+            "voiceover": "There's one for the console, another for the PC, and your phone just gets whatever's charged."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of hands picking up a black wireless controller and setting it down next to a PS5 console, a laptop, and a phone on a table",
+            "on_screen_text": "Same controller, three devices",
+            "voiceover": "This one pairs with your PS5, your PC or Mac, and your phone, so it travels between them with you."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands holding the black controller mid-game with a TV glowing in the background of a living room",
+            "on_screen_text": "Over 50,000 people rated it",
+            "voiceover": "It's sitting around four point seven stars from over fifty thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A person setting the controller down on a desk between a laptop and a TV remote, both screens visible in the background",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "One controller, every screen in the house, for under a hundred dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "ZIPSTRING": [
+      {
+        "hook_category": "mistake",
+        "hook": "Most toy spiderwebs stop working the second it's dark.",
+        "beat1": "Most string launcher toys only look exciting in bright light, so the fun fades fast once it gets dark outside. Kids want to keep playing after dinner, but if the strings and launcher blend into the night, there's nothing left to see or show off. Loose pieces without a case also tend to get left behind or lost in the toy bin.",
+        "turn": "This one shoots fluorescent strings that glow in the dark, so the fun doesn't stop when the sun goes down, and it comes with its own travel box so the strings and launcher stay together. It's rated 4.5 stars from over 1,100 reviews.",
+        "result": "For kids and teens who want a toy that keeps going after dark, the glow strings and travel box cover the two things that usually kill a toy like this. It comes in under $40.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A kid's hand holding a toy string launcher in a dim backyard at dusk, the string barely visible against the fading light",
+            "on_screen_text": "Toy fun fades once it's dark",
+            "voiceover": "Most toy spiderwebs stop working the second it's dark."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a plain colored plastic string toy lying in grass at twilight, hard to make out",
+            "on_screen_text": "Regular strings vanish after sunset",
+            "voiceover": "Most string launchers only look cool in daylight."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A kids' toy bin with loose string pieces and a launcher scattered in among other toys",
+            "on_screen_text": "Loose pieces get lost in the bin",
+            "voiceover": "Without a case, the strings and launcher end up scattered or missing a piece."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A dark room at night with a kid's silhouette holding up a toy, nothing visible or glowing",
+            "on_screen_text": "Nothing to show off after dark",
+            "voiceover": "By the time it's actually dark outside, most of these toys stop being fun at all."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A kid shooting a glowing fluorescent string toy across a dark room, the string lit up bright against the shadows",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "This one glows in the dark and comes in its own travel box, so the fun keeps going after sunset. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "FILTER": [
+      {
+        "hook_category": "mistake",
+        "hook": "Your air filter is the one thing nobody checks.",
+        "beat1": "It sits behind a vent cover or in a hallway slot, so there's no visual cue when it's overdue. Dust and pet hair build up slowly, and most people only think about it when the air feels stale or allergies flare.",
+        "turn": "This is a 4-pack of 16x25x1 electrostatic pleated filters rated MERV 8 for dust and allergy defense, so a swap is already on hand before the old one gets bad. It's rated 4.6 stars across 318,000-plus reviews.",
+        "result": "A full pack means fewer trips back to the store and one less thing to remember each season, for a price under $50.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand pressing against a wall air vent grille in a hallway, late afternoon light",
+            "on_screen_text": "The thing nobody checks",
+            "voiceover": "Your air filter is the one thing nobody checks.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Someone pulling back a vent cover to peek at a grayed, dusty filter inside",
+            "on_screen_text": "Out of sight, out of mind",
+            "voiceover": "Most people wait until it looks bad, or until someone sneezes, before they even think to look.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of dust and pet hair caught in the pleats of an old air filter held in hand",
+            "on_screen_text": "By then it's already clogged",
+            "voiceover": "By the time it looks dirty, it's been working overtime for weeks, and there's no backup filter waiting in the closet.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands stacking four clean pleated air filters on a laundry room shelf next to the furnace",
+            "on_screen_text": "Four filters, one slot size",
+            "voiceover": "This is a four-pack of pleated 16 by 25 by 1 filters, MERV 8, so the next one is already on the shelf.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A person sliding a fresh pleated filter into the wall vent slot, straightening it with both hands",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Worth it if you'd rather swap a filter than think about it. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
     ]
   },
   "hashtag_pools": {

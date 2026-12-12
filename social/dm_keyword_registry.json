@@ -2280,6 +2280,51 @@
       "source": "chart",
       "keyword": "SHEA",
       "promoted_at": "2026-12-11T13:21:16Z"
+    },
+    {
+      "asin": "B0FY6Y9WZT",
+      "product_name": "PlayStation DualSense\u2122 Wireless Controller \u2013 Midnight Black - For PS5, PC, MAC & Mobile",
+      "categories": [
+        "home",
+        "Top Video Games"
+      ],
+      "status": "live",
+      "verified_price": "$74.00",
+      "verified_stars": "4.7",
+      "verified_reviews": 53726,
+      "source": "chart",
+      "keyword": "PLAYSTATION",
+      "promoted_at": "2026-12-12T13:20:23Z"
+    },
+    {
+      "asin": "B0FQLK994V",
+      "product_name": "ZipString Aracna Glow-in-the-Dark Webshooter String Launcher Toy | with Travel Box & Fluorescent Strings, for Kids, Teen",
+      "categories": [
+        "home",
+        "Top Toys"
+      ],
+      "status": "live",
+      "verified_price": "$35.99",
+      "verified_stars": "4.5",
+      "verified_reviews": 1135,
+      "source": "chart",
+      "keyword": "ZIPSTRING",
+      "promoted_at": "2026-12-12T13:21:41Z"
+    },
+    {
+      "asin": "B01MSP50CY",
+      "product_name": "Filterbuy 16x25x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack) | Electrostatic Pleated HVAC AC Furnace Filters Repl",
+      "categories": [
+        "home",
+        "Top Tools"
+      ],
+      "status": "live",
+      "verified_price": "$35.96",
+      "verified_stars": "4.6",
+      "verified_reviews": 318404,
+      "source": "chart",
+      "keyword": "FILTER",
+      "promoted_at": "2026-12-12T13:22:00Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
