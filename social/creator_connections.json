@@ -1,5 +1,5 @@
 {
-  "_note": "Accepted Amazon Creator Connections campaigns (Associates Central > Promotions > Creator Connections, store goldenhomep0a-20). evening_auto.py posts these first while they run, in this order. Only proven sellers (1,000+ reviews). Campaign rule: upload each post's content link to the campaign before 'ends' or the campaign bonus commission can be forfeited; every post needs the #ad disclosure.",
+  "_note": "Accepted Amazon Creator Connections campaigns (Associates Central > Promotions > Creator Connections, store goldenhomep0a-20). evening_auto.py posts these first while they run, in this order. Only proven sellers (1,000+ reviews). Campaign rule: upload each post's content link to the campaign before 'ends' or the campaign bonus commission can be forfeited; every post needs the #ad disclosure. Uploads: automation/cc_content_links.py pending|mark, run daily by the Claude scheduled task ghp-cc-content-links in Ian's Chrome.",
   "campaigns": [
     {
       "asin": "B08BNL9HXF",
@@ -13,7 +13,8 @@
       "category": "Gifts",
       "name": "Shiatsu Neck Back & Shoulder Massager with Heat for Pain Relief Deep Tissue | Christmas Ideal Gifts",
       "content_links_uploaded": [],
-      "img": "https://m.media-amazon.com/images/I/51B-uLP9qzL._AC_SL600_.jpg"
+      "img": "https://m.media-amazon.com/images/I/51B-uLP9qzL._AC_SL600_.jpg",
+      "active_ad_id": "37QH0AI4A2286"
     },
     {
       "asin": "B0D6X5LGS8",
@@ -27,7 +28,8 @@
       "category": "Kitchen",
       "name": "Chef'n FreshForce Handheld Lemon Squeezer Juicer, Collard Green | Extracts Up to 20% More Juice, Traps Seeds & Pulp of Lemons & Limes, Top-Rack Dishwasher Safe",
       "content_links_uploaded": [],
-      "img": "https://m.media-amazon.com/images/I/31yKb1qU0uL._AC_SL600_.jpg"
+      "img": "https://m.media-amazon.com/images/I/31yKb1qU0uL._AC_SL600_.jpg",
+      "active_ad_id": "Z901J65GF80X"
     },
     {
       "asin": "B0753C54L2",
@@ -41,7 +43,8 @@
       "category": "Gifts",
       "name": "Gifts for Her, Spa Gift Basket, Luxury 9pc Bath & Body Set For Women & Men, Lavender & Jasmine Scent With Shower Gel, Bubble Bath, Lotion, Bath Salt, Body Scrub, Massage Oil, Loofah & Basket",
       "content_links_uploaded": [],
-      "img": "https://m.media-amazon.com/images/I/616su2X4VUL._AC_SL600_.jpg"
+      "img": "https://m.media-amazon.com/images/I/616su2X4VUL._AC_SL600_.jpg",
+      "active_ad_id": "23B9U7HH3A8S"
     },
     {
       "asin": "B0D38CSTX3",
@@ -55,7 +58,8 @@
       "category": "Home",
       "name": "BugMD No Buzz Zone Fruit Fly Trap for Indoors with UV Light | Plug in Gnat Catcher and Mosquito Killer for House, Honey Scent Bait | 1 Device + 1 Refill",
       "content_links_uploaded": [],
-      "img": "https://m.media-amazon.com/images/I/41J5Tvp6XRL._AC_SL600_.jpg"
+      "img": "https://m.media-amazon.com/images/I/41J5Tvp6XRL._AC_SL600_.jpg",
+      "active_ad_id": "3GDO34BU91L53"
     },
     {
       "asin": "B002XOHZWC",
@@ -69,7 +73,8 @@
       "category": "Kitchen",
       "name": "Chef'n Strawberry Huller Stem Remover Fruit Corer Tool Red | Removes leafy tops & pale cores quickly, minimizes fruit waste, easy berry prep, dishwasher safe tool",
       "content_links_uploaded": [],
-      "img": "https://m.media-amazon.com/images/I/31q2ZlTGBAL._AC_SL600_.jpg"
+      "img": "https://m.media-amazon.com/images/I/31q2ZlTGBAL._AC_SL600_.jpg",
+      "active_ad_id": "Z901J65GF80X"
     },
     {
       "asin": "B0B5H197LX",
@@ -83,7 +88,8 @@
       "category": "Gifts",
       "name": "JIDI Whiskey Smoker Kit with Torch & Wood Chips, Old Fashioned Cocktail Smoker Kit, Bourbon Cocktail Smoker Kit, Ideal Gift for Men, Dad & Whiskey Lovers (No Butane)",
       "content_links_uploaded": [],
-      "img": "https://m.media-amazon.com/images/I/51kiJ3z4vhL._AC_SL600_.jpg"
+      "img": "https://m.media-amazon.com/images/I/51kiJ3z4vhL._AC_SL600_.jpg",
+      "active_ad_id": "2NBCLDXVA09XW"
     },
     {
       "asin": "B01B5SOUF6",
@@ -97,7 +103,8 @@
       "category": "Kitchen",
       "name": "Chef'n Cob Corn Stripper and Kernel Remover Tool, Yellow, Compact | Strips Corn Kernels in Seconds, Safe Family-Friendly Corn Prep, Top-Rack Dishwasher Safe",
       "content_links_uploaded": [],
-      "img": "https://m.media-amazon.com/images/I/310z3Q4WoHL._AC_SL600_.jpg"
+      "img": "https://m.media-amazon.com/images/I/310z3Q4WoHL._AC_SL600_.jpg",
+      "active_ad_id": "Z901J65GF80X"
     }
   ]
 }
