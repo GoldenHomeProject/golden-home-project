@@ -753,7 +753,13 @@ def main():
         ig_id = post_ig_reel(video_file, ig_caption, meta_tokens, video_dir=video_dir)
 
     print(f"\n  Posting to Facebook Page...")
-    fb_id = post_fb_page_video(video_file, title, description, meta_tokens, video_dir=video_dir)
+    # Facebook links are tappable, so they get Facebook's own tracking ID; until
+    # 2026-12-12 they reused the YouTube description and FB clicks counted as YouTube.
+    fb_description = build_description(title, products, tag, channel="fb")
+    fb_description = fb_description.replace("links.html?src=yt", "links.html?src=fb").replace(" #shorts", "")
+    if credit_needed:
+        fb_description = music_credit.add(fb_description)
+    fb_id = post_fb_page_video(video_file, title, fb_description, meta_tokens, video_dir=video_dir)
 
     log = {"date": today, "title": title, "youtube": yt_id, "instagram": ig_id,
            "facebook": fb_id, "video": video_file,
