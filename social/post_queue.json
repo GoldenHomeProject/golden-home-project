@@ -12366,10 +12366,10 @@
   },
   {
     "name": "reel_2026-12-11_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-11-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-11-001.mp4",
     "caption": "Your elbows crack the second the heater turns on.\n\nIndoor heat in winter pulls moisture straight out of skin, so elbows, knees, and hands go dry and flaky within days. Most lotions sink in fast and you're reapplying by lunch.\n\nThis one is a whipped shea butter and oil formula built for 24-hour moisture, in a vanilla cashmere scent, so one application is meant to carry you through the day. It holds a 4.7 star rating across roughly 96,000 reviews.\n\nSkin that doesn't need a midday reapply, in a bottle sized for daily use, for under $15.\n\nComment SHEA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12386,7 +12386,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Your elbows crack the second the heater turns on."
+    "hook": "Your elbows crack the second the heater turns on.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-11-001.mp4"
   },
   {
     "name": "reel_2026-12-11_002",
