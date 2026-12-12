@@ -366,6 +366,32 @@ DEFAULT_BOARD = ("Home Organization Finds", "minimal organized home")
 # the pin was about the wrong search. They get their own board, matched on chart label.
 TREND_BOARD = ("Amazon Home Finds", "amazon home finds")
 TREND_CHARTS = {"top home", "top kitchen", "new home", "movers"}
+# 2026-12-12: products from the other Amazon departments (chart_scan DEPARTMENTS) were
+# filed on home boards (acne patches on "Home Organization Finds"). One board per
+# department, created on the account the same day; names are plain search phrases.
+DEPT_BOARDS = {
+    "top beauty": ("Amazon Beauty Finds", "amazon beauty finds"),
+    "top electronics": ("Cool Tech Gadgets", "cool tech gadgets"),
+    "top video games": ("Cool Tech Gadgets", "cool tech gadgets"),
+    "top toys": ("Toy Gift Ideas", "toy gift ideas"),
+    "top baby": ("Baby Must Haves", "baby must haves"),
+    "top fashion": ("Amazon Fashion Finds", "amazon fashion finds"),
+    "top sports": ("Workout Essentials", "workout essentials"),
+    "top pet supplies": ("Pet Products", "pet products"),
+    "top tools": ("Home Improvement Tools", "home improvement tools"),
+}
+
+
+def chart_category(asin: str = "", name: str = "") -> str:
+    """The chart label a product was found on today (chart_now.json), by ASIN or name."""
+    try:
+        items = json.loads((SOCIAL / "chart_now.json").read_text()).get("items", [])
+    except (OSError, ValueError):
+        return ""
+    for it in items:
+        if (asin and it.get("asin") == asin) or (name and it.get("name") == name):
+            return it.get("category") or ""
+    return ""
 
 # ---------------------------------------------------------------- gift lane
 # Added 2026-09-30. From October to Christmas the highest-intent home searches on
@@ -597,6 +623,12 @@ def registry_entries(reg: dict) -> list[dict]:
 def board_for(entry: dict) -> tuple[str, str]:
     cats = [c.lower() for c in (entry.get("categories") or [])]
     name = (entry.get("product_name") or "").lower()
+    # Callers that only pass a name (generate_format_pins): look the department up on
+    # today's charts, for the department boards only (home routing is unchanged).
+    dept = cats or [chart_category(entry.get("asin") or "", entry.get("product_name") or "").lower()]
+    for c in dept:
+        if c in DEPT_BOARDS:
+            return DEPT_BOARDS[c]
     # any "top <department>" chart (chart_scan WHOLE_STORE, 2026-12-09) is a trend pick too
     if TREND_CHARTS & set(cats) or any(c.startswith("top ") for c in cats):
         return TREND_BOARD
