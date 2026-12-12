@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-12",
+  "category": "Kitchen",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-kitchen-gadgets.html",
+  "picks": [
+    {
+      "asin": "B0CRMWHW47",
+      "name": "STANLEY Quencher H2.0 Flow State Tumbler",
+      "price": "$20.00",
+      "rating": 4.7,
+      "reviews": 209426,
+      "rank": 1
+    },
+    {
+      "asin": "B0BZYCJK89",
+      "name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim",
+      "price": "$29.99",
+      "rating": 4.6,
+      "reviews": 150639,
+      "rank": 2
+    },
+    {
+      "asin": "B09BDGQYW5",
+      "name": "Crock-Pot Electric Lunch Box",
+      "price": "$32.95",
+      "rating": 4.6,
+      "reviews": 14170,
+      "rank": 7
+    },
+    {
+      "asin": "B0FH6YL3XC",
+      "name": "Astercook Bamboo Cutting Boards for Kitchen",
+      "price": "$24.98",
+      "rating": 4.5,
+      "reviews": 4074,
+      "rank": 12
+    },
+    {
+      "asin": "B0113UZJE2",
+      "name": "Etekcity Food Kitchen Scale",
+      "price": "$9.99",
+      "rating": 4.6,
+      "reviews": 179027,
+      "rank": 14
+    },
+    {
+      "asin": "B0764HS4SL",
+      "name": "Fullstar Pro Original Vegetable Chopper & Spiralizer",
+      "price": "$24.99",
+      "rating": 4.5,
+      "reviews": 123013,
+      "rank": 16
+    }
+  ]
+}
