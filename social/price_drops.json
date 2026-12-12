@@ -1,30 +1,56 @@
 {
   "drops": [
     {
-      "asin": "B01LYNW421",
-      "title": "Beckham Hotel Collection Bed Pillows Queen Size Set of 2 | Down Alternative Pillow for Back, Stomach or Side Sleepers, W",
-      "rating": 4.3,
-      "reviews": 266390,
-      "was": 50.43,
-      "now": 39.86,
-      "pct": 21.0,
+      "asin": "B07Y3TN3NP",
+      "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Blush | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow ",
+      "rating": 4.6,
+      "reviews": 31770,
+      "was": 18.99,
+      "now": 14.24,
+      "pct": 25.0,
       "basis": "14-day median",
-      "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 11
+      "observed_from": "2026-12-02",
+      "observed_to": "2026-12-12",
+      "days_tracked": 8
+    },
+    {
+      "asin": "B09W18N3GT",
+      "title": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women",
+      "rating": 4.7,
+      "reviews": 53933,
+      "was": 26.0,
+      "now": 20.8,
+      "pct": 20.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-09",
+      "observed_to": "2026-12-12",
+      "days_tracked": 4
     },
     {
       "asin": "B00S93EQUK",
       "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright B",
       "rating": 4.8,
-      "reviews": 94001,
+      "reviews": 94044,
       "was": 14.97,
       "now": 12.31,
       "pct": 17.8,
       "basis": "14-day median",
       "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 12
+      "observed_to": "2026-12-12",
+      "days_tracked": 13
+    },
+    {
+      "asin": "B01HI1W1V4",
+      "title": "Etekcity Digital Body Weight Bathroom Scale, 6mm Tempered Glass, 400 lbs | Large Blue LCD Backlight Display, High Precis",
+      "rating": 4.7,
+      "reviews": 211498,
+      "was": 19.88,
+      "now": 16.83,
+      "pct": 15.3,
+      "basis": "14-day median",
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 39
     },
     {
       "asin": "B0BR7MSWN2",
@@ -36,8 +62,8 @@
       "pct": 15.0,
       "basis": "14-day median",
       "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 11
+      "observed_to": "2026-12-12",
+      "days_tracked": 12
     },
     {
       "asin": "B002VKABJ2",
@@ -49,112 +75,112 @@
       "pct": 15.0,
       "basis": "14-day median",
       "observed_from": "2026-12-04",
-      "observed_to": "2026-12-11",
-      "days_tracked": 7
-    },
-    {
-      "asin": "B08HKXSFNN",
-      "title": "XIMISHOP 82PCS Christmas Snowflake Window Clings Stickers for Glass, Xmas Decals Christmas Decorations Indoor Holiday Sn",
-      "rating": 4.3,
-      "reviews": 11071,
-      "was": 6.99,
-      "now": 5.99,
-      "pct": 14.3,
-      "basis": "14-day median",
-      "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 4
-    },
-    {
-      "asin": "B076ZRRFD4",
-      "title": "Command Clear Indoor Mini Light Clips Value Pack, 45 Clips, 54 Strips, Damage-Free String Light Hangers for Home, Room, ",
-      "rating": 4.4,
-      "reviews": 59613,
-      "was": 11.66,
-      "now": 10.14,
-      "pct": 13.0,
-      "basis": "14-day median",
-      "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 10
+      "observed_to": "2026-12-12",
+      "days_tracked": 8
     },
     {
       "asin": "B0DZFGTCLR",
       "title": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjus",
       "rating": 4.6,
-      "reviews": 7875,
+      "reviews": 7904,
       "was": 17.99,
       "now": 15.99,
       "pct": 11.1,
       "basis": "14-day median",
-      "observed_from": "2026-11-27",
-      "observed_to": "2026-12-11",
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
       "days_tracked": 40
+    },
+    {
+      "asin": "B08WPQ12XX",
+      "title": "AquaCare 8-mode High Pressure Handheld Shower Head with 2-mode Power Wash | Stay Clean Nozzles, Dual Power Wash for Tub,",
+      "rating": 4.5,
+      "reviews": 51316,
+      "was": 29.94,
+      "now": 26.95,
+      "pct": 10.0,
+      "basis": "14-day median",
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 34
     },
     {
       "asin": "B09F2J4SX1",
       "title": "HUONUL\n2X/3X/10X\nMagnifying\nVanity\nMirror\nwith\nLight,\nTrifold\nMakeup\nMirror | Touch Dimming, Dual Power, Clear View for ",
       "rating": 4.3,
-      "reviews": 22171,
+      "reviews": 22178,
       "was": 29.99,
       "now": 26.99,
       "pct": 10.0,
       "basis": "14-day median",
       "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 11
+      "observed_to": "2026-12-12",
+      "days_tracked": 12
+    },
+    {
+      "asin": "B0D2XPRK9T",
+      "title": "Dazzle Bright 300 LED Curtain Lights, Plug in Fairy Curtain Lights for Bedroom, Christmas Hanging String Lights Outdoor ",
+      "rating": 4.5,
+      "reviews": 2166,
+      "was": 19.99,
+      "now": 17.99,
+      "pct": 10.0,
+      "basis": "14-day median",
+      "observed_from": "2026-11-30",
+      "observed_to": "2026-12-12",
+      "days_tracked": 5
     },
     {
       "asin": "B0764HS4SL",
-      "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Containe",
+      "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer",
       "rating": 4.5,
-      "reviews": 122998,
+      "reviews": 123013,
       "was": 27.49,
       "now": 24.99,
       "pct": 9.1,
       "basis": "14-day median",
-      "observed_from": "2026-11-27",
-      "observed_to": "2026-12-11",
-      "days_tracked": 18
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 19
     },
     {
-      "asin": "B0CJR9493M",
-      "title": "GRANNY SAYS 11 Inch Cube Storage Bins, 6-Pack Storage Cube Organizer, Pink | Collapsible Storage Boxes with Sturdy Handl",
-      "rating": 4.6,
-      "reviews": 4055,
-      "was": 20.45,
-      "now": 18.91,
-      "pct": 7.5,
+      "asin": "B01F5K9YNS",
+      "title": "GORILLA GRIP Bath Tub Shower Mat, Patented Stronger Hold Bathtub Mats 35x16 | 2026 Wirecutter Pick, Over 2.3M Sold, Clim",
+      "rating": 4.5,
+      "reviews": 113005,
+      "was": 24.2,
+      "now": 22.31,
+      "pct": 7.8,
       "basis": "14-day median",
-      "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 11
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 29
+    },
+    {
+      "asin": "B082314NFL",
+      "title": "Zulay Kitchen Milk Frother Handheld, Coffee Frother Drink Mixer Wand, Black | Electric Whisk, Coffee Mixer, Durable Foam",
+      "rating": 4.4,
+      "reviews": 235588,
+      "was": 8.49,
+      "now": 7.99,
+      "pct": 5.9,
+      "basis": "14-day median",
+      "observed_from": "2026-12-02",
+      "observed_to": "2026-12-12",
+      "days_tracked": 10
     },
     {
       "asin": "B0714K41PB",
       "title": "Utopia Bedding Throw Pillows, Decorative 18x18 Pillow Inserts, Set of 4 | Down Alternative Pillow Insert with Plush Fluf",
       "rating": 4.6,
       "reviews": 129779,
-      "was": 24.21,
+      "was": 23.7,
       "now": 22.48,
-      "pct": 7.1,
+      "pct": 5.2,
       "basis": "14-day median",
-      "observed_from": "2026-11-27",
-      "observed_to": "2026-12-11",
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
       "days_tracked": 35
-    },
-    {
-      "asin": "B082314NFL",
-      "title": "Zulay Kitchen Milk Frother Handheld, Coffee Frother Drink Mixer Wand, Black | Electric Whisk, Coffee Mixer, Durable Foam",
-      "rating": 4.4,
-      "reviews": 235566,
-      "was": 8.49,
-      "now": 7.99,
-      "pct": 5.9,
-      "basis": "14-day median",
-      "observed_from": "2026-12-02",
-      "observed_to": "2026-12-11",
-      "days_tracked": 9
     },
     {
       "asin": "B08DTH86Q2",
@@ -165,22 +191,9 @@
       "now": 26.06,
       "pct": 5.1,
       "basis": "14-day median",
-      "observed_from": "2026-11-27",
-      "observed_to": "2026-12-11",
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
       "days_tracked": 35
-    },
-    {
-      "asin": "B0D3D5LKG9",
-      "title": "BEDLORE Queen Mattress Topper, Thick Soft Pillow Top Bed Topper | Viscose Bamboo, Stretchable Pockets Fit 6\u201d-18\u201d, Breath",
-      "rating": 4.3,
-      "reviews": 17992,
-      "was": 39.99,
-      "now": 37.97,
-      "pct": 5.1,
-      "basis": "14-day median",
-      "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 10
     },
     {
       "asin": "B0CSFJR66V",
@@ -192,21 +205,21 @@
       "pct": 5.1,
       "basis": "14-day median",
       "observed_from": "2026-12-04",
-      "observed_to": "2026-12-11",
-      "days_tracked": 7
+      "observed_to": "2026-12-12",
+      "days_tracked": 8
     },
     {
-      "asin": "B09XK1KFYV",
-      "title": "Swarovski Annual Edition Ornament 2026",
-      "rating": 4.8,
-      "reviews": 8442,
-      "was": 59.99,
-      "now": 56.99,
+      "asin": "B07236M4HC",
+      "title": "AmazerBath Plastic Shower Curtain Clear Premium PEVA, Clear Shower Curtain Heavy Duty 8G, Weighted Shower Curtains for B",
+      "rating": 4.6,
+      "reviews": 93245,
+      "was": 9.98,
+      "now": 9.48,
       "pct": 5.0,
       "basis": "14-day median",
-      "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 6
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 29
     },
     {
       "asin": "B0F6LM95F2",
@@ -217,9 +230,9 @@
       "now": 23.39,
       "pct": 4.9,
       "basis": "14-day median",
-      "observed_from": "2026-11-27",
-      "observed_to": "2026-12-11",
-      "days_tracked": 34
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 35
     },
     {
       "asin": "B07FPQZG6V",
@@ -231,21 +244,47 @@
       "pct": 4.8,
       "basis": "14-day median",
       "observed_from": "2026-11-30",
-      "observed_to": "2026-12-11",
-      "days_tracked": 10
+      "observed_to": "2026-12-12",
+      "days_tracked": 11
+    },
+    {
+      "asin": "B01N9SPQHQ",
+      "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for a",
+      "rating": 4.6,
+      "reviews": 53476,
+      "was": 24.99,
+      "now": 23.99,
+      "pct": 4.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-09",
+      "observed_to": "2026-12-12",
+      "days_tracked": 4
     },
     {
       "asin": "B079M8FPTW",
       "title": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids Ideal for Lunch Meal Prep & Leftover",
       "rating": 4.7,
-      "reviews": 19128,
+      "reviews": 19132,
       "was": 25.98,
       "now": 24.99,
       "pct": 3.8,
       "basis": "14-day median",
-      "observed_from": "2026-11-27",
-      "observed_to": "2026-12-11",
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
       "days_tracked": 41
+    },
+    {
+      "asin": "B07C9HL1G1",
+      "title": "H.VERSAILTEX 100% Blackout Linen Curtains for Bedroom 84 Inch Natural | Total Black Out Drapes, Room Darkening Thermal I",
+      "rating": 4.6,
+      "reviews": 26403,
+      "was": 25.86,
+      "now": 24.95,
+      "pct": 3.5,
+      "basis": "14-day median",
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 28
     },
     {
       "asin": "B0815BLNX1",
@@ -256,10 +295,10 @@
       "now": 11.0,
       "pct": 3.4,
       "basis": "14-day median",
-      "observed_from": "2026-11-27",
-      "observed_to": "2026-12-11",
-      "days_tracked": 40
+      "observed_from": "2026-11-28",
+      "observed_to": "2026-12-12",
+      "days_tracked": 41
     }
   ],
-  "tracked_asins": 559
+  "tracked_asins": 600
 }
