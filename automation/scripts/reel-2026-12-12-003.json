@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-12T21:15:54.897786Z",
+  "date": "2026-12-12",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Your air filter is the one thing nobody checks.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand pressing against a wall air vent grille in a hallway, late afternoon light",
+      "on_screen_text": "The thing nobody checks",
+      "voiceover": "Your air filter is the one thing nobody checks.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Someone pulling back a vent cover to peek at a grayed, dusty filter inside",
+      "on_screen_text": "Out of sight, out of mind",
+      "voiceover": "Most people wait until it looks bad, or until someone sneezes, before they even think to look.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of dust and pet hair caught in the pleats of an old air filter held in hand",
+      "on_screen_text": "By then it's already clogged",
+      "voiceover": "By the time it looks dirty, it's been working overtime for weeks, and there's no backup filter waiting in the closet.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands stacking four clean pleated air filters on a laundry room shelf next to the furnace",
+      "on_screen_text": "Four filters, one slot size",
+      "voiceover": "This is a four-pack of pleated 16 by 25 by 1 filters, MERV 8, so the next one is already on the shelf.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A person sliding a fresh pleated filter into the wall vent slot, straightening it with both hands",
+      "on_screen_text": "Comment FILTER for the link",
+      "voiceover": "Worth it if you'd rather swap a filter than think about it. Comment FILTER and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Your air filter is the one thing nobody checks.\n\nIt sits behind a vent cover or in a hallway slot, so there's no visual cue when it's overdue. Dust and pet hair build up slowly, and most people only think about it when the air feels stale or allergies flare.\n\nThis is a 4-pack of 16x25x1 electrostatic pleated filters rated MERV 8 for dust and allergy defense, so a swap is already on hand before the old one gets bad. It's rated 4.6 stars across 318,000-plus reviews.\n\nA full pack means fewer trips back to the store and one less thing to remember each season, for a price under $50.\n\nComment FILTER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is a 4-pack of 16x25x1 electrostatic pleated filters rated MERV 8 for dust and allergy defense, so a swap is already on hand before the old one gets bad. It's rated 4.6 stars across 318,000-plus ",
+  "affiliate_strategy": {
+    "primary_product": "Filterbuy 16x25x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack) | Electrostatic Pleated HVAC AC Furnace Filters Repl",
+    "dm_keyword": "FILTER",
+    "amazon_asin": "B01MSP50CY",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B01MSP50CY?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

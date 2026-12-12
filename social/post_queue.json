@@ -12465,5 +12465,77 @@
     "keyword": "STATE",
     "queued_at": "2026-12-12T00:02:43.066309Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-12_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-12-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Most toy spiderwebs stop working the second it's dark.\n\nMost string launcher toys only look exciting in bright light, so the fun fades fast once it gets dark outside. Kids want to keep playing after dinner, but if the strings and launcher blend into the night, there's nothing left to see or show off. Loose pieces without a case also tend to get left behind or lost in the toy bin.\n\nThis one shoots fluorescent strings that glow in the dark, so the fun doesn't stop when the sun goes down, and it comes with its own travel box so the strings and launcher stay together. It's rated 4.5 stars from over 1,100 reviews.\n\nFor kids and teens who want a toy that keeps going after dark, the glow strings and travel box cover the two things that usually kill a toy like this. It comes in under $40.\n\nComment ZIPSTRING and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "ZipString Aracna Glow-in-the-Dark Webshooter String Launcher Toy | with Travel Box & Fluorescent Strings, for Kids, Teen",
+      "dm_keyword": "ZIPSTRING",
+      "amazon_asin": "B0FQLK994V",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0FQLK994V?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Most toy spiderwebs stop working the second it's dark."
+  },
+  {
+    "name": "reel_2026-12-12_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-12-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying a separate controller for every screen.\n\nA console controller for the TV, a different one for the PC, then your phone just uses whatever's charged. Each one lives in a different drawer, and none of them talk to each other.\n\nThis DualSense pairs with PS5, PC, Mac, and mobile, so it's the one controller that moves with you between setups. It sits at 4.7 stars across roughly 53,700 reviews.\n\nOne controller, every screen in the house, for under $100.\n\nComment PLAYSTATION and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "PlayStation DualSense\u2122 Wireless Controller \u2013 Midnight Black - For PS5, PC, MAC & Mobile",
+      "dm_keyword": "PLAYSTATION",
+      "amazon_asin": "B0FY6Y9WZT",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0FY6Y9WZT?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying a separate controller for every screen."
+  },
+  {
+    "name": "reel_2026-12-12_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-12-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your air filter is the one thing nobody checks.\n\nIt sits behind a vent cover or in a hallway slot, so there's no visual cue when it's overdue. Dust and pet hair build up slowly, and most people only think about it when the air feels stale or allergies flare.\n\nThis is a 4-pack of 16x25x1 electrostatic pleated filters rated MERV 8 for dust and allergy defense, so a swap is already on hand before the old one gets bad. It's rated 4.6 stars across 318,000-plus reviews.\n\nA full pack means fewer trips back to the store and one less thing to remember each season, for a price under $50.\n\nComment FILTER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Filterbuy 16x25x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack) | Electrostatic Pleated HVAC AC Furnace Filters Repl",
+      "dm_keyword": "FILTER",
+      "amazon_asin": "B01MSP50CY",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01MSP50CY?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your air filter is the one thing nobody checks."
   }
 ]

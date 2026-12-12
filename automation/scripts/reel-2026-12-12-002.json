@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-12T21:15:54.886870Z",
+  "date": "2026-12-12",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop buying a separate controller for every screen.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Hands sorting through a messy drawer full of tangled controller cables and mismatched controllers near a TV stand",
+      "on_screen_text": "One controller for every screen",
+      "voiceover": "Stop buying a separate controller for every screen."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A living room with a console controller on the couch and a laptop open on a desk nearby with its own controller beside it",
+      "on_screen_text": "Different device, different controller",
+      "voiceover": "There's one for the console, another for the PC, and your phone just gets whatever's charged."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of hands picking up a black wireless controller and setting it down next to a PS5 console, a laptop, and a phone on a table",
+      "on_screen_text": "Same controller, three devices",
+      "voiceover": "This one pairs with your PS5, your PC or Mac, and your phone, so it travels between them with you."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands holding the black controller mid-game with a TV glowing in the background of a living room",
+      "on_screen_text": "Over 50,000 people rated it",
+      "voiceover": "It's sitting around four point seven stars from over fifty thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A person setting the controller down on a desk between a laptop and a TV remote, both screens visible in the background",
+      "on_screen_text": "Comment PLAYSTATION for the link",
+      "voiceover": "One controller, every screen in the house, for under a hundred dollars. Comment PLAYSTATION and I'll send the link."
+    }
+  ],
+  "caption": "Stop buying a separate controller for every screen.\n\nA console controller for the TV, a different one for the PC, then your phone just uses whatever's charged. Each one lives in a different drawer, and none of them talk to each other.\n\nThis DualSense pairs with PS5, PC, Mac, and mobile, so it's the one controller that moves with you between setups. It sits at 4.7 stars across roughly 53,700 reviews.\n\nOne controller, every screen in the house, for under $100.\n\nComment PLAYSTATION and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This DualSense pairs with PS5, PC, Mac, and mobile, so it's the one controller that moves with you between setups. It sits at 4.7 stars across roughly 53,700 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "PlayStation DualSense\u2122 Wireless Controller \u2013 Midnight Black - For PS5, PC, MAC & Mobile",
+    "dm_keyword": "PLAYSTATION",
+    "amazon_asin": "B0FY6Y9WZT",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FY6Y9WZT?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

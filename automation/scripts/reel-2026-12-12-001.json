@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-12T21:15:54.875364Z",
+  "date": "2026-12-12",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Most toy spiderwebs stop working the second it's dark.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A kid's hand holding a toy string launcher in a dim backyard at dusk, the string barely visible against the fading light",
+      "on_screen_text": "Toy fun fades once it's dark",
+      "voiceover": "Most toy spiderwebs stop working the second it's dark."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a plain colored plastic string toy lying in grass at twilight, hard to make out",
+      "on_screen_text": "Regular strings vanish after sunset",
+      "voiceover": "Most string launchers only look cool in daylight."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A kids' toy bin with loose string pieces and a launcher scattered in among other toys",
+      "on_screen_text": "Loose pieces get lost in the bin",
+      "voiceover": "Without a case, the strings and launcher end up scattered or missing a piece."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A dark room at night with a kid's silhouette holding up a toy, nothing visible or glowing",
+      "on_screen_text": "Nothing to show off after dark",
+      "voiceover": "By the time it's actually dark outside, most of these toys stop being fun at all."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A kid shooting a glowing fluorescent string toy across a dark room, the string lit up bright against the shadows",
+      "on_screen_text": "Comment ZIPSTRING for the link",
+      "voiceover": "This one glows in the dark and comes in its own travel box, so the fun keeps going after sunset. Comment ZIPSTRING and I'll send the link."
+    }
+  ],
+  "caption": "Most toy spiderwebs stop working the second it's dark.\n\nMost string launcher toys only look exciting in bright light, so the fun fades fast once it gets dark outside. Kids want to keep playing after dinner, but if the strings and launcher blend into the night, there's nothing left to see or show off. Loose pieces without a case also tend to get left behind or lost in the toy bin.\n\nThis one shoots fluorescent strings that glow in the dark, so the fun doesn't stop when the sun goes down, and it comes with its own travel box so the strings and launcher stay together. It's rated 4.5 stars from over 1,100 reviews.\n\nFor kids and teens who want a toy that keeps going after dark, the glow strings and travel box cover the two things that usually kill a toy like this. It comes in under $40.\n\nComment ZIPSTRING and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one shoots fluorescent strings that glow in the dark, so the fun doesn't stop when the sun goes down, and it comes with its own travel box so the strings and launcher stay together. It's rated 4.",
+  "affiliate_strategy": {
+    "primary_product": "ZipString Aracna Glow-in-the-Dark Webshooter String Launcher Toy | with Travel Box & Fluorescent Strings, for Kids, Teen",
+    "dm_keyword": "ZIPSTRING",
+    "amazon_asin": "B0FQLK994V",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FQLK994V?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
