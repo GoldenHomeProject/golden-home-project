@@ -11829,11 +11829,12 @@
     "image_path": "social/pinterest/gift_guide-2026-11-26.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-11-26.png",
     "queued_at": "2026-11-26T11:20:10.395994Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "gift_guide",
     "variant": "B",
-    "guide": "hostess-gifts-under-20"
+    "guide": "hostess-gifts-under-20",
+    "posted_at": "2026-12-12T02:17:12Z"
   },
   {
     "id": "pin-2026-11-27-B08QRFZ6TH",
