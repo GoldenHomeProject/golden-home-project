@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-11 (Strategy & Outreach 9am)
+# Last updated: 2026-12-12 (Email Monitor 8am)
 # ============================================================
 
 ---
@@ -7423,3 +7423,24 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 - 🚨 IAN ACTION: **PROMEED via AWIN** (thread 1a264163014422e9) — Amelia from Promeed pitched via Awin platform (12% CPA silk pillowcase). Check Awin portal for message; reply there OR await Dec 10 email reply once delivery delay clears.
 - 🚨🚨 IAN: **MERCH ON DEMAND +3% opt-in DEADLINE TOMORROW DEC 12** at Associates Central (goldenhomep0a-20).
 
+
+### December 2026 Affiliate Updates (Dec 12 — Email Monitor 8am):
+- **Gmail scan `in:inbox newer_than:2d` → 8 threads.** 0 new on-niche brand deal offers requiring a reply. 0 emails sent today.
+- **🆕 AMAZON CREATOR CONNECTIONS — NEW OPPORTUNITY (thread 1a266013f6102cb9, Dec 11 16:48 UTC).** Amazon Associates sent an exclusive invitation to join Creator Connections: direct brand partnerships with BONUS commissions stacked on top of existing rates. Example: earning 5% on beauty + opt into a 10% campaign = 15% total on featured products. Available brands include Sol De Janeiro, Reebok, Kitsch, Microsoft, and more. Ian has full editorial control over which brands/products to promote. **IAN ACTION REQUIRED: Log into Associates Central (affiliate-program.amazon.com/p/connect/requests) under Promotions → Creator Connections and opt in. This is a significant commission-stacking opportunity exclusive to invited accounts.**
+- **🚨 PROMEED ORIGINAL EMAIL FAILED PERMANENTLY (thread 1a25974ee5c81af6).** The Dec 9 reply sent to notifications@outreach.impact.com (wrong/automated address) has now permanently failed — Gmail's retry deadline was Sat Dec 12 04:13 PST (12:13 UTC today). The CORRECTED email sent Dec 10 to amelia.avery@promeed.com appears delivered (no bounce notice in inbox as of Dec 12 12:05 UTC). Still awaiting Amelia's reply with 20% follower code and Christmas video assets. Also check Awin portal for Promeed message (thread 1a264163014422e9).
+- **🚨🚨🚨 MERCH ON DEMAND +3% — OPT-IN DEADLINE IS TODAY DEC 12.** IAN: log into Associates Central with goldenhomep0a-20 NOW. After today, offer expires. Commission promotion Dec 5–15 on Merch on Demand tees and fleece.
+- **Amazon "Share deals on last-minute holiday gifts" (thread 1a267d38eb5c6f22, Dec 12 01:17 UTC):** Amazon Associates affiliate newsletter — Christmas deals promotion. No action needed.
+- **IAN PRIORITY ACTION LIST (Dec 12 Email Monitor — ranked by urgency):**
+  1. 🚨🚨🚨 **MERCH ON DEMAND +3% — OPT-IN DEADLINE TODAY** at Associates Central goldenhomep0a-20 (LAST CHANCE)
+  2. 🆕🚨 **AMAZON CREATOR CONNECTIONS** — log in Associates Central > Promotions > Creator Connections, review brands (Sol De Janeiro, Reebok, Kitsch, Microsoft), opt in for bonus stacked commissions
+  3. 🚨 **Google Ads account: verify business info** — ads are paused pending verification (thread 1a2660ace41188db) — NOT GHP but affects LLC
+  4. 🚨🚨 **PROMEED: awaiting reply from amelia.avery@promeed.com** (corrected email delivered Dec 10; original to wrong address now permanently failed); also check Awin portal (ui.awin.com) for Promeed message
+  5. 🚨🚨 **AUDIBLE $20 expires Dec 15 — 3 DAYS**
+  6. 🚨🚨🚨 **DREAME DAY 25 zero links** ($200-800 AOV, Dec 20-22 shipping cutoff = ~8 days remaining)
+  7. 🚨🚨 **SYRUVIA DAY 45** (~$261 forfeited at $5.80/day)
+  8. 🚨 **Fix goldenhomeproject.com 5xx errors** — DAY 18 blocking Christmas indexing
+  9. 🚨 **CJ AliExpress DAY 75/90** (18 days to Dec 30 PERMANENT EXPIRY)
+  10. 🚨 **IMPACT TERMS UPDATED** — check Impact.com dashboard (1 advertiser, could affect pay)
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 12, Email Monitor 8am):**
+  - noreply@ads.google.com | "Your ads aren't running: Verify your account" (thread 1a2660ace41188db, Dec 11 16:58 UTC) — Google Ads business info verification required, ads paused. LLC advertising matter. NOT GHP home-content. IAN action needed to prevent continued ad pause.
+  - updates@e.stripe.com | "Earn 2% cashback on business spending" (thread 1a2660049c0c01e6, Dec 11 16:47 UTC) — Stripe promotional, LLC financial/banking matter. No action required.
