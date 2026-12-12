@@ -13159,7 +13159,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-11-B09NVB368H-gift.png",
     "queued_at": "2026-12-11T11:12:06.238821Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "krifey wearable blanket hoodie, oversize",
@@ -13167,7 +13167,8 @@
     "recharted": false,
     "variant": "B",
     "layout": "spotlight",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-12T02:16:22Z"
   },
   {
     "id": "pin-2026-12-11-B09RPKGVDW-gift",
