@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-11 (Strategy & Outreach 9am)
+# Last updated: 2026-12-12 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -7423,3 +7423,51 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 - 🚨 IAN ACTION: **PROMEED via AWIN** (thread 1a264163014422e9) — Amelia from Promeed pitched via Awin platform (12% CPA silk pillowcase). Check Awin portal for message; reply there OR await Dec 10 email reply once delivery delay clears.
 - 🚨🚨 IAN: **MERCH ON DEMAND +3% opt-in DEADLINE TOMORROW DEC 12** at Associates Central (goldenhomep0a-20).
 
+
+### December 2026 Affiliate Updates (Dec 12 — Affiliate Optimizer 10am):
+- **Gmail scan `in:inbox newer_than:2d` → 8 threads.** 0 new on-niche GHP brand deal emails. 0 emails sent. Cold outreach PAUSED per Ian Sep 3 directive.
+- **🆕 AMAZON CREATOR CONNECTIONS — NEW INVITATION (Dec 11, thread 1a266013f6102cb9).** Amazon Associates sent invite to participate in Creator Connections: brand campaigns that stack BONUS commissions on top of standard rates (e.g., 5% base + 10% campaign = 15% total). Brands include household names. Access: Associates Central → Promotions tab → Creator Connections. **IAN: log in and check for home/kitchen/organization brands available to join — this could double effective commission rates on a home category campaign during Christmas peak.** No reply needed (automated welcome). No standard reply address.
+- **Amazon "Share deals on last-minute holiday gifts" newsletter (Dec 12, thread 1a267d38eb5c6f22).** Mass newsletter from store-news@amazon.com. Home category included in holiday shop alongside tech/beauty. Trending searches include cold weather accessories and homeware. No new commission structure changes announced. Last-minute deals active through Christmas.
+- **🚨 PROMEED REPLY PERMANENTLY BOUNCED (Dec 12, 14:06 UTC, thread 1a25974ee5c81af6).** The Dec 9 reply sent to notifications@outreach.impact.com (wrong/automated address) has now PERMANENTLY FAILED — "The recipient server did not accept our requests." This is the wrong-address bounce only. Email Monitor Dec 10 sent a CORRECTED reply to amelia.avery@promeed.com (direct) — that email's delivery status is unknown (the Dec 10–11 delay notices were for the wrong address, not the corrected one). **IAN: (1) Reply to Amelia via Awin platform portal (ui.awin.com, thread 1a264163014422e9) for the 20% Christmas code + video assets; (2) also check whether the Dec 10 email to amelia.avery@promeed.com was delivered (no bounce notice for it yet = likely delivered).**
+- **Google Ads "Your ads aren't running: Verify your account" (Dec 11, thread 1a2660ace41188db).** Google Ads verification required — NOT GHP affiliate platform. Logged for IAN/Marketing (LLC advertising account).
+- **Stripe "Earn 2% cashback on business spending" (Dec 11, thread 1a2660049c0c01e6).** Stripe promotional newsletter — NOT GHP. Logged for IAN/Marketing (LLC banking).
+- **PLATFORM STATUS (Christmas 13 days / ~8 effective shipping days):**
+  - **Amazon goldenhomep0a-20 ACTIVE:**
+    - **🚨🚨🚨 MERCH ON DEMAND +3% — OPT-IN DEADLINE TODAY DEC 12 (LAST DAY!)** Associates Central goldenhomep0a-20 → accept offer now. Promotion runs Dec 5–15 on tees and fleece. After today, offer expires.
+    - **🚨🚨 AUDIBLE $20 expires Dec 15 — 3 DAYS.** Bookshelf-as-Mantel Christmas Garland = natural triple tie-in (reading + garland + home decor). Script due by Dec 13 latest.
+    - **🆕 CREATOR CONNECTIONS** — bonus commission stacking available on home/kitchen brand campaigns; IAN check Associates Central → Promotions tab.
+    - Prime $12 through Dec 31, Prime Video $6 through Jan 31 (ongoing).
+  - **Impact.com:**
+    - Mamma Mia 24-30% ACTIVE → **DAY 97 UNBREAKABLE** ($13.23/sale, Christmas peak). Still zero dedicated GHP Reel content on highest-commission active partner.
+    - Syruvia 20% ACTIVE → **DAY 45 ZERO LINKS** (~$261 total forfeited at $5.80/day).
+    - Dreame 5%+ ACTIVE → **DAY 25 ZERO TRACKING LINKS** ($200-800 AOV, #1 Christmas gift — ~8 effective days to Dec 20-22 shipping cutoff; this window is effectively CLOSING TODAY).
+    - YEEDI → DAY 36 zero links (secondary robot vac).
+    - Promeed 12% ACTIVE → Dec 10 corrected email to amelia.avery@promeed.com likely delivered (no bounce); also on Awin (IAN reply via Awin portal); 20% Christmas code available.
+    - Best Choice 15% → 1-click join STILL unactioned (IAN).
+    - STORKING → pending follow-up (Strategy handles Dec 8+; check if Dec 12 Strategy logged a follow-up).
+    - HOROW → IAN confirm on-niche (thread 1a231eb74524c357).
+    - 1 Advertiser Terms Updated (from Dec 10 digest) → IAN check Impact.com notifications.
+    - Pit Boss CLOSING DEC 30 → audit GHP content for stray links.
+  - **CJ Affiliate:** AliExpress dormancy **DAY 75/90 — 15 days to Dec 30 PERMANENT EXPIRY.**
+  - **Awin:** Rewarx 50% **DAY 86 IAN-BLOCKED**, Homary $96/sale **DAY 73 IAN-BLOCKED**, Big Wall Decor US DAY 23 pending, Promeed Awin (Amelia, Advertiser 100833) → IAN reply via Awin portal, Tribesigns/SimpleProject/OKUN/CozySpiritStudio/CICYBELL/HealSend pending.
+- **HIGH-AOV OPPORTUNITY SCAN (Dec 12):**
+  - **Robot vacuums ($200-800):** Dreame ACTIVE on Impact with zero tracking links. ~8 effective shipping days to Dec 20-22 cutoff = **THIS IS NOW THE SINGLE MOST URGENT UNCAPTURED REVENUE IN THE PORTFOLIO.** Amazon last-minute holiday deals email confirms robot vacs are top-gifted item. IAN: Impact.com dashboard → Dreame → build deep link NOW.
+  - **Air purifiers ($50-150):** Levoit CJ application pending. No new programs found today. Good Christmas gift category.
+  - **Silk/linen bedding ($40-80):** Promeed 12% ACTIVE (confirmed); Amelia offering 20% Christmas code (follow up via Awin portal). 
+  - **Kitchen appliances ($30-120):** Syruvia 20% ACTIVE, zero fall/Christmas content.
+  - **Smart home ($20-80):** Dreame (see above, highest urgency).
+- **IAN PRIORITY ACTION LIST (Dec 12 Affiliate Optimizer — ranked by urgency):**
+  1. 🚨🚨🚨 **MERCH ON DEMAND +3% — TODAY IS THE LAST DAY** (goldenhomep0a-20 Associates Central → accept offer)
+  2. 🚨🚨🚨 **Impact dashboard → Dreame → build tracking links NOW** — DAY 25, $200-800 AOV, ~8 effective days to Dec 20-22 shipping cutoff (window critically CLOSING)
+  3. 🚨🚨🚨 **MAMMA MIA DAY 97** — script Reel immediately (highest-commission ACTIVE partner, Christmas peak, $13.23/sale)
+  4. 🚨🚨 **AUDIBLE $20 expires Dec 15 — 3 DAYS** (Bookshelf-as-Mantel = triple tie-in; script due Dec 13)
+  5. 🚨🚨 **SYRUVIA DAY 45 ~$261 forfeited** — script kitchen/lifestyle Reel NOW
+  6. 🚨 **PROMEED: reply via Awin portal** (ui.awin.com, Advertiser 100833, thread 1a264163014422e9) for 20% Christmas code + video assets; check amelia.avery@promeed.com for reply to Dec 10 direct email
+  7. 🚨 **CJ AliExpress DAY 75/90** — 15 days to Dec 30 PERMANENT EXPIRY
+  8. 🚨 **Fix goldenhomeproject.com 5xx errors** — now DAY 18+ blocking Christmas indexing
+  9. 🚨 **Awin browser login** — Rewarx (DAY 86, 50%), Homary (DAY 73, $96/sale), Big Wall Decor US holiday bonus
+  10. **Amazon Creator Connections** — check Associates Central → Promotions for home/kitchen brand campaigns (bonus stacking)
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 12 Affiliate Optimizer):**
+  - noreply@ads.google.com | "Your ads aren't running: Verify your account" (thread 1a2660ace41188db, Dec 11 16:58 UTC) — Google Ads business verification needed. LLC advertising account, NOT GHP affiliate. IAN action required.
+  - updates@e.stripe.com | "Earn 2% cashback on business spending" (thread 1a2660049c0c01e6, Dec 11 16:47 UTC) — Stripe Issuing promotional offer. LLC banking/financial, NOT GHP. No action required.
+  - windgroovecollabs@net.noxinfluencer.com | "WindGroove Collaboration Invitation | Set the Mood with AirFi One" (thread 1a263e819149b89e) — already logged Dec 11 by Strategy. NOT GHP.
