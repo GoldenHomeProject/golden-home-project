@@ -3,7 +3,8 @@
 persistent Chromium profile (Playwright). Sister to send_ig_dm.py: same launch
 shape, same persistent profile dir, so Pinterest sees consistent device state.
 
-STATUS: UNTESTED pending a logged-in Pinterest business account on the Pi.
+STATUS: live since 2026-06; image pins use /pin-creation-tool/ (Amazon product tag +
+Tagged topics) since 2026-12-12, falling back to /pin-builder/ on any pre-publish failure.
 The selectors below target Pinterest's web pin-builder as of 2026-05 but WILL
 likely need first-run adjustment (the IG comment-bot needed the same — see
 commit 002a4bc). Run with --dry first, watch the run, fix selectors, THEN wire
@@ -60,9 +61,15 @@ CHROMIUM_BIN = None
 #     automation/run_pinterest_video_login.sh   (then sign in via Raspberry Pi Connect)
 SYSTEM_CHROMIUM = "/usr/bin/chromium"
 VIDEO_PROFILE_DIR = Path.home() / ".config" / "ghp-chromium-video"
-# Use /pin-builder/ — /pin-creation-tool/ renders a different layout that
+# Old builder (fallback): in 2026-06 /pin-creation-tool/ rendered a layout that
 # lacks the title field and publish button (board-dropdown-save-button count 0).
 PIN_BUILDER_URL = "https://www.pinterest.com/pin-builder/"
+# 2026-12-12: the newer tool now has title/publish AND the two things the old builder lacks:
+# Amazon product tags (Pinterest's Amazon Storefront link applies our affiliate ID to a
+# tagged product: a shoppable pin) and Tagged topics. Image pins try it first; any failure
+# before Publish falls back to the old builder above, so posting never stops on it.
+CREATION_TOOL_URL = "https://www.pinterest.com/pin-creation-tool/"
+SHOT_DIR = Path.home() / ".ghp-engagement" / "pin_shots"
 
 # Pinterest tolerates more posting than IG, but a brand-new account should
 # ramp slowly to avoid spam flags. Keep this low for the first weeks.
@@ -370,6 +377,204 @@ def publish_pin(pin: dict, dry: bool) -> str:
         return "published"
 
 
+# Formats whose picture shows exactly one product: that product gets an Amazon tag
+# ("make sure products you add match items in your image").
+SINGLE_PRODUCT = (None, "", "problem_fix", "howto", "mistakes", "size_guide")
+
+
+def _topics_for(pin: dict) -> list[str]:
+    """Phrases to look up as Tagged topics: the pin title's search phrase (before the
+    colon, "Small Bathroom Storage Ideas: ...") and the board name, minus filler words.
+    Pinterest's suggestion is only taken if it shares a real word with the phrase."""
+    out = []
+    for raw in ((pin.get("title") or "").split(":")[0] if ":" in (pin.get("title") or "") else "",
+                pin.get("board") or ""):
+        b = re.sub(r"\b(ideas|finds|for the home|for adults|under \$?\d+|amazon)\b", "", raw, flags=re.I)
+        b = re.sub(r"\s+", " ", b).strip(" -:$")
+        # the full phrase, then its first two words ("Travel Tumbler with Handle and
+        # Straw" has no topic; "Travel Tumbler" may)
+        for cand in (b, " ".join(b.split()[:2])):
+            if len(cand.split()) >= 2 and cand.lower() not in [o.lower() for o in out]:
+                out.append(cand)
+    return out[:3]
+
+
+def _same_topic(phrase: str, suggestion: str) -> bool:
+    words = lambda s: {w for w in re.findall(r"[a-z]+", s.lower()) if len(w) > 3}
+    return bool(words(phrase) & words(suggestion))
+
+
+def publish_pin_new(pin: dict, dry: bool) -> str:
+    """Publish an IMAGE pin through /pin-creation-tool/ with an Amazon product tag and a
+    Tagged topic. Returns 'published' / 'publish_unconfirmed' / 'dry_run_ok' /
+    'login_wall' / 'blocked...' or 'new_ui:<step>' for anything that failed BEFORE the
+    Publish click (the caller then uses the old builder)."""
+    from playwright.sync_api import sync_playwright
+    rel = pin.get("image_path") or pin.get("image")
+    img = REPO_ROOT / rel if rel else None
+    if not img or not img.exists() or str(img).endswith(".mp4"):
+        return "new_ui:not_an_image"
+    SHOT_DIR.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        ctx = p.chromium.launch_persistent_context(
+            user_data_dir=str(PROFILE_DIR), executable_path=CHROMIUM_BIN, headless=False,
+            viewport={"width": 1280, "height": 900}, locale="en-US")
+        page = ctx.new_page()
+
+        def shot(tag: str) -> None:
+            try:
+                page.screenshot(path=str(SHOT_DIR / f"{pin['id']}-{tag}.png"))
+            except Exception:
+                pass
+
+        def fail(step: str) -> str:
+            shot(f"fail-{step}")
+            ctx.close()
+            return f"new_ui:{step}"
+
+        try:
+            page.goto(CREATION_TOOL_URL, wait_until="domcontentloaded", timeout=30000)
+        except Exception:
+            return fail("goto")
+        jitter(4, 6)
+        if detect_login_wall(page):
+            ctx.close()
+            return "login_wall"
+        if detect_block(page):
+            log_event("blocked", pin["id"], where="creation_tool")
+            ctx.close()
+            return "blocked"
+        try:
+            page.set_input_files("input[type='file']", str(img), timeout=10000)
+            page.locator("#storyboard-selector-title").wait_for(state="visible", timeout=30000)
+        except Exception:
+            return fail("upload")
+        jitter(3, 5)
+        for name in ("Got it", "Dismiss"):
+            try:
+                if page.get_by_role("button", name=name).count():
+                    page.get_by_role("button", name=name).first.click()
+                    jitter(0.5, 1)
+            except Exception:
+                pass
+        try:
+            page.locator("#storyboard-selector-title").fill(pin["title"])
+            jitter(0.5, 1.2)
+            d = page.locator("[data-test-id='storyboard-description-field-container'] "
+                             "[contenteditable='true']").first
+            d.click()
+            d.fill(pin["description"])
+            jitter(0.5, 1.2)
+            page.locator("#WebsiteField").fill(pin["link"])
+            jitter(1, 2)
+        except Exception:
+            return fail("fields")
+
+        # Board: open the picker, search, click the exact board (catch-all if it is missing).
+        board = pin["board"]
+        sel = page.locator("[data-test-id='board-dropdown-select-button']").first
+
+        def pick(target: str) -> bool:
+            try:
+                sel.click()
+                jitter(1.5, 2.5)
+                page.keyboard.type(target[:30], delay=40)
+                jitter(2, 3)
+                page.get_by_text(target, exact=True).last.click(timeout=5000)
+                jitter(1, 2)
+                return target in sel.inner_text(timeout=3000)
+            except Exception:
+                page.keyboard.press("Escape")
+                return False
+
+        if board not in (sel.inner_text() if sel.count() else ""):
+            if not pick(board):
+                log_event("board_fallback", pin["id"], wanted=board, used="Home Organization Finds")
+                board = "Home Organization Finds"
+                if not pick(board):
+                    return fail("board")
+
+        # Tagged topics: Pinterest's first suggestion for each phrase. Never fatal.
+        topics = []
+        for t in _topics_for(pin):
+            if len(topics) >= 2:
+                break
+            try:
+                box = page.locator("#combobox-storyboard-interest-tags")
+                box.scroll_into_view_if_needed()
+                box.click()
+                box.type(t, delay=50)
+                jitter(2.5, 3.5)
+                opt = page.locator("[role='option']").first
+                if opt.count() and _same_topic(t, opt.inner_text()):
+                    topics.append(opt.inner_text().strip())
+                    opt.click()
+                    jitter(1, 1.5)
+                else:
+                    box.fill("")
+                    page.keyboard.press("Escape")
+            except Exception:
+                page.keyboard.press("Escape")
+
+        # Amazon product tag: search the ASIN, take the result. Never fatal, but logged.
+        tagged = False
+        if pin.get("asin") and pin.get("format") in SINGLE_PRODUCT:
+            try:
+                page.locator("[data-test-id='add-product-tags-button']").click(timeout=5000)
+                jitter(2, 3)
+                page.get_by_text("Amazon", exact=True).last.click()
+                jitter(1, 1.5)
+                s = page.get_by_placeholder("Search product Pins").first
+                s.fill(pin["asin"])
+                page.keyboard.press("Enter")
+                jitter(4, 6)
+                res = page.get_by_text(re.compile(r"^Sold by ")).first
+                if res.count():
+                    res.click()
+                    jitter(2, 3)
+                    tagged = page.locator("[data-test-id='add-product-tags-button']").count() == 0
+                if not tagged:
+                    page.keyboard.press("Escape")
+            except Exception:
+                page.keyboard.press("Escape")
+        shot("ready")
+        print(f"  [new-ui] {pin['id']}: board={board!r} topics={topics} amazon_tag={tagged}")
+        if dry:
+            ctx.close()   # leaves a private draft (they expire after 30 days)
+            return "dry_run_ok"
+
+        try:
+            page.locator("[data-test-id='storyboard-creation-nav-done']").first.click(timeout=8000)
+        except Exception:
+            return fail("publish_button")
+        jitter(5, 8)
+        if detect_block(page):
+            log_event("blocked", pin["id"], where="after_publish_new")
+            ctx.close()
+            return "blocked_after_publish"
+        confirmed = False
+        try:
+            page.wait_for_selector(
+                "text=/you created a pin|see your pin|your pin has been|pin published|published!/i",
+                timeout=20000)
+            confirmed = True
+        except Exception:
+            # The draft card leaves the sidebar once it is published.
+            try:
+                confirmed = page.get_by_text(pin["title"][:40]).count() == 0
+            except Exception:
+                confirmed = False
+        shot("after")
+        if not confirmed:
+            log_event("publish_unconfirmed", pin["id"], board=board, link=pin["link"], ui="new")
+            ctx.close()
+            return "publish_unconfirmed"
+        log_event("pin_published", pin["id"], board=board, link=pin["link"], ui="new",
+                  amazon_tag=tagged, topics=topics)
+        ctx.close()
+        return "published"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=DAILY_DEFAULT)
@@ -536,7 +741,14 @@ def main() -> int:
 
     done = 0
     for pin in pending[:remaining]:
-        result = publish_pin(pin, args.dry)
+        result = "new_ui:video"
+        if pin.get("media") != "video":
+            result = publish_pin_new(pin, args.dry)
+            if result.startswith("new_ui:"):
+                print(f"[pinterest] {pin['id']}: new tool failed at {result[7:]} — old builder")
+                log_event("new_ui_fallback", pin["id"], step=result[7:])
+        if result.startswith("new_ui:"):
+            result = publish_pin(pin, args.dry)
         # A video pin that fails to upload or process goes out as its still image
         # instead of costing the slot. Never retried after a click that may have landed.
         if (pin.get("media") == "video" and pin.get("fallback_image_path")
