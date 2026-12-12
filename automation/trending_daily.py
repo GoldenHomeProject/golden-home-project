@@ -209,10 +209,13 @@ EXTRACT_JS = r"""
     const rating = (text.match(/([\d.]+)\s*out of 5 stars/)||[])[1];
     const rev = (text.match(/stars\s*[\r\n]+\s*([\d,]+)/)||[])[1];
     seen.add(asin);
+    // The listing photo's ADDRESS only (2026-12-11): renders are checked against it.
+    const src = card.querySelector('img')?.src || '';
     out.push({rank: rank?+rank:null, asin, price,
       rating: rating?+rating:null,
       reviews: rev?+rev.replace(/,/g,''):null,
-      title: title.slice(0,120)});
+      title: title.slice(0,120),
+      img: /^https:\/\/(m\.media-amazon\.com|images-na\.ssl-images-amazon\.com)\/images\/I\//.test(src) ? src : null});
   });
   return out;
 })()

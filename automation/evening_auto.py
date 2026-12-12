@@ -180,7 +180,7 @@ def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
             photo = REFS / f"{item['asin']}.jpg"
             if not photo.exists():
                 ok, note = product_pin_ai(item["name"], item["category"], photo, size=(1024, 1024),
-                                          allow_dev=False)
+                                          allow_dev=False, asin=item["asin"])
                 print(f"  [pick] {item['asin']} photo: {note}")
                 if not ok:
                     photo.unlink(missing_ok=True)

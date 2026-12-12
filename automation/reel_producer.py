@@ -1225,7 +1225,8 @@ def _product_card_scene(script: dict, duration: float, out_path: Path, work_dir:
         return False
     photo = work_dir / "product_photo.jpg"
     card = work_dir / "product_card.png"
-    ok, note = pp.product_pin_ai(name, "", photo, allow_dev=False)   # 1280x1280 fills the 9:16 photo area
+    ok, note = pp.product_pin_ai(name, "", photo, allow_dev=False,   # 1280x1280 fills the 9:16 photo area
+                                 asin=str(aff.get("amazon_asin") or ""))
     print(f"    product card photo: {'OK' if ok else 'reject'} - {note}")
     if not ok:
         return False

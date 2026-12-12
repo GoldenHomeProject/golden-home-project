@@ -981,9 +981,61 @@ def _claude_text(prompt: str, tools: bool = False, timeout: int = 150) -> str:
         return ""
 
 
+def _listing_photo_url(asin: str) -> str | None:
+    """The real listing photo's ADDRESS for an ASIN, as recorded by chart_scan
+    (chart_now.json "img") or in social/creator_connections.json. None if unknown."""
+    if not asin:
+        return None
+    for f, key in (("chart_now.json", "items"), ("creator_connections.json", "campaigns")):
+        try:
+            for it in json.loads((SOCIAL / f).read_text()).get(key, []):
+                u = it.get("img") or ""
+                if it.get("asin") == asin and re.match(
+                        r"https://(m\.media-amazon\.com|images-na\.ssl-images-amazon\.com)/images/I/", u):
+                    return u
+        except (OSError, ValueError, AttributeError):
+            continue
+    return None
+
+
+def _fetch_listing_photo(asin: str) -> Path | None:
+    """Listing photo into RAM (/dev/shm) for the accuracy check ONLY. Amazon's photo is
+    never stored in the repo, never edited and never shown: the caller deletes it as soon
+    as the check is done. (2026-12-11: title-only renders could be the wrong product --
+    "Extra Large Moving Bags" came out looking like a small cooler bag.)"""
+    url = _listing_photo_url(asin)
+    if not url:
+        return None
+    import tempfile
+    try:
+        with request.urlopen(request.Request(
+                url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+            data = r.read()
+        if len(data) < 2000:
+            return None
+        fd, p = tempfile.mkstemp(suffix=".jpg", prefix="ghp-ref-",
+                                 dir="/dev/shm" if Path("/dev/shm").is_dir() else None)
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+        return Path(p)
+    except Exception as e:  # noqa: BLE001
+        print(f"  [ai-product] listing photo unavailable for {asin} ({str(e)[:60]})")
+        return None
+
+
 def product_pin_ai(name: str, board: str, out_path: Path,
                    size: tuple[int, int] = (1280, 1280),
-                   allow_dev: bool = True) -> tuple[bool, str]:
+                   allow_dev: bool = True, asin: str = "") -> tuple[bool, str]:
+    ref = _fetch_listing_photo(asin)
+    try:
+        return _product_pin_ai(name, board, out_path, size, allow_dev, ref)
+    finally:
+        if ref:
+            ref.unlink(missing_ok=True)
+
+
+def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int],
+                    allow_dev: bool, ref: Path | None) -> tuple[bool, str]:
     """AI lifestyle photo WITH the product as the hero (Ian, 2026-11-30).
 
     "ai generated photos are fine, its the world we live in now ... you can create the
@@ -995,13 +1047,16 @@ def product_pin_ai(name: str, board: str, out_path: Path,
     the item, FLUX.2 renders it, and a second Claude pass rejects anything where the
     product is not clearly the subject, or that has people or lettering.
     """
+    look = (f"Read the image file {ref}: it is the real product's listing photo. Describe "
+            "what THAT product actually looks like (type, shape, proportions, colour, "
+            "material, visible parts), using the title only to name it. " if ref else
+            "Use only what the title says or what such a product plainly looks like. ")
     out = _claude_text(
         "Amazon listing title:\n" + name + "\n\nWrite ONE sentence (max 45 words) that "
         "visually describes this product for a photographer: what it is, shape, colour, "
-        "material and visible parts. Use only what the title says or what such a product "
-        "plainly looks like. No brand names, no logos, no text on the product. Then on a "
-        "new line, a fitting setting in a home (max 15 words). Reply as JSON: "
-        "{\"product\": \"...\", \"setting\": \"...\"}")
+        "material and visible parts. " + look + "No brand names, no logos, no text on the "
+        "product. Then on a new line, a fitting setting in a home (max 15 words). Reply as "
+        "JSON: {\"product\": \"...\", \"setting\": \"...\"}", tools=bool(ref))
     m = re.search(r"\{.*\}", out, re.S)
     try:
         d = json.loads(m.group()) if m else {}
@@ -1048,20 +1103,29 @@ def product_pin_ai(name: str, board: str, out_path: Path,
         if not cf_flux2(prompt, out_path, width=w, height=h, model=model):
             notes.append(f"{model}: render failed")
             continue
-        ok, note = _judge_product(out_path, desc)
+        ok, note = _judge_product(out_path, desc, ref)
         notes.append(f"{model}: {note}")
         if ok:
             return True, notes[-1]
     return False, " | ".join(notes)
 
 
-def _judge_product(out_path: Path, desc: str) -> tuple[bool, str]:
+def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[bool, str]:
+    """With the listing photo (ref), the render must also MATCH the real product: same kind
+    of item, shape, proportions, key parts and colour (match 7+/10). Without one, the old
+    title-description check only."""
+    cmp = (f"Then read the image file {ref}: the REAL product's listing photo. A shopper "
+           "who sees the first image and clicks through must get what they saw. "
+           "\"match\": 1-10 how closely the product in the FIRST image matches the real one "
+           "(same type of item, shape, proportions, size cues, key parts, colour; ignore "
+           "background, lighting, branding and packaging); " if ref else "")
     j = _claude_text(
-        f"Read the image file {out_path}. It should be a product photo of: {desc}\n"
+        f"Read the image file {out_path}. It should be a product photo of: {desc}\n{cmp}"
         "Reply with ONLY JSON: {\"product\": true/false - that product is clearly the main "
         "subject and fully visible; \"people\": true/false - any person, face, hand or body "
         "part; \"text\": true/false - any letters, logos, labels or numbers; \"score\": 1-10 "
-        "how real, appealing and click-worthy it looks; \"note\": \"<10 words>\"}", tools=True)
+        "how real, appealing and click-worthy it looks; "
+        + ("\"match\": 1-10; " if ref else "") + "\"note\": \"<10 words>\"}", tools=True)
     m = re.search(r"\{.*\}", j, re.S)
     try:
         v = json.loads(m.group()) if m else None
@@ -1071,7 +1135,13 @@ def _judge_product(out_path: Path, desc: str) -> tuple[bool, str]:
         return False, "unchecked"
     ok = (v.get("product") and not v.get("people") and not v.get("text")
           and int(v.get("score") or 0) >= 7)
-    return bool(ok), f"{v.get('score')}/10 {str(v.get('note'))[:60]}"
+    note = f"{v.get('score')}/10 {str(v.get('note'))[:60]}"
+    if ref:
+        ok = ok and int(v.get("match") or 0) >= 7
+        note = f"match {v.get('match')}/10, " + note
+    else:
+        note = "no listing photo, " + note
+    return bool(ok), note
 
 
 def _judge_scene(path: Path) -> tuple[bool, str]:
@@ -1475,7 +1545,7 @@ def main() -> int:
         ai_bg = False
         # 2026-11-30 (Ian): an AI photo OF THE PRODUCT comes first. Stock photos and AI
         # rooms never showed the actual item, and pins nobody could see got no clicks.
-        bg_ok, _note = product_pin_ai(pname or name, board, bg_path)
+        bg_ok, _note = product_pin_ai(pname or name, board, bg_path, asin=asin)
         print(f"  [ai-product] {asin}: {'OK' if bg_ok else 'reject'} — {_note}")
         ai_bg = ai_product = bg_ok
         if not bg_ok:

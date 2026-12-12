@@ -114,7 +114,7 @@ def main() -> int:
             "asin": it["asin"], "name": title, "price": it.get("price"),
             "rating": it.get("rating"), "reviews": it.get("reviews"), "rank": it.get("rank"),
             "category": cat, "source": "movers" if cat == "Movers" else ("top" if cat in UNCHECKED else "bestsellers"),
-            "seen": today.isoformat(),
+            "seen": today.isoformat(), "img": it.get("img"),
         })
     if len(keep) < 5:   # a blocked or broken scrape must not wipe yesterday's good feed
         print(f"[chart-scan] only {len(keep)} qualified of {len(items)} scraped — keeping old file")
