@@ -552,18 +552,20 @@ def publish_pin_new(pin: dict, dry: bool) -> str:
             log_event("blocked", pin["id"], where="after_publish_new")
             ctx.close()
             return "blocked_after_publish"
+        # Verified 2026-12-12: on success the tool shows no toast; it resets to an empty
+        # "Upload your media" form (the published draft leaves). Checking the title text
+        # gave a false "unconfirmed" when an older draft had the same title.
         confirmed = False
-        try:
-            page.wait_for_selector(
-                "text=/you created a pin|see your pin|your pin has been|pin published|published!/i",
-                timeout=20000)
-            confirmed = True
-        except Exception:
-            # The draft card leaves the sidebar once it is published.
+        for _ in range(10):
             try:
-                confirmed = page.get_by_text(pin["title"][:40]).count() == 0
+                if (page.get_by_text("Upload your media").first.is_visible()
+                        or page.get_by_text(re.compile(
+                            r"you created a pin|see your pin|your pin has been", re.I)).count()):
+                    confirmed = True
+                    break
             except Exception:
-                confirmed = False
+                pass
+            time.sleep(2)
         shot("after")
         if not confirmed:
             log_event("publish_unconfirmed", pin["id"], board=board, link=pin["link"], ui="new")
