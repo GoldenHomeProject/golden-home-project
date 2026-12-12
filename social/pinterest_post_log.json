@@ -4825,6 +4825,18 @@
       "board": "Gifts Under $25 for the Home",
       "link": "https://goldenhomeproject.com/blog/posts/teacher-gifts-under-15.html?v=A",
       "ui": "new"
+    },
+    {
+      "ts": "2026-12-12T14:40:49Z",
+      "action": "pin_published",
+      "pin_id": "versus-2026-12-12",
+      "board": "Toy Gift Ideas",
+      "link": "https://www.amazon.com/dp/B07HDX46HS?tag=ghpbrandb-20&ascsubtag=pinterest_vs_brandB",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Toy Gift Baskets"
+      ]
     }
   ]
 }
