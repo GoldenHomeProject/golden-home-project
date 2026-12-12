@@ -71,7 +71,7 @@ def week_items(days: int = 7, max_items: int = 8) -> list[dict]:
         if not asin or asin in seen or key in seen or not video.is_file():
             continue
         seen.update({asin, key})                      # one fitted sheet a week, not two
-        out.append({"date": d["date"], "asin": asin, "video": video,
+        out.append({"date": d["date"], "asin": asin, "video": video, "short": d.get("youtube"),
                     "hook": (d.get("title") or s.get("hook") or "").strip().rstrip("."),
                     "name": short_name(aff.get("primary_product") or s.get("product_name") or "")})
     return out[-max_items:]
@@ -230,7 +230,8 @@ def main() -> int:
         print(f"[weekly-yt] only {len(items)} videos this week — skipping")
         return 0
     day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    title = f"{len(items)} Amazon Home Finds People Are Buying This Week ({datetime.now():%b %-d})"
+    # "Amazon Finds", not "Home Finds": GHP covers every department since 2026-12-09.
+    title = f"{len(items)} Amazon Finds People Are Buying This Week ({datetime.now():%b %-d})"
     with tempfile.TemporaryDirectory() as tmp:
         video, chapters = build(items, Path(tmp))
         desc = description(items, chapters, day)
@@ -240,8 +241,13 @@ def main() -> int:
         if args.dry or not args.yt_token:
             return 0
         vid = upload(video, title, desc, args.yt_token)
-    (LOGS / f"yt_weekly_{day}.json").write_text(json.dumps(
-        {"date": day, "youtube": vid, "title": title, "items": [i["asin"] for i in items]}, indent=1))
+    # weekly_yt_*, not yt_weekly_*: .gitignore drops automation/logs/yt_*.json (token
+    # files), so these records were never committed (found 2026-12-12). "shorts" are the
+    # week's Short IDs: each one gets this video as its Related video (tappable in the
+    # Shorts player, unlike Shorts description links).
+    (LOGS / f"weekly_yt_{day}.json").write_text(json.dumps(
+        {"date": day, "youtube": vid, "title": title, "items": [i["asin"] for i in items],
+         "shorts": [i["short"] for i in items if i.get("short")]}, indent=1))
     return 0 if vid else 1
 
 

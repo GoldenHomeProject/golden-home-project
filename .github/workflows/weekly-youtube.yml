@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "GHP Bot"
           git config user.email "goldenhomeprojectllc@gmail.com"
-          git add automation/logs/yt_weekly_*.json || true
+          git add automation/logs/weekly_yt_*.json || true
           git diff --staged --quiet && exit 0
           git commit -m "Weekly YouTube log $(date +%Y-%m-%d)"
           for i in 1 2 3 4 5; do
