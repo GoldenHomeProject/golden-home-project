@@ -11523,11 +11523,13 @@
     "image_path": "social/pinterest/gift_guide-2026-11-23.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-11-23.png",
     "queued_at": "2026-11-23T11:20:02.250653Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "gift_guide",
     "variant": "A",
-    "guide": "teacher-gifts-under-15"
+    "guide": "teacher-gifts-under-15",
+    "posted_at": "2026-12-12T05:28:52Z",
+    "unconfirmed": true
   },
   {
     "id": "checklist-2026-11-23",

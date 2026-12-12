@@ -4817,6 +4817,14 @@
       "pin_id": "gift_guide-2026-11-26",
       "board": "Gifts Under $25 for the Home",
       "link": "https://goldenhomeproject.com/blog/posts/hostess-gifts-under-20.html?v=B"
+    },
+    {
+      "ts": "2026-12-12T05:28:51Z",
+      "action": "publish_unconfirmed",
+      "pin_id": "gift_guide-2026-11-23",
+      "board": "Gifts Under $25 for the Home",
+      "link": "https://goldenhomeproject.com/blog/posts/teacher-gifts-under-15.html?v=A",
+      "ui": "new"
     }
   ]
 }
