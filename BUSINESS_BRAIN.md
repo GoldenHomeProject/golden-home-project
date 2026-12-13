@@ -218,9 +218,9 @@ No single point of failure — the flywheel keeps spinning.
 ## LIVE METRICS (update each week)
 | Metric | Value | Last Updated |
 |--------|-------|--------------|
-| YouTube subscribers | 6,660 | 2026-12-12 |
-| YouTube total views | 32,608 | 2026-12-12 |
-| YouTube videos | 303 | 2026-12-12 |
+| YouTube subscribers | 6,660 | 2026-12-13 |
+| YouTube total views | 32,903 | 2026-12-13 |
+| YouTube videos | 305 | 2026-12-13 |
 | YouTube daily poster | ✅ Working (Apr 1: v5m1cnIER4w, Apr 2: YKPHYXP5eqE) | 2026-04-02 |
 | YouTube OAuth token | ✅ Refreshed 2026-04-03 | 2026-04-03 |
 | Instagram followers | 0 | 2026-04-05 |
