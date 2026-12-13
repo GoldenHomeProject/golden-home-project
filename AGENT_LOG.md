@@ -7582,3 +7582,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-13-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop picking at it before bed. | mistake: Stop blaming your swing for a ball that's too firm | scene: Your lips crack the second you step outside.
+
+## 2026-12-13T22:27:51Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B08KT2Z93D (eos Shea Better Body Lotion- Vanilla Cas)
+**Changed:** social/carousels/2026-12-13-B08KT2Z93D/slide-1.png, social/carousels/2026-12-13-B08KT2Z93D/slide-2.png, social/carousels/2026-12-13-B08KT2Z93D/slide-3.png, social/carousels/2026-12-13-B08KT2Z93D/slide-4.png, social/carousels/2026-12-13-B08KT2Z93D/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B08KT2Z93D carousel.
