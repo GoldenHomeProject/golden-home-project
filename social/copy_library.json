@@ -7820,6 +7820,152 @@
         ],
         "reel_format": "versus"
       }
+    ],
+    "MIGHTY": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop picking at it before bed.",
+        "beat1": "Picking at a breakout tears the skin and pushes bacteria deeper, which is usually what turns a small bump into redness that lingers for days. It also interrupts the skin right when it's trying to repair itself overnight.",
+        "turn": "Covering it and leaving it alone overnight is the simpler move. Mighty Patch Hero Cosmetics Original Nighttime patches are hydrocolloid patches made for exactly that, and with 187,944 reviews at 4.6 stars, plenty of people have landed on the same habit.",
+        "result": "A box of 36 patches meant for overnight wear, for under $15, easy to keep by the mirror instead of a bad habit.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up over someone's shoulder in a bathroom mirror, a hand hovering near a blemish on the cheek, soft evening light.",
+            "on_screen_text": "Stop picking before bed",
+            "voiceover": "Stop picking at it before bed.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of fingers gently touching red, slightly irritated skin on a cheek, bathroom counter blurred in the background.",
+            "on_screen_text": "Picking just spreads the damage",
+            "voiceover": "Picking tears the skin and pushes bacteria deeper, which is usually what turns a small bump into redness that sticks around for days.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A nightstand at night with a lamp on, a small round patch package sitting next to a water glass.",
+            "on_screen_text": "Cover it and leave it",
+            "voiceover": "Instead, cover it and leave it alone while your skin does its overnight repair.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand pressing a small round patch onto a cheek in a bathroom mirror reflection.",
+            "on_screen_text": "36 patches, made for overnight",
+            "voiceover": "Mighty Patch Hero Cosmetics Original Nighttime patches are hydrocolloid patches made for exactly that, thirty-six to a box, and 187,944 reviews at 4.6 stars say it's become a go-to swap for picking.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A bathroom shelf in morning light with a small patch box standing next to a toothbrush and skincare bottles.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Keep a box by the mirror instead of a habit you regret in the morning. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "BURT": [
+      {
+        "hook_category": "scene",
+        "hook": "Your lips crack the second you step outside.",
+        "beat1": "Cold air outside and dry heat inside both pull moisture out of your lips at the same time. Talking, eating, and licking your lips to fix it only wears away whatever balm you put on and starts the cycle again.",
+        "turn": "Burt's Bees Original Beeswax lip balm is tint-free and made from 100 percent natural ingredients, so it goes on clear with no color to reapply around. It holds a 4.8 star rating across more than 122,000 reviews.",
+        "result": "One stick in your coat pocket or bag means you're not caught bare-lipped on a cold walk or a dry flight, and it runs under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a person's lips outdoors in cold weather, slightly chapped, breath visible in the cold air",
+            "on_screen_text": "POV: your lips crack outside",
+            "voiceover": "Your lips crack the second you step outside."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A hand pulling a coat zipper up and pressing lips together, visible dryness, winter scarf and gloves in frame",
+            "on_screen_text": "the wind takes it right back",
+            "voiceover": "Cold wind outside, dry heat inside, your lips can't catch a break."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of hands twisting open a lip balm tube and applying it to lips, natural indoor light",
+            "on_screen_text": "tint-free, 100% natural beeswax balm",
+            "voiceover": "This one's tint-free, 100 percent natural, just beeswax doing its job."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand dropping a lip balm tube into a coat pocket or tote bag by the front door, keys nearby",
+            "on_screen_text": "4.8 stars, over 122,000 reviews",
+            "voiceover": "It's sitting at 4.8 stars with over a hundred twenty thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Person smiling slightly while applying lip balm in a mirror near the front door before heading out",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Keep one in every pocket. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "CALLAWAY": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop blaming your swing for a ball that's too firm",
+        "beat1": "A lot of golfers reach for the firmest ball on the shelf because it looks like what the pros use. Firm balls need real clubhead speed to compress properly, and most recreational swings just aren't that fast. The result is a harsh feel at impact and shots that come up short.",
+        "turn": "Callaway's Supersoft golf balls are built with a low compression core so they flatten against the clubface even at an everyday swing speed. They carry 8,624 reviews at a 4.8 star average, making them one of the more trusted picks for casual and mid-handicap golfers.",
+        "result": "The payoff is a softer feel off every club and easier compression without needing to swing harder, all for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand placing a golf ball on a tee at an outdoor course, morning light, focus on fingers and the ball",
+            "on_screen_text": "Stop blaming your swing",
+            "voiceover": "Stop blaming your swing for a ball that's too firm."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Golfer mid-downswing on a driving range, mat and range balls visible, motion blur on the club head",
+            "on_screen_text": "Not every swing is tour speed",
+            "voiceover": "Firm golf balls need a fast swing to compress right, and most swings just aren't that fast, so the ball feels harsh and doesn't travel far."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a golf ball's dimpled surface resting against a clubface on grass, shallow depth of field",
+            "on_screen_text": "Built for normal swing speeds",
+            "voiceover": "Callaway's Supersoft balls are made with a soft core so they compress easily off the clubface at an everyday swing speed."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand pulling a sleeve of golf balls out of a golf bag side pocket on a cart path",
+            "on_screen_text": "Thousands of golfers rate it high",
+            "voiceover": "With 8,624 reviews and a 4.8 star average, it's become one of the most trusted balls for everyday golfers."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Golfer watching a ball land softly on a fairway, late afternoon light, ball in focus mid-bounce",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "A softer feel off every club and easier compression on normal swings, all under thirty dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
     ]
   },
   "hashtag_pools": {
