@@ -4872,6 +4872,19 @@
       "ui": "new",
       "amazon_tag": true,
       "topics": []
+    },
+    {
+      "ts": "2026-12-13T14:40:47Z",
+      "action": "pin_published",
+      "pin_id": "collage-2026-12-13-best-kitchen-gadgets",
+      "board": "Kitchen Organization Ideas",
+      "link": "https://goldenhomeproject.com/blog/posts/best-kitchen-gadgets.html?v=B",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Kitchen Gadgets",
+        "Kitchen Organization"
+      ]
     }
   ]
 }
