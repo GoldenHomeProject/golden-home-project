@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-13",
+  "category": "Home Storage",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-storage-bins.html",
+  "picks": [
+    {
+      "asin": "B0711RQMNF",
+      "name": "Amazon Basics Collapsible Fabric Storage Cubes Organizer with Handles",
+      "price": "$17.84",
+      "rating": 4.7,
+      "reviews": 121291,
+      "rank": 1
+    },
+    {
+      "asin": "B0GPS742LV",
+      "name": "IRIS USA 6-Pack 32.5 Quart Clip Box with Latching Lid",
+      "price": "$46.79",
+      "rating": 4.4,
+      "reviews": 27140,
+      "rank": 3
+    },
+    {
+      "asin": "B08KSDJWC3",
+      "name": "MAGNA-TILES Storage Bin & Interactive Play-Mat",
+      "price": "$24.99",
+      "rating": 4.8,
+      "reviews": 7204,
+      "rank": 6
+    },
+    {
+      "asin": "B001RCUNJ8",
+      "name": "Sterilite Ultra Latch Box with Lids for Home and Office",
+      "price": "$64.98",
+      "rating": 4.5,
+      "reviews": 13403,
+      "rank": 13
+    },
+    {
+      "asin": "B0FGP87WT1",
+      "name": "JMvicyroam Small Woven Basket",
+      "price": "$8.99",
+      "rating": 4.3,
+      "reviews": 1094,
+      "rank": 14
+    },
+    {
+      "asin": "B09JQ5NHLB",
+      "name": "IRIS USA Storage Bins with Lids |Made in USA",
+      "price": "$29.99",
+      "rating": 4.6,
+      "reviews": 2828,
+      "rank": 4
+    }
+  ]
+}
