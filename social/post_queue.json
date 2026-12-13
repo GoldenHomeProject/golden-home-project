@@ -12492,10 +12492,10 @@
   },
   {
     "name": "reel_2026-12-12_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-12-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-12-002.mp4",
     "caption": "Stop buying a separate controller for every screen.\n\nA console controller for the TV, a different one for the PC, then your phone just uses whatever's charged. Each one lives in a different drawer, and none of them talk to each other.\n\nThis DualSense pairs with PS5, PC, Mac, and mobile, so it's the one controller that moves with you between setups. It sits at 4.7 stars across roughly 53,700 reviews.\n\nOne controller, every screen in the house, for under $100.\n\nComment PLAYSTATION and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12512,7 +12512,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop buying a separate controller for every screen."
+    "hook": "Stop buying a separate controller for every screen.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-12-002.mp4"
   },
   {
     "name": "reel_2026-12-12_003",
