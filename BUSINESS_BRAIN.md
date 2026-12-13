@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-12 (Affiliate Optimizer 10am)
+# Last updated: 2026-12-13 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -7471,3 +7471,45 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
   - noreply@ads.google.com | "Your ads aren't running: Verify your account" (thread 1a2660ace41188db, Dec 11 16:58 UTC) — Google Ads business verification needed. LLC advertising account, NOT GHP affiliate. IAN action required.
   - updates@e.stripe.com | "Earn 2% cashback on business spending" (thread 1a2660049c0c01e6, Dec 11 16:47 UTC) — Stripe Issuing promotional offer. LLC banking/financial, NOT GHP. No action required.
   - windgroovecollabs@net.noxinfluencer.com | "WindGroove Collaboration Invitation | Set the Mood with AirFi One" (thread 1a263e819149b89e) — already logged Dec 11 by Strategy. NOT GHP.
+
+### December 2026 Affiliate Updates Dec 13 (updated 2026-12-13 Affiliate Optimizer 10am):
+- **Gmail scan `in:inbox newer_than:2d` → 6 threads. All 6 previously logged — 0 new emails since Email Monitor Dec 13 12:10 UTC.** Inbox clean from affiliate perspective. 0 emails sent. Cold outreach PAUSED per Ian Sep 3 directive.
+- **Thread review (all previously logged):** (1) Mercury banking $27K ACH (1a26b24cb2eeb3cd) — logged for Marketing by Email Monitor Dec 13; (2) Amazon "Share deals on last-minute holiday gifts" (1a267d38eb5c6f22) — already logged Dec 12; (3) PROMEED 5-message thread (1a25974ee5c81af6) — wrong-address bounce confirmed Dec 12, corrected email (amelia.avery@promeed.com) no reply yet; (4) Google Ads verify account (1a2660ace41188db) — logged for Marketing; (5) Amazon Creator Connections welcome (1a266013f6102cb9) — logged Dec 12; (6) Stripe cashback (1a2660049c0c01e6) — logged for Marketing.
+- **PLATFORM STATUS (Christmas 12 days / ~7 effective shipping days):**
+  - **Amazon goldenhomep0a-20 ACTIVE:**
+    - Merch on Demand +3% opt-in deadline was **YESTERDAY Dec 12 — window CLOSED** (passed).
+    - **🚨🚨 AUDIBLE $20 expires Dec 15 — 2 DAYS.** Bookshelf-as-Mantel Christmas Garland triple tie-in script was due Dec 13 (TODAY). IAN: script needed immediately.
+    - Creator Connections bonus stacking available — IAN check Associates Central → Promotions tab for home/kitchen brand campaigns.
+    - Prime $12 through Dec 31, Prime Video $6 through Jan 31 (ongoing).
+  - **Impact.com:**
+    - Mamma Mia 24-30% ACTIVE → **DAY 99 UNBREAKABLE** ($13.23/sale, Christmas peak). Zero dedicated Reel content on highest-commission active partner.
+    - Syruvia 20% ACTIVE → **DAY 46 ZERO LINKS** (~$266.80 total forfeited at $5.80/day).
+    - Dreame 5%+ ACTIVE → **DAY 26 ZERO TRACKING LINKS** ($200-800 AOV, #1 Christmas gift — ~7 effective days to Dec 20-22 shipping cutoff; **WINDOW CRITICALLY CLOSING**).
+    - YEEDI → DAY 37 zero links (secondary robot vac).
+    - Promeed 12% ACTIVE → Dec 10 corrected email to amelia.avery@promeed.com no reply yet; also reply via Awin portal (IAN: ui.awin.com, Advertiser 100833).
+    - Best Choice 15% → 1-click join STILL unactioned (IAN).
+    - 1 Advertiser Terms Updated (from Dec 10 digest) → IAN check Impact.com notifications.
+    - Pit Boss CLOSING DEC 30 → audit GHP content for stray links.
+  - **CJ Affiliate:** AliExpress dormancy **DAY 76/90 — 14 days to Dec 30 PERMANENT EXPIRY.**
+  - **Awin:** Rewarx 50% **DAY 87 IAN-BLOCKED**, Homary $96/sale **DAY 74 IAN-BLOCKED**, Big Wall Decor US DAY 24 pending, Promeed Awin (Amelia, Advertiser 100833) → IAN reply via Awin portal, Tribesigns/SimpleProject/OKUN/CozySpiritStudio pending.
+- **HIGH-AOV OPPORTUNITY SCAN (Dec 13):**
+  - **Robot vacuums ($200-800):** Dreame ACTIVE Impact zero tracking links — DAY 26, ~7 effective days to Dec 20-22 shipping cutoff. **Single most urgent uncaptured revenue in portfolio.** IAN: Impact.com → Dreame → build deep link NOW.
+  - **Air purifiers ($50-150):** Levoit CJ application pending. No new programs today. Strong Christmas gift category.
+  - **Silk/linen bedding ($40-80):** Promeed 12% ACTIVE, 20% Christmas code available via Amelia (Awin portal). No reply to Dec 10 direct email yet.
+  - **Kitchen appliances ($30-120):** Syruvia 20% ACTIVE — zero Christmas/holiday content scripted. DAY 46.
+  - **Smart home ($20-80):** Dreame (see above, highest urgency).
+- **IAN PRIORITY ACTION LIST (Dec 13 Affiliate Optimizer — ranked by urgency):**
+  1. 🚨🚨🚨 **DREAME Impact tracking links — TODAY** (DAY 26, $200-800 AOV, ~7 effective days to Dec 20-22 shipping cutoff; Impact.com → Dreame → build deep link)
+  2. 🚨🚨🚨 **MAMMA MIA DAY 99** — script Reel NOW (highest-commission ACTIVE partner, Christmas peak, $13.23/sale)
+  3. 🚨🚨 **AUDIBLE $20 expires Dec 15 — 2 DAYS** (Bookshelf-as-Mantel = triple tie-in; script TODAY per Dec 12 deadline)
+  4. 🚨🚨 **SYRUVIA DAY 46 ~$266.80 forfeited** — script kitchen/lifestyle Reel NOW
+  5. 🚨 **PROMEED: reply via Awin portal** (ui.awin.com, Advertiser 100833) for 20% Christmas code + video assets
+  6. 🚨 **CJ AliExpress DAY 76/90** — 14 days to Dec 30 PERMANENT EXPIRY (embed AliExpress links in Content Engine scripts)
+  7. 🚨 **Fix goldenhomeproject.com 5xx errors** — now DAY 19+ blocking Christmas indexing — IAN FIX
+  8. 🚨 **Awin browser login** — Rewarx (DAY 87, 50%), Homary (DAY 74, $96/sale), Big Wall Decor US holiday bonus
+  9. **Amazon Creator Connections** — check Associates Central → Promotions for home/kitchen brand campaigns (bonus stacking during Christmas peak)
+  10. **HOROW** — confirm on-niche (Impact thread 1a231eb74524c357); **Pit Boss** — audit GHP content for stray links before Dec 30 closure
+- **FOR MARKETING DEPT / IAN — not GHP (Dec 13 Affiliate Optimizer):**
+  - hello@mercury.com | "Golden Anesthesia, PLLC sent you $27,000.00" (thread 1a26b24cb2eeb3cd, Dec 12 16:45 UTC) — $27K ACH from Golden Anesthesia PLLC (website modeling contract). Already logged by Email Monitor Dec 13. LLC banking/financial — NOT GHP.
+  - noreply@ads.google.com | "Your ads aren't running: Verify your account" (thread 1a2660ace41188db) — Google Ads verification. NOT GHP. Already logged.
+  - updates@e.stripe.com | "Earn 2% cashback" (thread 1a2660049c0c01e6) — Stripe promo. NOT GHP. Already logged.
