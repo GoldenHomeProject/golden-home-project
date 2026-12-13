@@ -13437,10 +13437,11 @@
     "image_path": "social/pinterest/checklist-2026-12-13.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-13.png",
     "queued_at": "2026-12-13T11:20:08.124045Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "checklist",
     "variant": "A",
-    "guide": "a cozy living room for winter"
+    "guide": "a cozy living room for winter",
+    "posted_at": "2026-12-13T14:42:16Z"
   }
 ]

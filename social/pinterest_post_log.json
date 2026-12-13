@@ -4885,6 +4885,19 @@
         "Kitchen Gadgets",
         "Kitchen Organization"
       ]
+    },
+    {
+      "ts": "2026-12-13T14:42:16Z",
+      "action": "pin_published",
+      "pin_id": "checklist-2026-12-13",
+      "board": "Home Organization Finds",
+      "link": "https://www.amazon.com/dp/B09F2J4SX1?tag=ghpbranda-20&ascsubtag=pinterest_cl_brandA",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Winter Photography",
+        "Home Organization Ideas"
+      ]
     }
   ]
 }
