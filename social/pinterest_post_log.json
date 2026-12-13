@@ -4862,6 +4862,16 @@
         "Kid Toys",
         "Sensory Activities"
       ]
+    },
+    {
+      "ts": "2026-12-13T02:18:41Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-12-B08KT2Z93D",
+      "board": "Amazon Beauty Finds",
+      "link": "https://www.amazon.com/dp/B08KT2Z93D?tag=ghpbrandb-20&ascsubtag=pinterest_brandB",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": []
     }
   ]
 }
