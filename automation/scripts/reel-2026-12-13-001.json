@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-13T20:36:05.666431Z",
+  "date": "2026-12-13",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop picking at it before bed.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up over someone's shoulder in a bathroom mirror, a hand hovering near a blemish on the cheek, soft evening light.",
+      "on_screen_text": "Stop picking before bed",
+      "voiceover": "Stop picking at it before bed.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of fingers gently touching red, slightly irritated skin on a cheek, bathroom counter blurred in the background.",
+      "on_screen_text": "Picking just spreads the damage",
+      "voiceover": "Picking tears the skin and pushes bacteria deeper, which is usually what turns a small bump into redness that sticks around for days.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A nightstand at night with a lamp on, a small round patch package sitting next to a water glass.",
+      "on_screen_text": "Cover it and leave it",
+      "voiceover": "Instead, cover it and leave it alone while your skin does its overnight repair.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand pressing a small round patch onto a cheek in a bathroom mirror reflection.",
+      "on_screen_text": "36 patches, made for overnight",
+      "voiceover": "Mighty Patch Hero Cosmetics Original Nighttime patches are hydrocolloid patches made for exactly that, thirty-six to a box, and 187,944 reviews at 4.6 stars say it's become a go-to swap for picking.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A bathroom shelf in morning light with a small patch box standing next to a toothbrush and skincare bottles.",
+      "on_screen_text": "Comment MIGHTY for the link",
+      "voiceover": "Keep a box by the mirror instead of a habit you regret in the morning. Comment MIGHTY and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop picking at it before bed.\n\nPicking at a breakout tears the skin and pushes bacteria deeper, which is usually what turns a small bump into redness that lingers for days. It also interrupts the skin right when it's trying to repair itself overnight.\n\nCovering it and leaving it alone overnight is the simpler move. Mighty Patch Hero Cosmetics Original Nighttime patches are hydrocolloid patches made for exactly that, and with 187,944 reviews at 4.6 stars, plenty of people have landed on the same habit.\n\nA box of 36 patches meant for overnight wear, for under $15, easy to keep by the mirror instead of a bad habit.\n\nComment MIGHTY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Covering it and leaving it alone overnight is the simpler move. Mighty Patch Hero Cosmetics Original Nighttime patches are hydrocolloid patches made for exactly that, and with 187,944 reviews at 4.6 s",
+  "affiliate_strategy": {
+    "primary_product": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits",
+    "dm_keyword": "MIGHTY",
+    "amazon_asin": "B074PVTPBW",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B074PVTPBW?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

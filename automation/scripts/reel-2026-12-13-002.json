@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-13T20:36:05.699293Z",
+  "date": "2026-12-13",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop blaming your swing for a ball that's too firm",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand placing a golf ball on a tee at an outdoor course, morning light, focus on fingers and the ball",
+      "on_screen_text": "Stop blaming your swing",
+      "voiceover": "Stop blaming your swing for a ball that's too firm."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Golfer mid-downswing on a driving range, mat and range balls visible, motion blur on the club head",
+      "on_screen_text": "Not every swing is tour speed",
+      "voiceover": "Firm golf balls need a fast swing to compress right, and most swings just aren't that fast, so the ball feels harsh and doesn't travel far."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a golf ball's dimpled surface resting against a clubface on grass, shallow depth of field",
+      "on_screen_text": "Built for normal swing speeds",
+      "voiceover": "Callaway's Supersoft balls are made with a soft core so they compress easily off the clubface at an everyday swing speed."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand pulling a sleeve of golf balls out of a golf bag side pocket on a cart path",
+      "on_screen_text": "Thousands of golfers rate it high",
+      "voiceover": "With 8,624 reviews and a 4.8 star average, it's become one of the most trusted balls for everyday golfers."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Golfer watching a ball land softly on a fairway, late afternoon light, ball in focus mid-bounce",
+      "on_screen_text": "Comment CALLAWAY for the link",
+      "voiceover": "A softer feel off every club and easier compression on normal swings, all under thirty dollars. Comment CALLAWAY and I'll send the link."
+    }
+  ],
+  "caption": "Stop blaming your swing for a ball that's too firm\n\nA lot of golfers reach for the firmest ball on the shelf because it looks like what the pros use. Firm balls need real clubhead speed to compress properly, and most recreational swings just aren't that fast. The result is a harsh feel at impact and shots that come up short.\n\nCallaway's Supersoft golf balls are built with a low compression core so they flatten against the clubface even at an everyday swing speed. They carry 8,624 reviews at a 4.8 star average, making them one of the more trusted picks for casual and mid-handicap golfers.\n\nThe payoff is a softer feel off every club and easier compression without needing to swing harder, all for under $30.\n\nComment CALLAWAY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Callaway's Supersoft golf balls are built with a low compression core so they flatten against the clubface even at an everyday swing speed. They carry 8,624 reviews at a 4.8 star average, making them ",
+  "affiliate_strategy": {
+    "primary_product": "Callaway Golf Supersoft Golf Balls",
+    "dm_keyword": "CALLAWAY",
+    "amazon_asin": "B0DHT5XZR1",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DHT5XZR1?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

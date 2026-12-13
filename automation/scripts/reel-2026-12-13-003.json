@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-13T20:36:05.760349Z",
+  "date": "2026-12-13",
+  "seq": 3,
+  "hook_category": "scene",
+  "hook": "Your lips crack the second you step outside.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a person's lips outdoors in cold weather, slightly chapped, breath visible in the cold air",
+      "on_screen_text": "POV: your lips crack outside",
+      "voiceover": "Your lips crack the second you step outside."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A hand pulling a coat zipper up and pressing lips together, visible dryness, winter scarf and gloves in frame",
+      "on_screen_text": "the wind takes it right back",
+      "voiceover": "Cold wind outside, dry heat inside, your lips can't catch a break."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of hands twisting open a lip balm tube and applying it to lips, natural indoor light",
+      "on_screen_text": "tint-free, 100% natural beeswax balm",
+      "voiceover": "This one's tint-free, 100 percent natural, just beeswax doing its job."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand dropping a lip balm tube into a coat pocket or tote bag by the front door, keys nearby",
+      "on_screen_text": "4.8 stars, over 122,000 reviews",
+      "voiceover": "It's sitting at 4.8 stars with over a hundred twenty thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person smiling slightly while applying lip balm in a mirror near the front door before heading out",
+      "on_screen_text": "Comment BURT for the link",
+      "voiceover": "Keep one in every pocket. Comment BURT and I'll send the link."
+    }
+  ],
+  "caption": "Your lips crack the second you step outside.\n\nCold air outside and dry heat inside both pull moisture out of your lips at the same time. Talking, eating, and licking your lips to fix it only wears away whatever balm you put on and starts the cycle again.\n\nBurt's Bees Original Beeswax lip balm is tint-free and made from 100 percent natural ingredients, so it goes on clear with no color to reapply around. It holds a 4.8 star rating across more than 122,000 reviews.\n\nOne stick in your coat pocket or bag means you're not caught bare-lipped on a cold walk or a dry flight, and it runs under $15.\n\nComment BURT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Burt's Bees Original Beeswax lip balm is tint-free and made from 100 percent natural ingredients, so it goes on clear with no color to reapply around. It holds a 4.8 star rating across more than 122,0",
+  "affiliate_strategy": {
+    "primary_product": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Lip Moisturizer with Beeswax, Tint-Free, 100 Percent",
+    "dm_keyword": "BURT",
+    "amazon_asin": "B0054LHI5A",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0054LHI5A?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
