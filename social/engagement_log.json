@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-12-13T1403Z",
+    "last_session": "outreach-2026-12-13T1814Z",
     "blocked_at": null,
-    "last_updated": "2026-12-13T14:07:55Z",
-    "total_actions": 877,
-    "lifetime_dms": 43,
+    "last_updated": "2026-12-13T18:14:58Z",
+    "total_actions": 878,
+    "lifetime_dms": 44,
     "lifetime_comments_outbound": 118
   },
   "actions": [
@@ -49582,6 +49582,15 @@
       "post_url": "https://www.instagram.com/neatmethod/p/DgxW5dpDGTB/",
       "text": "Noticed in the comments on their fabric bin posts people always ask about the inside-cabinet smell\u2014adding a few charcoal bags with the labels fixes that so it's not just pretty, it's fresh too.",
       "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-13T18:14:58Z",
+      "action": "dm_sent",
+      "target": "breathing.room.home",
+      "session": "outreach-2026-12-13T1814Z",
+      "body_chars": 734,
+      "thread_url": "https://www.instagram.com/breathing.room.home/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
