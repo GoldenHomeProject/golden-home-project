@@ -388,5 +388,23 @@
   "source": "social/reels/motion/motion-20261214-B0CRMWHW47.json",
   "variant": "motion",
   "slot": "evening"
+ },
+ "2026-12-15 evening": {
+  "date": "2026-12-15",
+  "title": "Shiatsu Heat Massager for Neck, Back & Shoulder Pain",
+  "video_file": "motion/motion-20261215-B08BNL9HXF.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Shiatsu Neck Back Shoulder Massager",
+    "price": "under $40",
+    "asin": "B08BNL9HXF"
+   }
+  ],
+  "caption_override": "Melt away tension with soothing shiatsu heat 🔥\n\nShiatsu Neck Back Shoulder Massager, under $40 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261215-B08BNL9HXF.json",
+  "variant": "motion",
+  "slot": "evening"
  }
 }

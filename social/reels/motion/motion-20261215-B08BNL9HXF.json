@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Soothing Shiatsu Heat",
+ "items": [
+  {
+   "asin": "B08BNL9HXF",
+   "name": "Shiatsu Neck Back Shoulder Massager",
+   "band": "Under $40"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "crane",
+   "wan"
+  ],
+  "music": "funshine.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Gifts",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Shiatsu Neck Back & Shoulder Massager with Heat for Pain Relief Deep Tissue | Christmas Ideal Gifts"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
