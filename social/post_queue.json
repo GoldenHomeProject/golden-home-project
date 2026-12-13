@@ -41,7 +41,7 @@
     "media_type": "REELS",
     "image_url": "https://goldenhomeproject.com/social/instagram/ig-motion-2026-12-10-B08JHCVHTY.mp4",
     "caption": "One Plan Covers Every Camera\n\nThe Blink Plus Plan extends cloud video history and person detection to every Blink camera and doorbell at one address, not just a single device. At under $15 a month with auto-renewal, it stores clips for 60 days and backs up motion events instead of relying on local storage alone. Useful for households running more than one Blink camera who want full coverage without a per-device plan. Amazon affiliate \u2014 small commission at no extra cost to you.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "editorial",
     "format": "motion",
     "asin": "B08JHCVHTY",
@@ -8872,7 +8872,7 @@
   },
   {
     "name": "reel_2026-10-25_002",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-10-25-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-10-25-002.mp4",
@@ -9380,7 +9380,7 @@
   },
   {
     "name": "reel_2026-11-04_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-11-04-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-04-001.mp4",
@@ -9876,7 +9876,7 @@
   },
   {
     "name": "reel_2026-11-10_001",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-10-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-10-001.mp4",
@@ -11246,7 +11246,7 @@
   },
   {
     "name": "reel_2026-11-28_001",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-11-28-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-11-28-001.mp4",
