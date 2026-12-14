@@ -12553,10 +12553,10 @@
   },
   {
     "name": "reel_2026-12-13_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-13-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-13-001.mp4",
     "caption": "Stop picking at it before bed.\n\nPicking at a breakout tears the skin and pushes bacteria deeper, which is usually what turns a small bump into redness that lingers for days. It also interrupts the skin right when it's trying to repair itself overnight.\n\nCovering it and leaving it alone overnight is the simpler move. Mighty Patch Hero Cosmetics Original Nighttime patches are hydrocolloid patches made for exactly that, and with 187,944 reviews at 4.6 stars, plenty of people have landed on the same habit.\n\nA box of 36 patches meant for overnight wear, for under $15, easy to keep by the mirror instead of a bad habit.\n\nComment MIGHTY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12573,7 +12573,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop picking at it before bed."
+    "hook": "Stop picking at it before bed.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-13-001.mp4"
   },
   {
     "name": "reel_2026-12-13_002",
