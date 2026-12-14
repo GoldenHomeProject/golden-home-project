@@ -13366,7 +13366,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-13-B0D9XGTGT3-gift.png",
     "queued_at": "2026-12-13T11:11:38.959315Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "74in burrito tortilla throw blanket whit",
@@ -13374,7 +13374,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "arch",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-14T02:15:56Z"
   },
   {
     "id": "pin-2026-12-13-B00MW8G62E",
