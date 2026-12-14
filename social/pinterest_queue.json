@@ -13481,7 +13481,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-14-B09V7Z4TJG.png",
     "queued_at": "2026-12-14T11:18:11.993501Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
@@ -13489,7 +13489,8 @@
     "recharted": false,
     "variant": "B",
     "layout": "magazine",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-14T14:42:26Z"
   },
   {
     "id": "collage-2026-12-14-best-storage-bins",

@@ -4943,6 +4943,16 @@
         "Storage Bin",
         "DIY Storage"
       ]
+    },
+    {
+      "ts": "2026-12-14T14:42:26Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-14-B09V7Z4TJG",
+      "board": "Amazon Beauty Finds",
+      "link": "https://www.amazon.com/dp/B09V7Z4TJG?tag=ghpbrandb-20&ascsubtag=pinterest_brandB",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": []
     }
   ]
 }
