@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Seeds In Your Lemonade?",
+ "items": [
+  {
+   "asin": "B0D6X5LGS8",
+   "name": "Chef'n FreshForce Handheld Lemon Squeezer",
+   "band": "Under $35"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "city_sunshine.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Kitchen",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Chef'n FreshForce Handheld Lemon Squeezer Juicer, Collard Green | Extracts Up to 20% More Juice, Traps Seeds & Pulp of Lemons & Limes, Top-Rack Dishwasher Safe"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
