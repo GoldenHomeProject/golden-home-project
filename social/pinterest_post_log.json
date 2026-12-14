@@ -4930,6 +4930,19 @@
       "topics": [
         "Water Bottle"
       ]
+    },
+    {
+      "ts": "2026-12-14T14:40:45Z",
+      "action": "pin_published",
+      "pin_id": "collage-2026-12-14-best-storage-bins",
+      "board": "Home Storage Solutions",
+      "link": "https://goldenhomeproject.com/blog/posts/best-storage-bins.html?v=A",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Storage Bin",
+        "DIY Storage"
+      ]
     }
   ]
 }
