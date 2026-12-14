@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-13 (Affiliate Optimizer 10am)
+# Last updated: 2026-12-14 (Email Monitor 8am)
 # ============================================================
 
 ---
@@ -7559,3 +7559,29 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 **Bet:** Question-style pain-point hooks on storage and drinkware products will beat generic best-seller-list titles by at least 2x in median views per video at 72 hours.
 
 **Measure:** Publish at least 5 videos of each type (about 10 total, same posting windows). Compare median 72-hour views and affiliate clicks per video. Baseline this week: roughly 90 views per new video, under 60 for most of the Dec 10–12 uploads. If the gap is under 1.5x, drop the hypothesis. With under 10 samples, treat the result as directional only.
+
+---
+
+## December 2026 Affiliate Updates — Dec 14 (Email Monitor 8am ET)
+
+### Gmail scan: in:inbox newer_than:2d → 4 threads (2 new, 2 previously logged)
+
+**NEW thread 1 — Smartwings Christmas Sale (Impact.com, Dec 14 07:49 UTC)**
+- Sender: notifications@outreach.impact.com (Smartwings Affiliate Team)
+- Subject: "Smartwings Christmas Sale: Enjoy 8% Off Sitewide & More!"
+- Classification: Affiliate platform notification (Impact.com) — ON-NICHE (window shades/home decor)
+- Details: Smartwings Home Smart Shades Christmas promo: 8% off sitewide, 12% off orders over $1,500. Mass affiliate newsletter. No reply needed. Tracking links available on Impact.com platform.
+- Action: Note Smartwings as an active Impact.com affiliate program with holiday promotion. Ian: check Impact.com dashboard for Smartwings tracking links if enrolled; window treatments are a strong home-niche fit.
+
+**NEW thread 2 — KY new hire verification code (Dec 13, 21:06 UTC)**
+- Sender: donotreply@ky-newhire.com
+- Subject: "Your verification code"
+- Classification: NOT GHP — Kentucky new hire system (likely anesthesia/medical business)
+- Action: No reply. Logged for Marketing/Ian.
+
+**Previously logged (no action):**
+- hello@mercury.com | Mercury banking $27K ACH (thread 1a26b24cb2eeb3cd) — logged Dec 13 Email Monitor
+- thread 1a25974ee5c81af6 | PROMEED bounce chain — logged Dec 10–13
+
+### FOR MARKETING DEPT / IAN — not GHP (Dec 14 Email Monitor)
+- donotreply@ky-newhire.com | "Your verification code" (thread 1a2713a55c88955a, Dec 13 21:06 UTC) — Kentucky new hire system verification code (likely anesthesia/medical LLC business). NOT GHP. No reply sent.
