@@ -12601,10 +12601,10 @@
   },
   {
     "name": "reel_2026-12-13_003",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-13-003.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-13-003.mp4",
     "caption": "Your lips crack the second you step outside.\n\nCold air outside and dry heat inside both pull moisture out of your lips at the same time. Talking, eating, and licking your lips to fix it only wears away whatever balm you put on and starts the cycle again.\n\nBurt's Bees Original Beeswax lip balm is tint-free and made from 100 percent natural ingredients, so it goes on clear with no color to reapply around. It holds a 4.8 star rating across more than 122,000 reviews.\n\nOne stick in your coat pocket or bag means you're not caught bare-lipped on a cold walk or a dry flight, and it runs under $15.\n\nComment BURT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12621,7 +12621,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Your lips crack the second you step outside."
+    "hook": "Your lips crack the second you step outside.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-13-003.mp4"
   },
   {
     "id": "carousel-2026-12-13-B08KT2Z93D",
