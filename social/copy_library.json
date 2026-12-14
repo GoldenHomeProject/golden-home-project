@@ -7966,6 +7966,157 @@
         ],
         "reel_format": "problem_fix"
       }
+    ],
+    "HAND": [
+      {
+        "hook_category": "scene",
+        "hook": "Your fingers go stiff before you're even outside long.",
+        "beat1": "Thin gloves trap air, not real warmth, so cold creeps in within minutes of being outside. Shoving your hands in your pockets buys a little relief, but it fades fast once the wind picks up. By the time you're home, your fingers are too numb to feel the keys.",
+        "turn": "This two pack of rechargeable hand warmers uses a smart chip to manage heat output and runs up to 20 hours per the listing. Shoppers have rated them 4.6 stars across around 9,900 reviews.",
+        "result": "A warm pair in each coat pocket means you're not waiting out the cold until you're back inside, and they land in the under $30 range.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of bare hands in thin gloves walking outside in cold weather, visible breath in the air",
+            "on_screen_text": "Hands go cold before you're home",
+            "voiceover": "Your fingers go stiff before you're even outside long."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Person at a bus stop blowing warm breath into cupped hands, cold weather clothing",
+            "on_screen_text": "Thin gloves don't hold heat",
+            "voiceover": "Regular gloves trap a little air, but it's gone the second the wind hits."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Person with hands shoved deep into coat pockets, shoulders hunched against the cold outdoors",
+            "on_screen_text": "Pockets only help so much",
+            "voiceover": "Jamming your hands in your pockets buys you a few minutes, not an afternoon."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand holding a small rounded warm object inside a coat pocket, cozy indoor light",
+            "on_screen_text": "A rechargeable heat source in each pocket",
+            "voiceover": "This two pack of rechargeable hand warmers uses a smart chip for heat, rated 4.6 stars by around 9,900 reviewers."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Both hands cupped together outdoors, relaxed and warm, soft winter daylight",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "No more waiting out the cold until you get home. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "RESTORE": [
+      {
+        "hook_category": "scene",
+        "hook": "The shower is the only quiet minute you get all day.",
+        "beat1": "Most bathrooms only have a shower, not a tub, so a long soak with bath bombs isn't really possible. Candles add scent but an open flame next to running water and wet tile is still something to think about. So the one quiet stretch of the day ends up being just rinsing, no scent, no moment to relax.",
+        "turn": "Body Restore's Bloom shower steamers skip the flame and the tub entirely, so you just set one on the shower floor and let the water and steam release the scent. They're rated 4.5 stars across roughly 5,600 reviews and come as a six-pack in the Bloom scent.",
+        "result": "For a gift or just an upgrade to the shower you already use, it's a low-effort way to add scent to that one routine, and it comes in under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of steam curling up in a shower stall as warm water starts running, soft morning light through a frosted window.",
+            "on_screen_text": "The one minute that's just yours",
+            "voiceover": "The shower is the only quiet minute you get all day.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A lit taper candle sitting on a bathroom shelf next to a sink, steam fogging the mirror in the background.",
+            "on_screen_text": "Candles for the mood",
+            "voiceover": "The usual fix is a candle on the sink, or a bath bomb for a soak.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close shot of a shower stall with tile and a showerhead, no bathtub in frame, water pooling at the drain.",
+            "on_screen_text": "No tub, flame near water",
+            "voiceover": "Most bathrooms are shower-only, so the bath bomb never gets used, and an open flame that close to running water isn't the easiest setup.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand placing a round bloom-colored shower steamer tablet directly onto the shower floor as water begins to run over it.",
+            "on_screen_text": "Drop it on the floor instead",
+            "voiceover": "These shower steamers sit on the floor of the shower itself, so the water and steam do the work and release the scent, no tub and no flame needed.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A small gift box of shower steamers tied with ribbon sitting next to a stocking, hands holding the box out toward the camera.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If you're after a stocking stuffer or just want the shower to feel like something more than a rinse, this is worth a look. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "INABA": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop giving every cat the same crunchy treat.",
+        "beat1": "Dry treats work for some cats, but picky eaters, older cats, or cats who need extra water often ignore them or get picked over and left in the bowl. A crunchy treat also isn't much help when a cat needs fluid or needs an easy way to take medicine.",
+        "turn": "A squeezable, lickable pur\u00e9e gives a texture many cats take to faster than kibble-style treats, and it's reviewed over 14,000 times at 4.9 stars.",
+        "result": "A simple swap for the treat drawer, and it stays under $35.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up in a home kitchen of a hand reaching into an open bag of crunchy cat treats while a cat sits nearby looking uninterested.",
+            "on_screen_text": "This isn't working for your cat",
+            "voiceover": "Stop giving every cat the same crunchy treat.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A cat sniffing a small pile of dry treats on the kitchen floor and walking away without eating them.",
+            "on_screen_text": "Dry treats get ignored",
+            "voiceover": "Some cats, especially picky eaters and older cats, just walk past dry treats, and crunchy bites don't do much if your cat needs more water in its diet.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands gently squeezing a soft pur\u00e9e treat tube onto a small dish on a kitchen counter.",
+            "on_screen_text": "Go lickable instead",
+            "voiceover": "A soft, lickable pur\u00e9e is easier for most cats to go for, and it's a gentler way to sneak in extra fluid.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand holding an INABA Churu squeezable treat tube next to a cat leaning in to lick it directly from the tip.",
+            "on_screen_text": "Squeeze, cat licks, done",
+            "voiceover": "INABA Churu is a squeezable, lickable creamy pur\u00e9e with green tea extract and taurine, in 0.5 ounce tubes your cat can lap up on its own.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A cat sitting contentedly on a kitchen floor next to an empty Churu tube and a happy owner's hand setting down another one.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your cat's been snubbing the treat drawer, this is worth a try. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
     ]
   },
   "hashtag_pools": {
