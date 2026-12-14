@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-14T23:51:52.911402Z",
+  "date": "2026-12-14",
+  "seq": 1,
+  "hook_category": "scene",
+  "hook": "The shower is the only quiet minute you get all day.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of steam curling up in a shower stall as warm water starts running, soft morning light through a frosted window.",
+      "on_screen_text": "The one minute that's just yours",
+      "voiceover": "The shower is the only quiet minute you get all day.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A lit taper candle sitting on a bathroom shelf next to a sink, steam fogging the mirror in the background.",
+      "on_screen_text": "Candles for the mood",
+      "voiceover": "The usual fix is a candle on the sink, or a bath bomb for a soak.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close shot of a shower stall with tile and a showerhead, no bathtub in frame, water pooling at the drain.",
+      "on_screen_text": "No tub, flame near water",
+      "voiceover": "Most bathrooms are shower-only, so the bath bomb never gets used, and an open flame that close to running water isn't the easiest setup.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand placing a round bloom-colored shower steamer tablet directly onto the shower floor as water begins to run over it.",
+      "on_screen_text": "Drop it on the floor instead",
+      "voiceover": "These shower steamers sit on the floor of the shower itself, so the water and steam do the work and release the scent, no tub and no flame needed.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A small gift box of shower steamers tied with ribbon sitting next to a stocking, hands holding the box out toward the camera.",
+      "on_screen_text": "Comment RESTORE for the link",
+      "voiceover": "If you're after a stocking stuffer or just want the shower to feel like something more than a rinse, this is worth a look. Comment RESTORE and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "The shower is the only quiet minute you get all day.\n\nMost bathrooms only have a shower, not a tub, so a long soak with bath bombs isn't really possible. Candles add scent but an open flame next to running water and wet tile is still something to think about. So the one quiet stretch of the day ends up being just rinsing, no scent, no moment to relax.\n\nBody Restore's Bloom shower steamers skip the flame and the tub entirely, so you just set one on the shower floor and let the water and steam release the scent. They're rated 4.5 stars across roughly 5,600 reviews and come as a six-pack in the Bloom scent.\n\nFor a gift or just an upgrade to the shower you already use, it's a low-effort way to add scent to that one routine, and it comes in under $20.\n\nComment RESTORE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Body Restore's Bloom shower steamers skip the flame and the tub entirely, so you just set one on the shower floor and let the water and steam release the scent. They're rated 4.5 stars across roughly ",
+  "affiliate_strategy": {
+    "primary_product": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
+    "dm_keyword": "RESTORE",
+    "amazon_asin": "B0BJYCRS51",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BJYCRS51?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

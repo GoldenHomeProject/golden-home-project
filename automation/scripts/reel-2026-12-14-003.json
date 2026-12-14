@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-14T23:51:53.033334Z",
+  "date": "2026-12-14",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop giving every cat the same crunchy treat.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up in a home kitchen of a hand reaching into an open bag of crunchy cat treats while a cat sits nearby looking uninterested.",
+      "on_screen_text": "This isn't working for your cat",
+      "voiceover": "Stop giving every cat the same crunchy treat.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A cat sniffing a small pile of dry treats on the kitchen floor and walking away without eating them.",
+      "on_screen_text": "Dry treats get ignored",
+      "voiceover": "Some cats, especially picky eaters and older cats, just walk past dry treats, and crunchy bites don't do much if your cat needs more water in its diet.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands gently squeezing a soft pur\u00e9e treat tube onto a small dish on a kitchen counter.",
+      "on_screen_text": "Go lickable instead",
+      "voiceover": "A soft, lickable pur\u00e9e is easier for most cats to go for, and it's a gentler way to sneak in extra fluid.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand holding an INABA Churu squeezable treat tube next to a cat leaning in to lick it directly from the tip.",
+      "on_screen_text": "Squeeze, cat licks, done",
+      "voiceover": "INABA Churu is a squeezable, lickable creamy pur\u00e9e with green tea extract and taurine, in 0.5 ounce tubes your cat can lap up on its own.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A cat sitting contentedly on a kitchen floor next to an empty Churu tube and a happy owner's hand setting down another one.",
+      "on_screen_text": "Comment INABA for the link",
+      "voiceover": "If your cat's been snubbing the treat drawer, this is worth a try. Comment INABA and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop giving every cat the same crunchy treat.\n\nDry treats work for some cats, but picky eaters, older cats, or cats who need extra water often ignore them or get picked over and left in the bowl. A crunchy treat also isn't much help when a cat needs fluid or needs an easy way to take medicine.\n\nA squeezable, lickable pur\u00e9e gives a texture many cats take to faster than kibble-style treats, and it's reviewed over 14,000 times at 4.9 stars.\n\nA simple swap for the treat drawer, and it stays under $35.\n\nComment INABA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "A squeezable, lickable pur\u00e9e gives a texture many cats take to faster than kibble-style treats, and it's reviewed over 14,000 times at 4.9 stars.",
+  "affiliate_strategy": {
+    "primary_product": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Pur\u00e9e Cat Treat with Green Tea Extract & Taurine, 0.5 Ounces Each Tu",
+    "dm_keyword": "INABA",
+    "amazon_asin": "B07D323MFZ",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B07D323MFZ?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

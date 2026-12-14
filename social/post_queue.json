@@ -12652,5 +12652,77 @@
     "keyword": "SHEA",
     "queued_at": "2026-12-13T22:27:51.535918Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-14_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-14-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The shower is the only quiet minute you get all day.\n\nMost bathrooms only have a shower, not a tub, so a long soak with bath bombs isn't really possible. Candles add scent but an open flame next to running water and wet tile is still something to think about. So the one quiet stretch of the day ends up being just rinsing, no scent, no moment to relax.\n\nBody Restore's Bloom shower steamers skip the flame and the tub entirely, so you just set one on the shower floor and let the water and steam release the scent. They're rated 4.5 stars across roughly 5,600 reviews and come as a six-pack in the Bloom scent.\n\nFor a gift or just an upgrade to the shower you already use, it's a low-effort way to add scent to that one routine, and it comes in under $20.\n\nComment RESTORE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
+      "dm_keyword": "RESTORE",
+      "amazon_asin": "B0BJYCRS51",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0BJYCRS51?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "The shower is the only quiet minute you get all day."
+  },
+  {
+    "name": "reel_2026-12-14_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-14-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your fingers go stiff before you're even outside long.\n\nThin gloves trap air, not real warmth, so cold creeps in within minutes of being outside. Shoving your hands in your pockets buys a little relief, but it fades fast once the wind picks up. By the time you're home, your fingers are too numb to feel the keys.\n\nThis two pack of rechargeable hand warmers uses a smart chip to manage heat output and runs up to 20 hours per the listing. Shoppers have rated them 4.6 stars across around 9,900 reviews.\n\nA warm pair in each coat pocket means you're not waiting out the cold until you're back inside, and they land in the under $30 range.\n\nComment HAND and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Hand Warmers Rechargeable 2 Pack, Smart Chips Electric Hand Warmers, 20Hrs Long Safe Heat, Portable Pocket Heater, Gifts",
+      "dm_keyword": "HAND",
+      "amazon_asin": "B0CG65PYBV",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0CG65PYBV?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your fingers go stiff before you're even outside long."
+  },
+  {
+    "name": "reel_2026-12-14_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-14-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop giving every cat the same crunchy treat.\n\nDry treats work for some cats, but picky eaters, older cats, or cats who need extra water often ignore them or get picked over and left in the bowl. A crunchy treat also isn't much help when a cat needs fluid or needs an easy way to take medicine.\n\nA squeezable, lickable pur\u00e9e gives a texture many cats take to faster than kibble-style treats, and it's reviewed over 14,000 times at 4.9 stars.\n\nA simple swap for the treat drawer, and it stays under $35.\n\nComment INABA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Pur\u00e9e Cat Treat with Green Tea Extract & Taurine, 0.5 Ounces Each Tu",
+      "dm_keyword": "INABA",
+      "amazon_asin": "B07D323MFZ",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07D323MFZ?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop giving every cat the same crunchy treat."
   }
 ]

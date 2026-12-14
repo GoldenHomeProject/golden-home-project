@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-14T23:51:52.973621Z",
+  "date": "2026-12-14",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "Your fingers go stiff before you're even outside long.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of bare hands in thin gloves walking outside in cold weather, visible breath in the air",
+      "on_screen_text": "Hands go cold before you're home",
+      "voiceover": "Your fingers go stiff before you're even outside long."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Person at a bus stop blowing warm breath into cupped hands, cold weather clothing",
+      "on_screen_text": "Thin gloves don't hold heat",
+      "voiceover": "Regular gloves trap a little air, but it's gone the second the wind hits."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Person with hands shoved deep into coat pockets, shoulders hunched against the cold outdoors",
+      "on_screen_text": "Pockets only help so much",
+      "voiceover": "Jamming your hands in your pockets buys you a few minutes, not an afternoon."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand holding a small rounded warm object inside a coat pocket, cozy indoor light",
+      "on_screen_text": "A rechargeable heat source in each pocket",
+      "voiceover": "This two pack of rechargeable hand warmers uses a smart chip for heat, rated 4.6 stars by around 9,900 reviewers."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Both hands cupped together outdoors, relaxed and warm, soft winter daylight",
+      "on_screen_text": "Comment HAND for the link",
+      "voiceover": "No more waiting out the cold until you get home. Comment HAND and I'll send the link."
+    }
+  ],
+  "caption": "Your fingers go stiff before you're even outside long.\n\nThin gloves trap air, not real warmth, so cold creeps in within minutes of being outside. Shoving your hands in your pockets buys a little relief, but it fades fast once the wind picks up. By the time you're home, your fingers are too numb to feel the keys.\n\nThis two pack of rechargeable hand warmers uses a smart chip to manage heat output and runs up to 20 hours per the listing. Shoppers have rated them 4.6 stars across around 9,900 reviews.\n\nA warm pair in each coat pocket means you're not waiting out the cold until you're back inside, and they land in the under $30 range.\n\nComment HAND and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This two pack of rechargeable hand warmers uses a smart chip to manage heat output and runs up to 20 hours per the listing. Shoppers have rated them 4.6 stars across around 9,900 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Hand Warmers Rechargeable 2 Pack, Smart Chips Electric Hand Warmers, 20Hrs Long Safe Heat, Portable Pocket Heater, Gifts",
+    "dm_keyword": "HAND",
+    "amazon_asin": "B0CG65PYBV",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CG65PYBV?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
