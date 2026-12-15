@@ -7638,3 +7638,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-14-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: scene: The shower is the only quiet minute you get all da | scene: Your fingers go stiff before you're even outside l | mistake: Stop giving every cat the same crunchy treat.
+
+## 2026-12-15T03:01:45Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B09V7Z4TJG (medicube Toner Pads Zero Pore Pad 2.0 fo)
+**Changed:** social/carousels/2026-12-15-B09V7Z4TJG/slide-1.png, social/carousels/2026-12-15-B09V7Z4TJG/slide-2.png, social/carousels/2026-12-15-B09V7Z4TJG/slide-3.png, social/carousels/2026-12-15-B09V7Z4TJG/slide-4.png, social/carousels/2026-12-15-B09V7Z4TJG/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B09V7Z4TJG carousel.
