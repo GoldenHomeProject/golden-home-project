@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-15T05:59:45.631180Z",
+  "date": "2026-12-15",
+  "seq": 903,
+  "source": "repurpose",
+  "hook": "This $27.98 quilt won't keep you warm. Here's why I bought it.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Blue quilt held up to camera, subtitle showing 4.6 stars and 8,931 ratings",
+      "on_screen_text": "$27.98. 4.6 stars. 8,931 ratings.",
+      "voiceover": "This quilt is $27.98, and I'll be honest: it won't keep you warm."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Listing screenshot highlighting the words 'summer lightweight'",
+      "on_screen_text": "Listed as 'summer lightweight'",
+      "voiceover": "The listing literally calls it a summer lightweight bedspread."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Quilt draped over a thicker blanket on a queen bed",
+      "on_screen_text": "A styling layer, not insulation",
+      "voiceover": "Reviewers who use it in winter drape it over a heavier blanket. It's for texture and color."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Flat bed vs layered bed, split screen",
+      "on_screen_text": "Fixes the flat look",
+      "voiceover": "What it fixes is that flat, single-texture look."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Washing machine with the quilt going in",
+      "on_screen_text": "Prewashed. Machine washable.",
+      "voiceover": "It's prewashed cotton blend and machine washable on a normal cycle."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Finished layered bed with fleece underneath",
+      "on_screen_text": "Pair it with fleece",
+      "voiceover": "So I paired it with a fleece blanket underneath. That's what makes it work."
+    }
+  ],
+  "caption": "The quilt is $27.98 and it doesn't add warmth, so I'm not going to pretend it does. It's a styling layer. Put an insulating layer under it and the bed looks and feels right. Link in bio for the full plan. Affiliate links in use.",
+  "hashtags": [
+    "#quiltedbedding",
+    "#queenquilt",
+    "#winterbedroom",
+    "#honestreview",
+    "#bedroomstyling",
+    "#budgetfinds"
+  ]
+}

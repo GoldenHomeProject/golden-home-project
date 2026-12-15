@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-15T05:59:45.631250Z",
+  "date": "2026-12-15",
+  "seq": 904,
+  "source": "repurpose",
+  "hook": "Skipping the $16.49 sheet set is the cheapest bedding mistake.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Gorgeous styled bed, then camera pulls back to reveal pilled, thin sheets underneath",
+      "on_screen_text": "Looks good. Feels wrong.",
+      "voiceover": "Your bed can look styled and still feel wrong. The sheets are usually why."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Bedsure queen sheet set unboxed, 4 pieces fanned out",
+      "on_screen_text": "Bedsure 4-pc set: $16.49",
+      "voiceover": "This Bedsure four-piece set is $16.49, with a 4.6-star average across 102,744 ratings."
+    },
+    {
+      "n": 3,
+      "duration_sec": 3,
+      "visual_prompt": "Hand sliding over brushed microfiber",
+      "on_screen_text": "Breathable, not clammy",
+      "voiceover": "Reviewers keep calling the brushed microfiber breathable, not plasticky."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Thermal-style graphic: heat trapped under heavy stack of blankets",
+      "on_screen_text": "Breathable base = fewer hot spots",
+      "voiceover": "A breathable base keeps heavy layers from trapping heat unevenly. That's why you wake up overheated."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Color swatch comparison of listing photo vs real fabric",
+      "on_screen_text": "Heads up: colors run lighter",
+      "voiceover": "One warning from the reviews: colors run slightly lighter than the photos."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Link-in-bio card",
+      "on_screen_text": "Full stack on the blog",
+      "voiceover": "The full layering plan is on the blog. Link in bio."
+    }
+  ],
+  "caption": "I used to skip the sheets to save $16. That was the mistake. At 102,744 ratings, the most common complaint is that colors run slightly lighter than the listing photos, so order with that in mind. Affiliate links in use.",
+  "hashtags": [
+    "#sheetset",
+    "#bedsure",
+    "#bedroomrefresh",
+    "#budgetbedding",
+    "#cozybedroom",
+    "#homeonabudget"
+  ]
+}

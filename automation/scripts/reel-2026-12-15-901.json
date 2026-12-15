@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-15T05:59:45.630783Z",
+  "date": "2026-12-15",
+  "seq": 901,
+  "source": "repurpose",
+  "hook": "I doubted a $19.98 fleece blanket. 179,574 reviews changed my mind.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand holding a phone showing a 4.6-star rating and a huge review count, cold blue-toned bedroom behind it",
+      "on_screen_text": "179,574 reviews. $19.98.",
+      "voiceover": "I don't trust cheap blankets. Then I saw 179,574 reviews on a $19.98 one."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Flat, thin summer coverlet on a bed in a dim winter room, thermostat visible on the wall",
+      "on_screen_text": "Thin quilt = cold bed",
+      "voiceover": "My problem was a thin quilt that looked fine and felt cold at 3 a.m."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Grey Bedsure fleece blanket unfolded over a queen bed in a smooth motion",
+      "on_screen_text": "Bedsure GentleSoft Fleece, Queen",
+      "voiceover": "This is the Bedsure GentleSoft Fleece, queen size, grey, $19.98."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Fabric texture macro, hand pressing into the fleece",
+      "on_screen_text": "Warmer than same-weight cotton",
+      "voiceover": "Reviewers keep saying it's warmer than a cotton blanket of the same thickness. That fits what I know about fleece."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "A blue quilt being laid over the grey fleece, layers visible at the bed edge",
+      "on_screen_text": "Fleece under, quilt on top",
+      "voiceover": "I put it under the quilt. The grey stays neutral, so nothing clashes."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Finished bed, warm lamp light, text card with price",
+      "on_screen_text": "Best warmth per dollar in the stack",
+      "voiceover": "It's the cheapest piece in my stack and it does the most for warmth."
+    },
+    {
+      "n": 7,
+      "duration_sec": 3,
+      "visual_prompt": "Phone screen with link-in-bio graphic",
+      "on_screen_text": "Full layering plan: link in bio",
+      "voiceover": "The whole layering plan is on the blog. Link in bio."
+    }
+  ],
+  "caption": "A $19.98 blanket with 179,574 reviews is a lot of data. I put it under a decorative quilt, and it's the piece that fixed the cold. The full layering plan is on the blog, and the link is in my bio. Affiliate links may earn me a small commission at no cost to you.",
+  "hashtags": [
+    "#winterbedroom",
+    "#bedroomrefresh",
+    "#budgethomedecor",
+    "#fleeceblanket",
+    "#cozybedding",
+    "#amazonhomefinds"
+  ]
+}

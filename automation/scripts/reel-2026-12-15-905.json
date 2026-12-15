@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-15T05:59:45.631312Z",
+  "date": "2026-12-15",
+  "seq": 905,
+  "source": "repurpose",
+  "hook": "Farmhouse bed for $27.99? The duvet cover beats the quilt.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Pinterest-style farmhouse bedroom, thick white bedding, text overlay",
+      "on_screen_text": "Farmhouse look. Real price.",
+      "voiceover": "Everyone wants that thick farmhouse bed, and I thought it cost a fortune."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "White Bedsure duvet cover being shaken out over a bed",
+      "on_screen_text": "Bedsure Prewashed Duvet Cover: $27.99",
+      "voiceover": "This is the Bedsure prewashed duvet cover in white, queen, $27.99. 38,505 ratings, 4.5 stars."
+    },
+    {
+      "n": 3,
+      "duration_sec": 3,
+      "visual_prompt": "Fabric close-up, soft texture",
+      "on_screen_text": "Softens after the first washes",
+      "voiceover": "Reviewers say it softens after the first few washes."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Side by side: flat quilt on a bed vs duvet-covered bed",
+      "on_screen_text": "Duvet = thicker, more cushioned",
+      "voiceover": "A flat quilt can't match the cushioned look a duvet gives you."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Hands stuffing a comforter insert into the cover",
+      "on_screen_text": "Needs an insert (extra cost)",
+      "voiceover": "The catch: you need a comforter insert inside it, which costs extra."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Finished white farmhouse bed, link card",
+      "on_screen_text": "Quilt vs duvet: full breakdown on blog",
+      "voiceover": "I broke down both routes on the blog. Link in bio."
+    }
+  ],
+  "caption": "If your goal is white, textured and substantial, the $27.99 duvet cover is a closer match than a quilt. You do need an insert, so budget for that. Both routes are on the blog, and the link is in my bio. Affiliate links in use.",
+  "hashtags": [
+    "#farmhousebedroom",
+    "#duvetcover",
+    "#farmhousedecor",
+    "#whitebedding",
+    "#bedroomideas",
+    "#budgetdecor"
+  ]
+}

@@ -12741,5 +12741,90 @@
     "keyword": "MEDICUBE",
     "queued_at": "2026-12-15T03:01:45.747589Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_repurpose_2026-12-15_901",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-15-901.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "A $19.98 blanket with 179,574 reviews is a lot of data. I put it under a decorative quilt, and it's the piece that fixed the cold. The full layering plan is on the blog, and the link is in my bio. Affiliate links may earn me a small commission at no cost to you.",
+    "hashtags": [
+      "#winterbedroom",
+      "#bedroomrefresh",
+      "#budgethomedecor",
+      "#fleeceblanket",
+      "#cozybedding",
+      "#amazonhomefinds"
+    ],
+    "hook": "I doubted a $19.98 fleece blanket. 179,574 reviews changed my mind."
+  },
+  {
+    "name": "reel_repurpose_2026-12-15_902",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-15-902.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Sheets $16.49 + fleece $19.98 + pillow covers $11.99 = $48.46. That's a warm, layered queen bed for under $50. The quilt is optional at $27.98. Details are on the blog, and the link is in my bio. Affiliate links in use.",
+    "hashtags": [
+      "#budgetbedroom",
+      "#queenbedding",
+      "#winterhomedecor",
+      "#bedroommakeover",
+      "#cheaphomedecor",
+      "#layeredbedding"
+    ],
+    "hook": "Queen bed, fully layered for winter, under $50: $48.46 total."
+  },
+  {
+    "name": "reel_repurpose_2026-12-15_903",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-15-903.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The quilt is $27.98 and it doesn't add warmth, so I'm not going to pretend it does. It's a styling layer. Put an insulating layer under it and the bed looks and feels right. Link in bio for the full plan. Affiliate links in use.",
+    "hashtags": [
+      "#quiltedbedding",
+      "#queenquilt",
+      "#winterbedroom",
+      "#honestreview",
+      "#bedroomstyling",
+      "#budgetfinds"
+    ],
+    "hook": "This $27.98 quilt won't keep you warm. Here's why I bought it."
+  },
+  {
+    "name": "reel_repurpose_2026-12-15_904",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-15-904.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "I used to skip the sheets to save $16. That was the mistake. At 102,744 ratings, the most common complaint is that colors run slightly lighter than the listing photos, so order with that in mind. Affiliate links in use.",
+    "hashtags": [
+      "#sheetset",
+      "#bedsure",
+      "#bedroomrefresh",
+      "#budgetbedding",
+      "#cozybedroom",
+      "#homeonabudget"
+    ],
+    "hook": "Skipping the $16.49 sheet set is the cheapest bedding mistake."
+  },
+  {
+    "name": "reel_repurpose_2026-12-15_905",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-15-905.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "If your goal is white, textured and substantial, the $27.99 duvet cover is a closer match than a quilt. You do need an insert, so budget for that. Both routes are on the blog, and the link is in my bio. Affiliate links in use.",
+    "hashtags": [
+      "#farmhousebedroom",
+      "#duvetcover",
+      "#farmhousedecor",
+      "#whitebedding",
+      "#bedroomideas",
+      "#budgetdecor"
+    ],
+    "hook": "Farmhouse bed for $27.99? The duvet cover beats the quilt."
   }
 ]

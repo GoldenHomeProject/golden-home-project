@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-15T05:59:45.631094Z",
+  "date": "2026-12-15",
+  "seq": 902,
+  "source": "repurpose",
+  "hook": "Queen bed, fully layered for winter, under $50: $48.46 total.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Bare bed with a bare comforter, text overlay of the budget",
+      "on_screen_text": "Budget: under $50",
+      "voiceover": "Can you layer a whole queen bed for winter for under $50? I was skeptical."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Folded Bedsure sheet set placed on the mattress",
+      "on_screen_text": "Sheets $16.49",
+      "voiceover": "Start with the base: Bedsure 4-piece sheets, $16.49."
+    },
+    {
+      "n": 3,
+      "duration_sec": 3,
+      "visual_prompt": "Grey fleece blanket being spread across the sheets",
+      "on_screen_text": "Fleece $19.98",
+      "voiceover": "Add the fleece blanket for warmth, $19.98."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Four pillows with new covers lined up against the headboard",
+      "on_screen_text": "Pillow covers $11.99",
+      "voiceover": "Then four pillow covers, $11.99, so the bed looks styled."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "Calculator screen adding 16.49 + 19.98 + 11.99",
+      "on_screen_text": "= $48.46",
+      "voiceover": "That adds up to $48.46. Warm, layered and styled."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Wide shot of the finished bed in evening light",
+      "on_screen_text": "Add a $27.98 quilt for the top look",
+      "voiceover": "The $27.98 quilt goes on top if you want the finishing layer."
+    },
+    {
+      "n": 7,
+      "duration_sec": 3,
+      "visual_prompt": "Link-in-bio graphic",
+      "on_screen_text": "Every link on the blog",
+      "voiceover": "Every piece is linked in the blog post. Link in bio."
+    }
+  ],
+  "caption": "Sheets $16.49 + fleece $19.98 + pillow covers $11.99 = $48.46. That's a warm, layered queen bed for under $50. The quilt is optional at $27.98. Details are on the blog, and the link is in my bio. Affiliate links in use.",
+  "hashtags": [
+    "#budgetbedroom",
+    "#queenbedding",
+    "#winterhomedecor",
+    "#bedroommakeover",
+    "#cheaphomedecor",
+    "#layeredbedding"
+  ]
+}
