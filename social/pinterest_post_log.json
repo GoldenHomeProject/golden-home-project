@@ -5001,6 +5001,18 @@
         "Home Decor Crate",
         "Home Organization Ideas"
       ]
+    },
+    {
+      "ts": "2026-12-15T14:42:11Z",
+      "action": "pin_published",
+      "pin_id": "checklist-2026-12-15",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B08SBYPF14?tag=ghpbrandb-20&ascsubtag=pinterest_cl_brandB",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Bedroom"
+      ]
     }
   ]
 }

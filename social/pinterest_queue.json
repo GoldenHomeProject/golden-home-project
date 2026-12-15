@@ -13711,10 +13711,11 @@
     "image_path": "social/pinterest/checklist-2026-12-15.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-15.png",
     "queued_at": "2026-12-15T11:20:08.838922Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "checklist",
     "variant": "B",
-    "guide": "a bedroom that sleeps darker and warmer"
+    "guide": "a bedroom that sleeps darker and warmer",
+    "posted_at": "2026-12-15T14:42:12Z"
   }
 ]
