@@ -110,11 +110,32 @@ jobs:
                   print(f"Pruned {len(queue) - len(pruned)} already-posted entries from queue.")
                   queue = pruned
 
-              # READY = has image_url OR image_urls AND not awaiting_video
+              # Media must be LIVE before Meta fetches it (2026-12-15). Pages only stages
+              # media that pending posts need, and on-hold reels are no longer staged; a reel
+              # released from hold 404s until the next site deploy. Meta fails a 404 with a
+              # bare status_code: ERROR, so skip such an entry today (it stays queued and
+              # posts after the next deploy) instead of burning the day's slot.
+              _live_cache = {}
+              def _live(q):
+                  urls = [q.get("image_url")] + list(q.get("image_urls") or [])
+                  for u in urls:
+                      if not (isinstance(u, str) and u.startswith("https://goldenhomeproject.com/")):
+                          continue
+                      if u not in _live_cache:
+                          try:
+                              _live_cache[u] = requests.head(u, allow_redirects=True, timeout=15).status_code == 200
+                          except requests.RequestException:
+                              _live_cache[u] = False
+                      if not _live_cache[u]:
+                          print(f"Skipping {q.get('name', q.get('id'))}: not live yet -> {u}")
+                          return False
+                  return True
+
+              # READY = has image_url OR image_urls AND not awaiting_video AND media is live
               ready_idx = next(
                   (i for i, q in enumerate(queue)
                    if q.get("status", "ready") == "ready" and
-                      (q.get("image_url") or q.get("image_urls"))),
+                      (q.get("image_url") or q.get("image_urls")) and _live(q)),
                   None,
               )
               # Carousels every other day (2026-12-01). The daily product posts are inserted
@@ -127,6 +148,7 @@ jobs:
                           if q.get("status", "ready") == "ready" and q.get("image_urls")
                           and q.get("media_type") == "CAROUSEL_ALBUM"
                           and str(q.get("queued_at", ""))[:10] >= datetime.fromordinal(_cut).strftime("%Y-%m-%d")]
+                  _car = [i for i in _car if _live(queue[i])]
                   if _car:
                       ready_idx = _car[-1]          # newest fresh carousel
                       print(f"Carousel day: posting {queue[ready_idx].get('id')}")

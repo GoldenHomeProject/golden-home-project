@@ -115,7 +115,10 @@ jobs:
           SITE_URL = "https://goldenhomeproject.com/"
           cutoff = date.today() - timedelta(days=RECENT_DAYS)
           site = Path("_site")
-          datepat = re.compile(r"(20\d{2})-(\d{2})-(\d{2})")
+          # Dashes optional (2026-12-15): evening renders are named motion-20261202-<asin>.mp4
+          # and canva-20261202-<asin>.mp4. The dashed-only pattern read them as UNDATED, and
+          # undated files are always staged, so they piled up forever (58 MB by mid-Dec).
+          datepat = re.compile(r"(?<!\d)(20\d{2})-?(\d{2})-?(\d{2})(?!\d)")
 
           # ---- what do unposted queue entries still point at? ----------------------
           referenced, pending, unreadable = set(), 0, []
@@ -140,6 +143,13 @@ jobs:
                   # pins. Counting them as pending kept ~180 old videos/carousels staged and
                   # pushed _site past the 900 MB guard on 2026-10-06.
                   if str(it.get("status", "")).startswith("superseded") or it.get("blocked"):
+                      continue
+                  # On-hold reels (hold_untrending_reels.py: product off today's best-seller
+                  # chart) do not post while held. 70 of them kept 410 MB staged and pushed
+                  # _site to 908 MB on 2026-12-15, blocking every deploy. A released reel is
+                  # staged by the next deploy, and the IG poster skips any entry whose media
+                  # is not live yet, so nothing posts against a 404.
+                  if it.get("status") == "held_not_trending":
                       continue
                   pending += 1
                   cand = [it.get("video_url"), it.get("image_url")]
