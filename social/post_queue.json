@@ -12598,7 +12598,8 @@
     "asin": "B0CRMWHW47",
     "keyword": "STATE",
     "queued_at": "2026-12-12T00:02:43.066309Z",
-    "source": "carousel_generator"
+    "source": "carousel_generator",
+    "status": "held_not_trending"
   },
   {
     "name": "reel_2026-12-12_001",
