@@ -4975,6 +4975,19 @@
       "ui": "new",
       "amazon_tag": false,
       "topics": []
+    },
+    {
+      "ts": "2026-12-15T02:19:20Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-10-B08JHCVHTY",
+      "board": "Amazon Home Finds",
+      "link": "https://www.amazon.com/dp/B08JHCVHTY?tag=ghpbrandb-20&ascsubtag=pinterest_brandB",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "Home Office",
+        "Home Security"
+      ]
     }
   ]
 }
