@@ -12761,10 +12761,10 @@
   },
   {
     "name": "reel_repurpose_2026-12-15_902",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-15-902.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-902.mp4",
     "caption": "Sheets $16.49 + fleece $19.98 + pillow covers $11.99 = $48.46. That's a warm, layered queen bed for under $50. The quilt is optional at $27.98. Details are on the blog, and the link is in my bio. Affiliate links in use.",
     "hashtags": [
       "#budgetbedroom",
@@ -12774,7 +12774,8 @@
       "#cheaphomedecor",
       "#layeredbedding"
     ],
-    "hook": "Queen bed, fully layered for winter, under $50: $48.46 total."
+    "hook": "Queen bed, fully layered for winter, under $50: $48.46 total.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-902.mp4"
   },
   {
     "name": "reel_repurpose_2026-12-15_903",
@@ -12812,10 +12813,10 @@
   },
   {
     "name": "reel_repurpose_2026-12-15_905",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-15-905.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-905.mp4",
     "caption": "If your goal is white, textured and substantial, the $27.99 duvet cover is a closer match than a quilt. You do need an insert, so budget for that. Both routes are on the blog, and the link is in my bio. Affiliate links in use.",
     "hashtags": [
       "#farmhousebedroom",
@@ -12825,6 +12826,7 @@
       "#bedroomideas",
       "#budgetdecor"
     ],
-    "hook": "Farmhouse bed for $27.99? The duvet cover beats the quilt."
+    "hook": "Farmhouse bed for $27.99? The duvet cover beats the quilt.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-905.mp4"
   }
 ]
