@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-14 (Affiliate Optimizer 10am)
+# Last updated: 2026-12-15 (Email Monitor 8am)
 # ============================================================
 
 ---
@@ -7671,3 +7671,41 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 - **Christmas candle set** ($18-24, quickship 1-2 day Prime, last-minute gift + home atmosphere, 6-day window) — goldenhomep0a-20
 - **Dreame robot vac** ($200-800, Impact.com 5%+, Dec 20-22 cutoff, #1 Christmas gift) — ZERO LINKS BUILT
 - **Smartwings window shades** (varies, Impact.com 8%/12% Christmas sale, ON-NICHE window treatment content) — verify enrollment
+
+---
+
+## December 2026 Email & Metrics Updates — Dec 15 (Email Monitor 8am ET)
+
+### Gmail scan: in:inbox newer_than:2d → 5 threads (3 new, 2 previously logged)
+
+**Previously logged (no action):**
+- thread 1a273870193c8dc6 — Smartwings Christmas Sale (Impact.com) → logged Dec 14 Email Monitor
+- thread 1a2713a55c88955a — KY new hire verification code → logged Dec 14 Email Monitor
+
+**NEW thread 1 — Google Analytics performance report (Dec 14, 19:05 UTC)**
+- Sender: analytics-noreply@google.com
+- Subject: "Your Google Analytics performance report is in for November 17th - December 14th"
+- Metrics (Nov 17 – Dec 14, 2026): Active Users 462 (+507.89%), New Users 461 (+514.67%), Avg Engagement Time 2s (-55.34%), Events 1,499 (+483.27%)
+- Top pages (views): Homepage (112, 96.43% bounce), Kitchen Gadgets (24), Home Organization (23), Storage Bins (23), Shop Our Finds (19), Seasonal Decor (16)
+- Action: No reply needed. Website traffic growing +507%. Avg engagement 2s = critically low, consistent with 5xx errors causing immediate exits. IAN: website 5xx fix = max urgency to capture Christmas traffic spike.
+
+**NEW thread 2 — WindGroove × Golden Home Project | AirFi One Collaboration (Dec 14, 18:19 UTC)**
+- Sender: windgroovecollabs@net.noxinfluencer.com (Vivian, WindGroove Team)
+- Subject: "WindGroove × Golden Home Project | AirFi One Collaboration"
+- Content: "Home technology brand" — AirFi One "world's first Hi-Fi Ceiling Vibe System" ($699, Kickstarter $311K). Mass outreach via NoxInfluencer platform (Invite Id#263093519).
+- Classification: NOT GHP — smart home tech/audio. SCOPE GUARD: if unsure = NOT GHP. No reply sent.
+- Action: No reply. Logged for Marketing/Ian.
+
+**NEW thread 3 — Impact.com Updates Digest (Dec 14, 14:08 UTC)**
+- Sender: notifications@app.impact.com
+- Content: New campaigns on marketplace Dec 10-11: Fleek Vintage Wholesale, Yarbo (lawn robot), Fleet, MTEL CH, Trafalgar (travel), Flashforge (3D printing), MasterClass (education), BEBIRD (ear care). Most OFF-NICHE.
+- Action: No reply. IAN: check Impact.com for Fleek Vintage Wholesale and Yarbo as potentially on-niche.
+
+### FOR MARKETING DEPT / IAN — not GHP (Dec 15 Email Monitor)
+- windgroovecollabs@net.noxinfluencer.com | "WindGroove × Golden Home Project | AirFi One Collaboration" (thread 1a275c7e19cdeeef, Dec 14 18:19 UTC) — Smart home tech (Hi-Fi Ceiling Vibe System, $699, Kickstarter $311K). NOT GHP. Mass outreach via NoxInfluencer. No reply sent.
+
+### Website Performance Update (from Google Analytics, Nov 17 – Dec 14, 2026)
+- Active Users: 462 (+507.89%) | New Users: 461 (+514.67%)
+- Avg Engagement Time: 2s (-55.34%) — CRITICAL: consistent with 5xx errors causing immediate exits; IAN website fix = highest-priority action to convert traffic spike into revenue
+- Events: 1,499 (+483.27%)
+- Top page: Homepage (112 views, 96.43% bounce rate)
