@@ -13460,7 +13460,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-14-B0D9XCG47S-gift.png",
     "queued_at": "2026-12-14T11:11:39.211294Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "burrito tortilla throw blanket white ele",
@@ -13468,7 +13468,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "editorial",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-15T02:17:50Z"
   },
   {
     "id": "pin-2026-12-14-B09V7Z4TJG",
