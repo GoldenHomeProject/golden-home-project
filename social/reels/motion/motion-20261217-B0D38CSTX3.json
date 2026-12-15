@@ -1,0 +1,28 @@
+{
+ "format": "motion_showcase",
+ "hook": "Fruit Flies Everywhere?",
+ "items": [
+  {
+   "asin": "B0D38CSTX3",
+   "name": "UV Light Fruit Fly Trap",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AndrewNeural",
+  "source": "ltx+action",
+  "shots": [
+   "pull_back",
+   "wan"
+  ],
+  "music": "lovely_piano_song.mp3"
+ },
+ "voiceover": "Fruit Flies Everywhere? a UV light fruit fly and gnat trap, under $20. The link is on our profile.",
+ "chart": {
+  "category": "Home",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "BugMD No Buzz Zone Fruit Fly Trap for Indoors with UV Light | Plug in Gnat Catcher and Mosquito Killer for House, Honey Scent Bait | 1 Device + 1 Refill"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
