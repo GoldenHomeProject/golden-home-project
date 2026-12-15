@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-15 (Email Monitor 8am)
+# Last updated: 2026-12-15 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -7709,3 +7709,78 @@ Pattern: "deal" and "roundup" framing underperform the single-object myth-bustin
 - Avg Engagement Time: 2s (-55.34%) — CRITICAL: consistent with 5xx errors causing immediate exits; IAN website fix = highest-priority action to convert traffic spike into revenue
 - Events: 1,499 (+483.27%)
 - Top page: Homepage (112 views, 96.43% bounce rate)
+
+---
+
+## December 2026 Affiliate Updates — Dec 15 (Affiliate Optimizer 10am ET)
+
+### Gmail scan: in:inbox newer_than:1d → 3 threads (all previously logged)
+- thread 1a275f1bae0bd0fc — Google Analytics performance report → logged Dec 15 Email Monitor 8am
+- thread 1a275c7e19cdeeef — WindGroove × GHP (NOT GHP) → logged Dec 15 Email Monitor 8am
+- thread 1a274e280a0f4b99 — Impact.com Updates Digest → read in full today; contents logged below
+- **0 new affiliate or brand emails since Email Monitor 8am.** Cold outreach PAUSED per Ian Sep 3 directive. No inbound on-niche GHP partnership emails. 0 emails sent.
+
+### Impact.com Digest Review (Dec 14 digest, read in full Dec 15)
+New marketplace campaigns Dec 10–11: Fleek Vintage Wholesale, Yarbo (lawn robot), Fleet, MTEL CH, Trafalgar (travel tours), Flashforge (3D printing), MasterClass (education), BEBIRD (ear care device).
+- Fleek Vintage Wholesale — vintage/wholesale clothing, OFF-NICHE. No action.
+- Yarbo — autonomous lawn robot/garden equipment. Borderline outdoor/garden. LOW priority vs active programs. IAN: evaluate via Impact.com dashboard if interested in outdoor niche.
+- All others — clearly OFF-NICHE (travel, 3D printing, education, ear care). No action.
+- No GHP home/decor niche programs in this digest. No new programs to join today.
+
+### Platform Status (Christmas 10 days / ~5 effective shipping days to Dec 20-22 cutoff)
+
+**Amazon Associates (goldenhomep0a-20 — ONLY active tag):**
+- **🚨🚨🚨 AUDIBLE $20 EXPIRES TODAY DEC 15 — FINAL HOURS.** Associates Central → Subscription Programs → Audible bounty link → add to ANY existing video description NOW. After today, Audible bounty drops to standard rate. This is the absolute last call.
+- Merch on Demand +3%: CLOSED Dec 12. No longer actionable.
+- Creator Connections: bonus stacking active — IAN: Associates Central → Promotions tab.
+- Prime $12/signup through Dec 31 (ongoing). Subscribe & Save $0.25/signup ongoing.
+- Christmas peak = maximum purchase conversion window for all Amazon product links.
+
+**Impact.com:**
+- Mamma Mia 24-30%: **DAY 101 UNBREAKABLE** — $13.23/sale. Christmas week = single highest purchase-intent window of year. ZERO dedicated content in 101 days.
+- Syruvia 20%: **DAY 48 ZERO LINKS** — **~$278.40 total forfeited** ($5.80/day). Christmas gifting peak: bamboo drawer dividers, rice dispenser, candle warmer — all natural kitchen gift angles, all zero-scripted.
+- Dreame 5%+: **DAY 28 ZERO TRACKING LINKS** — $200-800 AOV. Dec 20-22 shipping cutoff = **~5 effective days = WINDOW CRITICALLY CLOSING TODAY.** Robot vacuums are the #1 Christmas tech gift. ONE tracking link in any existing content = $10-40/sale captured.
+- Smartwings 8%/12%: Christmas sale active (8% off sitewide / 12% off $1,500+) — ON-NICHE window treatments — IAN: verify enrollment + build tracking links on Impact.com dashboard.
+- Best Choice Products 15%: 1-click pre-approved, unactioned since April 2026.
+- Promeed 12%: corrected email amelia.avery@promeed.com (Dec 10) — no reply yet. Also via Awin portal (Advertiser 100833).
+- Pit Boss: closing Dec 30 — audit GHP content for stray links before expiry.
+
+**CJ Affiliate:**
+- AliExpress (CID 7711902): **DAY 79/90 — 11 days to Dec 30 PERMANENT EXPIRY.** Any single CJ commission reactivates for 90 more days. Content Engine: embed AliExpress CJ links in scripts.
+
+**Awin:**
+- Rewarx 50%: **DAY 88 IAN-BLOCKED** — highest commission in entire portfolio (Advertiser 129153). Awin browser login required.
+- Homary up to $96/sale: **DAY 75 IAN-BLOCKED** — highest absolute dollar/sale (merchant 91447). Awin express signup + email affiliate ID to Lauren.
+- Promeed Advertiser 100833: 12% CPA silk pillowcase — IAN reply via ui.awin.com portal.
+- Tribesigns / SimpleProject / OKUN / CozySpiritStudio — all pending IAN browser accept.
+
+### High-AOV Opportunity Scan — Christmas 2026 Final Window
+
+| Product | AOV | Commission | $/sale | Status | Days Remaining |
+|---|---|---|---|---|---|
+| Dreame robot vac | $200-800 | 5%+ | $10-40 | Impact ACTIVE, ZERO links | **~5 days to shipping cutoff** |
+| Homary furniture | $800+ | 12% | up to $96 | Awin IAN-BLOCKED | — |
+| Mamma Mia couch cover | ~$47-54 | 24-30% | $13.23 | Impact ACTIVE, ZERO content | 101 days missed, Christmas peak NOW |
+| Rewarx | varies | 50% | varies | Awin IAN-BLOCKED | 88 days missed |
+| Syruvia products | ~$29 | 20% | $5.80 | Impact ACTIVE, ZERO links | $278.40 forfeited |
+| Audible bounty | — | $20/signup | $20 | EXPIRES TODAY DEC 15 | **FINAL HOURS** |
+| Smartwings shades | varies | 8-12% | varies | Impact, Christmas sale | Active window |
+| Amazon products | $20-150 | 3-8% | $1-12 | ACTIVE | Christmas peak |
+| CJ AliExpress | varies | 9% | varies | Dormant DAY 79/90 | 11 days to permanent expiry |
+
+### IAN Priority Action List (Dec 15 Affiliate Optimizer — Christmas 10 days)
+
+1. 🚨🚨🚨 **AUDIBLE $20 TODAY ONLY**: Associates Central → Subscription Programs → Audible bounty link (goldenhomep0a-20) → paste into ANY video description before EOD Dec 15. This expires TONIGHT.
+2. 🚨🚨🚨 **DREAME Impact tracking links**: Impact.com → Dreame program → build 1 deep link → embed anywhere (video description, links.html, bio). DAY 28, $200-800 AOV, ~5 effective shipping days. ONE link = $10-40/sale during peak Christmas week.
+3. 🚨🚨🚨 **MAMMA MIA DAY 101**: Content Engine → Mamma Mia couch cover Reel NOW. After-first hook = confirmed 6,037-view average. $13.23/sale. Christmas = highest purchase-intent week of year. 101 days zero content = extraordinary missed revenue.
+4. 🚨🚨 **SYRUVIA DAY 48 ~$278.40 FORFEITED**: Impact.com → Syruvia → build 1 tracking link. Kitchen gift content (bamboo drawer dividers/rice dispenser/candle warmer) = Christmas impulse-buy angle. $5.80/day ongoing loss.
+5. 🚨🚨 **REWARX 50% DAY 88**: Awin browser dashboard → accept Advertiser 129153 → email Julian at studio@rewarx.com for Golden10 promo code. 50% = highest commission in portfolio, 88 days blocked.
+6. 🚨 **CJ ALIEXPRESS 11 DAYS TO DEC 30 PERMANENT EXPIRY**: ONE commission before Dec 30 = 90-day reactivation. Embed ANY AliExpress CJ link in any script this week.
+7. 🚨 **PROMEED AWIN**: ui.awin.com → Advertiser 100833 → reply to Amelia's silk pillowcase 12% offer. 20% Christmas code available.
+8. 🚨 **SMARTWINGS**: Impact.com → verify Smartwings enrollment → build tracking links. 8%/12% Christmas sale active NOW.
+9. 🚨 **FIX goldenhomeproject.com 5xx ERRORS**: 462 active users (+507%) confirmed in GA — but 2s avg engagement = 5xx errors killing ALL sessions. Website fix = convert traffic spike into affiliate clicks.
+10. **BEST CHOICE PRODUCTS 15%**: Impact.com → 1-click accept (pre-approved since April). Literally one click.
+
+### LESSONS LEARNED (Dec 15)
+- Impact.com weekly digest now confirmed as generic marketplace blast (8 new campaigns Dec 10-11, all off-niche). Future digests: scan for GHP home/decor brands, skip the rest.
+- Audible $20 bounty expiry (Dec 15) = zero content produced to capture it. Next bounty opportunity: watch Associates Central → Promotions for new Audible/Prime Video/Subscribe & Save rates post-Jan 1, 2027.
