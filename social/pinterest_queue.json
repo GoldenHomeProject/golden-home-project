@@ -13594,5 +13594,37 @@
   "link": "https://goldenhomeproject.com/blog/posts/best-home-decor-finds.html?v=B",
   "format": "collage",
   "variant": "B"
+ },
+ {
+  "id": "gift_guide-2026-12-15",
+  "asin": "B0DZFGTCLR",
+  "board": "Gifts Under $25 for the Home",
+  "title": "Last-Minute Hostess Gifts Under $20",
+  "description": "Last-Minute Hostess Gifts Under $20: Candle Warmer Lamp, Faux Fur Throw Blanket, Shower Steamers, Satin Pillowcase, Body Mist, Scented Candle. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery. Order by mid-December for the best chance of Christmas delivery. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://goldenhomeproject.com/blog/posts/hostess-gifts-under-20.html?v=A",
+  "image_path": "social/pinterest/gift_guide-2026-12-15.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-12-15.png",
+  "queued_at": "2026-12-15T11:20:02.829905Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "gift_guide",
+  "variant": "A",
+  "guide": "hostess-gifts-under-20"
+ },
+ {
+  "id": "checklist-2026-12-15",
+  "asin": "B08SBYPF14",
+  "board": "Bedroom Storage & Bedding",
+  "title": "Bedroom Checklist: Block Light and Trap Warmth for Better Sleep",
+  "description": "Checklist for a Darker, Warmer Bedroom: Hang blackout curtains across the entire window frame; Seal gaps under doors with a draft stopper; Switch to warm-toned, dimmable bulbs for evening light; Cover or dim any standby lights on electronics; Layer a thick duvet with a flannel or fleece sheet; Close blinds and curtains together for extra light blocking. Order by mid-December for the best chance of Christmas delivery. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extr",
+  "link": "https://www.amazon.com/dp/B08SBYPF14?tag=ghpbrandb-20&ascsubtag=pinterest_cl_brandB",
+  "image_path": "social/pinterest/checklist-2026-12-15.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-15.png",
+  "queued_at": "2026-12-15T11:20:08.838922Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "checklist",
+  "variant": "B",
+  "guide": "a bedroom that sleeps darker and warmer"
  }
 ]
