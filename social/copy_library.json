@@ -8117,6 +8117,147 @@
         ],
         "reel_format": "mistake"
       }
+    ],
+    "TOSY": [
+      {
+        "hook_category": "question",
+        "hook": "Why does your fidget toy never change shape?",
+        "beat1": "A lot of desk toys do one thing and then get boring fast. You twist it twice, the novelty's gone, and it ends up in a drawer. The ones that stick around are the ones that keep surprising your hands.",
+        "turn": "This pyramid breaks apart into twelve magnetic pieces that snap into a different shape each time, and it glows under the UV flashlight that comes with it. It holds 4.5 stars across over ten thousand reviews.",
+        "result": "It's a toy that can sit on a desk or nightstand and still get picked up weeks later, for under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands picking up a small silver pyramid-shaped puzzle off a cluttered desk under warm lamp light",
+            "on_screen_text": "Why it never changes shape",
+            "voiceover": "Why does your fidget toy never change shape?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands twisting and folding a metallic puzzle cube on a desk, same angle repeated, slightly bored body language",
+            "on_screen_text": "Same shape, every time",
+            "voiceover": "Most desk toys get boring after a few twists."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands pulling the pyramid apart into separate magnetic pieces in a dim room, a small UV flashlight beam making the pieces glow faint blue",
+            "on_screen_text": "Twelve pieces, under UV light",
+            "voiceover": "This one splits into twelve magnetic pieces and glows under its own UV flashlight."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "The same pieces reassembled into a completely different glowing shape resting on a dark desk at night",
+            "on_screen_text": "4.5 stars, 10,000+ reviews",
+            "voiceover": "It's rated 4.5 stars across over ten thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand setting the glowing reshaped puzzle on a nightstand beside a dim lamp, room mostly dark",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your desk could use something that keeps surprising your hands, comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "SCRUNCHIES": [
+      {
+        "hook_category": "confrontation",
+        "hook": "Everyone blames their hair. It's the hair tie.",
+        "beat1": "Most ponytail holders are thin elastic or rubber, and they grip onto hair strands instead of sliding over them. That grip is what leaves the little dent at the base of a ponytail and pulls at strands every time it goes on or comes off.",
+        "turn": "Kitsch's satin scrunchies are built to glide over hair instead of gripping it, which is the whole idea behind calling them no-damage. They sit around 4.6 stars across roughly 3,100 reviews.",
+        "result": "Less snagging, fewer dents at the base of the ponytail, and a six-pack in eucalyptus for under $10.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a woman at a bathroom mirror removing a thin elastic hair tie, a visible crease left in her hair near the ponytail base",
+            "on_screen_text": "It's the hair tie, not you",
+            "voiceover": "Everyone blames their hair. It's the hair tie."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Macro shot of a thin rubber hair elastic twisted tightly around strands of hair, fibers caught and pulling",
+            "on_screen_text": "Thin ties grip and snag",
+            "voiceover": "Regular elastics grip onto strands instead of sliding over them, and that's what pulls and leaves a dent every time you take one out."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand sliding a soft satin scrunchie smoothly over a ponytail, fabric gliding without catching on hair",
+            "on_screen_text": "Satin glides instead of gripping",
+            "voiceover": "These satin scrunchies are made to glide over hair instead of grabbing it, which is the whole point behind calling them no-damage."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Six soft eucalyptus-green satin scrunchies laid out neatly on a bedroom dresser next to a hairbrush",
+            "on_screen_text": "4.6 stars, about 3,100 reviews",
+            "voiceover": "They're sitting around four point six stars from about three thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Woman checking her finished ponytail in a mirror, satin scrunchie visible, smiling slightly as she turns her head",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Less pulling, less dent at the base, six in the pack for under ten dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "HOTDOT": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop tossing disposable hand warmers after one use.",
+        "beat1": "Disposable hand warmers heat up once, cool off faster than the day does, and go straight in the trash after a single cold walk, game, or hike. There's no way to tell how hot they'll actually get, or when they'll quit on you.",
+        "turn": "Hotdot's rechargeable hand warmers trade that disposable cycle for a recharge, with four heat levels and an LED display showing temperature and battery. They're rated 4.5 stars by close to eight thousand reviewers.",
+        "result": "For something you recharge and reuse all winter instead of throwing away, it comes in under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Photo of bare hands outdoors in cold weather, breath visible, holding a spent disposable hand warmer packet.",
+            "on_screen_text": "Stop tossing them out",
+            "voiceover": "Stop tossing disposable hand warmers after one use."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up photo of hands outdoors dropping a used disposable hand warmer packet into a trash can near a trailhead or stadium entrance.",
+            "on_screen_text": "They go cold too fast",
+            "voiceover": "Disposable warmers cool off long before you're done being outside."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Photo of hands shaking an unopened hand warmer packet outdoors, breath visible in the cold air.",
+            "on_screen_text": "No way to know the heat",
+            "voiceover": "You can't tell how hot one will get, or when it'll quit on you."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Photo of hands holding a small rechargeable hand warmer device outdoors, LED display visible showing temperature and battery level.",
+            "on_screen_text": "No display, no control",
+            "voiceover": "Hotdot's rechargeable hand warmers show temperature and battery right on an LED display, with four heat levels to choose from."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Photo of gloved and bare hands cupped together outdoors, warming up in soft winter light.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "These recharge instead of running out, so you're not buying packets every winter. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
     ]
   },
   "hashtag_pools": {
