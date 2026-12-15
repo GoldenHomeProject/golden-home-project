@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-15",
+  "category": "Home",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-home-organization-products.html",
+  "picks": [
+    {
+      "asin": "B00FXNAAW2",
+      "name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers",
+      "price": "$19.99",
+      "rating": 4.8,
+      "reviews": 241152,
+      "rank": 4
+    },
+    {
+      "asin": "B076ZRRFD4",
+      "name": "Command Clear Indoor Mini Light Clips Value Pack",
+      "price": "$11.90",
+      "rating": 4.4,
+      "reviews": 59657,
+      "rank": 9
+    },
+    {
+      "asin": "B08C7YS3YW",
+      "name": "Frost Buddy Universal Buddy Insulated Can Cooler",
+      "price": "$27.99",
+      "rating": 4.7,
+      "reviews": 12380,
+      "rank": 10
+    },
+    {
+      "asin": "B079M8FPTW",
+      "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free",
+      "price": "$24.99",
+      "rating": 4.7,
+      "reviews": 19147,
+      "rank": 19
+    },
+    {
+      "asin": "B0BLSCY6PR",
+      "name": "EUDELE Adhesive Shower Caddy",
+      "price": "$17.99",
+      "rating": 4.4,
+      "reviews": 53151,
+      "rank": 22
+    },
+    {
+      "asin": "B0B7JGC67R",
+      "name": "Lifewit 80L Large Laundry Baskets",
+      "price": "$11.98",
+      "rating": 4.4,
+      "reviews": 39569,
+      "rank": 31
+    }
+  ]
+}
