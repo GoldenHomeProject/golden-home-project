@@ -12744,10 +12744,10 @@
   },
   {
     "name": "reel_repurpose_2026-12-15_901",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-15-901.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-901.mp4",
     "caption": "A $19.98 blanket with 179,574 reviews is a lot of data. I put it under a decorative quilt, and it's the piece that fixed the cold. The full layering plan is on the blog, and the link is in my bio. Affiliate links may earn me a small commission at no cost to you.",
     "hashtags": [
       "#winterbedroom",
@@ -12757,7 +12757,8 @@
       "#cozybedding",
       "#amazonhomefinds"
     ],
-    "hook": "I doubted a $19.98 fleece blanket. 179,574 reviews changed my mind."
+    "hook": "I doubted a $19.98 fleece blanket. 179,574 reviews changed my mind.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-901.mp4"
   },
   {
     "name": "reel_repurpose_2026-12-15_902",
