@@ -24,6 +24,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from content_quality_gate import fabrication_match
+import trend_gate   # one "current" test for every channel (Ian, 2026-12-15)
 
 # ── Paths (relative to repo root in GitHub Actions checkout)
 REPO_ROOT   = Path(__file__).parent.parent
@@ -61,6 +62,11 @@ def pick_v2_entry(date_str, slot="noon"):
             continue
         if e.get("deal_asins") and not deals_still_live(e["deal_asins"]):
             print(f"  [v2] {e['video_file']}: a deal price is no longer down - skipping")
+            continue
+        # Scheduled days ahead; the product must still be selling on the day it posts.
+        ok, why = trend_gate.is_current(e)
+        if not ok:
+            print(f"  [v2] {e['video_file']}: not current ({why}) - skipping")
             continue
         return dict(e, date=date_str)
     return None
@@ -191,8 +197,9 @@ def pick_dynamic_entry(date_str, lookback_days=7):
             print(f"  [dynamic] {script_path.name} has no amazon_asin — skipping")
             continue
         # Only products selling NOW (Ian, 2026-11-04: "only post trending ones").
-        if _ON_CHART and asin not in _ON_CHART:
-            print(f"  [dynamic] {script_path.name} {asin} not on today's chart - skipping")
+        ok, why = trend_gate.is_current({"asin": asin, "date": script_day})
+        if not ok:
+            print(f"  [dynamic] {script_path.name} not current ({why}) - skipping")
             continue
         title = (data.get("hook") or data.get("title") or "").strip().rstrip(".")
         if not title:

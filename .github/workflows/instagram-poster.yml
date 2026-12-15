@@ -131,13 +131,26 @@ jobs:
                           return False
                   return True
 
-              # READY = has image_url OR image_urls AND not awaiting_video AND media is live
-              ready_idx = next(
-                  (i for i, q in enumerate(queue)
-                   if q.get("status", "ready") == "ready" and
-                      (q.get("image_url") or q.get("image_urls")) and _live(q)),
-                  None,
-              )
+              # READY = has media, status ready, CURRENT (product selling now, made within
+              # 14 days: automation/trend_gate.py, the same test every channel uses since
+              # Ian's 2026-12-15 "only current trending content, all channels"), and live.
+              # Newest first: queue position was oldest-first, so a 359-entry backlog meant
+              # the freshest, most-trending post waited behind months-old ones.
+              sys.path.insert(0, "automation")
+              import trend_gate
+              print(f"Trend gate: {trend_gate.chart_status()}")
+              _cands = []
+              for i, q in enumerate(queue):
+                  if q.get("status", "ready") != "ready" or not (q.get("image_url") or q.get("image_urls")):
+                      continue
+                  ok, why = trend_gate.is_current(q)
+                  if not ok:
+                      print(f"Not current, skipped: {q.get('name', q.get('id'))} ({why})")
+                      continue
+                  _cands.append(i)
+              _made = lambda i: str(trend_gate.entry_date(queue[i]) or "")
+              _cands.sort(key=_made, reverse=True)
+              ready_idx = next((i for i in _cands if _live(queue[i])), None)
               # Carousels every other day (2026-12-01). The daily product posts are inserted
               # at the FRONT and carousels are appended at the back, so with one post a day
               # a carousel never reached the slot: 0 posted since 2026-11-15.
@@ -148,7 +161,7 @@ jobs:
                           if q.get("status", "ready") == "ready" and q.get("image_urls")
                           and q.get("media_type") == "CAROUSEL_ALBUM"
                           and str(q.get("queued_at", ""))[:10] >= datetime.fromordinal(_cut).strftime("%Y-%m-%d")]
-                  _car = [i for i in _car if _live(queue[i])]
+                  _car = [i for i in _car if i in _cands and _live(queue[i])]
                   if _car:
                       ready_idx = _car[-1]          # newest fresh carousel
                       print(f"Carousel day: posting {queue[ready_idx].get('id')}")

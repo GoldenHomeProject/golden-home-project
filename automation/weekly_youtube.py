@@ -27,6 +27,7 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 from brand import CREAM, GOLD, INK, MUTED, font  # noqa: E402
+import trend_gate  # noqa: E402  one "current" test for every channel (2026-12-15)
 
 LOGS = ROOT / "automation" / "logs"
 REELS = ROOT / "social" / "reels"
@@ -69,6 +70,9 @@ def week_items(days: int = 7, max_items: int = 8) -> list[dict]:
         asin, video = aff.get("amazon_asin"), REELS / str(d.get("video") or "")
         key = " ".join(short_name(aff.get("primary_product") or "").lower().split()[-2:])
         if not asin or asin in seen or key in seen or not video.is_file():
+            continue
+        # The weekly video's links are the clickable ones: only products still selling.
+        if not trend_gate.is_current({"asin": asin, "date": d["date"]})[0]:
             continue
         seen.update({asin, key})                      # one fitted sheet a week, not two
         out.append({"date": d["date"], "asin": asin, "video": video, "short": d.get("youtube"),

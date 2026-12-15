@@ -669,6 +669,14 @@ def main() -> int:
                and (p.get("format") in ("collage", "reel_v2") or p.get("asin") not in _recent_asins)
                # v2 reel pins (Ian-approved 2026-11-07) go out on their reel's day, not before
                and str(p.get("not_before") or "") <= dt.datetime.now().strftime("%Y-%m-%d")]
+    # Only CURRENT content posts (Ian, 2026-12-15, all channels). Trending used to be a
+    # sort band below, so once trending pins ran out the rest of the queue posted anyway.
+    import trend_gate
+    _stale = [p for p in pending if not trend_gate.is_current(p)[0]]
+    if _stale:
+        print(f"[pinterest] {len(_stale)} pending pin(s) not current today - held back "
+              f"({trend_gate.chart_status()})")
+        pending = [p for p in pending if p not in _stale]
     # Order by expected value, not by age.
     #   0. price drops    — highest buyer intent, and the freshest thing we know
     #   1. proven themes  — bathroom/bedroom textiles, the only products that have ever
