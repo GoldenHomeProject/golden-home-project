@@ -12951,10 +12951,10 @@
   },
   {
     "name": "reel_2026-12-16_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-16-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-16-002.mp4",
     "caption": "Everyone blames their hair. It's the hair tie.\n\nMost ponytail holders are thin elastic or rubber, and they grip onto hair strands instead of sliding over them. That grip is what leaves the little dent at the base of a ponytail and pulls at strands every time it goes on or comes off.\n\nKitsch's satin scrunchies are built to glide over hair instead of gripping it, which is the whole idea behind calling them no-damage. They sit around 4.6 stars across roughly 3,100 reviews.\n\nLess snagging, fewer dents at the base of the ponytail, and a six-pack in eucalyptus for under $10.\n\nComment SCRUNCHIES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12971,14 +12971,15 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Everyone blames their hair. It's the hair tie."
+    "hook": "Everyone blames their hair. It's the hair tie.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-16-002.mp4"
   },
   {
     "name": "reel_2026-12-16_003",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-16-003.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-16-003.mp4",
     "caption": "Stop tossing disposable hand warmers after one use.\n\nDisposable hand warmers heat up once, cool off faster than the day does, and go straight in the trash after a single cold walk, game, or hike. There's no way to tell how hot they'll actually get, or when they'll quit on you.\n\nHotdot's rechargeable hand warmers trade that disposable cycle for a recharge, with four heat levels and an LED display showing temperature and battery. They're rated 4.5 stars by close to eight thousand reviewers.\n\nFor something you recharge and reuse all winter instead of throwing away, it comes in under $20.\n\nComment HOTDOT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12995,7 +12996,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop tossing disposable hand warmers after one use."
+    "hook": "Stop tossing disposable hand warmers after one use.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-16-003.mp4"
   },
   {
     "id": "carousel-2026-12-16-B0FQLK994V",
