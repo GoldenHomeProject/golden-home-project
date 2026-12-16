@@ -12927,10 +12927,10 @@
   },
   {
     "name": "reel_2026-12-16_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-16-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-16-001.mp4",
     "caption": "Why does your fidget toy never change shape?\n\nA lot of desk toys do one thing and then get boring fast. You twist it twice, the novelty's gone, and it ends up in a drawer. The ones that stick around are the ones that keep surprising your hands.\n\nThis pyramid breaks apart into twelve magnetic pieces that snap into a different shape each time, and it glows under the UV flashlight that comes with it. It holds 4.5 stars across over ten thousand reviews.\n\nIt's a toy that can sit on a desk or nightstand and still get picked up weeks later, for under $25.\n\nComment TOSY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -12947,7 +12947,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Why does your fidget toy never change shape?"
+    "hook": "Why does your fidget toy never change shape?",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-16-001.mp4"
   },
   {
     "name": "reel_2026-12-16_002",
