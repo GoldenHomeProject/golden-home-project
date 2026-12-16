@@ -13774,5 +13774,37 @@
   "link": "https://goldenhomeproject.com/blog/posts/best-home-organization-products.html?v=A",
   "format": "collage",
   "variant": "A"
+ },
+ {
+  "id": "gift_guide-2026-12-16",
+  "asin": "B0FB7LKQXV",
+  "board": "Gifts Under $25 for the Home",
+  "title": "White Elephant Gift Ideas: Last-Minute White Elephant Gifts Under $25 People Actually Want",
+  "description": "Last-Minute White Elephant Gifts Under $25 People Actually Want: Insulated Tumbler, Throw Blanket, Candle Warmer Lamp, Perfume Mist, Card Game, Golf Balls. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery. Order by mid-December for the best chance of Christmas delivery. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://goldenhomeproject.com/blog/posts/white-elephant-gifts-under-25.html?v=B",
+  "image_path": "social/pinterest/gift_guide-2026-12-16.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-12-16.png",
+  "queued_at": "2026-12-16T11:20:02.700402Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "gift_guide",
+  "variant": "B",
+  "guide": "white-elephant-gifts-under-25"
+ },
+ {
+  "id": "checklist-2026-12-16",
+  "asin": "B0D9XCG47S",
+  "board": "Home Organization Finds",
+  "title": "Guest Room Checklist for Holiday Visitors",
+  "description": "Guest Room Checklist for Holiday Visitors: Wash and fold extra sheets and pillowcases; Set out fresh towels on the bed; Clear a drawer and closet space for luggage; Add a lamp or nightlight near the bed; Place a water glass and tissues on the nightstand; Charge and leave a spare phone charger out. Order by mid-December for the best chance of Christmas delivery. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://www.amazon.com/dp/B0D9XCG47S?tag=ghpbranda-20&ascsubtag=pinterest_cl_brandA",
+  "image_path": "social/pinterest/checklist-2026-12-16.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-16.png",
+  "queued_at": "2026-12-16T11:20:08.670505Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "checklist",
+  "variant": "A",
+  "guide": "a guest room ready for holiday visitors"
  }
 ]
