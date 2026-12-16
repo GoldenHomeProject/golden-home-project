@@ -1,131 +1,131 @@
 {
-  "generated_at": "2026-12-16T00:56:59.717484Z",
+  "generated_at": "2026-12-16T15:48:31.669284Z",
   "date": "2026-12-16",
   "opportunities": [
     {
       "rank": 1,
       "product_category": "couch covers",
-      "specific_product": "Mamma Mia waterproof stretch sofa cover with pet hair protection",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
       "brand": "Mamma Mia Covers",
       "target_price": "$47",
       "transformation_hook": "I hid a pet-hair-wrecked couch for $47 before holiday guests arrived",
-      "before_state": "Stained, fur-covered, sagging sofa with visible wear right before hosting season",
-      "after_state": "Smooth, tailored, clean-looking sofa that looks brand new and is waterproof and pet-proof",
+      "before_state": "Stained, fur-covered, sagging sofa embarrassing to host on right before holiday gatherings",
+      "after_state": "Smooth, tailored, waterproof-covered sofa in a fresh neutral or denim tone, guest-ready in 5 minutes",
       "buyer_intent_keywords": [
         "waterproof couch cover",
-        "pet hair couch cover",
-        "stretch sofa slipcover",
+        "pet hair sofa cover",
+        "stretch couch slipcover",
         "couch cover for dogs",
-        "sofa cover washable"
+        "sofa protector"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 37,
+      "why_now": "Holiday hosting season plus Apt Therapy's denim sofa and cozy living room pins make a fast, cheap sofa refresh timely."
+    },
+    {
+      "rank": 2,
+      "product_category": "renter-friendly kitchen/bathroom makeover",
+      "specific_product": "Peel-and-stick floor tile or backsplash kit",
+      "brand": "Amazon generic",
+      "target_price": "$55",
+      "transformation_hook": "I gave a dated rental kitchen a Hotel Balzac-style floor for $55",
+      "before_state": "Scuffed, dingy rental floor or bare backsplash you can't permanently change",
+      "after_state": "Bold patterned or checkered floor and backsplash with no tools, no landlord issues",
+      "buyer_intent_keywords": [
+        "peel and stick floor tile",
+        "renter friendly kitchen makeover",
+        "peel and stick backsplash",
+        "removable floor tile",
+        "apartment kitchen update"
       ],
       "scores": {
         "trend": 8,
         "transformation": 10,
         "affiliate": 9,
-        "intent": 9
-      },
-      "composite_score": 36,
-      "why_now": "Holiday hosting prep is peaking and Real Simple and Apartment Therapy pins show a push toward quick, guest-ready living rooms."
-    },
-    {
-      "rank": 2,
-      "product_category": "holiday decor / jewel-toned Christmas styling",
-      "specific_product": "Jewel-tone velvet ribbon, ornaments and garland set for tree and mantel",
-      "brand": "Amazon generic",
-      "target_price": "$38",
-      "transformation_hook": "Bare mantel to jewel-toned Christmas showpiece for $38",
-      "before_state": "Plain, undecorated mantel and tree with a generic or mismatched look",
-      "after_state": "Cohesive jewel-toned, vintage-elegant holiday display across the mantel and tree",
-      "buyer_intent_keywords": [
-        "jewel tone christmas decor",
-        "velvet ribbon garland",
-        "vintage christmas tree ornaments",
-        "mantel garland",
-        "budget holiday decor"
-      ],
-      "scores": {
-        "trend": 9,
-        "transformation": 9,
-        "affiliate": 9,
         "intent": 8
       },
       "composite_score": 35,
-      "why_now": "HGTV, BHG and Apartment Therapy are all pushing jewel-toned and vintage Christmas looks, with about 9 days until Christmas."
+      "why_now": "Apt Therapy's renter-friendly kitchen makeover pins and the 'moody budget bathroom' stories are surfacing the DIY-on-a-budget look."
     },
     {
       "rank": 3,
-      "product_category": "pillows / sleep upgrade",
-      "specific_product": "Eli & Elm cotton cool side sleeper pillow",
+      "product_category": "pillows",
+      "specific_product": "Eli & Elm cooling side sleeper pillow",
       "brand": "Eli & Elm",
-      "target_price": "$55",
-      "transformation_hook": "Fixed my side-sleeper neck pain and bed look with a $55 pillow upgrade",
-      "before_state": "Flat, lumpy pillows, a sagging bed and morning neck pain",
-      "after_state": "A hotel-style bed with supportive pillows and better sleep",
+      "target_price": "$60",
+      "transformation_hook": "I fixed my side-sleeper neck pain and refreshed my bed for $60",
+      "before_state": "Flat, lumpy pillows and a stiff neck every morning in a messy, tired-looking bed",
+      "after_state": "Supportive pillow with a styled, cozy, hotel-like bed and pain-free mornings",
       "buyer_intent_keywords": [
         "side sleeper pillow",
         "pillow for neck pain",
-        "cooling pillow",
         "best pillow for side sleepers",
-        "hotel style pillows"
+        "cooling pillow",
+        "cervical pillow"
       ],
       "scores": {
         "trend": 7,
-        "transformation": 7,
+        "transformation": 8,
         "affiliate": 9,
         "intent": 9
       },
-      "composite_score": 32,
-      "why_now": "Real Simple's bedding tests and gift-season shopping push comforter and pillow upgrades, and the New Year reset is close."
+      "composite_score": 33,
+      "why_now": "Real Simple's bedding tests (down alternative comforters) and gifting season push people to upgrade sleep setups."
     },
     {
       "rank": 4,
-      "product_category": "rental-friendly bathroom refresh",
-      "specific_product": "Peel-and-stick floor tile plus moody dark accessories set",
+      "product_category": "holiday decor and hosting",
+      "specific_product": "Jewel-toned Christmas decor set (ornaments, garland, velvet ribbon)",
       "brand": "Amazon generic",
-      "target_price": "$60",
-      "transformation_hook": "Turned a boring rental bathroom into a moody spa for $60",
-      "before_state": "Builder-grade bathroom with dated floors and bare walls",
-      "after_state": "A moody, grand-looking bathroom with patterned floors and styled accents, with no renovation needed",
+      "target_price": "$40",
+      "transformation_hook": "I turned a bare living room into jewel-toned Christmas for $40",
+      "before_state": "Plain, undecorated living room or mantel days before hosting",
+      "after_state": "Styled mantel and tree in jewel tones with garland and ribbon, designer holiday look",
       "buyer_intent_keywords": [
-        "peel and stick floor tile",
-        "rental bathroom makeover",
-        "moody bathroom decor",
-        "renter friendly bathroom",
-        "bathroom accessories set"
+        "jewel tone christmas decor",
+        "christmas garland",
+        "velvet ribbon",
+        "budget christmas decorations",
+        "mantel decor"
       ],
       "scores": {
-        "trend": 7,
-        "transformation": 9,
+        "trend": 9,
+        "transformation": 8,
         "affiliate": 8,
-        "intent": 7
+        "intent": 8
       },
-      "composite_score": 31,
-      "why_now": "Apartment Therapy's $1,825 moody bathroom and renter-friendly makeovers are performing, which points to demand for cheap versions."
+      "composite_score": 33,
+      "why_now": "HGTV is pushing jewel-toned and budget holiday decorating pins across multiple boards right now."
     },
     {
       "rank": 5,
-      "product_category": "kitchen tools / organization",
-      "specific_product": "Syruvia kitchen gadget and organizer set for hosting prep",
+      "product_category": "kitchen tools and organization",
+      "specific_product": "Syruvia kitchen tools and pantry organizer set",
       "brand": "Syruvia",
-      "target_price": "$29",
-      "transformation_hook": "Cluttered counter to a hosting-ready kitchen for $29",
-      "before_state": "Crowded counters and drawers full of tangled utensils before holiday cooking",
-      "after_state": "Tidy, organized counters and drawers with tools easy to reach for holiday cooking",
+      "target_price": "$35",
+      "transformation_hook": "I organized a chaotic kitchen for holiday baking for $35",
+      "before_state": "Cluttered drawers and pantry, tools impossible to find during cookie season",
+      "after_state": "Tidy labeled pantry and drawers with the right tools at hand, calm baking-ready kitchen",
       "buyer_intent_keywords": [
-        "kitchen gadget set",
-        "kitchen organizer",
-        "utensil organizer",
-        "holiday baking tools",
-        "kitchen counter organization"
+        "kitchen utensil set",
+        "pantry organizer",
+        "cookie baking tools",
+        "drawer organizer",
+        "kitchen gadgets"
       ],
       "scores": {
-        "trend": 6,
+        "trend": 7,
         "transformation": 8,
         "affiliate": 9,
         "intent": 7
       },
-      "composite_score": 30,
-      "why_now": "Christmas casserole, cookie and baking content is peaking, and hosts want kitchens ready for it."
+      "composite_score": 31,
+      "why_now": "BHG and Real Simple holiday baking and hosting content is driving kitchen prep and organization searches."
     }
   ],
   "raw_signal_count": 85,

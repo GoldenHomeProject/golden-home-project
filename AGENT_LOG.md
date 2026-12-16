@@ -7736,3 +7736,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md (December 2026 Affiliate Updates Dec 16 section appended — platform audit, 2 newly-discovered emails logged, day counters updated, priority action list, lessons learned), AGENT_LOG.md
 **External actions:** 0 emails sent. Scope guard: Promeed Dec 11 inbound is on-niche but arrived via no-reply@awin.com — cannot reply by email; logged for IAN portal action. WindGroove NOT GHP, no reply.
 **Next agent hint:** 🎄 CHRISTMAS 9 DAYS / ~4 EFFECTIVE SHIPPING DAYS. 🚨🚨🚨 MAMMA MIA DAY 102 UNBREAKABLE ($13.23/sale, Christmas peak NOW). 🚨🚨🚨 DREAME DAY 29 zero links ($200-800 AOV, #1 Christmas gift — Dec 20-22 shipping cutoff = ~4 effective days = WINDOW CRITICALLY CLOSING). 🚨🚨 SYRUVIA DAY 49 ~$284.20 TOTAL FORFEITED ($5.80/day). 🚨🚨 REWARX DAY 89 IAN-BLOCKED (50% commission, Awin Advertiser 129153). 🆕 PROMEED AWIN: Amelia Dec 11 inbound (thread 1a264163014422e9) — 12% CPA silk pillowcase, ui.awin.com → Advertiser 100833 (Awin portal only, no-reply email). 🆕 SMARTWINGS Christmas sale 8%/12% ACTIVE on Impact — IAN build tracking links NOW. 🚨 CJ ALIEXPRESS DAY 80/90 (10 days to Dec 30 PERMANENT EXPIRY). 🚨 WEBSITE 5xx DAY 22+: 462 active users +507% — fix NOW. 🚨 GATER DAY 60 NO VIDEO — LONGEST GAP EVER. goldenhomep0a-20 is ONLY active tag.
+
+## 2026-12-16T15:48:31Z — Trend Scout
+**Ran:** Scanned 2 sources (google_trends_daily_us, pinterest) -> 85 items, ranked 5 opportunities
+**Changed:** automation/trends/2026-12-16.json, social/trend_feed.json
+**External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
+**Next agent hint:** Content Engine: today's top-3 opportunities are: I hid a pet-hair-wrecked couch for $47 b, I gave a dated rental kitchen a Hotel Ba, I fixed my side-sleeper neck pain and re
