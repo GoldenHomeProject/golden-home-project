@@ -12924,5 +12924,77 @@
     ],
     "hook": "Farmhouse bed for $27.99? The duvet cover beats the quilt.",
     "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-905.mp4"
+  },
+  {
+    "name": "reel_2026-12-16_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-16-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does your fidget toy never change shape?\n\nA lot of desk toys do one thing and then get boring fast. You twist it twice, the novelty's gone, and it ends up in a drawer. The ones that stick around are the ones that keep surprising your hands.\n\nThis pyramid breaks apart into twelve magnetic pieces that snap into a different shape each time, and it glows under the UV flashlight that comes with it. It holds 4.5 stars across over ten thousand reviews.\n\nIt's a toy that can sit on a desk or nightstand and still get picked up weeks later, for under $25.\n\nComment TOSY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "TOSY Magnet Pyramid Glow - 1 Billion Shapes, 12-Piece Transformable Cube, Glowing Magnetic Creative Puzzle, UV Flashligh",
+      "dm_keyword": "TOSY",
+      "amazon_asin": "B0DMSPF13X",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0DMSPF13X?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does your fidget toy never change shape?"
+  },
+  {
+    "name": "reel_2026-12-16_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-16-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Everyone blames their hair. It's the hair tie.\n\nMost ponytail holders are thin elastic or rubber, and they grip onto hair strands instead of sliding over them. That grip is what leaves the little dent at the base of a ponytail and pulls at strands every time it goes on or comes off.\n\nKitsch's satin scrunchies are built to glide over hair instead of gripping it, which is the whole idea behind calling them no-damage. They sit around 4.6 stars across roughly 3,100 reviews.\n\nLess snagging, fewer dents at the base of the ponytail, and a six-pack in eucalyptus for under $10.\n\nComment SCRUNCHIES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
+      "dm_keyword": "SCRUNCHIES",
+      "amazon_asin": "B0BJS1NVKM",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0BJS1NVKM?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Everyone blames their hair. It's the hair tie."
+  },
+  {
+    "name": "reel_2026-12-16_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-16-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop tossing disposable hand warmers after one use.\n\nDisposable hand warmers heat up once, cool off faster than the day does, and go straight in the trash after a single cold walk, game, or hike. There's no way to tell how hot they'll actually get, or when they'll quit on you.\n\nHotdot's rechargeable hand warmers trade that disposable cycle for a recharge, with four heat levels and an LED display showing temperature and battery. They're rated 4.5 stars by close to eight thousand reviewers.\n\nFor something you recharge and reuse all winter instead of throwing away, it comes in under $20.\n\nComment HOTDOT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Hotdot Rechargeable Hand Warmers 2 Pack, LED Temperature & Battery Display, 4 Heat Levels, Fast Heating Electric Hand Wa",
+      "dm_keyword": "HOTDOT",
+      "amazon_asin": "B0FNNCKC3J",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0FNNCKC3J?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop tossing disposable hand warmers after one use."
   }
 ]
