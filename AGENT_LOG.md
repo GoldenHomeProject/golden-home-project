@@ -7748,3 +7748,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-16-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop buying one flavor of wet cat food. | mistake: Stop ending backyard games the second it gets dark | mistake: Stop stuffing stockings with things nobody uses.
+
+## 2026-12-16T17:44:39Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0CP9YB3Q4 (STANLEY Quencher H2.0 Tumbler with Handl)
+**Changed:** social/carousels/2026-12-16-B0CP9YB3Q4/slide-1.png, social/carousels/2026-12-16-B0CP9YB3Q4/slide-2.png, social/carousels/2026-12-16-B0CP9YB3Q4/slide-3.png, social/carousels/2026-12-16-B0CP9YB3Q4/slide-4.png, social/carousels/2026-12-16-B0CP9YB3Q4/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0CP9YB3Q4 carousel.
