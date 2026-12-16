@@ -13777,7 +13777,9 @@
     "image_path": "social/pinterest/collage-2026-12-16-best-home-organization-products.png",
     "link": "https://goldenhomeproject.com/blog/posts/best-home-organization-products.html?v=A",
     "format": "collage",
-    "variant": "A"
+    "variant": "A",
+    "posted": true,
+    "posted_at": "2026-12-16T14:40:41Z"
   },
   {
     "id": "gift_guide-2026-12-16",
