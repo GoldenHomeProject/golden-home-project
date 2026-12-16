@@ -5023,6 +5023,16 @@
       "ui": "new",
       "amazon_tag": true,
       "topics": []
+    },
+    {
+      "ts": "2026-12-16T02:17:28Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-15-B09BBL8T4Z",
+      "board": "Pet Products",
+      "link": "https://www.amazon.com/dp/B09BBL8T4Z?tag=ghpbrandb-20&ascsubtag=pinterest_brandB",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": []
     }
   ]
 }
