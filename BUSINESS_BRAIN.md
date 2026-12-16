@@ -7792,3 +7792,88 @@ New marketplace campaigns Dec 10–11: Fleek Vintage Wholesale, Yarbo (lawn robo
 - **Mamma Mia couch cover — DAY 102 UNBREAKABLE. Trend Scout Dec 16 #1 AGAIN.** Dec 16 top-3 #1: "I hid a pet-hair-wrecked couch for $47." 24-30% ACTIVE commission. After-first format = confirmed 6,037-view average. Christmas 9 days = maximum purchase intent. Every single day without this content is the highest revenue opportunity in GHP history untouched. UNBREAKABLE MANDATE. Hook: "My couch. After. $47. Same couch. Before."
 - **Amazon picks for Pinterest pipeline (Dec 16) — categories with real August sales + Christmas ~4-day shipping window:** (1) MANTEL/DECOR: Velvet bow garland Christmas red/burgundy 6ft ~$15-25 — PureWow confirmed viral 6-foot Red Big Bow Garland flying off shelves; mantel + shelf + fireplace transformation; pairs with jewel-tone ornaments for complete mantel reset; IAN: search "velvet bow garland Christmas red burgundy 6ft" in Associates; https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20. (2) BEDROOM/GIFT: Electric heated throw blanket cozy oversized washable ~$35-45 — Brit.co Dec 14, 2026 confirmed #1 last-minute gift under $50; 1-2 day Prime shipping = still deliverable by Christmas; dual gift + bedroom reset Pinterest save format; IAN: search "electric heated throw blanket cozy oversized washable" in Associates; goldenhomep0a-20 tag. (3) MANTEL/DECOR: Velvet Christmas ornament set burgundy/emerald jewel-tone ~$12-18 — Homes & Gardens + Apartment Therapy confirm burgundy/emerald as trending Christmas color this week; Trend Scout Dec 16 confirmed mantel format; pairs with garland + taper candles for complete vignette; IAN: search "velvet Christmas ornament set burgundy emerald jewel tone" in Associates; goldenhomep0a-20 tag.
 - **Competitor watch (Dec 16):** Alexandra Gater: vidIQ reports ~985K subscribers. No confirmed December 2026 upload found — DAY 60+ NO VIDEO, LONGEST 2026 GAP EVER. Entire Christmas content slate (jewel-tone mantel, renter garland hack, heated throw gift, Mamma Mia couch, Pinkmas, paper chain) remains zero competitor coverage. Nest With Me: crafts/pregnancy — not home decor. DIY Creators: woodworking only. Renter + dollar-specificity moat fully intact through Dec 16.
+
+## December 2026 Affiliate Updates — Dec 16 (Affiliate Optimizer 10am ET)
+
+**Last updated:** 2026-12-16 Affiliate Optimizer 10am ET
+
+### Gmail scan: in:inbox newer_than:1d → 0 new emails. Inbox clean.
+Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newly discovered):
+- thread 1a274e280a0f4b99 — Impact.com Updates Digest (Dec 14) → logged Dec 15 Affiliate Optimizer.
+- thread 1a273870193c8dc6 — Smartwings Christmas Sale (Dec 14) → logged Dec 14/15.
+- **thread 1a264163014422e9 — Promeed via Awin (Dec 11, NEW — previously missed by newer_than:2d scans):**
+  Sender: no-reply@awin.com | Advertiser: Promeed (ID 100833) | Amelia from Promeed
+  Subject: "Golden Home Project: a silk upgrade for your bedroom makeovers"
+  Offer: 12% CPA commission on 23mm mulberry silk pillowcase with zipper + laundry bag. Perfect bedroom/sleep content fit (moody bedroom reset arc, silk pillowcase already scripted by Content Engine). Email came via Awin platform = CANNOT reply by email (no-reply sender). IAN: ui.awin.com → Advertiser 100833 → respond to Amelia's partnership offer. ON-NICHE GHP home/bedroom content. No reply sent here (can't — no-reply address).
+- **thread 1a263e819149b89e — WindGroove Dec 11 (NEW — previously missed):**
+  Sender: windgroovecollabs@net.noxinfluencer.com (Vivian, WindGroove Team). Second outreach from WindGroove (previous Dec 14 outreach already logged Dec 15 Email Monitor as NOT GHP). AirFi One Hi-Fi Ceiling Vibe System $699. NOT GHP per SCOPE GUARD (smart home audio tech). No reply sent.
+
+### FOR MARKETING DEPT / IAN — not GHP (Dec 16 Affiliate Optimizer)
+- windgroovecollabs@net.noxinfluencer.com | "WindGroove Collaboration Invitation | Set the Mood with AirFi One" (thread 1a263e819149b89e, Dec 11 07:01 UTC) — Hi-Fi Ceiling Vibe System, $699, Kickstarter $311K. Smart home audio tech. NOT GHP. Second outreach (Dec 14 outreach already logged Dec 15). No reply sent.
+
+### Platform Status (Christmas 9 DAYS / ~4 EFFECTIVE SHOPPING DAYS to Dec 20-22 shipping cutoff)
+
+**Amazon Associates (goldenhomep0a-20 — ONLY active tag):**
+- Audible $20/signup: **EXPIRED DEC 15** — no longer actionable. Next bounty: watch Associates Central → Promotions post-Jan 1 2027.
+- Prime $12/signup through Dec 31 — ongoing.
+- Subscribe & Save $0.25/signup — ongoing.
+- Creator Connections bonus stacking: IAN verify Associates Central → Promotions tab.
+- Christmas peak NOW — Dec 20-22 shipping cutoff = ~4 effective shopping days. All Amazon product links at maximum purchase conversion.
+
+**Impact.com:**
+- **Mamma Mia 24-30%: DAY 102 UNBREAKABLE** — $13.23/sale. Christmas week = single highest purchase-intent window of year. ZERO dedicated content in 102 days.
+- **Syruvia 20%: DAY 49 ZERO LINKS** — **~$284.20 total forfeited** ($5.80/day). Christmas gifting peak: bamboo drawer dividers, rice dispenser, candle warmer = natural kitchen gift angles, all zero-scripted.
+- **Dreame 5%+: DAY 29 ZERO TRACKING LINKS** — $200-800 AOV. Dec 20-22 shipping cutoff = **~4 effective days = WINDOW CRITICALLY CLOSING.** Robot vacuums are the #1 Christmas tech gift. ONE tracking link in any existing content = $10-40/sale captured.
+- **Smartwings 8%/12%: Christmas sale CONFIRMED ACTIVE** — 8% off sitewide + 12% off $1,500+, free shipping, no coupon code needed. Dec 14 email from Andy/SmartWings confirmed campaign live. IAN: Impact.com → verify Smartwings enrollment → build tracking links for window treatment content TODAY.
+- Best Choice Products 15%: 1-click pre-approved, unactioned since April 2026. Literally one click on Impact.com.
+- Promeed 12%: Amelia at Promeed sent inbound Dec 11 via Awin platform (thread 1a264163014422e9) — NEW, not logged previously. Dec 10 direct email (amelia.avery@promeed.com) no reply. IAN: respond via ui.awin.com → Advertiser 100833. 20% Christmas code may be available.
+- Pit Boss: closing Dec 30 — audit GHP content for stray Pit Boss links before expiry.
+
+**CJ Affiliate:**
+- AliExpress (CID 7711902): **DAY 80/90 — 10 days to Dec 30 PERMANENT EXPIRY.** ONE CJ commission reactivates account for 90 more days. Content Engine: embed AliExpress CJ links in Christmas scripts.
+
+**Awin:**
+- Rewarx 50%: **DAY 89 IAN-BLOCKED** — highest commission in entire portfolio (Advertiser 129153). Awin browser login required.
+- Homary up to $96/sale: **DAY 76 IAN-BLOCKED** — highest absolute dollar/sale (Merchant 91447). Awin express signup + email affiliate ID to Lauren.
+- Promeed Advertiser 100833: 12% CPA silk pillowcase — Amelia's Dec 11 inbound (via Awin platform). IAN: ui.awin.com → Advertiser 100833 → respond.
+- Tribesigns / SimpleProject / OKUN / CozySpiritStudio — all pending IAN browser accept.
+
+### High-AOV Opportunity Scan (Dec 16 — Christmas ~4 effective days)
+
+| Product | AOV | Commission | $/sale | Status | Days Remaining |
+|---|---|---|---|---|---|
+| Dreame robot vac | $200-800 | 5%+ | $10-40 | Impact ACTIVE, ZERO links | **~4 days to Dec 20-22 shipping cutoff** |
+| Homary furniture | $800+ | 12% | up to $96 | Awin IAN-BLOCKED DAY 76 | — |
+| Mamma Mia couch cover | $47-54 | 24-30% | $13.23 | Impact ACTIVE, ZERO content | 102 days missed, Christmas peak NOW |
+| Rewarx | varies | 50% | varies | Awin IAN-BLOCKED DAY 89 | — |
+| Smartwings shades | varies | 8-12% | varies | Impact ACTIVE, Christmas sale LIVE | ~4 days Christmas window |
+| Syruvia products | ~$29 | 20% | $5.80 | Impact ACTIVE, ZERO links DAY 49 | $284.20 forfeited |
+| Promeed silk pillowcase | $40-80 | 12% | $4.80-$9.60 | Awin, Amelia waiting (Dec 11 inbound) | Respond via portal |
+| Amazon products | $20-150 | 3-8% | $1-12 | ACTIVE | Christmas peak NOW |
+| CJ AliExpress | varies | 9% | varies | Dormant DAY 80/90 | 10 days to permanent expiry |
+
+### REVENUE PRIORITY STACK (Dec 16, Affiliate Optimizer — Christmas ~4 effective days)
+1. 🚨🚨🚨 **DREAME Impact tracking links** — DAY 29, ~4 days to shipping cutoff, $200-800 AOV, $10-40/sale. Robot vac = #1 Christmas tech gift. ONE link = revenue captured.
+2. 🚨🚨🚨 **MAMMA MIA DAY 102** — $13.23/sale, 24-30%, Christmas = maximum purchase intent, after-first hook confirmed 6,037-view average.
+3. 🚨🚨 **SYRUVIA DAY 49 ~$284.20 FORFEITED** — Impact dashboard → build 1 tracking link → kitchen gift content (bamboo drawer dividers/rice dispenser/candle warmer).
+4. 🚨🚨 **REWARX 50% DAY 89** — Awin Advertiser 129153, highest commission in portfolio, browser login required.
+5. 🚨 **SMARTWINGS Christmas sale ACTIVE** — Impact.com → verify enrollment → build tracking links. 8%/12%, free shipping, no code needed. Christmas window closing.
+6. 🚨 **PROMEED AWIN** — ui.awin.com → Advertiser 100833 → respond to Amelia's Dec 11 inbound (12% CPA silk pillowcase, 20% Christmas code may be available). 3× revenue vs Amazon on same product.
+7. 🚨 **CJ ALIEXPRESS 10 DAYS TO DEC 30 PERMANENT EXPIRY** — ONE commission before Dec 30 = 90-day reactivation. Embed ANY AliExpress CJ link in any Christmas script this week.
+8. **BEST CHOICE PRODUCTS 15%** — Impact.com, pre-approved since April, 1-click unactioned.
+
+### IAN PRIORITY ACTIONS (Dec 16 Affiliate Optimizer — Christmas 4 effective days)
+1. 🚨🚨🚨 **DREAME Impact tracking links**: Impact.com → Dreame program → build 1 deep link → embed anywhere (video description, links.html, bio). DAY 29, ~4 days to shipping cutoff. ONE link = $10-40/sale captured during Christmas peak week.
+2. 🚨🚨🚨 **MAMMA MIA CONTENT**: Content Engine → Mamma Mia couch cover Reel NOW. After-first hook = confirmed 6,037-view average. $13.23/sale. Christmas = highest purchase-intent week. 102 days ZERO content.
+3. 🚨🚨 **SYRUVIA**: Impact.com → Syruvia → build 1 tracking link → kitchen gift content (bamboo drawer dividers/rice dispenser/candle warmer = $5.80/day ongoing loss, $284.20 forfeited).
+4. 🚨🚨 **REWARX 50% DAY 89**: Awin browser dashboard → accept Advertiser 129153. Highest commission in entire portfolio.
+5. 🚨 **SMARTWINGS**: Impact.com → verify Smartwings enrollment → build tracking links. Christmas sale 8%/12% ACTIVE NOW.
+6. 🚨 **PROMEED AWIN**: ui.awin.com → Advertiser 100833 → respond to Amelia's Dec 11 partnership offer (12% CPA silk pillowcase; 20% Christmas code available). Can't reply by email — Awin portal only.
+7. 🚨 **CJ ALIEXPRESS**: ONE AliExpress link in any script before Dec 30 = 90-day reactivation. 10 days left.
+8. **BEST CHOICE 15%**: Impact.com → 1-click accept (pre-approved since April). Literally one click.
+9. **FIX goldenhomeproject.com 5xx ERRORS**: 462 active users (+507%) confirmed in GA — 2s avg engagement = 5xx errors killing ALL sessions. Website fix = convert Christmas traffic spike into affiliate clicks.
+
+### LESSONS LEARNED (Dec 16)
+- Promeed Dec 11 Awin inbound (thread 1a264163014422e9) was missed by all prior agents using newer_than:2d scans. Future agents: extend to newer_than:7d at least once per week to catch emails that arrive between scan windows.
+- Smartwings Christmas sale confirmed active via Dec 14 Impact email (Andy/SmartWings). IAN must build tracking links via Impact dashboard — the campaign is live but zero revenue captured without links.
+- WindGroove second outreach (Dec 11, thread 1a263e819149b89e) is a mass NoxInfluencer blast (different Invite Id# from Dec 14 thread). Both NOT GHP. No reply to either.
