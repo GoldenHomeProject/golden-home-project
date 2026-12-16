@@ -8258,6 +8258,154 @@
         ],
         "reel_format": "countdown"
       }
+    ],
+    "FANCY": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying one flavor of wet cat food.",
+        "beat1": "Cats can get choosy fast, and a pantry stacked with the same flavor can mean a bowl that sits untouched by evening. Wet food left out too long usually ends up tossed, which adds up over a month.",
+        "turn": "This pack mixes poultry and beef flavors in a grilled, gravy-style texture across 24 individual 3oz cans, so dinner isn't the same thing every night. It's rated 4.7 stars from nearly 56,000 reviews.",
+        "result": "A rotation of two flavors in one case for under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A cat sitting beside an empty food bowl in a kitchen, looking up at the camera as a hand reaches for a cabinet.",
+            "on_screen_text": "Your cat is bored of dinner",
+            "voiceover": "Stop buying one flavor of wet cat food.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A hand sliding a single row of matching cat food cans onto a pantry shelf next to a bag of dry food.",
+            "on_screen_text": "One flavor, every single day",
+            "voiceover": "It's easy to just grab a case of the same flavor so you never run out."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a cat sniffing a bowl of wet food once, then walking away, the bowl left untouched on the kitchen floor.",
+            "on_screen_text": "Untouched bowls, wasted cans",
+            "voiceover": "But cats get choosy, and food that sits out too long just ends up in the trash."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands opening a variety pack box of small wet cat food cans showing poultry and beef labels, one can being opened over a bowl with gravy pouring out.",
+            "on_screen_text": "Poultry and beef, both covered",
+            "voiceover": "Fancy Feast's Gravy Lovers pack mixes poultry and beef in a grilled, gravy texture across twenty-four 3oz cans, and it's sitting at 4.7 stars from nearly 56,000 reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A cat eating eagerly from a full bowl while a person sets down an empty can nearby in a bright kitchen.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Worth it if your cat gets tired of the same flavor fast. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "FLYING": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop ending backyard games the second it gets dark",
+        "beat1": "Regular discs and toys lose color and shape almost immediately once the sun drops, so outdoor games get cut short even though everyone wants to keep playing. Kids lose track of a plain disc in the grass within a few throws, and the game just fizzles out.",
+        "turn": "The TOSY Flying Disc lights up with 16 million RGB colors or 36 LEDs, so it stays visible and bright well after dusk. It holds over 14,000 reviews at 4.5 stars.",
+        "result": "That means the game keeps going into the evening instead of stopping at sunset, for a toy that lands under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A backyard at dusk, kids mid-throw with a plain dark frisbee barely visible against the fading sky",
+            "on_screen_text": "The game always ends too early",
+            "voiceover": "Stop ending backyard games the second it gets dark.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of hands searching through grass at twilight for a disc that's hard to spot",
+            "on_screen_text": "A plain disc disappears at dusk",
+            "voiceover": "A regular disc blends into the grass the moment the light goes, and the game just stops.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Wide shot of a backyard turning dark blue at evening, porch lights starting to flick on",
+            "on_screen_text": "Play needs its own light source",
+            "voiceover": "Instead, you want something that makes its own light so the game doesn't have to end with the sun.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands tossing a glowing multicolor disc through the dark air, light trail visible against the night backyard",
+            "on_screen_text": "16 million colors, 36 bright LEDs",
+            "voiceover": "The TOSY Flying Disc lights up in 16 million colors or 36 LEDs, with smart modes built in.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A glowing disc caught mid-air by a teen in a dark backyard, faces lit up by the colored glow",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Now the game keeps going long after dark. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "BEES": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop stuffing stockings with things nobody uses.",
+        "beat1": "Most stocking stuffers end up forgotten in a drawer by New Year's. They get picked for the wrapper or the price tag, not for whether anyone will actually reach for them again.",
+        "turn": "This pack holds four Burt's Bees lip balm tubes in four different flavors, each made with beeswax and tint-free. It's rated 4.8 stars from about 122,694 reviews.",
+        "result": "A stocking stuffer people actually keep using long after the wrapping paper's gone, for under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand tucking a small lip balm tube into a red knit stocking hanging by a fireplace",
+            "on_screen_text": "POV: a stocking stuffer that gets used",
+            "voiceover": "Stop stuffing stockings with things nobody uses."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a stocking overflowing with small trinkets and candy on a couch",
+            "on_screen_text": "Most stuffers end up in a drawer",
+            "voiceover": "Most stocking stuffers get picked for the wrapper, not for whether anyone reaches for them again."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand holding four small lip balm tubes in different colors spread across a palm",
+            "on_screen_text": "Four tubes, four flavors, one pack",
+            "voiceover": "This pack has four Burt's Bees lip balm tubes, each a different flavor, made with beeswax and tint-free."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of someone applying lip balm from a small tube near a Christmas tree",
+            "on_screen_text": "Near-perfect rating from real buyers",
+            "voiceover": "It's one of those rare stocking stuffers that people actually rate this well."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hands placing a small gift bag with lip balm tubes under a decorated tree",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "All that for under fifteen dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
     ]
   },
   "hashtag_pools": {

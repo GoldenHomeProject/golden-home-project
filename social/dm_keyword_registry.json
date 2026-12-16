@@ -2460,6 +2460,51 @@
       "source": "chart",
       "keyword": "HOTDOT",
       "promoted_at": "2026-12-15T13:21:55Z"
+    },
+    {
+      "asin": "B005OB3E30",
+      "product_name": "Purina Fancy Feast Gravy Lovers, Poultry & Beef Wet Cat Food, 3oz, 24-Pack | Variety Pack, grilled gourmet texture made ",
+      "categories": [
+        "home",
+        "Top Pet Supplies"
+      ],
+      "status": "live",
+      "verified_price": "$22.86",
+      "verified_stars": "4.7",
+      "verified_reviews": 56184,
+      "source": "chart",
+      "keyword": "FANCY",
+      "promoted_at": "2026-12-16T13:20:27Z"
+    },
+    {
+      "asin": "B0C3ZTKRGX",
+      "product_name": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$19.99",
+      "verified_stars": "4.5",
+      "verified_reviews": 14298,
+      "source": "chart",
+      "keyword": "FLYING",
+      "promoted_at": "2026-12-16T13:20:45Z"
+    },
+    {
+      "asin": "B01MRH7MR4",
+      "product_name": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Fre",
+      "categories": [
+        "home",
+        "Top Beauty"
+      ],
+      "status": "live",
+      "verified_price": "$9.84",
+      "verified_stars": "4.8",
+      "verified_reviews": 122694,
+      "source": "chart",
+      "keyword": "BEES",
+      "promoted_at": "2026-12-16T13:22:18Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
