@@ -442,5 +442,23 @@
   "source": "social/reels/motion/motion-20261217-B0D38CSTX3.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-18 evening": {
+  "date": "2026-12-18",
+  "title": "Still Don't Know What Gift To Get Her?",
+  "video_file": "motion/motion-20261218-B0753C54L2.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "9-Piece Lavender Jasmine Spa Basket",
+    "price": "under $50",
+    "asin": "B0753C54L2"
+   }
+  ],
+  "caption_override": "Searching for the perfect gift again? 🎁\n\n9-Piece Lavender Jasmine Spa Basket, under $50 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#giftideas #spagift #selfcare #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261218-B0753C54L2.json",
+  "variant": "motion",
+  "slot": "evening"
  }
 }

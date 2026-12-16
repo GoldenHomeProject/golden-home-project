@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Stuck On What To Gift?",
+ "items": [
+  {
+   "asin": "B0753C54L2",
+   "name": "9-Piece Lavender Jasmine Spa Basket",
+   "band": "Under $50"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "dolly",
+   "wan"
+  ],
+  "music": "inspiration.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Gifts",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Gifts for Her, Spa Gift Basket, Luxury 9pc Bath & Body Set For Women & Men, Lavender & Jasmine Scent With Shower Gel, Bubble Bath, Lotion, Bath Salt, Body Scrub, Massage Oil, Loofah & Basket"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
