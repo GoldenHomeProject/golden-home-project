@@ -7694,3 +7694,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-16-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: question: Why does your fidget toy never change shape? | confrontation: Everyone blames their hair. It's the hair tie. | mistake: Stop tossing disposable hand warmers after one use
+
+## 2026-12-16T02:48:00Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0FQLK994V (ZipString Aracna Glow-in-the-Dark Websho)
+**Changed:** social/carousels/2026-12-16-B0FQLK994V/slide-1.png, social/carousels/2026-12-16-B0FQLK994V/slide-2.png, social/carousels/2026-12-16-B0FQLK994V/slide-3.png, social/carousels/2026-12-16-B0FQLK994V/slide-4.png, social/carousels/2026-12-16-B0FQLK994V/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0FQLK994V carousel.
