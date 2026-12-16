@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-16",
+  "category": "Bath",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-bathroom-essentials.html",
+  "picks": [
+    {
+      "asin": "B08QRFZ6TH",
+      "name": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size",
+      "price": "$8.95",
+      "rating": 4.5,
+      "reviews": 104052,
+      "rank": 1
+    },
+    {
+      "asin": "B09F2J4SX1",
+      "name": "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light",
+      "price": "$26.99",
+      "rating": 4.3,
+      "reviews": 22221,
+      "rank": 2
+    },
+    {
+      "asin": "B0CFGYFCYL",
+      "name": "OLANLY Bathroom Rugs 30x20",
+      "price": "$8.99",
+      "rating": 4.4,
+      "reviews": 57765,
+      "rank": 4
+    },
+    {
+      "asin": "B0CB5K34L2",
+      "name": "FLYHIT Large Towel Warmer for Bathroom",
+      "price": "$79.94",
+      "rating": 4.5,
+      "reviews": 1792,
+      "rank": 11
+    },
+    {
+      "asin": "B01HI1W1V4",
+      "name": "Etekcity Digital Body Weight Bathroom Scale",
+      "price": "$16.83",
+      "rating": 4.7,
+      "reviews": 211519,
+      "rank": 15
+    },
+    {
+      "asin": "B0DQHJR1YB",
+      "name": "BOZYBO Rain Shower Head with Handheld Showerhead",
+      "price": "$47.44",
+      "rating": 4.4,
+      "reviews": 9993,
+      "rank": 18
+    }
+  ]
+}
