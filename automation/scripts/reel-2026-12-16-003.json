@@ -1,59 +1,59 @@
 {
-  "created_at": "2026-12-16T01:45:32.867149Z",
+  "created_at": "2026-12-16T16:31:30.565238Z",
   "date": "2026-12-16",
   "seq": 3,
   "hook_category": "mistake",
-  "hook": "Stop tossing disposable hand warmers after one use.",
-  "reel_format": "countdown",
+  "hook": "Stop stuffing stockings with things nobody uses.",
+  "reel_format": "pov",
   "scenes": [
     {
       "n": 1,
       "duration_sec": 3,
-      "visual_prompt": "Photo of bare hands outdoors in cold weather, breath visible, holding a spent disposable hand warmer packet.",
-      "on_screen_text": "Stop tossing them out",
-      "voiceover": "Stop tossing disposable hand warmers after one use."
+      "visual_prompt": "A hand tucking a small lip balm tube into a red knit stocking hanging by a fireplace",
+      "on_screen_text": "POV: a stocking stuffer that gets used",
+      "voiceover": "Stop stuffing stockings with things nobody uses."
     },
     {
       "n": 2,
       "duration_sec": 4,
-      "visual_prompt": "Close-up photo of hands outdoors dropping a used disposable hand warmer packet into a trash can near a trailhead or stadium entrance.",
-      "on_screen_text": "They go cold too fast",
-      "voiceover": "Disposable warmers cool off long before you're done being outside."
+      "visual_prompt": "Close-up of a stocking overflowing with small trinkets and candy on a couch",
+      "on_screen_text": "Most stuffers end up in a drawer",
+      "voiceover": "Most stocking stuffers get picked for the wrapper, not for whether anyone reaches for them again."
     },
     {
       "n": 3,
       "duration_sec": 4,
-      "visual_prompt": "Photo of hands shaking an unopened hand warmer packet outdoors, breath visible in the cold air.",
-      "on_screen_text": "No way to know the heat",
-      "voiceover": "You can't tell how hot one will get, or when it'll quit on you."
+      "visual_prompt": "Hand holding four small lip balm tubes in different colors spread across a palm",
+      "on_screen_text": "Four tubes, four flavors, one pack",
+      "voiceover": "This pack has four Burt's Bees lip balm tubes, each a different flavor, made with beeswax and tint-free."
     },
     {
       "n": 4,
       "duration_sec": 4,
-      "visual_prompt": "Photo of hands holding a small rechargeable hand warmer device outdoors, LED display visible showing temperature and battery level.",
-      "on_screen_text": "No display, no control",
-      "voiceover": "Hotdot's rechargeable hand warmers show temperature and battery right on an LED display, with four heat levels to choose from."
+      "visual_prompt": "Close-up of someone applying lip balm from a small tube near a Christmas tree",
+      "on_screen_text": "Near-perfect rating from real buyers",
+      "voiceover": "It's one of those rare stocking stuffers that people actually rate this well."
     },
     {
       "n": 5,
       "duration_sec": 5,
-      "visual_prompt": "Photo of gloved and bare hands cupped together outdoors, warming up in soft winter light.",
-      "on_screen_text": "Comment HOTDOT for the link",
-      "voiceover": "These recharge instead of running out, so you're not buying packets every winter. Comment HOTDOT and I'll send the link."
+      "visual_prompt": "Hands placing a small gift bag with lip balm tubes under a decorated tree",
+      "on_screen_text": "Comment BEES for the link",
+      "voiceover": "All that for under fifteen dollars. Comment BEES and I'll send the link."
     }
   ],
-  "caption": "Stop tossing disposable hand warmers after one use.\n\nDisposable hand warmers heat up once, cool off faster than the day does, and go straight in the trash after a single cold walk, game, or hike. There's no way to tell how hot they'll actually get, or when they'll quit on you.\n\nHotdot's rechargeable hand warmers trade that disposable cycle for a recharge, with four heat levels and an LED display showing temperature and battery. They're rated 4.5 stars by close to eight thousand reviewers.\n\nFor something you recharge and reuse all winter instead of throwing away, it comes in under $20.\n\nComment HOTDOT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "caption": "Stop stuffing stockings with things nobody uses.\n\nMost stocking stuffers end up forgotten in a drawer by New Year's. They get picked for the wrapper or the price tag, not for whether anyone will actually reach for them again.\n\nThis pack holds four Burt's Bees lip balm tubes in four different flavors, each made with beeswax and tint-free. It's rated 4.8 stars from about 122,694 reviews.\n\nA stocking stuffer people actually keep using long after the wrapping paper's gone, for under $15.\n\nComment BEES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
   "hashtags": [
     "#amazonhomefinds",
     "#homehacks2026",
     "#smallspacesolutions"
   ],
-  "specific_falsifiable_detail": "Hotdot's rechargeable hand warmers trade that disposable cycle for a recharge, with four heat levels and an LED display showing temperature and battery. They're rated 4.5 stars by close to eight thous",
+  "specific_falsifiable_detail": "This pack holds four Burt's Bees lip balm tubes in four different flavors, each made with beeswax and tint-free. It's rated 4.8 stars from about 122,694 reviews.",
   "affiliate_strategy": {
-    "primary_product": "Hotdot Rechargeable Hand Warmers 2 Pack, LED Temperature & Battery Display, 4 Heat Levels, Fast Heating Electric Hand Wa",
-    "dm_keyword": "HOTDOT",
-    "amazon_asin": "B0FNNCKC3J",
-    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FNNCKC3J?tag=goldenhomep0a-20",
+    "primary_product": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Fre",
+    "dm_keyword": "BEES",
+    "amazon_asin": "B01MRH7MR4",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B01MRH7MR4?tag=goldenhomep0a-20",
     "asin_pending": false,
     "fallback_brands": [],
     "affiliate_network": "amazon",

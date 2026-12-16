@@ -13004,5 +13004,77 @@
     "keyword": "ZIPSTRING",
     "queued_at": "2026-12-16T02:48:00.315306Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-16_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-16-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying one flavor of wet cat food.\n\nCats can get choosy fast, and a pantry stacked with the same flavor can mean a bowl that sits untouched by evening. Wet food left out too long usually ends up tossed, which adds up over a month.\n\nThis pack mixes poultry and beef flavors in a grilled, gravy-style texture across 24 individual 3oz cans, so dinner isn't the same thing every night. It's rated 4.7 stars from nearly 56,000 reviews.\n\nA rotation of two flavors in one case for under $25.\n\nComment FANCY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Purina Fancy Feast Gravy Lovers, Poultry & Beef Wet Cat Food, 3oz, 24-Pack | Variety Pack, grilled gourmet texture made ",
+      "dm_keyword": "FANCY",
+      "amazon_asin": "B005OB3E30",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B005OB3E30?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying one flavor of wet cat food."
+  },
+  {
+    "name": "reel_2026-12-16_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-16-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop ending backyard games the second it gets dark\n\nRegular discs and toys lose color and shape almost immediately once the sun drops, so outdoor games get cut short even though everyone wants to keep playing. Kids lose track of a plain disc in the grass within a few throws, and the game just fizzles out.\n\nThe TOSY Flying Disc lights up with 16 million RGB colors or 36 LEDs, so it stays visible and bright well after dusk. It holds over 14,000 reviews at 4.5 stars.\n\nThat means the game keeps going into the evening instead of stopping at sunset, for a toy that lands under $25.\n\nComment FLYING and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/",
+      "dm_keyword": "FLYING",
+      "amazon_asin": "B0C3ZTKRGX",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0C3ZTKRGX?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop ending backyard games the second it gets dark"
+  },
+  {
+    "name": "reel_2026-12-16_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-16-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop stuffing stockings with things nobody uses.\n\nMost stocking stuffers end up forgotten in a drawer by New Year's. They get picked for the wrapper or the price tag, not for whether anyone will actually reach for them again.\n\nThis pack holds four Burt's Bees lip balm tubes in four different flavors, each made with beeswax and tint-free. It's rated 4.8 stars from about 122,694 reviews.\n\nA stocking stuffer people actually keep using long after the wrapping paper's gone, for under $15.\n\nComment BEES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Fre",
+      "dm_keyword": "BEES",
+      "amazon_asin": "B01MRH7MR4",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01MRH7MR4?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop stuffing stockings with things nobody uses."
   }
 ]

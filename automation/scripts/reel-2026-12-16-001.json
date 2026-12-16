@@ -1,59 +1,61 @@
 {
-  "created_at": "2026-12-16T01:45:32.767400Z",
+  "created_at": "2026-12-16T16:31:30.539130Z",
   "date": "2026-12-16",
   "seq": 1,
-  "hook_category": "question",
-  "hook": "Why does your fidget toy never change shape?",
-  "reel_format": "pov",
+  "hook_category": "mistake",
+  "hook": "Stop buying one flavor of wet cat food.",
+  "reel_format": "versus",
   "scenes": [
     {
       "n": 1,
       "duration_sec": 3,
-      "visual_prompt": "Close-up of hands picking up a small silver pyramid-shaped puzzle off a cluttered desk under warm lamp light",
-      "on_screen_text": "Why it never changes shape",
-      "voiceover": "Why does your fidget toy never change shape?"
+      "visual_prompt": "A cat sitting beside an empty food bowl in a kitchen, looking up at the camera as a hand reaches for a cabinet.",
+      "on_screen_text": "Your cat is bored of dinner",
+      "voiceover": "Stop buying one flavor of wet cat food.",
+      "label": ""
     },
     {
       "n": 2,
       "duration_sec": 4,
-      "visual_prompt": "Hands twisting and folding a metallic puzzle cube on a desk, same angle repeated, slightly bored body language",
-      "on_screen_text": "Same shape, every time",
-      "voiceover": "Most desk toys get boring after a few twists."
+      "visual_prompt": "A hand sliding a single row of matching cat food cans onto a pantry shelf next to a bag of dry food.",
+      "on_screen_text": "One flavor, every single day",
+      "voiceover": "It's easy to just grab a case of the same flavor so you never run out."
     },
     {
       "n": 3,
       "duration_sec": 4,
-      "visual_prompt": "Hands pulling the pyramid apart into separate magnetic pieces in a dim room, a small UV flashlight beam making the pieces glow faint blue",
-      "on_screen_text": "Twelve pieces, under UV light",
-      "voiceover": "This one splits into twelve magnetic pieces and glows under its own UV flashlight."
+      "visual_prompt": "Close-up of a cat sniffing a bowl of wet food once, then walking away, the bowl left untouched on the kitchen floor.",
+      "on_screen_text": "Untouched bowls, wasted cans",
+      "voiceover": "But cats get choosy, and food that sits out too long just ends up in the trash."
     },
     {
       "n": 4,
       "duration_sec": 4,
-      "visual_prompt": "The same pieces reassembled into a completely different glowing shape resting on a dark desk at night",
-      "on_screen_text": "4.5 stars, 10,000+ reviews",
-      "voiceover": "It's rated 4.5 stars across over ten thousand reviews."
+      "visual_prompt": "Hands opening a variety pack box of small wet cat food cans showing poultry and beef labels, one can being opened over a bowl with gravy pouring out.",
+      "on_screen_text": "Poultry and beef, both covered",
+      "voiceover": "Fancy Feast's Gravy Lovers pack mixes poultry and beef in a grilled, gravy texture across twenty-four 3oz cans, and it's sitting at 4.7 stars from nearly 56,000 reviews."
     },
     {
       "n": 5,
       "duration_sec": 5,
-      "visual_prompt": "Hand setting the glowing reshaped puzzle on a nightstand beside a dim lamp, room mostly dark",
-      "on_screen_text": "Comment TOSY for the link",
-      "voiceover": "If your desk could use something that keeps surprising your hands, comment TOSY and I'll send the link."
+      "visual_prompt": "A cat eating eagerly from a full bowl while a person sets down an empty can nearby in a bright kitchen.",
+      "on_screen_text": "Comment FANCY for the link",
+      "voiceover": "Worth it if your cat gets tired of the same flavor fast. Comment FANCY and I'll send the link.",
+      "label": "Worth it if"
     }
   ],
-  "caption": "Why does your fidget toy never change shape?\n\nA lot of desk toys do one thing and then get boring fast. You twist it twice, the novelty's gone, and it ends up in a drawer. The ones that stick around are the ones that keep surprising your hands.\n\nThis pyramid breaks apart into twelve magnetic pieces that snap into a different shape each time, and it glows under the UV flashlight that comes with it. It holds 4.5 stars across over ten thousand reviews.\n\nIt's a toy that can sit on a desk or nightstand and still get picked up weeks later, for under $25.\n\nComment TOSY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "caption": "Stop buying one flavor of wet cat food.\n\nCats can get choosy fast, and a pantry stacked with the same flavor can mean a bowl that sits untouched by evening. Wet food left out too long usually ends up tossed, which adds up over a month.\n\nThis pack mixes poultry and beef flavors in a grilled, gravy-style texture across 24 individual 3oz cans, so dinner isn't the same thing every night. It's rated 4.7 stars from nearly 56,000 reviews.\n\nA rotation of two flavors in one case for under $25.\n\nComment FANCY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
   "hashtags": [
     "#amazonhomefinds",
     "#homehacks2026",
     "#smallspacesolutions"
   ],
-  "specific_falsifiable_detail": "This pyramid breaks apart into twelve magnetic pieces that snap into a different shape each time, and it glows under the UV flashlight that comes with it. It holds 4.5 stars across over ten thousand r",
+  "specific_falsifiable_detail": "This pack mixes poultry and beef flavors in a grilled, gravy-style texture across 24 individual 3oz cans, so dinner isn't the same thing every night. It's rated 4.7 stars from nearly 56,000 reviews.",
   "affiliate_strategy": {
-    "primary_product": "TOSY Magnet Pyramid Glow - 1 Billion Shapes, 12-Piece Transformable Cube, Glowing Magnetic Creative Puzzle, UV Flashligh",
-    "dm_keyword": "TOSY",
-    "amazon_asin": "B0DMSPF13X",
-    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DMSPF13X?tag=goldenhomep0a-20",
+    "primary_product": "Purina Fancy Feast Gravy Lovers, Poultry & Beef Wet Cat Food, 3oz, 24-Pack | Variety Pack, grilled gourmet texture made ",
+    "dm_keyword": "FANCY",
+    "amazon_asin": "B005OB3E30",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B005OB3E30?tag=goldenhomep0a-20",
     "asin_pending": false,
     "fallback_brands": [],
     "affiliate_network": "amazon",

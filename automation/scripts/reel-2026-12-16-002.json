@@ -1,59 +1,64 @@
 {
-  "created_at": "2026-12-16T01:45:32.805370Z",
+  "created_at": "2026-12-16T16:31:30.552814Z",
   "date": "2026-12-16",
   "seq": 2,
-  "hook_category": "confrontation",
-  "hook": "Everyone blames their hair. It's the hair tie.",
-  "reel_format": "problem_fix",
+  "hook_category": "mistake",
+  "hook": "Stop ending backyard games the second it gets dark",
+  "reel_format": "mistake",
   "scenes": [
     {
       "n": 1,
       "duration_sec": 3,
-      "visual_prompt": "Close-up of a woman at a bathroom mirror removing a thin elastic hair tie, a visible crease left in her hair near the ponytail base",
-      "on_screen_text": "It's the hair tie, not you",
-      "voiceover": "Everyone blames their hair. It's the hair tie."
+      "visual_prompt": "A backyard at dusk, kids mid-throw with a plain dark frisbee barely visible against the fading sky",
+      "on_screen_text": "The game always ends too early",
+      "voiceover": "Stop ending backyard games the second it gets dark.",
+      "label": ""
     },
     {
       "n": 2,
       "duration_sec": 4,
-      "visual_prompt": "Macro shot of a thin rubber hair elastic twisted tightly around strands of hair, fibers caught and pulling",
-      "on_screen_text": "Thin ties grip and snag",
-      "voiceover": "Regular elastics grip onto strands instead of sliding over them, and that's what pulls and leaves a dent every time you take one out."
+      "visual_prompt": "Close-up of hands searching through grass at twilight for a disc that's hard to spot",
+      "on_screen_text": "A plain disc disappears at dusk",
+      "voiceover": "A regular disc blends into the grass the moment the light goes, and the game just stops.",
+      "label": "The mistake"
     },
     {
       "n": 3,
       "duration_sec": 4,
-      "visual_prompt": "Hand sliding a soft satin scrunchie smoothly over a ponytail, fabric gliding without catching on hair",
-      "on_screen_text": "Satin glides instead of gripping",
-      "voiceover": "These satin scrunchies are made to glide over hair instead of grabbing it, which is the whole point behind calling them no-damage."
+      "visual_prompt": "Wide shot of a backyard turning dark blue at evening, porch lights starting to flick on",
+      "on_screen_text": "Play needs its own light source",
+      "voiceover": "Instead, you want something that makes its own light so the game doesn't have to end with the sun.",
+      "label": "Instead"
     },
     {
       "n": 4,
       "duration_sec": 4,
-      "visual_prompt": "Six soft eucalyptus-green satin scrunchies laid out neatly on a bedroom dresser next to a hairbrush",
-      "on_screen_text": "4.6 stars, about 3,100 reviews",
-      "voiceover": "They're sitting around four point six stars from about three thousand reviews."
+      "visual_prompt": "Hands tossing a glowing multicolor disc through the dark air, light trail visible against the night backyard",
+      "on_screen_text": "16 million colors, 36 bright LEDs",
+      "voiceover": "The TOSY Flying Disc lights up in 16 million colors or 36 LEDs, with smart modes built in.",
+      "label": "The fix"
     },
     {
       "n": 5,
       "duration_sec": 5,
-      "visual_prompt": "Woman checking her finished ponytail in a mirror, satin scrunchie visible, smiling slightly as she turns her head",
-      "on_screen_text": "Comment SCRUNCHIES for the link",
-      "voiceover": "Less pulling, less dent at the base, six in the pack for under ten dollars. Comment SCRUNCHIES and I'll send the link."
+      "visual_prompt": "A glowing disc caught mid-air by a teen in a dark backyard, faces lit up by the colored glow",
+      "on_screen_text": "Comment FLYING for the link",
+      "voiceover": "Now the game keeps going long after dark. Comment FLYING and I'll send the link.",
+      "label": "Save this"
     }
   ],
-  "caption": "Everyone blames their hair. It's the hair tie.\n\nMost ponytail holders are thin elastic or rubber, and they grip onto hair strands instead of sliding over them. That grip is what leaves the little dent at the base of a ponytail and pulls at strands every time it goes on or comes off.\n\nKitsch's satin scrunchies are built to glide over hair instead of gripping it, which is the whole idea behind calling them no-damage. They sit around 4.6 stars across roughly 3,100 reviews.\n\nLess snagging, fewer dents at the base of the ponytail, and a six-pack in eucalyptus for under $10.\n\nComment SCRUNCHIES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "caption": "Stop ending backyard games the second it gets dark\n\nRegular discs and toys lose color and shape almost immediately once the sun drops, so outdoor games get cut short even though everyone wants to keep playing. Kids lose track of a plain disc in the grass within a few throws, and the game just fizzles out.\n\nThe TOSY Flying Disc lights up with 16 million RGB colors or 36 LEDs, so it stays visible and bright well after dusk. It holds over 14,000 reviews at 4.5 stars.\n\nThat means the game keeps going into the evening instead of stopping at sunset, for a toy that lands under $25.\n\nComment FLYING and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
   "hashtags": [
     "#amazonhomefinds",
     "#homehacks2026",
     "#smallspacesolutions"
   ],
-  "specific_falsifiable_detail": "Kitsch's satin scrunchies are built to glide over hair instead of gripping it, which is the whole idea behind calling them no-damage. They sit around 4.6 stars across roughly 3,100 reviews.",
+  "specific_falsifiable_detail": "The TOSY Flying Disc lights up with 16 million RGB colors or 36 LEDs, so it stays visible and bright well after dusk. It holds over 14,000 reviews at 4.5 stars.",
   "affiliate_strategy": {
-    "primary_product": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
-    "dm_keyword": "SCRUNCHIES",
-    "amazon_asin": "B0BJS1NVKM",
-    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BJS1NVKM?tag=goldenhomep0a-20",
+    "primary_product": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/",
+    "dm_keyword": "FLYING",
+    "amazon_asin": "B0C3ZTKRGX",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0C3ZTKRGX?tag=goldenhomep0a-20",
     "asin_pending": false,
     "fallback_brands": [],
     "affiliate_network": "amazon",
