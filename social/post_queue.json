@@ -113,7 +113,7 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-08.jpg",
     "caption": "First Apartment Gifts Under $30\n\nFirst Apartment Gifts Under $30: Scented Candle, Candle Warmer Lamp, Fleece Throw Blanket, Insulated Tumbler, Satin Pillowcase, S'mores Maker. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B0F3DPKTVT",
@@ -173,11 +173,12 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/ig-editorial-2026-12-01-B0HC753Q29.jpg",
     "caption": "900W Blend-and-Go Smoothies\n\nLooking for a personal blender for smoothies that doesn't eat up counter space? The Ninja Nutri-Plus BN301 runs a 900-peak-watt push-to-blend motor and comes with three 20oz to-go cups, so you blend and drink from the same cup. Listed at under $60 on Amazon. Tap through for full specs and current price. Amazon affiliate \u2014 small commission at no extra cost to you.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-16_stale",
     "source": "editorial",
     "format": "editorial",
     "asin": "B0HC753Q29",
-    "queued_at": "2026-12-01T11:34:44.798104+00:00"
+    "queued_at": "2026-12-01T11:34:44.798104+00:00",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "ig-deals-2026-12-01",
@@ -185,11 +186,12 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/deals-2026-12-01.jpg",
     "caption": "Cyber Monday Home Organization Deals: Verified Price Drops\n\nHome organization picks whose Amazon price really dropped this week: Food Storage Containers, Kitchen Shears, Pillowcase Set, Window Privacy Film, Kitchen Scale. Prices move fast; check the current price before you buy.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-16_stale",
     "source": "generate_format_pins",
     "format": "deals",
     "asin": "B079M8FPTW",
-    "queued_at": "2026-12-01T11:20:09.965904+00:00"
+    "queued_at": "2026-12-01T11:20:09.965904+00:00",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-05-26_001",
@@ -12310,7 +12312,7 @@
   },
   {
     "name": "reel_2026-12-08_002",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-16_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-08-002.json",
     "media_type": "REELS",
     "video_url": null,
@@ -12335,7 +12337,7 @@
   },
   {
     "name": "reel_2026-12-08_003",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-16_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-08-003.json",
     "media_type": "REELS",
     "video_url": null,
