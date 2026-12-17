@@ -13870,7 +13870,9 @@
     "image_path": "social/pinterest/collage-2026-12-17-best-bathroom-essentials.png",
     "link": "https://goldenhomeproject.com/blog/posts/best-bathroom-essentials.html?v=A",
     "format": "collage",
-    "variant": "A"
+    "variant": "A",
+    "posted": true,
+    "posted_at": "2026-12-17T14:40:45Z"
   },
   {
     "id": "gift_guide-2026-12-17",

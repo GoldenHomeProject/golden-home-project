@@ -5065,6 +5065,18 @@
       "ui": "new",
       "amazon_tag": true,
       "topics": []
+    },
+    {
+      "ts": "2026-12-17T14:40:45Z",
+      "action": "pin_published",
+      "pin_id": "collage-2026-12-17-best-bathroom-essentials",
+      "board": "Bathroom Storage Ideas",
+      "link": "https://goldenhomeproject.com/blog/posts/best-bathroom-essentials.html?v=A",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Bathroom Storage"
+      ]
     }
   ]
 }
