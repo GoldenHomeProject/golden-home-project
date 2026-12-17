@@ -460,5 +460,23 @@
   "source": "social/reels/motion/motion-20261218-B0753C54L2.json",
   "variant": "motion",
   "slot": "evening"
+ },
+ "2026-12-19 evening": {
+  "date": "2026-12-19",
+  "title": "Why Is Stripping Corn Kernels Off The Cob So Messy?",
+  "video_file": "motion/motion-20261219-B01B5SOUF6.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Chef'n Cob Corn Kernel Remover",
+    "price": "under $10",
+    "asin": "B01B5SOUF6"
+   }
+  ],
+  "caption_override": "Stripping corn kernels off the cob is such a mess 😖\n\nChef'n Cob Corn Kernel Remover, under $10 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261219-B01B5SOUF6.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

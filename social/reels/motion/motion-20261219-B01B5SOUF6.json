@@ -1,0 +1,28 @@
+{
+ "format": "motion_showcase",
+ "hook": "Stripping Corn By Hand?",
+ "items": [
+  {
+   "asin": "B01B5SOUF6",
+   "name": "Chef'n Cob Corn Kernel Remover",
+   "band": "Under $10"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "pull_back",
+   "wan"
+  ],
+  "music": "happy_whistling_ukulele.mp3"
+ },
+ "voiceover": "Stripping Corn By Hand? Try Chef'n Cob corn kernel remover tool. under $10. Find the link on our profile.",
+ "chart": {
+  "category": "Kitchen",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Chef'n Cob Corn Stripper and Kernel Remover Tool, Yellow, Compact | Strips Corn Kernels in Seconds, Safe Family-Friendly Corn Prep, Top-Rack Dishwasher Safe"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
