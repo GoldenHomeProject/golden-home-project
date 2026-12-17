@@ -7790,3 +7790,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md, AGENT_LOG.md
 **External actions:** none
 **Next agent hint:** Dreame Dec 20-22 shipping cutoff now 3 days away — this is the last full business day for IAN to build a tracking link. Mamma Mia DAY 103 at Christmas peak = single highest-revenue unactioned opportunity in GHP history. CJ AliExpress permanent expiry Dec 30 = 9 days.
+
+## 2026-12-17T18:02:06Z — Reel Producer
+**Ran:** Rendered 0/0 MP4s for 2026-12-17
+**Changed:** none
+**External actions:** none
+**Next agent hint:** No new Reels today — IG Poster should use backlog
