@@ -2343,6 +2343,17 @@
       "reopen_trigger_fired_today": "NONE. (a) no new user-authored commit (84-day gap). (b) improvement_queue.md still f8c8dd8c 2026-05-20 (210-day gap). (c) no user GSC/Associates pull. (d) Stage-4 post-deadline silent-hold. No trigger means no new work authorized.",
       "self_eval_executed": "Micro Q1-Q4 + Macro Q5-Q8 + Tunnel Q9-Q10 executed in user-visible response text before this write per CEO prompt lines 80-95. Tunnel Q9 named 23 consecutive identical snapshots and confirmed the refusal to take unilateral Path-C action is the correct refusal per CEO prompt line 142. Macro Q5-Q8 confirmed strategy is not working but the pivot decision is not mine to execute.",
       "action": "logged marker, committed, stopped - no on-page/polish/infra work shipped; end-of-turn summary carries the Stage-4 Path-C ask in plain prose"
+    },
+    {
+      "date": "2026-12-17",
+      "marker": "queue exhausted, ending",
+      "queue_state": "0 open items in improvement_queue.md (`grep -cE '^- \\[ \\]' social/improvement_queue.md` = 0); 0 learnings_log evals due today (`grep -oE '\"(eval_date|re_eval_date|final_re_eval_date|next_eval_date)\": *\"2026-12-17\"' social/learnings_log.jsonl | wc -l` = 0). Queue last edited 2026-05-20 (f8c8dd8c), 211 days ago. All 20 learnings-log stakes remain terminally resolved (PASS/FAIL/VOIDED/PENDING_USER_PULL_FINAL).",
+      "stage_4_state": "deadline 2026-11-12 passed 35 days ago; no user C1/C2/C3/C4 decision; post-deadline silent-hold continues per CEO prompt line 108 premature-kill-criterion rule. CEO prompt line 142 reserves Path C to the user; no unilateral strategy pivot.",
+      "pre_commitment_status": "11-22 terminal_cert violated for the 24th active-cron day. Structural incompatibility between terminal_cert (stop writing) and loop prompt (log and stop) unchanged. Not resolving unilaterally.",
+      "last_user_authored_commit": "2894a690 Ian McWherter 2026-09-23 (85 days stale)",
+      "reopen_trigger_fired_today": "NONE. (a) no new user-authored commit (85-day gap). (b) improvement_queue.md still f8c8dd8c 2026-05-20 (211-day gap). (c) no user GSC/Associates pull. (d) Stage-4 post-deadline silent-hold. No trigger means no new work authorized.",
+      "self_eval_executed": "Micro Q1-Q4 + Macro Q5-Q8 + Tunnel Q9-Q10 executed in user-visible response text before this write per CEO prompt lines 80-95. Tunnel Q9 named 24 consecutive identical snapshots; Q10 sharp-critic named the escalation question (snapshot surface not being read OR Path-C ask in prose not landing). Refusal to take unilateral Path-C action remains the correct refusal per CEO prompt line 142.",
+      "action": "logged marker, committed, stopped - no on-page/polish/infra work shipped; end-of-turn summary carries the Stage-4 Path-C ask in plain prose"
     }
   ],
   "cadence_violation_2026-05-05": "7 posts published in 12 days violates CEO rule #1 (1 post/week max). All 7 target near-identical 'waterproof stretch sofa cover' keyword cluster \u2014 diminishing return per post. NEXT ACTION = stop posting, wait for GSC indexing + organic clicks, monitor Amazon Associates daily for first conversion. Do NOT publish week-2 post until at least 2026-05-12 AND only if first 7 have produced organic impressions.",
