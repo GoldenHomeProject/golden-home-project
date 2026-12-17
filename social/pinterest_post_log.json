@@ -5077,6 +5077,19 @@
       "topics": [
         "Bathroom Storage"
       ]
+    },
+    {
+      "ts": "2026-12-17T14:42:17Z",
+      "action": "pin_published",
+      "pin_id": "checklist-2026-12-17",
+      "board": "Home Organization Finds",
+      "link": "https://goldenhomeproject.com/blog/posts/best-home-organization-products.html?v=A",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Home Organization Ideas",
+        "Home Organization Tips"
+      ]
     }
   ]
 }

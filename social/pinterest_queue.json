@@ -13900,10 +13900,11 @@
     "image_path": "social/pinterest/checklist-2026-12-17.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-17.png",
     "queued_at": "2026-12-17T11:20:09.544917Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "checklist",
     "variant": "A",
-    "guide": "an entryway that stays tidy"
+    "guide": "an entryway that stays tidy",
+    "posted_at": "2026-12-17T14:42:17Z"
   }
 ]
