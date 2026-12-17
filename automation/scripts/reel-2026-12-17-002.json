@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-17T12:04:50.052876Z",
+  "date": "2026-12-17",
+  "seq": 2,
+  "hook_category": "confrontation",
+  "hook": "Everyone blames their hair. It's the hair tie.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a woman at a bathroom mirror removing a thin elastic hair tie, a visible crease left in her hair near the ponytail base",
+      "on_screen_text": "It's the hair tie, not you",
+      "voiceover": "Everyone blames their hair. It's the hair tie."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Macro shot of a thin rubber hair elastic twisted tightly around strands of hair, fibers caught and pulling",
+      "on_screen_text": "Thin ties grip and snag",
+      "voiceover": "Regular elastics grip onto strands instead of sliding over them, and that's what pulls and leaves a dent every time you take one out."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand sliding a soft satin scrunchie smoothly over a ponytail, fabric gliding without catching on hair",
+      "on_screen_text": "Satin glides instead of gripping",
+      "voiceover": "These satin scrunchies are made to glide over hair instead of grabbing it, which is the whole point behind calling them no-damage."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Six soft eucalyptus-green satin scrunchies laid out neatly on a bedroom dresser next to a hairbrush",
+      "on_screen_text": "4.6 stars, about 3,100 reviews",
+      "voiceover": "They're sitting around four point six stars from about three thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Woman checking her finished ponytail in a mirror, satin scrunchie visible, smiling slightly as she turns her head",
+      "on_screen_text": "Comment SCRUNCHIES for the link",
+      "voiceover": "Less pulling, less dent at the base, six in the pack for under ten dollars. Comment SCRUNCHIES and I'll send the link."
+    }
+  ],
+  "caption": "Everyone blames their hair. It's the hair tie.\n\nMost ponytail holders are thin elastic or rubber, and they grip onto hair strands instead of sliding over them. That grip is what leaves the little dent at the base of a ponytail and pulls at strands every time it goes on or comes off.\n\nKitsch's satin scrunchies are built to glide over hair instead of gripping it, which is the whole idea behind calling them no-damage. They sit around 4.6 stars across roughly 3,100 reviews.\n\nLess snagging, fewer dents at the base of the ponytail, and a six-pack in eucalyptus for under $10.\n\nComment SCRUNCHIES and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Kitsch's satin scrunchies are built to glide over hair instead of gripping it, which is the whole idea behind calling them no-damage. They sit around 4.6 stars across roughly 3,100 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
+    "dm_keyword": "SCRUNCHIES",
+    "amazon_asin": "B0BJS1NVKM",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BJS1NVKM?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

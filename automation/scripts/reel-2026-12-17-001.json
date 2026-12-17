@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-17T12:04:50.039504Z",
+  "date": "2026-12-17",
+  "seq": 1,
+  "hook_category": "question",
+  "hook": "Why does your fidget toy never change shape?",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands picking up a small silver pyramid-shaped puzzle off a cluttered desk under warm lamp light",
+      "on_screen_text": "Why it never changes shape",
+      "voiceover": "Why does your fidget toy never change shape?"
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hands twisting and folding a metallic puzzle cube on a desk, same angle repeated, slightly bored body language",
+      "on_screen_text": "Same shape, every time",
+      "voiceover": "Most desk toys get boring after a few twists."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands pulling the pyramid apart into separate magnetic pieces in a dim room, a small UV flashlight beam making the pieces glow faint blue",
+      "on_screen_text": "Twelve pieces, under UV light",
+      "voiceover": "This one splits into twelve magnetic pieces and glows under its own UV flashlight."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "The same pieces reassembled into a completely different glowing shape resting on a dark desk at night",
+      "on_screen_text": "4.5 stars, 10,000+ reviews",
+      "voiceover": "It's rated 4.5 stars across over ten thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand setting the glowing reshaped puzzle on a nightstand beside a dim lamp, room mostly dark",
+      "on_screen_text": "Comment TOSY for the link",
+      "voiceover": "If your desk could use something that keeps surprising your hands, comment TOSY and I'll send the link."
+    }
+  ],
+  "caption": "Why does your fidget toy never change shape?\n\nA lot of desk toys do one thing and then get boring fast. You twist it twice, the novelty's gone, and it ends up in a drawer. The ones that stick around are the ones that keep surprising your hands.\n\nThis pyramid breaks apart into twelve magnetic pieces that snap into a different shape each time, and it glows under the UV flashlight that comes with it. It holds 4.5 stars across over ten thousand reviews.\n\nIt's a toy that can sit on a desk or nightstand and still get picked up weeks later, for under $25.\n\nComment TOSY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This pyramid breaks apart into twelve magnetic pieces that snap into a different shape each time, and it glows under the UV flashlight that comes with it. It holds 4.5 stars across over ten thousand r",
+  "affiliate_strategy": {
+    "primary_product": "TOSY Magnet Pyramid Glow - 1 Billion Shapes, 12-Piece Transformable Cube, Glowing Magnetic Creative Puzzle, UV Flashligh",
+    "dm_keyword": "TOSY",
+    "amazon_asin": "B0DMSPF13X",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DMSPF13X?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
