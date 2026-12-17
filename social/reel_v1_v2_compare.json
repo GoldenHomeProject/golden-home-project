@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T08:15",
+ "updated": "2026-12-17T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 32,
+   "reels": 33,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
@@ -908,6 +908,24 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhAHSwss5me/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-16",
+   "variant": "v1",
+   "title": "Stop ending backyard games the second it gets dark",
+   "ig_media": "18062846156565621",
+   "youtube": "vORcq44gCrM",
+   "length_s": 19.9,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhBxoS2Nzvq/",
    "plays": null,
    "saves": null,
    "shares": null,
