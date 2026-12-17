@@ -2505,6 +2505,51 @@
       "source": "chart",
       "keyword": "BEES",
       "promoted_at": "2026-12-16T13:22:18Z"
+    },
+    {
+      "asin": "B0FY6X2XXY",
+      "product_name": "PlayStation DualSense\u2122 Wireless Controller - for PS5, PC, MAC & Mobile",
+      "categories": [
+        "home",
+        "Top Video Games"
+      ],
+      "status": "live",
+      "verified_price": "$74.00",
+      "verified_stars": "4.7",
+      "verified_reviews": 54400,
+      "source": "chart",
+      "keyword": "DUALSENSE",
+      "promoted_at": "2026-12-17T13:20:51Z"
+    },
+    {
+      "asin": "B0H4WB5B3G",
+      "product_name": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip ",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$26.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 22869,
+      "source": "chart",
+      "keyword": "INSULATED",
+      "promoted_at": "2026-12-17T13:22:11Z"
+    },
+    {
+      "asin": "B000VDR8LA",
+      "product_name": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness, Odor Shield with Ammonia Block Technol",
+      "categories": [
+        "home",
+        "Top Pet Supplies"
+      ],
+      "status": "live",
+      "verified_price": "$10.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 139374,
+      "source": "chart",
+      "keyword": "FRESH",
+      "promoted_at": "2026-12-17T13:22:39Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
