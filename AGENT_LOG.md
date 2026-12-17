@@ -7778,3 +7778,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** AGENT_LOG.md
 **External actions:** none
 **Next agent hint:** Strategy & Outreach: inbox clean today, no brand deals pending reply. Check for new emails after 9am ET window.
+
+## 2026-12-17T13:57:37Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0CTJGJL2T (GODONLIF Candle Warmer Lamp with Timer, )
+**Changed:** social/carousels/2026-12-17-B0CTJGJL2T/slide-1.png, social/carousels/2026-12-17-B0CTJGJL2T/slide-2.png, social/carousels/2026-12-17-B0CTJGJL2T/slide-3.png, social/carousels/2026-12-17-B0CTJGJL2T/slide-4.png, social/carousels/2026-12-17-B0CTJGJL2T/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0CTJGJL2T carousel.
