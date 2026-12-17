@@ -125,7 +125,7 @@
     "media_type": "REELS",
     "image_url": "https://goldenhomeproject.com/social/instagram/ig-motion-2026-12-08-B0CPLVLFK2.mp4",
     "caption": "One Blender Replaces Five Gadgets\n\nA 5-in-1 immersion blender set swaps a blender, chopper, whisk, and milk frother for one corded tool, cutting the number of single-use gadgets competing for drawer space. The 1100W motor and trigger variable speed control handle purees, smoothies, and emulsions without extra appliances. Tap through for the full spec breakdown before clearing counter space for it. Listed at under $40. Amazon affiliate \u2014 small commission at no extra cost to you.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo",
-    "status": "held_not_trending",
+    "status": "ready",
     "source": "editorial",
     "format": "motion",
     "asin": "B0CPLVLFK2",
@@ -11735,7 +11735,7 @@
   },
   {
     "name": "reel_2026-12-02_002",
-    "status": "ready",
+    "status": "superseded_2026-12-17_stale",
     "script_path": "automation/scripts/reel-2026-12-02-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-02-002.mp4",
@@ -11756,7 +11756,8 @@
       "affiliate_url": null
     },
     "hook": "Stop charging your phone on the nightstand overnight.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-02-002.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-02-002.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-02_003",
@@ -11797,7 +11798,8 @@
     "keyword": "OWALA",
     "queued_at": "2026-12-02T03:49:53.418960Z",
     "source": "carousel_generator",
-    "status": "held_not_trending"
+    "status": "superseded_2026-12-17_stale",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-03_001",
@@ -11899,7 +11901,7 @@
   },
   {
     "name": "reel_2026-12-04_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-04-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-002.mp4",
@@ -12129,7 +12131,7 @@
   },
   {
     "name": "reel_2026-12-07_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-07-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-001.mp4",
@@ -12216,7 +12218,8 @@
     "asin": "B0F3DQSZKT",
     "keyword": "YANKEE",
     "queued_at": "2026-12-07T20:25:21.974553Z",
-    "source": "carousel_generator"
+    "source": "carousel_generator",
+    "status": "held_not_trending"
   },
   {
     "name": "reel_repurpose_2026-12-07_901",
@@ -12385,7 +12388,7 @@
   },
   {
     "name": "reel_2026-12-09_001",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-17_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-09-001.json",
     "media_type": "REELS",
     "video_url": null,
