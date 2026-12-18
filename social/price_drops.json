@@ -1,6 +1,19 @@
 {
   "drops": [
     {
+      "asin": "B084Y3DLFJ",
+      "title": "Crayola Color Wonder Magic Light Brush, Mess Free Painting for Toddlers | Holiday Gift for Toddlers, Toddler Paint Set, ",
+      "rating": 4.5,
+      "reviews": 8032,
+      "was": 25.19,
+      "now": 17.69,
+      "pct": 29.8,
+      "basis": "14-day median",
+      "observed_from": "2026-12-09",
+      "observed_to": "2026-12-18",
+      "days_tracked": 8
+    },
+    {
       "asin": "B0C3ZTKRGX",
       "title": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/",
       "rating": 4.5,
@@ -10,47 +23,34 @@
       "pct": 23.1,
       "basis": "14-day median",
       "observed_from": "2026-12-10",
-      "observed_to": "2026-12-17",
-      "days_tracked": 8
+      "observed_to": "2026-12-18",
+      "days_tracked": 9
     },
     {
       "asin": "B0B2P1126K",
       "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Rustic Gauze 10FT 120in Cheese Cloth Sheer",
       "rating": 4.7,
-      "reviews": 8442,
+      "reviews": 8454,
       "was": 8.99,
       "now": 6.99,
       "pct": 22.2,
       "basis": "14-day median",
       "observed_from": "2026-12-04",
-      "observed_to": "2026-12-17",
-      "days_tracked": 14
+      "observed_to": "2026-12-18",
+      "days_tracked": 15
     },
     {
       "asin": "B01M16WBW1",
       "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids ",
       "rating": 4.5,
-      "reviews": 468014,
+      "reviews": 468109,
       "was": 24.99,
       "now": 19.49,
       "pct": 22.0,
-      "basis": "last seen",
-      "observed_from": "2026-12-05",
-      "observed_to": "2026-12-17",
-      "days_tracked": 14
-    },
-    {
-      "asin": "B07YKLSMFM",
-      "title": "Bedsure Comforter Duvet Insert, Quilted Bedding Blanket, Oeko-TEX | People & Editor-Tested Comforter, Down Alternative F",
-      "rating": 4.7,
-      "reviews": 78923,
-      "was": 36.99,
-      "now": 29.75,
-      "pct": 19.6,
       "basis": "14-day median",
       "observed_from": "2026-12-04",
-      "observed_to": "2026-12-17",
-      "days_tracked": 31
+      "observed_to": "2026-12-18",
+      "days_tracked": 15
     },
     {
       "asin": "B014I8B3LE",
@@ -62,34 +62,47 @@
       "pct": 17.3,
       "basis": "14-day median",
       "observed_from": "2026-12-06",
-      "observed_to": "2026-12-17",
-      "days_tracked": 12
+      "observed_to": "2026-12-18",
+      "days_tracked": 13
+    },
+    {
+      "asin": "B07PBXXNCY",
+      "title": "Clean Skin Club Clean Towels XL\u00ae, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted,",
+      "rating": 4.8,
+      "reviews": 41906,
+      "was": 17.95,
+      "now": 15.26,
+      "pct": 15.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-09",
+      "observed_to": "2026-12-18",
+      "days_tracked": 10
+    },
+    {
+      "asin": "B076ZRRFD4",
+      "title": "Command Clear Indoor Mini Light Clips Value Pack, 45 Clips, 54 Strips, Damage-Free String Light Hangers for Home, Room, ",
+      "rating": 4.4,
+      "reviews": 59668,
+      "was": 11.9,
+      "now": 10.29,
+      "pct": 13.5,
+      "basis": "14-day median",
+      "observed_from": "2026-12-04",
+      "observed_to": "2026-12-18",
+      "days_tracked": 16
     },
     {
       "asin": "B0DWGVM7RY",
       "title": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
       "rating": 4.9,
-      "reviews": 6317,
+      "reviews": 6362,
       "was": 7.92,
       "now": 6.92,
       "pct": 12.6,
       "basis": "14-day median",
       "observed_from": "2026-12-09",
-      "observed_to": "2026-12-17",
-      "days_tracked": 7
-    },
-    {
-      "asin": "B003OAJGJO",
-      "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings",
-      "rating": 4.6,
-      "reviews": 63741,
-      "was": 35.99,
-      "now": 31.99,
-      "pct": 11.1,
-      "basis": "14-day median",
-      "observed_from": "2026-12-04",
-      "observed_to": "2026-12-17",
-      "days_tracked": 32
+      "observed_to": "2026-12-18",
+      "days_tracked": 8
     },
     {
       "asin": "B08P5XGHJG",
@@ -101,21 +114,21 @@
       "pct": 10.7,
       "basis": "14-day median",
       "observed_from": "2026-12-13",
-      "observed_to": "2026-12-17",
-      "days_tracked": 5
+      "observed_to": "2026-12-18",
+      "days_tracked": 6
     },
     {
       "asin": "B0BX2TZZWG",
       "title": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essenti",
       "rating": 4.8,
-      "reviews": 8289,
+      "reviews": 8304,
       "was": 8.94,
       "now": 7.99,
       "pct": 10.6,
       "basis": "14-day median",
       "observed_from": "2026-12-09",
-      "observed_to": "2026-12-17",
-      "days_tracked": 9
+      "observed_to": "2026-12-18",
+      "days_tracked": 10
     },
     {
       "asin": "B0DS1S2Z7L",
@@ -127,21 +140,21 @@
       "pct": 10.2,
       "basis": "14-day median",
       "observed_from": "2026-12-11",
-      "observed_to": "2026-12-17",
-      "days_tracked": 4
+      "observed_to": "2026-12-18",
+      "days_tracked": 5
     },
     {
       "asin": "B0CFGYFCYL",
       "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs | Grey, Quick-Drying Rubber Backing, Machine Washabl",
       "rating": 4.4,
-      "reviews": 57850,
+      "reviews": 57865,
       "was": 9.99,
       "now": 8.99,
       "pct": 10.0,
       "basis": "14-day median",
       "observed_from": "2026-12-04",
-      "observed_to": "2026-12-17",
-      "days_tracked": 17
+      "observed_to": "2026-12-18",
+      "days_tracked": 18
     },
     {
       "asin": "B0DRCKDWD1",
@@ -153,8 +166,8 @@
       "pct": 10.0,
       "basis": "14-day median",
       "observed_from": "2026-12-11",
-      "observed_to": "2026-12-17",
-      "days_tracked": 4
+      "observed_to": "2026-12-18",
+      "days_tracked": 5
     },
     {
       "asin": "B0B7535QC3",
@@ -166,100 +179,48 @@
       "pct": 10.0,
       "basis": "14-day median",
       "observed_from": "2026-12-11",
-      "observed_to": "2026-12-17",
-      "days_tracked": 4
+      "observed_to": "2026-12-18",
+      "days_tracked": 5
     },
     {
-      "asin": "B0BNL5MBMY",
-      "title": "pickpiff Extra Strong Stick-on Hooks for Coat & Towel, Black 4 Pack",
-      "rating": 4.4,
-      "reviews": 8280,
-      "was": 9.98,
-      "now": 8.99,
-      "pct": 9.9,
+      "asin": "B003OAJGJO",
+      "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings",
+      "rating": 4.6,
+      "reviews": 63741,
+      "was": 33.99,
+      "now": 31.99,
+      "pct": 5.9,
       "basis": "14-day median",
-      "observed_from": "2026-12-06",
-      "observed_to": "2026-12-17",
-      "days_tracked": 11
-    },
-    {
-      "asin": "B0CFLRBTYN",
-      "title": "Candle Warmer Lamp with Timer & Dimmer, Birthday Gifts for Women Home Decor | Stepless Dimmable Candle Warmer for Jar Ca",
-      "rating": 4.7,
-      "reviews": 3161,
-      "was": 21.99,
-      "now": 19.99,
-      "pct": 9.1,
-      "basis": "last seen",
-      "observed_from": "2026-12-16",
-      "observed_to": "2026-12-17",
-      "days_tracked": 3
-    },
-    {
-      "asin": "B00WTDXSDM",
-      "title": "Flybar My First Foam Pogo Jumper for Kids Fun and Safe Pogo Stick, Durable Foam and Bungee Jumper for Ages 3 and up Todd",
-      "rating": 4.4,
-      "reviews": 51396,
-      "was": 13.99,
-      "now": 12.99,
-      "pct": 7.1,
-      "basis": "14-day median",
-      "observed_from": "2026-12-09",
-      "observed_to": "2026-12-17",
-      "days_tracked": 7
+      "observed_from": "2026-12-04",
+      "observed_to": "2026-12-18",
+      "days_tracked": 33
     },
     {
       "asin": "B07W5QM4DP",
       "title": "Shashibo DODECA Magnetic Puzzle Cube, Stress Relief Fidget Toy | 100+ Possible Shapes, Sensory Fidget Toy for Adults & K",
       "rating": 4.6,
-      "reviews": 87556,
+      "reviews": 87611,
       "was": 17.49,
       "now": 16.49,
       "pct": 5.7,
       "basis": "14-day median",
       "observed_from": "2026-12-09",
-      "observed_to": "2026-12-17",
-      "days_tracked": 7
-    },
-    {
-      "asin": "B0C3QZ7SNF",
-      "title": "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder | Black Kitchen Countertop Organizers and Storag",
-      "rating": 4.6,
-      "reviews": 16247,
-      "was": 13.29,
-      "now": 12.59,
-      "pct": 5.3,
-      "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-17",
-      "days_tracked": 36
+      "observed_to": "2026-12-18",
+      "days_tracked": 8
     },
     {
       "asin": "B06X9NQ8GX",
       "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Units, Weighs up to 11 Pounds, Batteries I",
       "rating": 4.7,
-      "reviews": 121218,
+      "reviews": 121239,
       "was": 8.99,
       "now": 8.6,
       "pct": 4.3,
       "basis": "14-day median",
       "observed_from": "2026-12-08",
-      "observed_to": "2026-12-17",
+      "observed_to": "2026-12-18",
       "days_tracked": 22
-    },
-    {
-      "asin": "B06X421WJ6",
-      "title": "Premium Plastic Hangers, 50 Pack, Space Saving Clothes Hangers, White | Durable & Strong | Closet Organizer & Storage | ",
-      "rating": 4.7,
-      "reviews": 50660,
-      "was": 22.29,
-      "now": 21.59,
-      "pct": 3.1,
-      "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-17",
-      "days_tracked": 28
     }
   ],
-  "tracked_asins": 658
+  "tracked_asins": 673
 }
