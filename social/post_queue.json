@@ -113,7 +113,7 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-10.jpg",
     "caption": "White Elephant Gift Ideas: White Elephant Gifts Under $25 People Actually Want\n\nWhite Elephant Gifts Under $25 People Actually Want: Insulated Tumbler, Card Game, Party Board Game, Novelty Plush, Prank Gift Set. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B0FB7LKQXV",
@@ -11803,7 +11803,7 @@
   },
   {
     "name": "reel_2026-12-03_001",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-18_stale",
     "script_path": "automation/scripts/reel-2026-12-03-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-03-001.mp4",
@@ -11824,7 +11824,8 @@
       "affiliate_url": null
     },
     "hook": "Your water bottle sweats a ring onto every desk.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-03-001.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-03-001.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-03_002",
@@ -12131,7 +12132,7 @@
   },
   {
     "name": "reel_2026-12-07_001",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-07-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-001.mp4",
@@ -12219,7 +12220,7 @@
     "keyword": "YANKEE",
     "queued_at": "2026-12-07T20:25:21.974553Z",
     "source": "carousel_generator",
-    "status": "held_not_trending"
+    "status": "ready"
   },
   {
     "name": "reel_repurpose_2026-12-07_901",
@@ -12480,7 +12481,7 @@
   },
   {
     "name": "reel_2026-12-10_001",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-18_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-10-001.json",
     "media_type": "REELS",
     "video_url": null,
@@ -12504,7 +12505,7 @@
   },
   {
     "name": "reel_2026-12-10_002",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-18_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-10-002.json",
     "media_type": "REELS",
     "video_url": null,
