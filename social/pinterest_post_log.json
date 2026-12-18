@@ -5090,6 +5090,18 @@
         "Home Organization Ideas",
         "Home Organization Tips"
       ]
+    },
+    {
+      "ts": "2026-12-18T02:15:40Z",
+      "action": "pin_published",
+      "pin_id": "gift_guide-2026-12-17",
+      "board": "Gifts Under $25 for the Home",
+      "link": "https://goldenhomeproject.com/blog/posts/stocking-stuffers-for-the-home-under-15.html?v=A",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Stocking Stuffers"
+      ]
     }
   ]
 }
