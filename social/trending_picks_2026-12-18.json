@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-18",
+  "category": "Bedding",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-bedding-essentials.html",
+  "picks": [
+    {
+      "asin": "B0CWCPZNKQ",
+      "name": "Kitsch Satin Pillowcase with Zipper",
+      "price": "$19.99",
+      "rating": 4.6,
+      "reviews": 31847,
+      "rank": 3
+    },
+    {
+      "asin": "B0BPLB81LX",
+      "name": "Bedsure GentleSoft White Throw Blanket for Couch",
+      "price": "$19.99",
+      "rating": 4.6,
+      "reviews": 30600,
+      "rank": 4
+    },
+    {
+      "asin": "B0C1NM42PN",
+      "name": "BEDLORE Waterproof Mattress Protector",
+      "price": "$23.98",
+      "rating": 4.6,
+      "reviews": 31293,
+      "rank": 5
+    },
+    {
+      "asin": "B07Z5LGZJM",
+      "name": "Waitu Wearable Blanket Sweatshirt Gifts for Women and Men",
+      "price": "$25.49",
+      "rating": 4.8,
+      "reviews": 29527,
+      "rank": 12
+    },
+    {
+      "asin": "B07PCQKTCN",
+      "name": "Bedsure Prewashed Duvet Cover Queen",
+      "price": "$19.99",
+      "rating": 4.5,
+      "reviews": 39019,
+      "rank": 24
+    },
+    {
+      "asin": "B0D6Y9PF2V",
+      "name": "inkArts Custom Blanket Throws with Photos Text Personalized with Pictu",
+      "price": "$11.99",
+      "rating": 4.7,
+      "reviews": 7224,
+      "rank": 33
+    }
+  ]
+}
