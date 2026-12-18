@@ -2550,6 +2550,51 @@
       "source": "chart",
       "keyword": "FRESH",
       "promoted_at": "2026-12-17T13:22:39Z"
+    },
+    {
+      "asin": "B0F1HX3WXX",
+      "product_name": "XBOX Wireless Gaming Controller | Carbon Black | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, ",
+      "categories": [
+        "home",
+        "Top Video Games"
+      ],
+      "status": "live",
+      "verified_price": "$42.00",
+      "verified_stars": "4.5",
+      "verified_reviews": 3908,
+      "source": "chart",
+      "keyword": "XBOX",
+      "promoted_at": "2026-12-18T13:20:33Z"
+    },
+    {
+      "asin": "B0CWCPZNKQ",
+      "product_name": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$19.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 31847,
+      "source": "chart",
+      "keyword": "ZIPPER",
+      "promoted_at": "2026-12-18T13:26:52Z"
+    },
+    {
+      "asin": "B0F45VFNSP",
+      "product_name": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Wildrose | Triple wall insulated, circular flip straw, leak",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$23.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 7751,
+      "source": "chart",
+      "keyword": "SPORT",
+      "promoted_at": "2026-12-18T13:28:36Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",

@@ -8552,6 +8552,152 @@
         ],
         "reel_format": "versus"
       }
+    ],
+    "XBOX": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying a controller that drops connection mid-fight.",
+        "beat1": "Off-brand or hand-me-down controllers tend to drift or lose their wireless connection right when a match gets close. The triggers and bumpers can feel mushy after a lot of use, which throws off timing in fast games.",
+        "turn": "This Xbox Wireless Controller in carbon black uses Xbox Wireless and Bluetooth, with textured triggers and bumpers and a hybrid D-pad for a steadier grip. It sits at 4.5 stars from nearly 4,000 reviews.",
+        "result": "A controller built to pair directly with the console instead of working around connection issues, for under $50.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands on a couch, thumbs mid-press on a black game controller, TV glow reflecting off the screen in a dim living room.",
+            "on_screen_text": "The controller keeps dropping out",
+            "voiceover": "Stop buying a controller that drops connection mid-fight.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands fumbling with a loose, generic controller on a coffee table, a tangled cable nearby, TV paused on a game in the background.",
+            "on_screen_text": "Sticks drift, buttons go mushy",
+            "voiceover": "Off-brand controllers can drift or disconnect right when a match gets close, and the triggers lose their feel over time.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A hand reaching for a controller resting on a console shelf below the TV, console lights glowing in the background.",
+            "on_screen_text": "Pick one built for your console",
+            "voiceover": "Instead, go with a controller made to pair directly with your console's wireless system, not a workaround.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up on textured black triggers and bumpers of a controller, a thumb pressing down, hybrid D-pad visible in frame.",
+            "on_screen_text": "Textured grips, hybrid D-pad",
+            "voiceover": "This Xbox Wireless Controller in carbon black has textured triggers and bumpers plus a hybrid D-pad, and it's sitting at four and a half stars from nearly four thousand reviews.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Person sitting on a couch holding a phone, typing a comment while the controller rests on the cushion beside them.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your setup needs a controller that just stays connected, comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "ZIPPER": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop blaming your hair for the frizz every morning.",
+        "beat1": "Cotton pillowcases grip onto hair as you move through the night, so strands tangle and crease instead of sliding freely. That friction is also what presses sleep lines into skin by morning.",
+        "turn": "This Kitsch satin pillowcase is built to let hair and skin glide across the surface instead of catching, and the zipper closure keeps it fitted snug around a standard pillow all night. It holds a 4.6 star rating across more than 31,000 reviews.",
+        "result": "Less tugging on hair overnight and a pillowcase that stays put instead of bunching up, all for well under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Morning light in a bedroom, a hand lifting a section of hair off a wrinkled pillow to check it in a small mirror",
+            "on_screen_text": "Stop blaming your hair products",
+            "voiceover": "POV: you wake up and your hair looks like you never slept."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close up of a cotton pillowcase with visible creases and a few strands of hair caught in the fabric weave",
+            "on_screen_text": "Cotton grips onto hair all night",
+            "voiceover": "Regular cotton grabs hair and skin every time you move, that's the actual problem."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands smoothing a blue satin pillowcase over a pillow, fingers tracing the zipper seam along the edge",
+            "on_screen_text": "Zipper keeps it from slipping off",
+            "voiceover": "This one's satin with a zipper closure, so it stays fitted to the pillow instead of bunching."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close up of a hand sliding a strand of hair smoothly across the satin pillowcase surface in soft lamp light",
+            "on_screen_text": "Hair slides instead of catching",
+            "voiceover": "Thousands of people rate it 4.6 stars for exactly that smooth glide."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand resting on a made bed with the blue satin pillowcase in frame, phone screen visible nearby showing a comment box",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your mornings start with flat, tangled hair, comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "SPORT": [
+      {
+        "hook_category": "question",
+        "hook": "Why does your gym bag always smell like spilled water?",
+        "beat1": "Most bottles ride around in a gym bag or car cupholder getting knocked sideways all day. A loose lid or a straw that doesn't seal tight means every bump turns into a wet sock or a damp car seat.",
+        "turn": "This HydroJug Sport bottle is triple wall insulated stainless steel with a circular flip straw built to resist leaks when it's tipped or tossed in a bag. It sits around 4.6 stars across roughly 7,700 reviews.",
+        "result": "That's one bottle you can toss in a bag without checking it twice, for under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close up of hands unzipping a gym bag to find a damp towel and wet gear near a fallen water bottle",
+            "on_screen_text": "Gym bag smells like spilled water?",
+            "voiceover": "Why does your gym bag always smell like spilled water?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hand tossing a water bottle into a car cupholder while driving, bottle tipping sideways against the console",
+            "on_screen_text": "One bump and it's leaking",
+            "voiceover": "Most bottles get knocked around in a bag or cupholder all day, and a loose lid or straw means every bump turns into a wet mess."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close up hand holding a stainless steel insulated water bottle with a flip straw lid, thumb flipping the straw open over a kitchen counter",
+            "on_screen_text": "Flip straw, built to resist leaks",
+            "voiceover": "This HydroJug Sport bottle is triple wall insulated stainless steel with a circular flip straw made to resist leaks even when it's knocked over."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand placing the insulated bottle into a gym bag side pocket next to sneakers and a rolled towel",
+            "on_screen_text": "Over 7,000 reviews, 4.6 stars",
+            "voiceover": "It's sitting around four point six stars across roughly seven thousand seven hundred reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Wide shot of the insulated bottle upright in a car cupholder with condensation beading on the outside, sunlight through the window",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "One less thing to check before you walk out the door, for under twenty five dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
     ]
   },
   "hashtag_pools": {
