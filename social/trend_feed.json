@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T11:25:49.101713Z",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T10:58:19.722414Z",
+  "date": "2026-12-18",
   "opportunities": [
     {
       "rank": 1,
@@ -8,15 +8,15 @@
       "specific_product": "Mamma Mia waterproof stretch sofa cover",
       "brand": "Mamma Mia Covers",
       "target_price": "$47",
-      "transformation_hook": "I hid a stained, pet-hair-covered sofa before holiday guests for just $47",
-      "before_state": "Faded, stained sofa covered in pet hair with worn cushions right before holiday hosting",
-      "after_state": "Smooth, fresh-looking, waterproof-covered sofa that looks new and is guest-ready",
+      "transformation_hook": "I hid a pet-hair-wrecked couch for $47 before the holiday guests arrived",
+      "before_state": "Stained, pet-hair-covered sofa with sagging cushions that looks worn out right before holiday hosting",
+      "after_state": "Smooth, clean, tailored-looking sofa in a fresh neutral tone, waterproof and ready for guests",
       "buyer_intent_keywords": [
         "waterproof couch cover",
-        "pet hair sofa cover",
-        "stretch couch slipcover",
+        "pet hair couch cover",
+        "stretch sofa slipcover",
         "couch cover for dogs",
-        "sofa cover for stains"
+        "sofa cover for holiday guests"
       ],
       "scores": {
         "trend": 8,
@@ -25,107 +25,107 @@
         "intent": 9
       },
       "composite_score": 36,
-      "why_now": "Holiday hosting season plus Pinterest's guest-ready and cozy living room content is driving demand for fast, cheap sofa refreshes."
+      "why_now": "Pinterest pins are focused on getting homes guest-ready before holiday hosting, and a quick sofa cover is the cheapest way to refresh the biggest piece in the room."
     },
     {
       "rank": 2,
-      "product_category": "holiday decor storage",
-      "specific_product": "Rolling under-bed holiday ornament and wreath storage bins",
+      "product_category": "bathroom organization",
+      "specific_product": "Bathroom countertop and under-sink organizer set",
       "brand": "Amazon generic",
-      "target_price": "$39",
-      "transformation_hook": "I tamed a chaotic pile of holiday decor into a closet that fits it all for $39",
-      "before_state": "Tangled lights, loose ornaments and crushed wreaths piled in an overflowing closet",
-      "after_state": "Labeled, stackable bins with ornament dividers neatly stored and ready for next year",
+      "target_price": "$34",
+      "transformation_hook": "I fixed a cluttered bathroom counter with $34 of organizers",
+      "before_state": "Counter and under-sink area crowded with loose skincare, hair tools and hygiene items",
+      "after_state": "Tidy labeled bins, tiered trays and drawer dividers with a clear, spa-like counter",
       "buyer_intent_keywords": [
-        "christmas ornament storage box",
-        "wreath storage container",
-        "holiday decor organizer",
-        "under bed storage bins",
-        "christmas light storage reel"
+        "bathroom organizer",
+        "under sink organizer",
+        "bathroom countertop organizer",
+        "skincare organizer",
+        "bathroom storage bins"
       ],
       "scores": {
-        "trend": 9,
+        "trend": 7,
         "transformation": 9,
-        "affiliate": 9,
-        "intent": 8
-      },
-      "composite_score": 35,
-      "why_now": "Real Simple pins on pro-organizer holiday storage tips are surfacing just as people begin taking down decor after Christmas."
-    },
-    {
-      "rank": 3,
-      "product_category": "bathroom refresh",
-      "specific_product": "Peel-and-stick moody tile and a matching shower curtain and accessory set",
-      "brand": "Amazon generic",
-      "target_price": "$68",
-      "transformation_hook": "I turned a boring bathroom into a grand, moody one for just $68",
-      "before_state": "Plain, builder-grade bathroom with bare white walls and dated fixtures",
-      "after_state": "Dark, moody bathroom with peel-and-stick tile, new curtain and styled accessories",
-      "buyer_intent_keywords": [
-        "peel and stick tile",
-        "moody bathroom ideas",
-        "shower curtain set",
-        "renter friendly bathroom makeover",
-        "bathroom accessories set"
-      ],
-      "scores": {
-        "trend": 8,
-        "transformation": 9,
-        "affiliate": 9,
+        "affiliate": 10,
         "intent": 8
       },
       "composite_score": 34,
-      "why_now": "Apartment Therapy's budget moody-bathroom makeover and deep-color trends are getting attention, and renters are looking for cheap fixes."
+      "why_now": "Real Simple is pushing bathroom organization, and guest-ready decluttering is peaking before the holidays and New Year resets."
     },
     {
-      "rank": 4,
-      "product_category": "throw blankets and pillows",
-      "specific_product": "Eli & Elm side sleeper pillow with a cozy knit throw blanket",
+      "rank": 3,
+      "product_category": "pillows",
+      "specific_product": "Eli & Elm cotton cut-out side sleeper pillow",
       "brand": "Eli & Elm",
       "target_price": "$55",
-      "transformation_hook": "I fixed neck pain and made a cozy bedroom reading nook for $55",
-      "before_state": "Flat, lumpy pillows and a cold, cluttered bed that cause neck pain",
-      "after_state": "Supportive side sleeper pillow and a styled, cozy bed with a soft throw",
+      "transformation_hook": "I swapped my neck-pain pillow for a $55 side sleeper fix",
+      "before_state": "Flat, lumpy pillow, a stiff neck on waking and a messy bed",
+      "after_state": "Supportive contoured pillow, neatly styled bed and a rested, pain-free morning",
       "buyer_intent_keywords": [
         "side sleeper pillow",
         "pillow for neck pain",
-        "cooling cervical pillow",
-        "cozy throw blanket",
-        "best pillow for side sleepers"
+        "best pillow for side sleepers",
+        "cooling pillow",
+        "cervical support pillow"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 7,
+        "affiliate": 9,
+        "intent": 9
+      },
+      "composite_score": 32,
+      "why_now": "New Year resolution season and gift shopping drive sleep and wellness purchases, and Eli & Elm pays 20%."
+    },
+    {
+      "rank": 4,
+      "product_category": "kitchen tools and fridge organization",
+      "specific_product": "Syruvia kitchen tools plus clear fridge organizer bins",
+      "brand": "Syruvia",
+      "target_price": "$39",
+      "transformation_hook": "I reset a chaotic fridge and drawer for $39 before the holiday cooking rush",
+      "before_state": "Overstuffed fridge and cluttered utensil drawer, with items spoiling or buried at the back",
+      "after_state": "Clear labeled bins, easy-to-find tools and a calm, functional kitchen ready for batch baking",
+      "buyer_intent_keywords": [
+        "fridge organizer bins",
+        "kitchen gadgets",
+        "kitchen utensil set",
+        "drawer organizer",
+        "holiday baking tools"
       ],
       "scores": {
         "trend": 7,
         "transformation": 8,
         "affiliate": 9,
-        "intent": 9
+        "intent": 8
       },
-      "composite_score": 33,
-      "why_now": "Cozy-gifting content such as luxury blankets and winter bedroom refreshes is peaking with holiday gift shopping and New Year sleep resolutions."
+      "composite_score": 32,
+      "why_now": "Holiday cookie and cooking content is dominating Pinterest, and kitchens are at peak use with Real Simple fridge-tip pins circulating."
     },
     {
       "rank": 5,
-      "product_category": "kitchen tools",
-      "specific_product": "Syruvia kitchen organizer and tool set for small counters",
-      "brand": "Syruvia",
-      "target_price": "$35",
-      "transformation_hook": "I cleared a cluttered counter and made it hosting-ready for $35",
-      "before_state": "Crowded counter with loose utensils, drawers jammed and no space for baking",
-      "after_state": "Clean counter with utensil crock, organized tools and room for holiday baking",
+      "product_category": "small space furniture",
+      "specific_product": "Best Choice Products extendable dining set or storage furniture",
+      "brand": "Best Choice Products",
+      "target_price": "$129",
+      "transformation_hook": "I built a small-space dining nook for $129 in one afternoon",
+      "before_state": "Empty corner or cluttered space with no seating for holiday meals",
+      "after_state": "Styled compact dining nook with an extendable table and chairs, ready to host",
       "buyer_intent_keywords": [
-        "kitchen utensil set",
-        "countertop organizer",
-        "kitchen gadgets",
-        "baking tools set",
-        "utensil holder"
+        "small dining set",
+        "extendable dining table",
+        "apartment dining nook",
+        "space saving furniture",
+        "dining table set for small spaces"
       ],
       "scores": {
-        "trend": 7,
-        "transformation": 8,
+        "trend": 6,
+        "transformation": 9,
         "affiliate": 8,
-        "intent": 8
+        "intent": 7
       },
-      "composite_score": 31,
-      "why_now": "Christmas baking and cookie recipes are all over Pinterest, and a hosting-ready kitchen is a top December need."
+      "composite_score": 30,
+      "why_now": "Apartment Therapy is featuring small-space dining setups as holiday hosting and 2027 home refreshes ramp up."
     }
   ],
   "raw_signal_count": 85,

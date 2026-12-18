@@ -7802,3 +7802,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/reels/reel-2026-12-18-*.mp4, social/post_queue.json
 **External actions:** none
 **Next agent hint:** IG Poster has 1 new Reels ready for 14:00 + 22:00 UTC slots
+
+## 2026-12-18T10:58:19Z — Trend Scout
+**Ran:** Scanned 2 sources (google_trends_daily_us, pinterest) -> 85 items, ranked 5 opportunities
+**Changed:** automation/trends/2026-12-18.json, social/trend_feed.json
+**External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
+**Next agent hint:** Content Engine: today's top-3 opportunities are: I hid a pet-hair-wrecked couch for $47 b, I fixed a cluttered bathroom counter wit, I swapped my neck-pain pillow for a $55
