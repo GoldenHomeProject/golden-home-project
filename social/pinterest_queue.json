@@ -13944,7 +13944,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-18-B0F1HX3WXX.png",
     "queued_at": "2026-12-18T11:12:37.359465Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
@@ -13952,7 +13952,8 @@
     "recharted": false,
     "variant": "B",
     "layout": "arch",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-18T14:42:21Z"
   },
   {
     "id": "collage-2026-12-18-best-cleaning-supplies",
