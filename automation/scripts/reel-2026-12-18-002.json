@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-18T11:47:34.908856Z",
+  "date": "2026-12-18",
+  "seq": 2,
+  "hook_category": "confrontation",
+  "hook": "It's not your gym bag that's wet. It's your bottle.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand lifting a water bottle off a kitchen counter, leaving a wet condensation ring behind on the wood surface",
+      "on_screen_text": "Signs your bottle is working against you",
+      "voiceover": "It's not your gym bag that's wet. It's your bottle."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Inside view of an open tote bag with a dark wet stain spreading under where a water bottle sits",
+      "on_screen_text": "Condensation soaking through your bag",
+      "voiceover": "If your bottle sweats all through the inside of your bag, that's not normal, that's the insulation failing."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand struggling to grip a wide, handle-less water bottle while also holding keys and a tote bag at a front door",
+      "on_screen_text": "No handle, no easy grip",
+      "voiceover": "A bottle too wide to carry one-handed ends up left behind on the counter instead of coming with you."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand flipping open the lid of a water bottle in a car cupholder, lid hanging loosely to the side",
+      "on_screen_text": "Flip lid that never seals right",
+      "voiceover": "And a lid that won't flip shut tight means it's riding loose, which is where a ceramic-lined, triple wall insulated bottle with a real flip lid and handle comes in."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand clipping a water bottle by its handle onto a backpack strap before heading out the door",
+      "on_screen_text": "Comment INSULATED for the link",
+      "voiceover": "The HydroJug Traveler holds a 4.6-star rating across thousands of reviews for exactly this. Comment INSULATED and I'll send the link."
+    }
+  ],
+  "caption": "It's not your gym bag that's wet. It's your bottle.\n\nA bottle without real insulation starts sweating the moment it's packed with ice, and that moisture ends up soaking through bags and pooling on counters. Add a lid that doesn't flip shut tight, and now it's riding loose next to your laptop or lunch.\n\nThe HydroJug Traveler 40oz is ceramic-lined and triple wall insulated with a flip lid and a built-in handle for carrying it one-handed. It holds a 4.6-star rating across nearly 23,000 reviews.\n\nFor a bottle meant to travel with you instead of sweating in a bag, it's a reasonable swap at under $30.\n\nComment INSULATED and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The HydroJug Traveler 40oz is ceramic-lined and triple wall insulated with a flip lid and a built-in handle for carrying it one-handed. It holds a 4.6-star rating across nearly 23,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip ",
+    "dm_keyword": "INSULATED",
+    "amazon_asin": "B0H4WB5B3G",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0H4WB5B3G?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

@@ -13192,5 +13192,77 @@
     "keyword": "LAMP",
     "queued_at": "2026-12-17T13:57:37.061433Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-18_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-18-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Two people, one controller, someone's always just watching.\n\nMost consoles only come with a single controller in the box, so game night turns into handing it back and forth. The person waiting ends up watching more than playing, and that's the part that actually kills the fun.\n\nThis is the official PlayStation DualSense wireless controller for PS5, and it also connects to PC, Mac, and mobile. It's rated 4.7 stars across 54,400 reviews, so adding a second one means nobody has to sit out.\n\nWhoever's been waiting gets a real turn every time you play, for well under $100.\n\nComment DUALSENSE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "PlayStation DualSense\u2122 Wireless Controller - for PS5, PC, MAC & Mobile",
+      "dm_keyword": "DUALSENSE",
+      "amazon_asin": "B0FY6X2XXY",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0FY6X2XXY?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Two people, one controller, someone's always just watching."
+  },
+  {
+    "name": "reel_2026-12-18_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-18-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "It's not your gym bag that's wet. It's your bottle.\n\nA bottle without real insulation starts sweating the moment it's packed with ice, and that moisture ends up soaking through bags and pooling on counters. Add a lid that doesn't flip shut tight, and now it's riding loose next to your laptop or lunch.\n\nThe HydroJug Traveler 40oz is ceramic-lined and triple wall insulated with a flip lid and a built-in handle for carrying it one-handed. It holds a 4.6-star rating across nearly 23,000 reviews.\n\nFor a bottle meant to travel with you instead of sweating in a bag, it's a reasonable swap at under $30.\n\nComment INSULATED and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip ",
+      "dm_keyword": "INSULATED",
+      "amazon_asin": "B0H4WB5B3G",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0H4WB5B3G?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "It's not your gym bag that's wet. It's your bottle."
+  },
+  {
+    "name": "reel_2026-12-18_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-18-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does the litter box smell win by dinner?\n\nIn homes with more than one cat, a single litter box gets used far more often than people plan for, so ammonia smell builds up fast between scoops. By midday the room can smell worse than it did that morning, even with regular scooping.\n\nFresh Step Odor Shield Multi Cat clumping litter pairs Febreze freshness with Ammonia Block Technology, and it holds a 4.6-star rating across roughly 139,000 reviews. It's built specifically for households where more than one cat shares the same box.\n\nFor multi-cat homes, that's a litter aimed at the actual smell problem instead of just covering it, and it comes in under $15.\n\nComment FRESH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness, Odor Shield with Ammonia Block Technol",
+      "dm_keyword": "FRESH",
+      "amazon_asin": "B000VDR8LA",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B000VDR8LA?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does the litter box smell win by dinner?"
   }
 ]

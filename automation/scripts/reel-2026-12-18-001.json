@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-18T11:47:34.881633Z",
+  "date": "2026-12-18",
+  "seq": 1,
+  "hook_category": "scene",
+  "hook": "Two people, one controller, someone's always just watching.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Two people sitting close on a living room couch at night, TV glow lighting their faces, one hand reaching for a single game controller while the other person pulls back slightly, waiting.",
+      "on_screen_text": "Only one controller again",
+      "voiceover": "Two people, one controller, someone's always just watching."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a controller being passed from one person's hands to another's across a couch cushion, the first person now sitting back with arms crossed, TV reflected in their glasses.",
+      "on_screen_text": "The wait is the real problem",
+      "voiceover": "Most consoles only come with one controller, so the second person ends up waiting for a turn instead of actually playing."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands lifting a white PlayStation DualSense controller out of its box on a coffee table, plugging in a USB-C cable, a laptop and a phone visible nearby on the same table.",
+      "on_screen_text": "Works on PS5, PC, mobile",
+      "voiceover": "This is the official PlayStation DualSense wireless controller for PS5, and it also works with PC, Mac, and mobile."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Two people now sitting side by side on the couch, each holding their own matching controller, both leaning forward toward the TV, fully engaged in the game.",
+      "on_screen_text": "4.7 stars, 54k+ reviews",
+      "voiceover": "It's rated 4.7 stars across fifty four thousand reviews, a lot of them from people who just wanted a second one to share."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Two controllers resting side by side on a shelf near the TV, charging cables neatly running down, warm evening light coming through a nearby window.",
+      "on_screen_text": "Comment DUALSENSE for the link",
+      "voiceover": "Add one, and whoever's been sitting out finally gets a turn, for well under $100. Comment DUALSENSE and I'll send the link."
+    }
+  ],
+  "caption": "Two people, one controller, someone's always just watching.\n\nMost consoles only come with a single controller in the box, so game night turns into handing it back and forth. The person waiting ends up watching more than playing, and that's the part that actually kills the fun.\n\nThis is the official PlayStation DualSense wireless controller for PS5, and it also connects to PC, Mac, and mobile. It's rated 4.7 stars across 54,400 reviews, so adding a second one means nobody has to sit out.\n\nWhoever's been waiting gets a real turn every time you play, for well under $100.\n\nComment DUALSENSE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is the official PlayStation DualSense wireless controller for PS5, and it also connects to PC, Mac, and mobile. It's rated 4.7 stars across 54,400 reviews, so adding a second one means nobody has",
+  "affiliate_strategy": {
+    "primary_product": "PlayStation DualSense\u2122 Wireless Controller - for PS5, PC, MAC & Mobile",
+    "dm_keyword": "DUALSENSE",
+    "amazon_asin": "B0FY6X2XXY",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FY6X2XXY?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

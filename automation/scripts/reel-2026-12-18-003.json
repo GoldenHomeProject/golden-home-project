@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-18T11:47:34.932520Z",
+  "date": "2026-12-18",
+  "seq": 3,
+  "hook_category": "question",
+  "hook": "Why does the litter box smell win by dinner?",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand reaching up to cover a nose while walking past a cat litter box tucked in the corner of a laundry room",
+      "on_screen_text": "Why does it win by dinner?",
+      "voiceover": "Why does the litter box smell win by dinner?",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hands using a metal litter scoop over a litter box, with an air freshener bottle sitting on a nearby shelf",
+      "on_screen_text": "Scoop and spray, same routine",
+      "voiceover": "Most people just scoop once a day and spray something over the top to mask it.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Two cats sitting near a single litter box in a tiled bathroom corner",
+      "on_screen_text": "Multiple cats, one box problem",
+      "voiceover": "But with more than one cat sharing a box, ammonia builds up fast, and the smell comes back before dinner.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands pouring clumping cat litter from a bag into an empty litter box",
+      "on_screen_text": "Clumping litter, ammonia block formula",
+      "voiceover": "Fresh Step Odor Shield Multi Cat clumping litter pairs Febreze freshness with Ammonia Block Technology, rated 4.6 stars from about 139,000 reviews.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A cat walking away from a freshly filled litter box in a bright kitchen corner",
+      "on_screen_text": "Comment FRESH for the link",
+      "voiceover": "If more than one cat uses your litter box, this one's built for that, and it's under $15. Comment FRESH and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Why does the litter box smell win by dinner?\n\nIn homes with more than one cat, a single litter box gets used far more often than people plan for, so ammonia smell builds up fast between scoops. By midday the room can smell worse than it did that morning, even with regular scooping.\n\nFresh Step Odor Shield Multi Cat clumping litter pairs Febreze freshness with Ammonia Block Technology, and it holds a 4.6-star rating across roughly 139,000 reviews. It's built specifically for households where more than one cat shares the same box.\n\nFor multi-cat homes, that's a litter aimed at the actual smell problem instead of just covering it, and it comes in under $15.\n\nComment FRESH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Fresh Step Odor Shield Multi Cat clumping litter pairs Febreze freshness with Ammonia Block Technology, and it holds a 4.6-star rating across roughly 139,000 reviews. It's built specifically for house",
+  "affiliate_strategy": {
+    "primary_product": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness, Odor Shield with Ammonia Block Technol",
+    "dm_keyword": "FRESH",
+    "amazon_asin": "B000VDR8LA",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B000VDR8LA?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
