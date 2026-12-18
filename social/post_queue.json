@@ -13220,10 +13220,10 @@
   },
   {
     "name": "reel_2026-12-18_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-18-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-18-002.mp4",
     "caption": "It's not your gym bag that's wet. It's your bottle.\n\nA bottle without real insulation starts sweating the moment it's packed with ice, and that moisture ends up soaking through bags and pooling on counters. Add a lid that doesn't flip shut tight, and now it's riding loose next to your laptop or lunch.\n\nThe HydroJug Traveler 40oz is ceramic-lined and triple wall insulated with a flip lid and a built-in handle for carrying it one-handed. It holds a 4.6-star rating across nearly 23,000 reviews.\n\nFor a bottle meant to travel with you instead of sweating in a bag, it's a reasonable swap at under $30.\n\nComment INSULATED and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -13240,7 +13240,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "It's not your gym bag that's wet. It's your bottle."
+    "hook": "It's not your gym bag that's wet. It's your bottle.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-18-002.mp4"
   },
   {
     "name": "reel_2026-12-18_003",
