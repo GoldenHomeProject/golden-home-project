@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Drink Won't Fit Your Cup Holder?",
+ "items": [
+  {
+   "asin": "B0CP9YB3Q4",
+   "name": "30 oz Tumbler With Handle And Straw",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "be_chillin.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Top Home",
+  "rank": 1,
+  "source": "top",
+  "listing": "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel "
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
