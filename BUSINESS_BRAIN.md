@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-16 (Strategy & Outreach 9am)
+# Last updated: 2026-12-18 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -7955,3 +7955,17 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
 
 ## Email Monitor 2026-12-18 (Amazon Associates at-risk notice)
 - Amazon Associates (tag goldenhomep0a-20) sent "account at risk" notice 2026-12-18: 0 of 3 required qualifying sales. 90 days remain (~2027-03-18) before the account is closed. Needs 3 qualifying purchases via affiliate links (not personal orders). Also received Creator Connections welcome (12-17).
+
+## December 2026 Visual Trend Insights — Dec 18 (Strategy & Outreach 9am ET)
+- **Inbox:** 6 threads/2d, none are on-niche inbound brand partnerships. 0 emails sent. Cold outreach PAUSED. (WindGroove already logged by Email Monitor as FOR MARKETING/IAN.)
+- **Research caveat:** web search this run was thin (only generic 2026 organizing roundups; no verified 100K+ view December items; Nest With Me / Gater / DIY Creators uploads not verifiable). Do not treat as new competitor data. Last known: Gater ~985K subs, no confirmed Dec upload.
+- **Trend signal (Living Etc / Homes & Gardens 2026 roundups):** pros are moving away from "buy more containers" toward habit-based, built-in-feeling organization, plus "storage-first" being criticized on TikTok. Implication: post-Christmas "New Year reset" content should be transformation-first (cluttered → calm), not container hauls.
+- **Content ideas (transformation format, price BANDS, scene-first second-person hooks, no first-person claims):**
+  1. Post-Christmas bathroom counter reset (cluttered counter → calm tray-and-bin setup, under $25). Hook: "The counter that swallows every morning."
+  2. Pet-hair couch rescue before/after with a couch cover (Trend Scout #1 again, under $50). Hook: "Same couch. Before. Then this."
+  3. Holiday-decor storage tame (chaotic pile → labeled bins, series part of New Year reset, under $40).
+- **Amazon picks for Pinterest pipeline (product types; Ian/pipeline to resolve ASINs in Associates, never guess ASINs; link format https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Couch cover for pets (waterproof, pet-hair resistant), under $50 — Trend Scout #1 three days running.
+  2. Bathroom countertop organizer trays/bins set, under $25 — Trend Scout Dec 18 #2.
+  3. Under-bed / holiday decor storage bins with lids, under $40 — post-Christmas teardown demand.
+- **Reminder:** Associates account at risk (0/3 qualifying sales, ~2027-03-18). Pinterest pins to /dp/ pages are the only route; prioritize picks above.
