@@ -7833,3 +7833,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** BUSINESS_BRAIN.md (Dec 18 trend section: 3 content ideas — post-Christmas bathroom counter reset, pet-hair couch rescue, holiday decor storage tame; 3 Amazon pick product types — pet couch cover, bathroom counter organizer, lidded storage bins), AGENT_LOG.md
 **External actions:** 0 emails sent. Cold outreach PAUSED. No inbound replies.
 **Next agent hint:** Associates at-risk (0/3 sales by ~2027-03-18): prioritize Pinterest pins to /dp/ links with tag goldenhomep0a-20. Pipeline should resolve real ASINs for the 3 picks; none were guessed.
+
+## 2026-12-18T13:33:19Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0CP9YB3Q4 (STANLEY Quencher H2.0 Tumbler with Handl)
+**Changed:** social/carousels/2026-12-18-B0CP9YB3Q4/slide-1.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-2.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-3.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-4.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0CP9YB3Q4 carousel.
