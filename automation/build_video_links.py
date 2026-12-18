@@ -26,6 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 from pinterest_pipeline import _short_name, _strip_brand  # noqa: E402
+import cc_links  # noqa: E402  Creator Connections deeplinks (2026-12-18)
 
 LOGS = ROOT / "automation" / "logs"
 LINKS = ROOT / "links.html"
@@ -95,7 +96,8 @@ def section(videos: list[dict]) -> str:
     cards = []
     for v in videos:
         day = datetime.strptime(v["date"], "%Y-%m-%d").strftime("%b %-d")
-        url = f"https://www.amazon.com/dp/{v['asin']}?tag=ghpig-20&ascsubtag=links_{v['date'].replace('-', '')}"
+        url = (cc_links.campaign_link(v["asin"]) or
+               f"https://www.amazon.com/dp/{v['asin']}?tag=ghpig-20&ascsubtag=links_{v['date'].replace('-', '')}")
         cards.append(
             f'<a class="vp-card" href="{html.escape(url)}" rel="sponsored nofollow noopener" target="_blank">'
             f'<span class="vp-date">{day}</span>'

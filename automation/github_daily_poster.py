@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 from content_quality_gate import fabrication_match
 import trend_gate   # one "current" test for every channel (Ian, 2026-12-15)
+import cc_links     # Creator Connections deeplinks (Ian, 2026-12-18)
 
 # ── Paths (relative to repo root in GitHub Actions checkout)
 REPO_ROOT   = Path(__file__).parent.parent
@@ -416,6 +417,11 @@ def amazon(asin, tag, channel=None, date=None):
     a piece of content that ships without a unique subtag does NOT count toward
     the parallel-channel test.
     """
+    # Running Creator Connections product: Amazon's deeplink short URL (opens the app,
+    # carries the campaignId the bonus is tracked on). See cc_links.py.
+    cc = cc_links.campaign_link(asin)
+    if cc:
+        return cc
     # Per-channel tracking ID overrides the account default so Amazon's own
     # Tracking ID report separates YouTube from Instagram from Facebook.
     # Real tracking IDs on the live account (created 2026-10-11; FB shares IG's).

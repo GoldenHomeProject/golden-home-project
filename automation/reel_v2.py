@@ -40,6 +40,7 @@ import pinterest_pipeline as pp  # noqa: E402
 import reel_producer as rp  # noqa: E402
 import video_pin as vp  # noqa: E402
 from brand import price_band  # noqa: E402
+import cc_links  # noqa: E402  Creator Connections deeplinks (2026-12-18)
 from content_quality_gate import fabrication_match  # noqa: E402
 
 W, H = 1080, 1920
@@ -362,12 +363,14 @@ def publish_links(s: dict, reel: str) -> str:
             f"{it['rating']}&#9733;" if it.get("rating") else "",
             f"{int(it['reviews']):,}+ ratings" if it.get("reviews") else "",
             html.escape(it["band"].lower())) if x)
+        href = html.escape(cc_links.campaign_link(it["asin"]) or
+                           f"https://www.amazon.com/dp/{it['asin']}?tag={IG_TAG}&ascsubtag={sub}")
         cards.append(f"""    <div class="product-card">
       <span class="pick-badge">{n}. {html.escape(it['type'])}</span>
       <div class="product-name">{html.escape(it['name'])}</div>
       <div class="product-rating">{facts}</div>
       <ul class="value-stack"><li>{html.escape(it['benefit'])}</li></ul>
-      <a class="cta" href="https://www.amazon.com/dp/{it['asin']}?tag={IG_TAG}&amp;ascsubtag={sub}" rel="sponsored nofollow noopener" target="_blank">See it on Amazon &rarr;</a>
+      <a class="cta" href="{href}" rel="sponsored nofollow noopener" target="_blank">See it on Amazon &rarr;</a>
     </div>""")
     (PAGES / f"{slug}.html").write_text(f"""{head}<body>
 <div class="wrap">

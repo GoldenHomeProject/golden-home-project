@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 from brand import CREAM, GOLD, INK, MUTED, font  # noqa: E402
 import trend_gate  # noqa: E402  one "current" test for every channel (2026-12-15)
+import cc_links  # noqa: E402  Creator Connections deeplinks (2026-12-18)
 
 LOGS = ROOT / "automation" / "logs"
 REELS = ROOT / "social" / "reels"
@@ -190,6 +191,7 @@ def description(items, chapters, day: str) -> str:
     lines = [f"{len(items)} home finds from this week's Shorts, and here the links actually work.", ""]
     for i, it in enumerate(items, 1):
         lines += [f"#{i} {it['name']}",
+                  cc_links.campaign_link(it["asin"]) or
                   f"https://www.amazon.com/dp/{it['asin']}?tag=ghpyoutube-20&ascsubtag=ghp-yt-weekly-{d}"]
     lines += ["", "Chapters:"] + [f"{ts(t)} {label}" for t, label in chapters]
     lines += ["", "Every product from our videos: https://goldenhomeproject.com/links.html?src=yt",
