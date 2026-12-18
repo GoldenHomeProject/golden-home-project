@@ -7,14 +7,16 @@
       "campaign_id": "amzn1.campaign.3A5F3FAB70V0E",
       "rate": "20%",
       "accepted": "2026-12-11",
-      "ends": "2027-01-03",
+      "ends": "2026-12-15",
       "reviews": 33334,
       "price": "$39.99",
       "category": "Gifts",
       "name": "Shiatsu Neck Back & Shoulder Massager with Heat for Pain Relief Deep Tissue | Christmas Ideal Gifts",
       "content_links_uploaded": [],
       "img": "https://m.media-amazon.com/images/I/51B-uLP9qzL._AC_SL600_.jpg",
-      "active_ad_id": "37QH0AI4A2286"
+      "active_ad_id": "37QH0AI4A2286",
+      "status": "completed_budget_exhausted",
+      "note": "Amazon marked COMPLETED 2026-12-15 09:17 PST (budget used up); upload form gone, links could not be submitted."
     },
     {
       "asin": "B0D6X5LGS8",
