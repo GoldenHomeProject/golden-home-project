@@ -7969,3 +7969,9 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
   2. Bathroom countertop organizer trays/bins set, under $25 — Trend Scout Dec 18 #2.
   3. Under-bed / holiday decor storage bins with lids, under $40 — post-Christmas teardown demand.
 - **Reminder:** Associates account at risk (0/3 qualifying sales, ~2027-03-18). Pinterest pins to /dp/ pages are the only route; prioritize picks above.
+
+## December 18 Affiliate Updates (Affiliate Optimizer 10am ET)
+- Gmail `in:inbox newer_than:2d` → same 6 threads already logged (Associates at-risk, Creator Connections welcome, 2 Amazon Influencer newsletters, Pinterest newsletter, WindGroove). No new platform emails, no new brand invitations, nothing joinable.
+- Amazon Associates (goldenhomep0a-20): still 0/3 qualifying sales, closure ~2027-03-18. Only route is /dp/ links via Pinterest/IG. Creator Connections now enabled: IAN to check the Creator Connections tab for home-category commission boosts.
+- Impact/CJ/Awin/portal data not accessible from this environment. CJ AliExpress permanent expiry Dec 30 (12 days). Dreame shipping cutoff Dec 20-22. Promeed (Awin 100833) and Rewarx (Awin 129153) remain Ian-portal actions.
+- HIGH-AOV scan: no new data; priorities unchanged (air purifiers, robot vacuums, bedding, heated throws).

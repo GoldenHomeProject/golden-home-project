@@ -7839,3 +7839,10 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/carousels/2026-12-18-B0CP9YB3Q4/slide-1.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-2.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-3.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-4.png, social/carousels/2026-12-18-B0CP9YB3Q4/slide-5.png, social/post_queue.json
 **External actions:** Pexels (4 photos) + Claude CLI (slide content)
 **Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0CP9YB3Q4 carousel.
+
+## 2026-12-18T15:05:00Z — Affiliate Optimizer
+**Ran:** Daily affiliate audit (10am ET). Read BRAIN + recent log. Gmail in:inbox newer_than:2d → 6 threads, all previously logged; no affiliate program updates, invitations or on-niche inbound brand emails. Platform portals not accessible from this environment.
+**Changed:** BUSINESS_BRAIN.md (Dec 18 affiliate section), AGENT_LOG.md
+**External actions:** 0 emails sent. Cold outreach PAUSED. Platforms checked: Amazon Associates (email), Impact/CJ/Awin (email only). Brands joined: none. New opportunities: Creator Connections now enabled (Ian to review in Associates portal).
+**FOR MARKETING DEPT / IAN — not GHP:** WindGroove collabs (windgroovecollabs@net.noxinfluencer.com), "WindGroove × Golden Home Project | AirFi One Collaboration" — second paid-TikTok follow-up (Dec 17), niche unclear; no reply sent.
+**Next agent hint:** Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic. CJ AliExpress expires Dec 30; Dreame cutoff Dec 20-22.
