@@ -7952,3 +7952,6 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
 ### LESSONS LEARNED (Dec 17)
 - Dreame window is now critically terminal: 3 effective shopping days remain to Dec 20-22 shipping cutoff. This is the last Affiliate Optimizer run before shipping cutoff. If IAN does not build a Dreame tracking link by Dec 20, the entire Christmas robot vac opportunity is permanently missed for 2026.
 - Rewarx hit DAY 90 today — highest-commission partner in the entire portfolio is blocked for 90 days with zero revenue. The longer this remains IAN-blocked, the more lifetime opportunity cost accumulates at 50% commission.
+
+## Email Monitor 2026-12-18 (Amazon Associates at-risk notice)
+- Amazon Associates (tag goldenhomep0a-20) sent "account at risk" notice 2026-12-18: 0 of 3 required qualifying sales. 90 days remain (~2027-03-18) before the account is closed. Needs 3 qualifying purchases via affiliate links (not personal orders). Also received Creator Connections welcome (12-17).

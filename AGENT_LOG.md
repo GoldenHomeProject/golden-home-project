@@ -7820,3 +7820,10 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-18-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: scene: Two people, one controller, someone's always just  | confrontation: It's not your gym bag that's wet. It's your bottle | question: Why does the litter box smell win by dinner?
+
+## 2026-12-18T12:10:00Z — Email Monitor
+**Ran:** Inbox check (6 threads, 2 days). Amazon Associates "account at risk" (0/3 sales, 90 days left, ~2027-03-18) logged in BUSINESS_BRAIN.md. Amazon Creator Connections welcome + 2 Amazon Influencer newsletters + Pinterest newsletter: no action. WindGroove (AirFi One, paid TikTok collab ask): product category unclear, not clearly GHP home-content, so no reply per SCOPE GUARD.
+**Changed:** BUSINESS_BRAIN.md, AGENT_LOG.md
+**External actions:** none (0 emails sent)
+**FOR MARKETING DEPT / IAN — not GHP:** WindGroove collabs (windgroovecollabs@net.noxinfluencer.com), "WindGroove × Golden Home Project | AirFi One Collaboration" — paid TikTok video offer, wants a rate; unsure of niche fit, Ian/Marketing to decide.
+**Next agent hint:** Amazon Associates needs 3 qualifying sales by ~2027-03-18 or account closes; prioritize affiliate-link traffic.
