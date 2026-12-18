@@ -13964,5 +13964,37 @@
   "link": "https://goldenhomeproject.com/blog/posts/best-cleaning-supplies.html?v=A",
   "format": "collage",
   "variant": "A"
+ },
+ {
+  "id": "gift_guide-2026-12-18",
+  "asin": "B0F3DQSZKT",
+  "board": "Gifts Under $25 for the Home",
+  "title": "Last-Minute Teacher Gifts Under $15",
+  "description": "Last-Minute Teacher Gifts Under $15: Scented Candle, Rechargeable Hand Warmers, Ceramic Jewelry Tray, Lip Balm Set, Wool Socks, Fleece Throw Blanket. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery. Order by mid-December for the best chance of Christmas delivery. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://goldenhomeproject.com/blog/posts/teacher-gifts-under-15.html?v=A",
+  "image_path": "social/pinterest/gift_guide-2026-12-18.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-12-18.png",
+  "queued_at": "2026-12-18T11:20:02.208983Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "gift_guide",
+  "variant": "A",
+  "guide": "teacher-gifts-under-15"
+ },
+ {
+  "id": "checklist-2026-12-18",
+  "asin": "B09F2J4SX1",
+  "board": "Home Organization Finds",
+  "title": "Cozy Winter Living Room Checklist: Easy Ways to Warm Up Your Space",
+  "description": "Cozy Winter Living Room Checklist: Layer a chunky knit throw over the sofa back; Swap in warm-toned bulbs for overhead lighting; Light a soy candle on the coffee table; Add a faux fur rug near the seating area; Stack extra pillows in flannel or sherpa covers; Hang blackout curtains to trap in warmth. Order by mid-December for the best chance of Christmas delivery. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://www.amazon.com/dp/B09F2J4SX1?tag=ghpbrandb-20&ascsubtag=pinterest_cl_brandB",
+  "image_path": "social/pinterest/checklist-2026-12-18.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-18.png",
+  "queued_at": "2026-12-18T11:20:07.463750Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "checklist",
+  "variant": "B",
+  "guide": "a cozy living room for winter"
  }
 ]
