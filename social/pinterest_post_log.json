@@ -5102,6 +5102,16 @@
       "topics": [
         "Stocking Stuffers"
       ]
+    },
+    {
+      "ts": "2026-12-18T02:17:01Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-17-B07QX3YJLH-gift",
+      "board": "Gifts Under $25 for the Home",
+      "link": "https://www.amazon.com/dp/B07QX3YJLH?tag=ghpbranda-20&ascsubtag=pinterest_brandA",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": []
     }
   ]
 }

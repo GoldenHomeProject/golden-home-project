@@ -13829,7 +13829,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-17-B07QX3YJLH-gift.png",
     "queued_at": "2026-12-17T11:11:32.940871Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "mermaker burrito tortilla taco blanket 7",
@@ -13837,7 +13837,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "editorial",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-18T02:17:01Z"
   },
   {
     "id": "pin-2026-12-17-B0CP9YB3Q4",
