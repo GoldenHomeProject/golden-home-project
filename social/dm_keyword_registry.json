@@ -2595,6 +2595,51 @@
       "source": "chart",
       "keyword": "SPORT",
       "promoted_at": "2026-12-18T13:28:36Z"
+    },
+    {
+      "asin": "B0DWGVM7RY",
+      "product_name": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
+      "categories": [
+        "home",
+        "Top Toys"
+      ],
+      "status": "live",
+      "verified_price": "$6.92",
+      "verified_stars": "4.9",
+      "verified_reviews": 6362,
+      "source": "chart",
+      "keyword": "USAOPOLY",
+      "promoted_at": "2026-12-19T13:21:11Z"
+    },
+    {
+      "asin": "B0HJ6F7L6T",
+      "product_name": "The Legend of Zelda\u2122: Ocarina of Time | Foil covers are no longer available.",
+      "categories": [
+        "home",
+        "Top Video Games"
+      ],
+      "status": "live",
+      "verified_price": "$69.00",
+      "verified_stars": "4.8",
+      "verified_reviews": 2560,
+      "source": "chart",
+      "keyword": "LEGEND",
+      "promoted_at": "2026-12-19T13:21:51Z"
+    },
+    {
+      "asin": "B01LNB6SA0",
+      "product_name": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 Calories per Treat, Crunchy Outside & So",
+      "categories": [
+        "home",
+        "Top Pet Supplies"
+      ],
+      "status": "live",
+      "verified_price": "$14.94",
+      "verified_stars": "4.8",
+      "verified_reviews": 74784,
+      "source": "chart",
+      "keyword": "TEMPTATIONS",
+      "promoted_at": "2026-12-19T13:22:12Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",

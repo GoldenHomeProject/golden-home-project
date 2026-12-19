@@ -8698,6 +8698,157 @@
         ],
         "reel_format": "problem_fix"
       }
+    ],
+    "USAOPOLY": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying card games nobody wants to learn.",
+        "beat1": "Game nights stall before they start because the box comes with a rulebook nobody wants to sit through. By the time everyone understands the rules, half the group has already checked out. A game only gets replayed if people can pick it up in a minute, not a chapter.",
+        "turn": "Flip 7 is a quick push-your-luck card game with rules simple enough to explain in one round, which is likely why it's sitting near a 4.9-star rating across more than six thousand reviews.",
+        "result": "It's a small, fast game that actually gets asked for again, and it's priced under $10.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A family around a kitchen table at night, one person flipping through a thick game rulebook while the others glance away, warm overhead light.",
+            "on_screen_text": "The rulebook nobody wants to read",
+            "voiceover": "Stop buying card games nobody wants to learn."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up over the shoulder of someone reading a folded rules insert aloud at a table while two other people wait with hands on unopened cards.",
+            "on_screen_text": "Still reading the instructions",
+            "voiceover": "Someone's already reading the rules out loud."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A teenager glancing down at a phone under the table edge while an untouched deck of cards sits in front of them, others waiting.",
+            "on_screen_text": "Half the table's on their phone",
+            "voiceover": "Half the table checked their phone before round one even started."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands sliding a bulky game box toward the edge of the table while reaching instead for a small, compact deck of cards.",
+            "on_screen_text": "Game night ends early again",
+            "voiceover": "And by the end, nobody wants a second round \u2014 that's the one a fast, easy-to-learn deck actually fixes."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hands quickly dealing a small deck of cards across a table while people lean in laughing, cards mid-flip onto the surface.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "LEGEND": [
+      {
+        "hook_category": "confrontation",
+        "hook": "Everyone says buy whatever's new. For your shelf, that's backwards.",
+        "beat1": "The usual move is grabbing whatever title just released, because new feels exciting. Most of those get finished in a weekend and then sit on the shelf untouched. The shelf fills up fast, but almost nothing on it gets picked up twice.",
+        "turn": "The Legend of Zelda: Ocarina of Time holds a 4.8 star rating across more than 2,500 reviews, long after its original release. That kind of lasting interest is rare for a game this old.",
+        "result": "It's a title people keep coming back to instead of finishing once and shelving, for under $70.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand scanning across a home shelf of video game cases, pausing on an older, worn case tucked among shinier new ones",
+            "on_screen_text": "New release or old favorite?",
+            "voiceover": "Everyone says buy whatever's new. For your shelf, that's backwards.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands tearing plastic wrap off a brand new game case at a living room coffee table, setting it proudly on a shelf next to others",
+            "on_screen_text": "Grab whatever just dropped",
+            "voiceover": "The usual move is grabbing whatever title just released, before it's even been out a week.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Wide shot of a home shelf crowded with game cases, a light layer of dust visible along the tops of several unopened-looking ones",
+            "on_screen_text": "Played once, then forgotten",
+            "voiceover": "Most of those get finished in a weekend and then just sit there taking up space.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand pulling an older, familiar-looking Legend of Zelda: Ocarina of Time case off a home shelf and holding it up in natural light",
+            "on_screen_text": "A classic back on the shelf",
+            "voiceover": "This one keeps getting pulled back off the shelf long after its original release.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Person sitting on a living room floor near a game shelf, holding the case and smiling toward the camera",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If you want something that actually gets replayed instead of just unwrapped, this is worth it. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "TEMPTATIONS": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop cutting out cat treats because you're worried about calories.",
+        "beat1": "Most treats pack a lot into one bite, so owners either overdo it or stop giving treats altogether. That means fewer easy bonding moments and no simple way to reward good behavior without guilt.",
+        "turn": "Temptations Classic treats are under two calories each, crunchy outside and soft inside, in a tasty chicken flavor. Nearly 75,000 reviews average 4.8 stars.",
+        "result": "Treat time stays part of the routine without the calorie math, all for under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand reaching toward a cabinet shelf while a cat looks up expectantly from the kitchen floor",
+            "on_screen_text": "Stop skipping treat time",
+            "voiceover": "Stop cutting out cat treats because you're worried about calories.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand holding a cat treat bag, thumb near the nutrition panel, cat waiting in the blurred background",
+            "on_screen_text": "Treats add up fast",
+            "voiceover": "Most treats pack more into one bite than you'd think, so you either overdo it or stop giving them altogether.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A hand pouring a small pile of crunchy treats into an open palm over a kitchen counter, cat nose just entering frame",
+            "on_screen_text": "Look for fewer calories, not fewer treats",
+            "voiceover": "The fix isn't skipping treats, it's choosing ones light enough to give often.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A bag of Temptations chicken cat treats on a counter next to a cat sniffing a few scattered treats, natural kitchen light",
+            "on_screen_text": "Under 2 calories per treat",
+            "voiceover": "Temptations Classic treats are under two calories each, crunchy outside, soft inside, in a tasty chicken flavor.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A cat eating a treat from an open hand on a kitchen floor, soft daylight, treat bag visible nearby",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Nearly 75,000 reviews average 4.8 stars. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
     ]
   },
   "hashtag_pools": {
