@@ -7987,3 +7987,7 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
   2. Pet-hair-resistant waterproof couch cover, under $50.
   3. Lidded under-bed / holiday decor storage bins, under $40.
 - Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
+
+## AFFILIATE OPTIMIZER NOTE — 2026-12-19
+- Inbox audit (2d): no commission changes, invitations or on-niche inbound. Associates at-risk (0/3 sales, ~2027-03-18) remains top revenue risk. No new brand joins; cold outreach still paused.
+- NEXT ACTIONS: (1) URGENT — Ian: CJ AliExpress expires Dec 30, Dreame cutoff Dec 20-22; (2) Ian: review Amazon Creator Connections in portal; (3) push /dp/ links with tag goldenhomep0a-20 on Pinterest.
