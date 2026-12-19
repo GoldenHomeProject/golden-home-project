@@ -13196,10 +13196,10 @@
   },
   {
     "name": "reel_2026-12-18_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-18-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-18-001.mp4",
     "caption": "Two people, one controller, someone's always just watching.\n\nMost consoles only come with a single controller in the box, so game night turns into handing it back and forth. The person waiting ends up watching more than playing, and that's the part that actually kills the fun.\n\nThis is the official PlayStation DualSense wireless controller for PS5, and it also connects to PC, Mac, and mobile. It's rated 4.7 stars across 54,400 reviews, so adding a second one means nobody has to sit out.\n\nWhoever's been waiting gets a real turn every time you play, for well under $100.\n\nComment DUALSENSE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -13216,7 +13216,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Two people, one controller, someone's always just watching."
+    "hook": "Two people, one controller, someone's always just watching.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-18-001.mp4"
   },
   {
     "name": "reel_2026-12-18_002",
