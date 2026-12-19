@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-19T11:15:18.214679Z",
+  "date": "2026-12-19",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop buying a controller that drops connection mid-fight.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands on a couch, thumbs mid-press on a black game controller, TV glow reflecting off the screen in a dim living room.",
+      "on_screen_text": "The controller keeps dropping out",
+      "voiceover": "Stop buying a controller that drops connection mid-fight.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hands fumbling with a loose, generic controller on a coffee table, a tangled cable nearby, TV paused on a game in the background.",
+      "on_screen_text": "Sticks drift, buttons go mushy",
+      "voiceover": "Off-brand controllers can drift or disconnect right when a match gets close, and the triggers lose their feel over time.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A hand reaching for a controller resting on a console shelf below the TV, console lights glowing in the background.",
+      "on_screen_text": "Pick one built for your console",
+      "voiceover": "Instead, go with a controller made to pair directly with your console's wireless system, not a workaround.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up on textured black triggers and bumpers of a controller, a thumb pressing down, hybrid D-pad visible in frame.",
+      "on_screen_text": "Textured grips, hybrid D-pad",
+      "voiceover": "This Xbox Wireless Controller in carbon black has textured triggers and bumpers plus a hybrid D-pad, and it's sitting at four and a half stars from nearly four thousand reviews.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person sitting on a couch holding a phone, typing a comment while the controller rests on the cushion beside them.",
+      "on_screen_text": "Comment XBOX for the link",
+      "voiceover": "If your setup needs a controller that just stays connected, comment XBOX and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop buying a controller that drops connection mid-fight.\n\nOff-brand or hand-me-down controllers tend to drift or lose their wireless connection right when a match gets close. The triggers and bumpers can feel mushy after a lot of use, which throws off timing in fast games.\n\nThis Xbox Wireless Controller in carbon black uses Xbox Wireless and Bluetooth, with textured triggers and bumpers and a hybrid D-pad for a steadier grip. It sits at 4.5 stars from nearly 4,000 reviews.\n\nA controller built to pair directly with the console instead of working around connection issues, for under $50.\n\nComment XBOX and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This Xbox Wireless Controller in carbon black uses Xbox Wireless and Bluetooth, with textured triggers and bumpers and a hybrid D-pad for a steadier grip. It sits at 4.5 stars from nearly 4,000 review",
+  "affiliate_strategy": {
+    "primary_product": "XBOX Wireless Gaming Controller | Carbon Black | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, ",
+    "dm_keyword": "XBOX",
+    "amazon_asin": "B0F1HX3WXX",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0F1HX3WXX?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

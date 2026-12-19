@@ -13267,5 +13267,77 @@
       "affiliate_url": null
     },
     "hook": "Why does the litter box smell win by dinner?"
+  },
+  {
+    "name": "reel_2026-12-19_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-19-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying a controller that drops connection mid-fight.\n\nOff-brand or hand-me-down controllers tend to drift or lose their wireless connection right when a match gets close. The triggers and bumpers can feel mushy after a lot of use, which throws off timing in fast games.\n\nThis Xbox Wireless Controller in carbon black uses Xbox Wireless and Bluetooth, with textured triggers and bumpers and a hybrid D-pad for a steadier grip. It sits at 4.5 stars from nearly 4,000 reviews.\n\nA controller built to pair directly with the console instead of working around connection issues, for under $50.\n\nComment XBOX and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "XBOX Wireless Gaming Controller | Carbon Black | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, ",
+      "dm_keyword": "XBOX",
+      "amazon_asin": "B0F1HX3WXX",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0F1HX3WXX?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying a controller that drops connection mid-fight."
+  },
+  {
+    "name": "reel_2026-12-19_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-19-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop blaming your hair for the frizz every morning.\n\nCotton pillowcases grip onto hair as you move through the night, so strands tangle and crease instead of sliding freely. That friction is also what presses sleep lines into skin by morning.\n\nThis Kitsch satin pillowcase is built to let hair and skin glide across the surface instead of catching, and the zipper closure keeps it fitted snug around a standard pillow all night. It holds a 4.6 star rating across more than 31,000 reviews.\n\nLess tugging on hair overnight and a pillowcase that stays put instead of bunching up, all for well under $25.\n\nComment ZIPPER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil",
+      "dm_keyword": "ZIPPER",
+      "amazon_asin": "B0CWCPZNKQ",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0CWCPZNKQ?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop blaming your hair for the frizz every morning."
+  },
+  {
+    "name": "reel_2026-12-19_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-19-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop heating the whole house for one cold room.\n\nCentral heat has to travel through ducts and warm every room along the way before it ever reaches the one room you're actually sitting in. That means you wait longer and pay more, just to warm space nobody's using.\n\nA portable space heater with its own thermostat skips all of that and just heats the room you're in. This one carries a 4.6 star rating across nearly 23,000 reviews.\n\nLess waiting, less wasted heat, and a price that lands under $40.\n\nComment DREO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34dB Quiet, 12H Timer, 5 Mo",
+      "dm_keyword": "DREO",
+      "amazon_asin": "B0C6FCKQML",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0C6FCKQML?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop heating the whole house for one cold room."
   }
 ]

@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-19T11:15:18.242152Z",
+  "date": "2026-12-19",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop heating the whole house for one cold room.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand resting on a hallway thermostat dial, with a cold, dim living room visible through an open doorway beyond it.",
+      "on_screen_text": "One cold room, one fix",
+      "voiceover": "Stop heating the whole house for one cold room.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A person wrapped in a blanket on a couch in a dim room, a floor vent nearby barely stirring the air.",
+      "on_screen_text": "You wait, you still pay",
+      "voiceover": "Central heat has to warm every other room before it ever reaches the one you're sitting in.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A person settling into a reading chair in a small, cozy corner of a room, pulling a lamp closer.",
+      "on_screen_text": "Target the room, not the house",
+      "voiceover": "Instead of heating every room, just heat the one you're actually using.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a compact space heater on the floor beside a couch, a hand adjusting its thermostat dial.",
+      "on_screen_text": "Thermostat. Timer. One room only.",
+      "voiceover": "This one's a portable space heater with a thermostat, a quiet rating, a 12 hour timer, and five modes, sitting at 4.6 stars with nearly 23,000 reviews.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A person relaxed on a couch in the evening, soft warm light from the heater glowing nearby, the rest of the home dim.",
+      "on_screen_text": "Comment DREO for the link",
+      "voiceover": "Comment DREO and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop heating the whole house for one cold room.\n\nCentral heat has to travel through ducts and warm every room along the way before it ever reaches the one room you're actually sitting in. That means you wait longer and pay more, just to warm space nobody's using.\n\nA portable space heater with its own thermostat skips all of that and just heats the room you're in. This one carries a 4.6 star rating across nearly 23,000 reviews.\n\nLess waiting, less wasted heat, and a price that lands under $40.\n\nComment DREO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "A portable space heater with its own thermostat skips all of that and just heats the room you're in. This one carries a 4.6 star rating across nearly 23,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34dB Quiet, 12H Timer, 5 Mo",
+    "dm_keyword": "DREO",
+    "amazon_asin": "B0C6FCKQML",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0C6FCKQML?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

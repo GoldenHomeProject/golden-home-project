@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-19T11:15:18.228736Z",
+  "date": "2026-12-19",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop blaming your hair for the frizz every morning.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Morning light in a bedroom, a hand lifting a section of hair off a wrinkled pillow to check it in a small mirror",
+      "on_screen_text": "Stop blaming your hair products",
+      "voiceover": "POV: you wake up and your hair looks like you never slept."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close up of a cotton pillowcase with visible creases and a few strands of hair caught in the fabric weave",
+      "on_screen_text": "Cotton grips onto hair all night",
+      "voiceover": "Regular cotton grabs hair and skin every time you move, that's the actual problem."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands smoothing a blue satin pillowcase over a pillow, fingers tracing the zipper seam along the edge",
+      "on_screen_text": "Zipper keeps it from slipping off",
+      "voiceover": "This one's satin with a zipper closure, so it stays fitted to the pillow instead of bunching."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close up of a hand sliding a strand of hair smoothly across the satin pillowcase surface in soft lamp light",
+      "on_screen_text": "Hair slides instead of catching",
+      "voiceover": "Thousands of people rate it 4.6 stars for exactly that smooth glide."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand resting on a made bed with the blue satin pillowcase in frame, phone screen visible nearby showing a comment box",
+      "on_screen_text": "Comment ZIPPER for the link",
+      "voiceover": "If your mornings start with flat, tangled hair, comment ZIPPER and I'll send the link."
+    }
+  ],
+  "caption": "Stop blaming your hair for the frizz every morning.\n\nCotton pillowcases grip onto hair as you move through the night, so strands tangle and crease instead of sliding freely. That friction is also what presses sleep lines into skin by morning.\n\nThis Kitsch satin pillowcase is built to let hair and skin glide across the surface instead of catching, and the zipper closure keeps it fitted snug around a standard pillow all night. It holds a 4.6 star rating across more than 31,000 reviews.\n\nLess tugging on hair overnight and a pillowcase that stays put instead of bunching up, all for well under $25.\n\nComment ZIPPER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This Kitsch satin pillowcase is built to let hair and skin glide across the surface instead of catching, and the zipper closure keeps it fitted snug around a standard pillow all night. It holds a 4.6 ",
+  "affiliate_strategy": {
+    "primary_product": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil",
+    "dm_keyword": "ZIPPER",
+    "amazon_asin": "B0CWCPZNKQ",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CWCPZNKQ?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
