@@ -191,7 +191,12 @@
       "price": "$40.10",
       "category": "Gifts",
       "name": "Gifts for Her, Spa Gift Basket, Luxury 9pc Bath & Body Set For Women & Men, Lavender & Jasmine Scent With Shower Gel, Bubble Bath, Lotion, Bath Salt, Body Scrub, Massage Oil, Loofah & Basket",
-      "content_links_uploaded": [],
+      "content_links_uploaded": [
+        {
+          "url": "https://www.youtube.com/shorts/6UHn1EAoVdY",
+          "uploaded": "2026-12-18"
+        }
+      ],
       "img": "https://m.media-amazon.com/images/I/616su2X4VUL._AC_SL600_.jpg",
       "active_ad_id": "23B9U7HH3A8S",
       "short_link": "https://link.amazon/B0eTLaSTp",
