@@ -101,7 +101,7 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-11.jpg",
     "caption": "Stocking Stuffers For Adults: Stocking Stuffers for the Home Under $15\n\nStocking Stuffers for the Home Under $15: Card Game, Wool Socks, Scented Candle, Shower Steamers, Body Scrub, Trading Cards. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B0DWGVM7RY",
@@ -197,11 +197,12 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-04.jpg",
     "caption": "White Elephant Gift Ideas: White Elephant Gifts Under $25 People Actually Want\n\nWhite Elephant Gifts Under $25 People Actually Want: Candle Warmer Lamp, Insulated Tumbler, Scented Candle, Coffee Tumbler, Satin Pillowcase, Hair Towel Wrap. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-19_stale",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B0DZFGTCLR",
-    "queued_at": "2026-12-04T11:20:02.712330+00:00"
+    "queued_at": "2026-12-04T11:20:02.712330+00:00",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "ig-editorial-2026-12-01-B0HC753Q29",
@@ -11889,7 +11890,7 @@
   },
   {
     "name": "reel_2026-12-04_001",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-19_stale",
     "script_path": "automation/scripts/reel-2026-12-04-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-001.mp4",
@@ -11910,11 +11911,12 @@
       "affiliate_url": null
     },
     "hook": "Stop microwaving leftovers in the container they came in",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-001.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-001.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-04_002",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-19_stale",
     "script_path": "automation/scripts/reel-2026-12-04-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-002.mp4",
@@ -11935,11 +11937,12 @@
       "affiliate_url": null
     },
     "hook": "Stop buying pillowcases that slide off by morning.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-002.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-002.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-04_003",
-    "status": "ready",
+    "status": "superseded_2026-12-19_stale",
     "script_path": "automation/scripts/reel-2026-12-04-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-003.mp4",
@@ -11960,7 +11963,8 @@
       "affiliate_url": null
     },
     "hook": "Stop buying a separate chopper, dicer, and spiralizer.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-003.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-04-003.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "carousel-2026-12-04-B0FK1LF5PM",
@@ -11977,7 +11981,8 @@
     "keyword": "CHERRY",
     "queued_at": "2026-12-04T15:33:19.670120Z",
     "source": "carousel_generator",
-    "status": "held_not_trending"
+    "status": "superseded_2026-12-19_stale",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-05_001",
@@ -12616,7 +12621,7 @@
   },
   {
     "name": "reel_2026-12-11_003",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-19_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-11-003.json",
     "media_type": "REELS",
     "video_url": null,
@@ -12653,7 +12658,7 @@
     "keyword": "STATE",
     "queued_at": "2026-12-12T00:02:43.066309Z",
     "source": "carousel_generator",
-    "status": "held_not_trending"
+    "status": "ready"
   },
   {
     "name": "reel_2026-12-12_001",
@@ -12893,7 +12898,7 @@
   },
   {
     "name": "reel_repurpose_2026-12-15_901",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-15-901.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-901.mp4",
@@ -12911,7 +12916,7 @@
   },
   {
     "name": "reel_repurpose_2026-12-15_902",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-15-902.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-902.mp4",
@@ -12963,7 +12968,7 @@
   },
   {
     "name": "reel_repurpose_2026-12-15_905",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-15-905.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-15-905.mp4",
