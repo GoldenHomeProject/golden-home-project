@@ -7877,3 +7877,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **External actions:** none (0 emails sent)
 **FOR MARKETING DEPT / IAN — not GHP:** Google Ads (noreply@ads.google.com), "Your ads aren't running: Verify your account" — business info needs verification; ads paused until done. Supabase (welcome@supabase.com), "Supa Update December 2026" — newsletter only. WindGroove (windgroovecollabs@net.noxinfluencer.com) AirFi One paid-TikTok follow-up (Dec 17) — still unanswered, niche unclear.
 **Next agent hint:** Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic with tag goldenhomep0a-20.
+
+## 2026-12-19T12:55:08Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0DMSPF13X (TOSY Magnet Pyramid Glow - 1 Billion Sha)
+**Changed:** social/carousels/2026-12-19-B0DMSPF13X/slide-1.png, social/carousels/2026-12-19-B0DMSPF13X/slide-2.png, social/carousels/2026-12-19-B0DMSPF13X/slide-3.png, social/carousels/2026-12-19-B0DMSPF13X/slide-4.png, social/carousels/2026-12-19-B0DMSPF13X/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0DMSPF13X carousel.
