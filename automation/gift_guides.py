@@ -165,12 +165,17 @@ def render(g: dict, picks: list[dict]) -> str:
     </div>""")
     ship = ("<p><strong>Shipping:</strong> order by mid-December to have a good chance of "
             "Christmas delivery, and check the delivery date on each listing.</p>"
-            if now.month == 12 or (now.month == 11 and now.day >= 20) else "")
-    retag = ('<script>(function(){var v=new URLSearchParams(location.search).get("v");'
-             'var t={A:"ghpbranda-20",B:"ghpbrandb-20"}[v];if(!t)return;'
+            if (now.month == 12 and now.day <= 14) or (now.month == 11 and now.day >= 20) else
+            "<p><strong>Shipping:</strong> check the delivery date on each listing before you "
+            "order.</p>" if now.month == 12 and now.day <= 24 else "")
+    # ?v=A|B = Pinterest brand test; ?src=fb = Facebook posts (fb_gift_push.py), which
+    # share Instagram's tracking ID ("ghpfb" was taken).
+    retag = ('<script>(function(){var q=new URLSearchParams(location.search),v=q.get("v");'
+             'var t={A:"ghpbranda-20",B:"ghpbrandb-20"}[v],s="pinterest_gift_brand"+v;'
+             'if(q.get("src")==="fb"){t="ghpig-20";s="fb_gift";}if(!t)return;'
              "document.querySelectorAll('a[href*=\"amazon.com/dp/\"]').forEach(function(a){try{"
              'var u=new URL(a.href);u.searchParams.set("tag",t);u.searchParams.set("ascsubtag",'
-             '"pinterest_gift_brand"+v);a.href=u.toString();}catch(e){}});})();</script>')
+             's);a.href=u.toString();}catch(e){}});})();</script>')
     return f"""{head}<body>
 <div class="wrap">
   <div class="breadcrumbs"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; Gift Guides</div>
