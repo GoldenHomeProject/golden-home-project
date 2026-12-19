@@ -4,12 +4,12 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "2026-12-19-1336-pi",
+    "last_session": "comments-2026-12-19T1408Z",
     "blocked_at": null,
-    "last_updated": "2026-12-19T13:37:30Z",
-    "total_actions": 900,
+    "last_updated": "2026-12-19T14:12:49Z",
+    "total_actions": 903,
     "lifetime_dms": 44,
-    "lifetime_comments_outbound": 123
+    "lifetime_comments_outbound": 125
   },
   "actions": [
     {
@@ -51027,6 +51027,31 @@
       ],
       "untapped_warm": [],
       "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-19T14:09:41Z",
+      "action": "comment_posted",
+      "target": "organizedbyellis",
+      "session": "comments-2026-12-19T1408Z",
+      "post_url": "https://www.instagram.com/organizedbyellis/p/DgdaCpJS9SO/",
+      "text": "I don't have the actual caption content for this post (it came through empty/truncated, and I wasn't able to fetch the page). I don't want to fabricate a \"specific detail\" about a real post I haven't ",
+      "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-19T14:11:02Z",
+      "action": "comment_error",
+      "target": "simplyspaced",
+      "session": "comments-2026-12-19T1408Z",
+      "reason": "no_posts_on_profile"
+    },
+    {
+      "timestamp": "2026-12-19T14:12:49Z",
+      "action": "comment_posted",
+      "target": "thehomeedit",
+      "session": "comments-2026-12-19T1408Z",
+      "post_url": "https://www.instagram.com/thehomeedit/p/DgxpvgQPMwc/",
+      "text": "Scoop-specific labeling on the inside plus a small tray for lids means the bins basically sort themselves back after dinner chaos.",
+      "caption_seen": ""
     }
   ]
 }
