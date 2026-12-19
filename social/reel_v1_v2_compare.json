@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-18T08:15",
+ "updated": "2026-12-19T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 34,
+   "reels": 35,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 20,
-   "like_count": 0.1,
-   "comments_count": 0.1,
+   "reels": 21,
+   "like_count": 0.0,
+   "comments_count": 0.0,
    "link_replies": 0.0
   }
  },
@@ -980,6 +980,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhEsY06Pvu0/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-18",
+   "variant": "v1",
+   "title": "It's not your gym bag that's wet. It's your bottle",
+   "ig_media": "18082468487455792",
+   "youtube": "qSGVdc-XYr8",
+   "length_s": 20.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhGqp5zxwMG/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-18",
+   "variant": "v2",
+   "title": "Still Don't Know What Gift To Get Her?",
+   "ig_media": "18122626603814129",
+   "youtube": "6UHn1EAoVdY",
+   "length_s": 10.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhHQNiOxCXv/",
    "plays": null,
    "saves": null,
    "shares": null,
