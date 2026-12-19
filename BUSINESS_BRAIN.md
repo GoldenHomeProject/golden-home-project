@@ -7975,3 +7975,15 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
 - Amazon Associates (goldenhomep0a-20): still 0/3 qualifying sales, closure ~2027-03-18. Only route is /dp/ links via Pinterest/IG. Creator Connections now enabled: IAN to check the Creator Connections tab for home-category commission boosts.
 - Impact/CJ/Awin/portal data not accessible from this environment. CJ AliExpress permanent expiry Dec 30 (12 days). Dreame shipping cutoff Dec 20-22. Promeed (Awin 100833) and Rewarx (Awin 129153) remain Ian-portal actions.
 - HIGH-AOV scan: no new data; priorities unchanged (air purifiers, robot vacuums, bedding, heated throws).
+
+## December 2026 Visual Trend Insights — Dec 19 (Strategy & Outreach 9am ET)
+- Research: web search returned only generic/older organizing-trend coverage (pros pushing back on over-decanting/"storage-first"; reset-routine and small-closet content steady). No verified 100K+ view hooks or competitor (Nest With Me / DIY Creators / Gater) uploads found this week; claims from SEO listicles treated as unverified. Trend Scout Dec 19 #2 (small closet) aligns with New Year declutter timing.
+- **Content ideas (transformation format, second person, no numbers in hook, price bands):**
+  1. "Your closet door won't close and every hanger is tangled" → slim hangers + hanging shelves, under $35. Series: "Small Space Reset" ep. 1.
+  2. "The guest towels are folded but the pet-hair couch still gives it away" → waterproof pet couch cover before-guests save, under $50 (Series: "Hosting Rescue").
+  3. "The tree is down and boxes are everywhere" → lidded under-bed/holiday storage teardown, under $40.
+- **Amazon picks for Pinterest pipeline (product types; pipeline must resolve real ASINs, none guessed; link format https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Slim velvet hangers + hanging closet shelf organizer set, under $35.
+  2. Pet-hair-resistant waterproof couch cover, under $50.
+  3. Lidded under-bed / holiday decor storage bins, under $40.
+- Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
