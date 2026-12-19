@@ -13311,10 +13311,10 @@
   },
   {
     "name": "reel_2026-12-19_002",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-19-002.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-19-002.mp4",
     "caption": "Stop blaming your hair for the frizz every morning.\n\nCotton pillowcases grip onto hair as you move through the night, so strands tangle and crease instead of sliding freely. That friction is also what presses sleep lines into skin by morning.\n\nThis Kitsch satin pillowcase is built to let hair and skin glide across the surface instead of catching, and the zipper closure keeps it fitted snug around a standard pillow all night. It holds a 4.6 star rating across more than 31,000 reviews.\n\nLess tugging on hair overnight and a pillowcase that stays put instead of bunching up, all for well under $25.\n\nComment ZIPPER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -13331,14 +13331,15 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop blaming your hair for the frizz every morning."
+    "hook": "Stop blaming your hair for the frizz every morning.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-19-002.mp4"
   },
   {
     "name": "reel_2026-12-19_003",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-19-003.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-19-003.mp4",
     "caption": "Stop heating the whole house for one cold room.\n\nCentral heat has to travel through ducts and warm every room along the way before it ever reaches the one room you're actually sitting in. That means you wait longer and pay more, just to warm space nobody's using.\n\nA portable space heater with its own thermostat skips all of that and just heats the room you're in. This one carries a 4.6 star rating across nearly 23,000 reviews.\n\nLess waiting, less wasted heat, and a price that lands under $40.\n\nComment DREO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -13355,7 +13356,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop heating the whole house for one cold room."
+    "hook": "Stop heating the whole house for one cold room.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-19-003.mp4"
   },
   {
     "id": "carousel-2026-12-19-B0DMSPF13X",
