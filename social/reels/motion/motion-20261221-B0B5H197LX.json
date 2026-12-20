@@ -1,0 +1,28 @@
+{
+ "format": "motion_showcase",
+ "hook": "Plain Whiskey Drink Again?",
+ "items": [
+  {
+   "asin": "B0B5H197LX",
+   "name": "Whiskey Cocktail Smoker Kit with Torch",
+   "band": "Under $30"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "shining_stars.mp3"
+ },
+ "voiceover": "Plain Whiskey Drink Again? whiskey smoker kit with torch and wood chips, under $30. The link is on our profile.",
+ "chart": {
+  "category": "Gifts",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "JIDI Whiskey Smoker Kit with Torch & Wood Chips, Old Fashioned Cocktail Smoker Kit, Bourbon Cocktail Smoker Kit, Ideal Gift for Men, Dad & Whiskey Lovers (No Butane)"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}

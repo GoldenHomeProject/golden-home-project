@@ -496,5 +496,23 @@
   "source": "social/reels/motion/motion-20261220-B0CP9YB3Q4.json",
   "variant": "motion",
   "slot": "evening"
+ },
+ "2026-12-21 evening": {
+  "date": "2026-12-21",
+  "title": "Still Drinking Plain Old Fashioneds? Try Smoking Them",
+  "video_file": "motion/motion-20261221-B0B5H197LX.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Whiskey Cocktail Smoker Kit with Torch",
+    "price": "under $30",
+    "asin": "B0B5H197LX"
+   }
+  ],
+  "caption_override": "Still Drinking Plain Old Fashioneds? 🥃\n\nWhiskey Cocktail Smoker Kit with Torch, under $30 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#whiskeysmoker #oldfashioned #cocktailkit #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261221-B0B5H197LX.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

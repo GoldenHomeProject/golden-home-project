@@ -257,7 +257,7 @@
    "source": "campaign",
    "listing": "JIDI Whiskey Smoker Kit with Torch & Wood Chips, Old Fashioned Cocktail Smoker Kit, Bourbon Cocktail Smoker Kit, Ideal Gift for Men, Dad & Whiskey Lovers (No Butane)"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-22",
@@ -276,6 +276,26 @@
    "rank": 0,
    "source": "campaign",
    "listing": "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rug, Non-Slip, Machine Washable"
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2026-12-23",
+  "asin": "B07PCQKTCN",
+  "head": "Duvet Cover Won't Stay Shut?",
+  "sub": "Gift Pick · Under $20",
+  "name": "Queen Duvet Cover Set with Zipper",
+  "say": "a queen duvet cover set with zipper closure",
+  "band": "under $20",
+  "title": "Why does the duvet insert keep slipping out?",
+  "cap": "Tired of your duvet insert sliding around inside? 😩\n\nQueen Duvet Cover Set with Zipper, under $20 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": false,
+  "action": "A queen duvet cover smooths and settles flat over the duvet insert as the zipper closure along the edge lies flush, the fabric gently draping and easing into place, static camera, no people or hands.",
+  "chart": {
+   "category": "Bedding",
+   "rank": 0,
+   "source": "campaign",
+   "listing": "Bedsure Prewashed Duvet Cover Queen, Bedding Set with Zipper Closure"
   },
   "status": "queued"
  }
