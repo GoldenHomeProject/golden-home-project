@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-20",
+  "category": "Seasonal D\u00e9cor",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-seasonal-decor.html",
+  "picks": [
+    {
+      "asin": "B07N8CNQ2R",
+      "name": "Christmas Lights Multicolor Outdoor and Indoor Lights",
+      "price": "$12.99",
+      "rating": 4.4,
+      "reviews": 34970,
+      "rank": 2
+    },
+    {
+      "asin": "B09XK1KFYV",
+      "name": "Swarovski Annual Edition Ornament 2026",
+      "price": "$56.99",
+      "rating": 4.8,
+      "reviews": 8530,
+      "rank": 5
+    },
+    {
+      "asin": "B0070G7IS4",
+      "name": "Brite Star 1000 Strands 18 inch Icicles",
+      "price": "$7.00",
+      "rating": 4.6,
+      "reviews": 8443,
+      "rank": 10
+    },
+    {
+      "asin": "B07H4HHNQK",
+      "name": "Sattiyrch 15 Inch Steel Wreath Hanger for Front Door",
+      "price": "$6.29",
+      "rating": 4.7,
+      "reviews": 31075,
+      "rank": 11
+    },
+    {
+      "asin": "B0B6BJDRRR",
+      "name": "infleesh 20 Inches Monogrammed Christmas Stockings with Letters,Super",
+      "price": "$6.49",
+      "rating": 4.6,
+      "reviews": 2068,
+      "rank": 25
+    },
+    {
+      "asin": "B0DFWWW7T8",
+      "name": "Christmas Lights for Tree",
+      "price": "$9.99",
+      "rating": 4.6,
+      "reviews": 2553,
+      "rank": 4
+    }
+  ]
+}
