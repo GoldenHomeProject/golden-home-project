@@ -13275,10 +13275,10 @@
   },
   {
     "name": "reel_2026-12-19_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-19-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-19-001.mp4",
     "caption": "Stop buying a controller that drops connection mid-fight.\n\nOff-brand or hand-me-down controllers tend to drift or lose their wireless connection right when a match gets close. The triggers and bumpers can feel mushy after a lot of use, which throws off timing in fast games.\n\nThis Xbox Wireless Controller in carbon black uses Xbox Wireless and Bluetooth, with textured triggers and bumpers and a hybrid D-pad for a steadier grip. It sits at 4.5 stars from nearly 4,000 reviews.\n\nA controller built to pair directly with the console instead of working around connection issues, for under $50.\n\nComment XBOX and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -13295,7 +13295,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop buying a controller that drops connection mid-fight."
+    "hook": "Stop buying a controller that drops connection mid-fight.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-19-001.mp4"
   },
   {
     "name": "reel_2026-12-19_002",
