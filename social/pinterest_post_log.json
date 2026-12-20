@@ -5208,6 +5208,18 @@
         "Curtains",
         "Home Organization Ideas"
       ]
+    },
+    {
+      "ts": "2026-12-20T14:42:12Z",
+      "action": "pin_published",
+      "pin_id": "checklist-2026-12-20",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B07D5DN269?tag=ghpbranda-20&ascsubtag=pinterest_cl_brandA",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Bedroom Storage"
+      ]
     }
   ]
 }

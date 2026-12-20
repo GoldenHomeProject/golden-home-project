@@ -14181,10 +14181,11 @@
     "image_path": "social/pinterest/checklist-2026-12-20.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-20.png",
     "queued_at": "2026-12-20T11:20:07.836285Z",
-    "posted": false,
+    "posted": true,
     "source": "generate_format_pins",
     "format": "checklist",
     "variant": "A",
-    "guide": "a guest room ready for holiday visitors"
+    "guide": "a guest room ready for holiday visitors",
+    "posted_at": "2026-12-20T14:42:12Z"
   }
 ]
