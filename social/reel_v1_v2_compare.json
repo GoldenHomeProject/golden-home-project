@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T08:15",
+ "updated": "2026-12-20T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 35,
+   "reels": 36,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 21,
+   "reels": 22,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1016,6 +1016,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhHQNiOxCXv/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-19",
+   "variant": "v1",
+   "title": "Stop heating the whole house for one cold room",
+   "ig_media": "18108653180562868",
+   "youtube": "5xcZDtfV3gQ",
+   "length_s": 20.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhJJCRABi7I/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-19",
+   "variant": "v2",
+   "title": "Stanley Quencher Flow State Tumbler in Peony",
+   "ig_media": "18100837778505568",
+   "youtube": "qX8fxP51cGg",
+   "length_s": 10.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhJyhwduCSB/",
    "plays": null,
    "saves": null,
    "shares": null,
