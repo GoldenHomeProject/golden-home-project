@@ -8849,6 +8849,147 @@
         ],
         "reel_format": "mistake"
       }
+    ],
+    "HEADLAMP": [
+      {
+        "hook_category": "constraint",
+        "hook": "Both hands are full and the light just shut off.",
+        "beat1": "Carrying firewood, gear, or a laundry basket means you don't have a free hand for a flashlight. Phone lights drain the battery you need for everything else, and a dropped flashlight rolls somewhere you can't see anyway.",
+        "turn": "This headlamp straps on, throws a 230\u00b0 wide beam so you're not tunnel-visioned, and turns on by motion sensor the second your hand moves near it. It comes as a rechargeable two-pack, rated 4.5 stars from over 18,000 reviews.",
+        "result": "Your hands stay free and the light follows wherever you look, with a second one for whoever's with you. It's listed under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A person at dusk outside a tent, arms full of camping gear, forehead bare with no light on, looking down at the dark ground.",
+            "on_screen_text": "POV: hands full, no free light",
+            "voiceover": "Your hands are full and the light's already gone."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand fumbling a phone flashlight while trying to unzip a tent bag in low light.",
+            "on_screen_text": "Phone light, zero free hands",
+            "voiceover": "A phone light means one less hand for everything else."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A person strapping a rechargeable headlamp onto their forehead outdoors at night, the wide beam lighting up the path and trees ahead.",
+            "on_screen_text": "230\u00b0 beam, lights where you look",
+            "voiceover": "This headlamp straps on and throws a wide beam exactly where you're looking."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A hand reaching toward a dark garage shelf and the headlamp on a hook clicking on by itself from the motion sensor.",
+            "on_screen_text": "Motion sensor turns it on for you",
+            "voiceover": "The motion sensor turns it on the second your hand gets close, no button, and it comes as two so there's one for someone else too."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Two headlamps side by side on a kitchen counter charging from a cable, soft indoor lighting.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Hands free, light where you need it. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "EARTH": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop wiping muddy paws with regular baby wipes.",
+        "beat1": "Dogs track dirt, grass, and whatever they rolled in straight onto the paws and the fur underneath, and that mess usually gets wiped up with whatever's on the counter. Most wipes made for people carry fragrance and chemicals that aren't meant for a dog's skin, so the smell and the itching just come back.",
+        "turn": "Earth Rated's wipes are unscented and hypoallergenic, built as a 3-in-1 clean that also deodorizes and hydrates, in a 100 count pack sized for paws and butt. They're rated 4.7 stars across over seventy thousand reviews.",
+        "result": "That's a pack worth keeping by the door for every walk, and it runs under fifteen dollars.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands wiping a dog's muddy paw with a plain wipe on a kitchen floor",
+            "on_screen_text": "Not baby wipes for paws",
+            "voiceover": "Stop wiping muddy paws with regular baby wipes."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Dog paw prints tracked across a doormat and onto a hardwood floor near an entryway",
+            "on_screen_text": "Fragrance wipes irritate dog skin",
+            "voiceover": "Dogs track dirt on every walk, and wipes made for people carry chemicals and fragrance their skin isn't built for."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand pulling a wipe from a pop-top pack and cleaning a dog's paw and back end on a towel",
+            "on_screen_text": "Unscented, 3-in-1 clean pack",
+            "voiceover": "These are unscented, hypoallergenic, and built as a 3-in-1 clean and deodorize for both paws and butt, a hundred to a pack."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Wipe pack sitting on an entryway bench next to a leash and collar",
+            "on_screen_text": "Over 70,000 reviews, 4.7 stars",
+            "voiceover": "It's rated 4.7 stars across more than seventy thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Clean dog curled up on a couch after a walk, owner's hand resting near its paw",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Keep a pack by the door for every walk home, for under fifteen dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "SESAME": [
+      {
+        "hook_category": "scene",
+        "hook": "Your toddler's cup leaks in the diaper bag again.",
+        "beat1": "Toddler straw cups often leak because the valve doesn't fully seal, the lid doesn't lock down, or the straw collapses the moment a small hand squeezes it. One loose cup in a diaper bag turns into a wet snack bag and a damp car seat.",
+        "turn": "The Zak Designs Sesame Street Kelso straw cups are built leak-proof in a 15oz, BPA-free, cupholder-friendly design, sold as a 2-pack so there's always a backup while one is in the wash. Over 33,000 reviews average 4.6 stars.",
+        "result": "For a toddler who tosses cups across the stroller and the back seat, a leak-proof pair means fewer bag changes and one less thing to wipe down, all for under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A parent unzips a diaper bag and finds a damp ring on the fabric where a sippy cup rolled on its side",
+            "on_screen_text": "The damp diaper bag surprise",
+            "voiceover": "Your toddler's cup leaks in the diaper bag again."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A toddler in a car seat gripping a straw cup tightly, the straw bent at an angle",
+            "on_screen_text": "A tight grip bends the straw",
+            "voiceover": "That happens when a small hand squeezes and the straw collapses."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of adult hands twisting a sippy cup lid on a kitchen counter, the lid sitting slightly askew",
+            "on_screen_text": "A lid that never fully locks",
+            "voiceover": "Or the lid never quite clicks all the way down."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A toddler at a kitchen table drinking from a straw cup with a Sesame Street character on it, the table dry around the cup",
+            "on_screen_text": "Leak-proof, 15oz, fits a cupholder",
+            "voiceover": "The Zak Designs Sesame Street straw cups are leak-proof, hold fifteen ounces, and fit right in a cupholder, with two in the pack."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A parent setting two matching Sesame Street straw cups side by side in a dishwasher rack",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "All under twenty dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
     ]
   },
   "hashtag_pools": {
