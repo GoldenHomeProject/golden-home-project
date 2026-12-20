@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-18 (Strategy & Outreach 9am)
+# Last updated: 2026-12-20 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -8003,3 +8003,8 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
   2. Pantry clear lidded canisters / turntable organizer set, under $40.
   3. Lidded under-bed / holiday decor storage bins, under $40.
 - Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
+
+### 2026-12-20 — Affiliate Optimizer (10am ET)
+- Gmail in:inbox newer_than:2d → 4 threads (2 Amazon Influencer newsletters "Super Saturday", Supabase newsletter, Google Ads verify). No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment.
+- No brands joined. High-AOV scan unchanged (air purifiers, robot vacuums, linen bedding, standing-desk accessories, kitchen appliances, smart home).
+- NEXT ACTIONS: Associates 0/3 sales by ~2027-03-18 — drive /dp/ traffic with tag goldenhomep0a-20 (HIGH). CJ AliExpress expires Dec 30; Dreame cutoff Dec 20-22 (Ian to decide). Cold outreach remains paused.
