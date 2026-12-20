@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-20T11:21:08.688292Z",
+  "date": "2026-12-20",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop cutting out cat treats because you're worried about calories.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand reaching toward a cabinet shelf while a cat looks up expectantly from the kitchen floor",
+      "on_screen_text": "Stop skipping treat time",
+      "voiceover": "Stop cutting out cat treats because you're worried about calories.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand holding a cat treat bag, thumb near the nutrition panel, cat waiting in the blurred background",
+      "on_screen_text": "Treats add up fast",
+      "voiceover": "Most treats pack more into one bite than you'd think, so you either overdo it or stop giving them altogether.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A hand pouring a small pile of crunchy treats into an open palm over a kitchen counter, cat nose just entering frame",
+      "on_screen_text": "Look for fewer calories, not fewer treats",
+      "voiceover": "The fix isn't skipping treats, it's choosing ones light enough to give often.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A bag of Temptations chicken cat treats on a counter next to a cat sniffing a few scattered treats, natural kitchen light",
+      "on_screen_text": "Under 2 calories per treat",
+      "voiceover": "Temptations Classic treats are under two calories each, crunchy outside, soft inside, in a tasty chicken flavor.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A cat eating a treat from an open hand on a kitchen floor, soft daylight, treat bag visible nearby",
+      "on_screen_text": "Comment TEMPTATIONS for the link",
+      "voiceover": "Nearly 75,000 reviews average 4.8 stars. Comment TEMPTATIONS and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop cutting out cat treats because you're worried about calories.\n\nMost treats pack a lot into one bite, so owners either overdo it or stop giving treats altogether. That means fewer easy bonding moments and no simple way to reward good behavior without guilt.\n\nTemptations Classic treats are under two calories each, crunchy outside and soft inside, in a tasty chicken flavor. Nearly 75,000 reviews average 4.8 stars.\n\nTreat time stays part of the routine without the calorie math, all for under $20.\n\nComment TEMPTATIONS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Temptations Classic treats are under two calories each, crunchy outside and soft inside, in a tasty chicken flavor. Nearly 75,000 reviews average 4.8 stars.",
+  "affiliate_strategy": {
+    "primary_product": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 Calories per Treat, Crunchy Outside & So",
+    "dm_keyword": "TEMPTATIONS",
+    "amazon_asin": "B01LNB6SA0",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B01LNB6SA0?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-20T11:21:08.621401Z",
+  "date": "2026-12-20",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop buying card games nobody wants to learn.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A family around a kitchen table at night, one person flipping through a thick game rulebook while the others glance away, warm overhead light.",
+      "on_screen_text": "The rulebook nobody wants to read",
+      "voiceover": "Stop buying card games nobody wants to learn."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up over the shoulder of someone reading a folded rules insert aloud at a table while two other people wait with hands on unopened cards.",
+      "on_screen_text": "Still reading the instructions",
+      "voiceover": "Someone's already reading the rules out loud."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A teenager glancing down at a phone under the table edge while an untouched deck of cards sits in front of them, others waiting.",
+      "on_screen_text": "Half the table's on their phone",
+      "voiceover": "Half the table checked their phone before round one even started."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands sliding a bulky game box toward the edge of the table while reaching instead for a small, compact deck of cards.",
+      "on_screen_text": "Game night ends early again",
+      "voiceover": "And by the end, nobody wants a second round \u2014 that's the one a fast, easy-to-learn deck actually fixes."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hands quickly dealing a small deck of cards across a table while people lean in laughing, cards mid-flip onto the surface.",
+      "on_screen_text": "Comment USAOPOLY for the link",
+      "voiceover": "Comment USAOPOLY and I'll send the link."
+    }
+  ],
+  "caption": "Stop buying card games nobody wants to learn.\n\nGame nights stall before they start because the box comes with a rulebook nobody wants to sit through. By the time everyone understands the rules, half the group has already checked out. A game only gets replayed if people can pick it up in a minute, not a chapter.\n\nFlip 7 is a quick push-your-luck card game with rules simple enough to explain in one round, which is likely why it's sitting near a 4.9-star rating across more than six thousand reviews.\n\nIt's a small, fast game that actually gets asked for again, and it's priced under $10.\n\nComment USAOPOLY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Flip 7 is a quick push-your-luck card game with rules simple enough to explain in one round, which is likely why it's sitting near a 4.9-star rating across more than six thousand reviews.",
+  "affiliate_strategy": {
+    "primary_product": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
+    "dm_keyword": "USAOPOLY",
+    "amazon_asin": "B0DWGVM7RY",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DWGVM7RY?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

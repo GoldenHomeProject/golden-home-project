@@ -1,0 +1,63 @@
+{
+  "created_at": "2026-12-20T11:21:08.831442Z",
+  "date": "2026-12-20",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop pouring hot soup into a blender jar",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand holding a ladle over a steaming pot of soup on the stove, about to pour it into a blender jar on the counter",
+      "on_screen_text": "POV: soup stays in the pot",
+      "voiceover": "POV: you stop moving hot soup into a blender jar."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a pot of soup on the stove, steam rising, a hand setting the ladle aside instead of lifting the pot",
+      "on_screen_text": "No pot-to-jar transfer",
+      "voiceover": "You don't have to lift anything hot across the kitchen."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand gripping a corded immersion blender, thumb on the trigger, blending directly inside the pot of soup",
+      "on_screen_text": "Trigger speed, right in the pot",
+      "voiceover": "It's corded, with a trigger for variable speed, blending right where the soup already is."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Kitchen counter with the immersion blender base next to its attachments, a whisk head and a small chopper cup, laid out next to the pot",
+      "on_screen_text": "Five attachments, one base",
+      "voiceover": "The set swaps between a whisk and a chopper attachment for other jobs in the kitchen."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand resting the immersion blender against the side of the pot, smooth blended soup visible, kitchen counter in soft daylight",
+      "on_screen_text": "Comment TURELAR for the link",
+      "voiceover": "Comment TURELAR and I'll send the link."
+    }
+  ],
+  "caption": "Stop pouring hot soup into a blender jar\n\nLadling hot soup or sauce out of the pot and into a blender jar is where most burns and spills happen. It also means washing the pot, the jar, and the blade separately every time.\n\nThis handheld immersion blender is corded with a trigger for variable speed, so it works straight in the pot instead. It comes as a 5-in-1 set and holds 4.5 stars across 8,762 reviews.\n\nFewer dishes, no transferring hot liquid, and it sits under $40.\n\nComment TURELAR and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#kitchenupgrade",
+    "#smallkitchenstorage",
+    "#kitchenorganization"
+  ],
+  "specific_falsifiable_detail": "This handheld immersion blender is corded with a trigger for variable speed, so it works straight in the pot instead. It comes as a 5-in-1 set and holds 4.5 stars across 8,762 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigger Variable Speed, Emulsion Stick Mixer ",
+    "dm_keyword": "TURELAR",
+    "amazon_asin": "B0CPLVLFK2",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CPLVLFK2?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B0CPLVLFK2?tag=goldenhomep0a-20"
+  }
+}

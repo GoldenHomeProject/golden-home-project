@@ -13387,5 +13387,78 @@
     "keyword": "TOSY",
     "queued_at": "2026-12-19T12:55:08.090337Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_2026-12-20_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-20-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying card games nobody wants to learn.\n\nGame nights stall before they start because the box comes with a rulebook nobody wants to sit through. By the time everyone understands the rules, half the group has already checked out. A game only gets replayed if people can pick it up in a minute, not a chapter.\n\nFlip 7 is a quick push-your-luck card game with rules simple enough to explain in one round, which is likely why it's sitting near a 4.9-star rating across more than six thousand reviews.\n\nIt's a small, fast game that actually gets asked for again, and it's priced under $10.\n\nComment USAOPOLY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
+      "dm_keyword": "USAOPOLY",
+      "amazon_asin": "B0DWGVM7RY",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0DWGVM7RY?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying card games nobody wants to learn."
+  },
+  {
+    "name": "reel_2026-12-20_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-20-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop cutting out cat treats because you're worried about calories.\n\nMost treats pack a lot into one bite, so owners either overdo it or stop giving treats altogether. That means fewer easy bonding moments and no simple way to reward good behavior without guilt.\n\nTemptations Classic treats are under two calories each, crunchy outside and soft inside, in a tasty chicken flavor. Nearly 75,000 reviews average 4.8 stars.\n\nTreat time stays part of the routine without the calorie math, all for under $20.\n\nComment TEMPTATIONS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 Calories per Treat, Crunchy Outside & So",
+      "dm_keyword": "TEMPTATIONS",
+      "amazon_asin": "B01LNB6SA0",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01LNB6SA0?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop cutting out cat treats because you're worried about calories."
+  },
+  {
+    "name": "reel_2026-12-20_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-20-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop pouring hot soup into a blender jar\n\nLadling hot soup or sauce out of the pot and into a blender jar is where most burns and spills happen. It also means washing the pot, the jar, and the blade separately every time.\n\nThis handheld immersion blender is corded with a trigger for variable speed, so it works straight in the pot instead. It comes as a 5-in-1 set and holds 4.5 stars across 8,762 reviews.\n\nFewer dishes, no transferring hot liquid, and it sits under $40.\n\nComment TURELAR and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #kitchenupgrade #smallkitchenstorage #kitchenorganization",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#kitchenupgrade",
+      "#smallkitchenstorage",
+      "#kitchenorganization"
+    ],
+    "affiliate": {
+      "primary_product": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigger Variable Speed, Emulsion Stick Mixer ",
+      "dm_keyword": "TURELAR",
+      "amazon_asin": "B0CPLVLFK2",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0CPLVLFK2?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": "https://www.amazon.com/dp/B0CPLVLFK2?tag=goldenhomep0a-20"
+    },
+    "hook": "Stop pouring hot soup into a blender jar"
   }
 ]
