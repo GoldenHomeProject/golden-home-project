@@ -14148,5 +14148,37 @@
   "link": "https://goldenhomeproject.com/blog/posts/best-blackout-curtains.html?v=B",
   "format": "collage",
   "variant": "B"
+ },
+ {
+  "id": "gift_guide-2026-12-20",
+  "asin": "B0DZFGTCLR",
+  "board": "Gifts Under $25 for the Home",
+  "title": "Last-Minute First Apartment Gifts Under $30",
+  "description": "Last-Minute First Apartment Gifts Under $30: Candle Warmer Lamp, Throw Blanket, Satin Pillowcase, Wearable Blanket Hoodie, Scented Candle, Desk Decor Kit. Each one rated 4.5 stars or higher across thousands of ratings. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://goldenhomeproject.com/blog/posts/first-apartment-gifts-under-30.html?v=B",
+  "image_path": "social/pinterest/gift_guide-2026-12-20.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/gift_guide-2026-12-20.png",
+  "queued_at": "2026-12-20T11:20:02.323135Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "gift_guide",
+  "variant": "B",
+  "guide": "first-apartment-gifts-under-30"
+ },
+ {
+  "id": "checklist-2026-12-20",
+  "asin": "B07D5DN269",
+  "board": "Bedroom Storage & Bedding",
+  "title": "Guest Room Checklist for Holiday Houseguests",
+  "description": "Guest Room Checklist for Holiday Visitors: Wash and change all bed linens before arrival; Set out extra pillows and a spare blanket; Clear closet space and empty a dresser drawer; Add a lamp or nightlight near the bed; Set out fresh towels and travel-size toiletries; Leave a charging cable and bottled water on the nightstand. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://www.amazon.com/dp/B07D5DN269?tag=ghpbranda-20&ascsubtag=pinterest_cl_brandA",
+  "image_path": "social/pinterest/checklist-2026-12-20.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-20.png",
+  "queued_at": "2026-12-20T11:20:07.836285Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "checklist",
+  "variant": "A",
+  "guide": "a guest room ready for holiday visitors"
  }
 ]
