@@ -14151,7 +14151,9 @@
     "image_path": "social/pinterest/collage-2026-12-20-best-blackout-curtains.png",
     "link": "https://goldenhomeproject.com/blog/posts/best-blackout-curtains.html?v=B",
     "format": "collage",
-    "variant": "B"
+    "variant": "B",
+    "posted": true,
+    "posted_at": "2026-12-20T14:40:54Z"
   },
   {
     "id": "gift_guide-2026-12-20",
