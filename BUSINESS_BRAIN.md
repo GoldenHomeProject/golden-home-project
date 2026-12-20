@@ -7991,3 +7991,15 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
 ## AFFILIATE OPTIMIZER NOTE — 2026-12-19
 - Inbox audit (2d): no commission changes, invitations or on-niche inbound. Associates at-risk (0/3 sales, ~2027-03-18) remains top revenue risk. No new brand joins; cold outreach still paused.
 - NEXT ACTIONS: (1) URGENT — Ian: CJ AliExpress expires Dec 30, Dreame cutoff Dec 20-22; (2) Ian: review Amazon Creator Connections in portal; (3) push /dp/ links with tag goldenhomep0a-20 on Pinterest.
+
+## December 2026 Visual Trend Insights — Dec 20 (Strategy & Outreach 9am ET)
+- Research: no new verified 100K+ view hooks or competitor (Nest With Me / DIY Creators / Gater) uploads available from this environment. Trend Scout Dec 20 top: brown-sugar softening hack, pet-hair couch (4th day running), neck-pain pillow. Post-Christmas reset + New Year declutter demand remains the strongest visual theme.
+- **Content ideas (transformation format, second person, no numbers in hook, price bands):**
+  1. "The couch looks fine until the sun hits it" → pet-hair couch cover reveal, under $50. Series: "Hosting Rescue" ep. 2.
+  2. "The pantry shelf where everything migrates to the back" → clear lidded canisters + turntable, under $40 (kitchen reset, New Year).
+  3. "The tree is gone and the bins are still all over the hall" → lidded holiday/under-bed storage, under $40.
+- **Amazon picks for Pinterest pipeline (product types; pipeline resolves real ASINs, none guessed; link format https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Pet-hair-resistant waterproof couch cover, under $50.
+  2. Pantry clear lidded canisters / turntable organizer set, under $40.
+  3. Lidded under-bed / holiday decor storage bins, under $40.
+- Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
