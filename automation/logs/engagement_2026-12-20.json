@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-20",
+  "agent": "engagement-monitor",
+  "metrics": {
+    "subscribers": 6660,
+    "total_views": 34496,
+    "total_videos": 322
+  },
+  "top_videos": [
+    {
+      "title": "Stop ending backyard games the second it gets dark #shorts #",
+      "views": 388,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "Stop heating the whole house for one cold room #shorts #amaz",
+      "views": 220,
+      "likes": 3,
+      "comments": 1
+    },
+    {
+      "title": "Stanley Quencher Flow State Tumbler in Peony #shorts #amazon",
+      "views": 178,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Stop blaming your hair for the frizz every morning #shorts #",
+      "views": 103,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Lemon Seeds Always End Up In Your Drink? #shorts #ama",
+      "views": 81,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Won't These Fruit Flies Just Leave? #shorts #amazonfinds",
+      "views": 46,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "It's not your gym bag that's wet. It's your bottle #shorts #",
+      "views": 40,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "Still Don't Know What Gift To Get Her? #shorts #amazonfinds ",
+      "views": 14,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Stop buying one flavor of wet cat food #shorts #amazonfinds ",
+      "views": 8,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "8 Amazon Finds People Are Buying This Week (Dec 20)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    }
+  ],
+  "comments_responded": 0,
+  "actions_taken": [
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 Kitsc",
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 Peony",
+    "Updated BUSINESS_BRAIN.md metrics"
+  ]
+}
