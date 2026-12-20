@@ -1,122 +1,122 @@
 {
-  "generated_at": "2026-12-19T10:29:21.961631Z",
-  "date": "2026-12-19",
+  "generated_at": "2026-12-20T10:35:42.868560Z",
+  "date": "2026-12-20",
   "opportunities": [
     {
       "rank": 1,
+      "product_category": "brown sugar saver / kitchen storage tools",
+      "specific_product": "Syruvia kitchen storage tool set with brown sugar bear-style saver",
+      "brand": "Syruvia",
+      "target_price": "$15",
+      "transformation_hook": "Rock-hard brown sugar to scoopable in 1 night with a $5 tool, $15 total kitchen fix",
+      "before_state": "Brown sugar hardened into a rock in the bag, cluttered baking cabinet with torn bags and mismatched containers",
+      "after_state": "Soft, scoopable brown sugar in a tidy labeled container, with a clean organized baking shelf",
+      "buyer_intent_keywords": [
+        "brown sugar saver",
+        "keep brown sugar soft",
+        "baking storage containers",
+        "brown sugar bear amazon",
+        "kitchen gadgets under $20"
+      ],
+      "scores": {
+        "trend": 9,
+        "transformation": 8,
+        "affiliate": 9,
+        "intent": 9
+      },
+      "composite_score": 35,
+      "why_now": "Peak holiday baking week, and Real Simple is pushing the 13,500-review brown sugar bear as a $5 must-have."
+    },
+    {
+      "rank": 2,
       "product_category": "couch covers",
       "specific_product": "Mamma Mia waterproof stretch sofa cover (pet hair resistant)",
       "brand": "Mamma Mia Covers",
       "target_price": "$47",
-      "transformation_hook": "I hid a stained, pet-hairy couch for $47 before holiday guests arrived",
-      "before_state": "Stained, scratched, fur-covered sofa that embarrasses you before hosting holiday guests",
-      "after_state": "Smooth, fitted, fresh-looking couch in a clean neutral, waterproof and easy to wash",
+      "transformation_hook": "Pet-hair-covered couch to brand new look for $47 before holiday guests arrive",
+      "before_state": "Stained, pet-hair-covered, sagging sofa cushions right before hosting",
+      "after_state": "Smooth, fitted, wipe-clean cover in a fresh neutral shade, with the room guest-ready",
       "buyer_intent_keywords": [
         "waterproof couch cover",
         "pet hair sofa cover",
         "stretch couch slipcover",
-        "couch cover for dogs",
-        "cheap sofa makeover"
+        "cover for dog couch",
+        "sofa protector"
       ],
       "scores": {
         "trend": 8,
         "transformation": 10,
         "affiliate": 10,
-        "intent": 9
+        "intent": 8
       },
-      "composite_score": 37,
-      "why_now": "Holiday hosting season is peaking and Apartment Therapy pins on denim sofas and styling living rooms show couch refreshes surfacing right now."
+      "composite_score": 36,
+      "why_now": "Holiday hosting is days away, and Apartment Therapy is pushing sofa refreshes and cozy living rooms."
     },
     {
-      "rank": 2,
-      "product_category": "small closet and hidden storage organizers",
-      "specific_product": "Velvet slim hangers plus hanging closet shelf organizer set",
-      "brand": "Amazon generic",
-      "target_price": "$32",
-      "transformation_hook": "I doubled my tiny closet space for $32 with zero renovation",
-      "before_state": "Overstuffed small closet with piled clothes, tangled bulky hangers and no usable shelf space",
-      "after_state": "Uniform slim hangers and hanging shelves with room to spare and everything visible",
+      "rank": 3,
+      "product_category": "pillows / bedding",
+      "specific_product": "Eli & Elm cooling side sleeper pillow",
+      "brand": "Eli & Elm",
+      "target_price": "$45",
+      "transformation_hook": "Wake up with no neck pain: a $45 pillow swap for side sleepers",
+      "before_state": "Flat, lumpy old pillow, with a neck kink and a messy, tired-looking bed",
+      "after_state": "Supportive contoured pillow on a styled, made bed, with a rested, pain-free morning",
       "buyer_intent_keywords": [
-        "small closet organizer",
-        "slim velvet hangers",
-        "hanging closet shelves",
-        "closet storage ideas",
-        "space saving hangers"
+        "side sleeper pillow",
+        "pillow for neck pain",
+        "cooling pillow",
+        "best pillow for side sleepers",
+        "memory foam pillow"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 7,
+        "affiliate": 9,
+        "intent": 9
+      },
+      "composite_score": 32,
+      "why_now": "New Year's resolution shoppers and cozy winter bedding refreshes spike in the last two weeks of December."
+    },
+    {
+      "rank": 4,
+      "product_category": "pantry and cabinet organization",
+      "specific_product": "Stackable clear pantry bins and lazy susan set",
+      "brand": "Amazon generic",
+      "target_price": "$35",
+      "transformation_hook": "Chaotic pantry to larder-style organized in one afternoon for $35",
+      "before_state": "Overstuffed pantry with spilled boxes, expired items and no visible order",
+      "after_state": "Uniform clear bins and turntables with labels, with everything visible and reachable",
+      "buyer_intent_keywords": [
+        "pantry organizer bins",
+        "clear storage containers with lids",
+        "lazy susan organizer",
+        "pantry organization set",
+        "kitchen cabinet organizer"
       ],
       "scores": {
         "trend": 8,
         "transformation": 10,
         "affiliate": 9,
-        "intent": 9
-      },
-      "composite_score": 36,
-      "why_now": "Real Simple is pushing small-closet storage while 2027 trend roundups highlight hidden storage and New Year declutter resolutions are about to spike."
-    },
-    {
-      "rank": 3,
-      "product_category": "cozy bedroom and winter refresh (pillows and blankets)",
-      "specific_product": "Eli & Elm cooling side sleeper pillow with a cozy throw blanket",
-      "brand": "Eli & Elm",
-      "target_price": "$55",
-      "transformation_hook": "I fixed my neck pain and cozied my bed for $55 this winter",
-      "before_state": "Flat, lumpy pillows and a bare, cold-looking bed that leaves you waking with neck pain",
-      "after_state": "Plush, supportive pillow and layered throw that make the bed look hotel-styled and feel better",
-      "buyer_intent_keywords": [
-        "side sleeper pillow",
-        "pillow for neck pain",
-        "best pillow for side sleepers",
-        "cozy bedroom decor",
-        "winter bedding refresh"
-      ],
-      "scores": {
-        "trend": 7,
-        "transformation": 8,
-        "affiliate": 9,
-        "intent": 9
-      },
-      "composite_score": 33,
-      "why_now": "Winter cozy decor under-$50 and luxury blanket gift pins are circulating, and holiday gifting plus new-year sleep resolutions drive pillow searches."
-    },
-    {
-      "rank": 4,
-      "product_category": "kitchen tools and organization",
-      "specific_product": "Syruvia kitchen tool set with drawer organizer",
-      "brand": "Syruvia",
-      "target_price": "$29",
-      "transformation_hook": "I turned a chaotic kitchen drawer into a chef-ready one for $29",
-      "before_state": "Jumbled drawer of mismatched utensils, hard to find anything while cooking holiday meals",
-      "after_state": "Neatly divided drawer with a matching tool set, everything within reach",
-      "buyer_intent_keywords": [
-        "kitchen utensil set",
-        "drawer organizer kitchen",
-        "kitchen gadgets",
-        "cooking tools set",
-        "kitchen organization ideas"
-      ],
-      "scores": {
-        "trend": 7,
-        "transformation": 8,
-        "affiliate": 9,
         "intent": 8
       },
-      "composite_score": 32,
-      "why_now": "Holiday cooking and hosting content (prime rib, cookies, dinner parties) is peaking and Real Simple kitchen-care pins keep kitchen upgrades top of mind."
+      "composite_score": 35,
+      "why_now": "Real Simple's larder-upgrade pin and post-holiday decluttering are driving storage interest."
     },
     {
       "rank": 5,
-      "product_category": "renter-friendly wall and bathroom refresh",
-      "specific_product": "Peel-and-stick wallpaper or tile with matte black bathroom accessories",
-      "brand": "Amazon generic",
-      "target_price": "$60",
-      "transformation_hook": "I gave my dull rental bathroom a moody makeover for under $60",
-      "before_state": "Plain, dated rental bathroom with bare walls and mismatched fixtures",
-      "after_state": "Dark, moody, stylish bathroom with peel-and-stick accents that remove without damage",
+      "product_category": "winter cozy decor / throw blankets",
+      "specific_product": "Best Choice Products accent furniture plus cozy textured throw",
+      "brand": "Best Choice Products",
+      "target_price": "$40",
+      "transformation_hook": "Cold, bare corner to cozy reading nook for $40 this winter",
+      "before_state": "Empty, cold corner with no seating, lighting or texture",
+      "after_state": "Warm nook with accent chair or ottoman, chunky throw and soft lighting",
       "buyer_intent_keywords": [
-        "peel and stick wallpaper",
-        "renter friendly bathroom makeover",
-        "moody bathroom decor",
-        "peel and stick tile",
-        "bathroom accessories set"
+        "cozy reading nook ideas",
+        "accent chair small space",
+        "chunky knit throw blanket",
+        "winter home decor",
+        "ottoman storage bench"
       ],
       "scores": {
         "trend": 7,
@@ -125,7 +125,7 @@
         "intent": 7
       },
       "composite_score": 31,
-      "why_now": "A $1,825 moody bathroom DIY and rental-friendly makeover pins are circulating, and green and moody color trends are moving into 2027 design roundups."
+      "why_now": "Winter decor under $50 and cozy reading nooks are trending on Pinterest, with gift-card spending starting next week."
     }
   ],
   "raw_signal_count": 85,
