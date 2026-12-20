@@ -3,22 +3,13 @@
   "title": "Housewarming Gifts for New Homeowners Under $25",
   "search": "housewarming gifts for new homeowners",
   "cap": 25,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "picks": [
-   {
-    "asin": "B0DRW6C2RF",
-    "name": "LEGO Botanicals Happy Plants 10349 | Building Toy for Girls & Boys, Ages 9+, 217 Pieces, Dorm Room & Desk D\u00e9cor, Gift fo",
-    "type": "Desk D\u00e9cor Kit",
-    "why": "217-piece desk d\u00e9cor plant set brightens any room of a new house.",
-    "price": "$18.35",
-    "rating": 4.9,
-    "reviews": 5835
-   },
    {
     "asin": "B0DZFGTCLR",
     "name": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjus",
     "type": "Candle Warmer Lamp",
-    "why": "Dimmable, height-adjustable warmer lights a jar candle in any new room.",
+    "why": "Dimmable candle warmer with timer adjusts height for jar candles.",
     "price": "$17.99",
     "rating": 4.6,
     "reviews": 8019
@@ -27,25 +18,16 @@
     "asin": "B0F3DPXQP1",
     "name": "Yankee Candle Balsam & Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Las",
     "type": "Scented Candle",
-    "why": "Large 22oz jar brings room-filling balsam and cedar fragrance to a new home.",
+    "why": "22oz jar candle with up to 150 hour burn time.",
     "price": "$19.97",
     "rating": 4.6,
     "reviews": 3493
    },
    {
-    "asin": "B0DR9PRNDS",
-    "name": "STANLEY Quencher ProTour Flipstraw Tumbler, 40 oz, Hydrangea | Built-In Straw & Handle | Cupholder Compatible for Travel",
-    "type": "Insulated Tumbler",
-    "why": "40oz tumbler with built-in straw and handle fits a new kitchen cupholder.",
-    "price": "$22.50",
-    "rating": 4.7,
-    "reviews": 20230
-   },
-   {
     "asin": "B07X3BX7WM",
     "name": "Bedsure Faux Fur Fluffy Fleece Sherpa Blanket Couch Throw Grey 50\"x60\" | Christmas Fuzzy Plush, Thick Warm, Fall, Comfor",
     "type": "Throw Blanket",
-    "why": "50x60-inch sherpa throw brings instant texture to a new couch or bed.",
+    "why": "Faux fur sherpa throw blanket sized 50x60 inches for a couch.",
     "price": "$16.99",
     "rating": 4.6,
     "reviews": 37030
@@ -54,10 +36,28 @@
     "asin": "B0CWCPZNKQ",
     "name": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil",
     "type": "Satin Pillowcase",
-    "why": "Zippered satin pillowcase fits a standard pillow in a new bedroom.",
+    "why": "Satin pillowcase with zipper in standard size, haze blue.",
     "price": "$19.99",
     "rating": 4.6,
     "reviews": 31861
+   },
+   {
+    "asin": "B0BJYCRS51",
+    "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
+    "type": "Shower Steamers",
+    "why": "Aromatherapy shower steamers in a bloom scented 6 pack.",
+    "price": "$13.99",
+    "rating": 4.5,
+    "reviews": 5619
+   },
+   {
+    "asin": "B0DR9PRNDS",
+    "name": "STANLEY Quencher ProTour Flipstraw Tumbler, 40 oz, Hydrangea | Built-In Straw & Handle | Cupholder Compatible for Travel",
+    "type": "Insulated Tumbler",
+    "why": "40oz tumbler with built-in straw, handle, cupholder compatible design.",
+    "price": "$22.50",
+    "rating": 4.7,
+    "reviews": 20230
    }
   ]
  },
@@ -65,22 +65,13 @@
   "title": "First Apartment Gifts Under $30",
   "search": "first apartment gifts",
   "cap": 30,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "picks": [
-   {
-    "asin": "B0DRW6C2RF",
-    "name": "LEGO Botanicals Happy Plants 10349 | Building Toy for Girls & Boys, Ages 9+, 217 Pieces, Dorm Room & Desk D\u00e9cor, Gift fo",
-    "type": "Desk Decor Set",
-    "why": "Dorm room and desk d\u00e9cor piece with 217 buildable pieces.",
-    "price": "$18.35",
-    "rating": 4.9,
-    "reviews": 5835
-   },
    {
     "asin": "B0DZFGTCLR",
     "name": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjus",
     "type": "Candle Warmer Lamp",
-    "why": "Dimmable lamp with timer warms jar candles for home decor.",
+    "why": "Dimmable lamp adds adjustable home decor lighting to a new space",
     "price": "$17.99",
     "rating": 4.6,
     "reviews": 8019
@@ -89,7 +80,7 @@
     "asin": "B07X3BX7WM",
     "name": "Bedsure Faux Fur Fluffy Fleece Sherpa Blanket Couch Throw Grey 50\"x60\" | Christmas Fuzzy Plush, Thick Warm, Fall, Comfor",
     "type": "Throw Blanket",
-    "why": "Faux fur sherpa throw blanket sized 50x60 inches for the couch.",
+    "why": "Faux fur sherpa throw adds cozy comfort to any couch",
     "price": "$27.99",
     "rating": 4.6,
     "reviews": 37328
@@ -98,28 +89,37 @@
     "asin": "B0CWCPZNKQ",
     "name": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil",
     "type": "Satin Pillowcase",
-    "why": "Standard size satin pillowcase with zipper closure in haze blue.",
+    "why": "Smooth cooling satin upgrades a bedroom with a simple swap",
     "price": "$19.99",
     "rating": 4.6,
     "reviews": 31861
    },
    {
-    "asin": "B0FB7LKQXV",
-    "name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Cranberry | Handle and Straw | 3-Position Lid | Cup Holder Compatible f",
-    "type": "Insulated Tumbler",
-    "why": "40 oz tumbler with handle, straw, and 3-position lid.",
-    "price": "$22.50",
-    "rating": 4.7,
-    "reviews": 204529
+    "asin": "B07JHN77L3",
+    "name": "Catalonia Oversized Wearable Blanket Hoodie Sweatshirt for Adults | Warm Pullover Blanket for Reading, Watching TV and R",
+    "type": "Wearable Blanket Hoodie",
+    "why": "Oversized wearable blanket is warm for reading or relaxing at home",
+    "price": "$29.99",
+    "rating": 4.8,
+    "reviews": 29313
    },
    {
-    "asin": "B0DWGVM7RY",
-    "name": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
-    "type": "Card Game",
-    "why": "Fast-paced card game with easy-to-learn rules, highly replayable.",
-    "price": "$6.92",
+    "asin": "B0F3DPXQP1",
+    "name": "Yankee Candle Balsam & Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Las",
+    "type": "Scented Candle",
+    "why": "Large jar candle fills a new room with long-lasting fragrance",
+    "price": "$19.97",
+    "rating": 4.6,
+    "reviews": 3493
+   },
+   {
+    "asin": "B0DRW6C2RF",
+    "name": "LEGO Botanicals Happy Plants 10349 | Building Toy for Girls & Boys, Ages 9+, 217 Pieces, Dorm Room & Desk D\u00e9cor, Gift fo",
+    "type": "Desk Decor Kit",
+    "why": "Building toy doubles as dorm room and desk d\u00e9cor",
+    "price": "$18.35",
     "rating": 4.9,
-    "reviews": 6362
+    "reviews": 5835
    }
   ]
  },
@@ -127,22 +127,31 @@
   "title": "Hostess Gifts Under $20",
   "search": "hostess gifts",
   "cap": 20,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "picks": [
    {
     "asin": "B0F3DPXQP1",
     "name": "Yankee Candle Balsam & Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Las",
     "type": "Scented Candle",
-    "why": "Balsam & Cedar fragrance in a 22oz jar, burns up to 150 hours.",
+    "why": "Room filling fragrance burns up to 150 hours in a 22oz jar.",
     "price": "$19.97",
     "rating": 4.6,
     "reviews": 3493
    },
    {
+    "asin": "B0DZFGTCLR",
+    "name": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjus",
+    "type": "Candle Warmer Lamp",
+    "why": "Dimmable candle warmer lamp adds adjustable home decor to any room.",
+    "price": "$17.99",
+    "rating": 4.6,
+    "reviews": 8019
+   },
+   {
     "asin": "B0FB7RPM1G",
     "name": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Cranberry | Handle and Straw | 3-Position Lid | Cup Holder Compatible f",
     "type": "Insulated Tumbler",
-    "why": "30oz tumbler comes with handle, straw, 3-position lid, cup holder compatible.",
+    "why": "30oz tumbler with handle, straw, and 3-position lid, cup holder compatible.",
     "price": "$20.00",
     "rating": 4.7,
     "reviews": 204611
@@ -151,16 +160,51 @@
     "asin": "B0BJYCRS51",
     "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
     "type": "Shower Steamers",
-    "why": "Bloom-scented aromatherapy steamers, a 6 pack stocking stuffer item.",
+    "why": "Bloom-scented aromatherapy shower steamers double as a stocking stuffer gift.",
     "price": "$13.99",
     "rating": 4.5,
     "reviews": 5619
    },
    {
+    "asin": "B0CWCPZNKQ",
+    "name": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil",
+    "type": "Satin Pillowcase",
+    "why": "Zippered satin pillowcase in Haze Blue with smooth cooling fabric feel.",
+    "price": "$19.99",
+    "rating": 4.6,
+    "reviews": 31861
+   },
+   {
+    "asin": "B0D6RRQCYT",
+    "name": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | seamless toe and cushioned comfort, ideal f",
+    "type": "Wool Socks",
+    "why": "Thermal merino wool crew socks with seamless toe and cushioned comfort.",
+    "price": "$14.99",
+    "rating": 4.5,
+    "reviews": 4039
+   }
+  ]
+ },
+ "white-elephant-gifts-under-25": {
+  "title": "White Elephant Gifts Under $25 People Actually Want",
+  "search": "white elephant gift ideas",
+  "cap": 25,
+  "updated": "2026-12-20",
+  "picks": [
+   {
+    "asin": "B0FB7LKQXV",
+    "name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Cranberry | Handle and Straw | 3-Position Lid | Cup Holder Compatible f",
+    "type": "Insulated Tumbler",
+    "why": "Includes handle and straw with 3-position lid, cup holder compatible.",
+    "price": "$22.50",
+    "rating": 4.7,
+    "reviews": 204529
+   },
+   {
     "asin": "B0DWGVM7RY",
     "name": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
     "type": "Card Game",
-    "why": "Fast-paced, easy-to-learn card game suited for a group setting.",
+    "why": "Fast-paced, easy-to-learn, highly replayable card game for any group.",
     "price": "$6.92",
     "rating": 4.9,
     "reviews": 6362
@@ -169,81 +213,37 @@
     "asin": "B01MRH7MR4",
     "name": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Fre",
     "type": "Lip Balm Set",
-    "why": "Four beeswax lip balm tubes in four flavors, a stocking stuffer.",
+    "why": "Four lip balm flavors made with beeswax, tint-free formula.",
     "price": "$10.48",
     "rating": 4.8,
     "reviews": 122712
    },
    {
-    "asin": "B0CWCPZNKQ",
-    "name": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil",
-    "type": "Satin Pillowcase",
-    "why": "Standard size satin pillowcase with zipper closure in haze blue.",
-    "price": "$19.99",
-    "rating": 4.6,
-    "reviews": 31861
-   }
-  ]
- },
- "white-elephant-gifts-under-25": {
-  "title": "White Elephant Gifts Under $25 People Actually Want",
-  "search": "white elephant gift ideas",
-  "cap": 25,
-  "updated": "2026-12-19",
-  "picks": [
+    "asin": "B0DHT5XZR1",
+    "name": "Callaway Golf Supersoft Golf Balls",
+    "type": "Golf Balls",
+    "why": "Supersoft golf balls from Callaway, suited for any golfer.",
+    "price": "$19.59",
+    "rating": 4.8,
+    "reviews": 8701
+   },
    {
     "asin": "B093HBBMPT",
     "name": "Herd Mentality Board Game: #1 Family Party Games, 4-20 Players | Award-Winning Board Games, Easy to Learn, Large Group G",
     "type": "Party Board Game",
-    "why": "A family party game for groups of 4 to 20 players.",
+    "why": "Family party game for four to twenty players, easy to learn.",
     "price": "$19.99",
     "rating": 4.7,
     "reviews": 5786
    },
    {
-    "asin": "B0DF472VMZ",
-    "name": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Fr",
-    "type": "Coffee Tumbler",
-    "why": "Insulated stainless tumbler works for both iced and hot coffee on the go.",
-    "price": "$24.98",
-    "rating": 4.6,
-    "reviews": 17361
-   },
-   {
-    "asin": "B07X3BX7WM",
-    "name": "Bedsure Faux Fur Fluffy Fleece Sherpa Blanket Couch Throw Grey 50\"x60\" | Christmas Fuzzy Plush, Thick Warm, Fall, Comfor",
-    "type": "Throw Blanket",
-    "why": "A grey faux fur sherpa throw blanket sized 50x60 for the couch.",
-    "price": "$16.99",
-    "rating": 4.6,
-    "reviews": 37030
-   },
-   {
-    "asin": "B01M7TTA2S",
-    "name": "Bath & Body Works 3-Wick Candle, Mahogany Teakwood Intense, Soy Wax Blend | Room-Filling Warm Home Scent with Strong Thr",
-    "type": "Scented Candle",
-    "why": "A 3-wick soy candle in Mahogany Teakwood scent for home ambiance.",
-    "price": "$21.49",
-    "rating": 4.5,
-    "reviews": 9117
-   },
-   {
-    "asin": "B0BJYCRS51",
-    "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
-    "type": "Shower Steamers",
-    "why": "A 6-pack of bloom-scented aromatherapy shower steamers for relaxing at home.",
-    "price": "$13.99",
-    "rating": 4.5,
-    "reviews": 5619
-   },
-   {
-    "asin": "B0DRW6C2RF",
-    "name": "LEGO Botanicals Happy Plants 10349 | Building Toy for Girls & Boys, Ages 9+, 217 Pieces, Dorm Room & Desk D\u00e9cor, Gift fo",
-    "type": "Building Toy",
-    "why": "A LEGO building set styled as desk plants for dorm or office d\u00e9cor.",
-    "price": "$18.35",
-    "rating": 4.9,
-    "reviews": 5835
+    "asin": "B09W18N3GT",
+    "name": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women",
+    "type": "Perfume Mist",
+    "why": "Hair and body spray with fragrance mist for women.",
+    "price": "$20.80",
+    "rating": 4.7,
+    "reviews": 54015
    }
   ]
  },
@@ -251,49 +251,40 @@
   "title": "Stocking Stuffers for the Home Under $15",
   "search": "stocking stuffers for adults",
   "cap": 15,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "picks": [
    {
-    "asin": "B0BJYCRS51",
-    "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
-    "type": "Shower Steamers",
-    "why": "Aromatherapy steamers packaged as a stocking stuffer, six-pack.",
+    "asin": "B0F3DQSZKT",
+    "name": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-",
+    "type": "Scented Candle",
+    "why": "Large 22oz jar candle with up to 150 hour room-filling fragrance burn time.",
     "price": "$13.99",
-    "rating": 4.5,
-    "reviews": 5619
-   },
-   {
-    "asin": "B0DWGVM7RY",
-    "name": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
-    "type": "Card Game",
-    "why": "Fast-paced, easy-to-learn card game fits in a stocking.",
-    "price": "$6.92",
-    "rating": 4.9,
-    "reviews": 6362
-   },
-   {
-    "asin": "B01MRH7MR4",
-    "name": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Fre",
-    "type": "Lip Balm",
-    "why": "Beeswax lip balm in four flavors, made for stockings.",
-    "price": "$10.48",
-    "rating": 4.8,
-    "reviews": 122712
+    "rating": 4.6,
+    "reviews": 2516
    },
    {
     "asin": "B0D6RRQCYT",
     "name": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | seamless toe and cushioned comfort, ideal f",
     "type": "Wool Socks",
-    "why": "Thermal merino wool crew socks with cushioned comfort.",
+    "why": "Thermal winter crew socks for men and women with seamless toe design.",
     "price": "$14.99",
     "rating": 4.5,
     "reviews": 4039
    },
    {
+    "asin": "B0BJYCRS51",
+    "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
+    "type": "Shower Steamers",
+    "why": "Aromatherapy shower steamers packaged as a stocking stuffer, six count.",
+    "price": "$13.99",
+    "rating": 4.5,
+    "reviews": 5619
+   },
+   {
     "asin": "B09RPKGVDW",
     "name": "COLLECTIVE HOME Ceramic Jewelry Tray, Trinket Dish, Gifts for Women (M) | Mother's Day, Birthday, Christmas, Engagement ",
     "type": "Jewelry Tray",
-    "why": "Ceramic jewelry tray that doubles as a trinket dish.",
+    "why": "Ceramic jewelry tray and trinket dish for everyday home organization.",
     "price": "$14.99",
     "rating": 4.8,
     "reviews": 3862
@@ -302,10 +293,19 @@
     "asin": "B09D3L5KTS",
     "name": "Funny Cat Hand Towel for Bathroom Kitchen, Hanging Decor Gifts for Women | Decorative Soft Dish Towels, Cat Themed Kitch",
     "type": "Hand Towel",
-    "why": "Cat-themed hand towel for bathroom or kitchen decor.",
+    "why": "Cat-themed hand towel for hanging decor in bathroom or kitchen.",
     "price": "$14.44",
     "rating": 4.6,
     "reviews": 1502
+   },
+   {
+    "asin": "B0B6GMZ1LS",
+    "name": "Kitsch Satin Pillowcase With Zipper",
+    "type": "Satin Pillowcase",
+    "why": "Satin pillowcase with zipper closure for the bedroom.",
+    "price": "$14.99",
+    "rating": 4.6,
+    "reviews": 31663
    }
   ]
  },
@@ -313,61 +313,61 @@
   "title": "Teacher Gifts Under $15",
   "search": "teacher gifts",
   "cap": 15,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "picks": [
+   {
+    "asin": "B01MRH7MR4",
+    "name": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Fre",
+    "type": "Lip Balm Set",
+    "why": "Four beeswax lip balm flavors fit neatly in a desk drawer or bag.",
+    "price": "$10.48",
+    "rating": 4.8,
+    "reviews": 122712
+   },
    {
     "asin": "B0F3DQSZKT",
     "name": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-",
     "type": "Scented Candle",
-    "why": "Large jar candle adds pleasant fragrance to a classroom desk.",
+    "why": "Large jar candle offers up to 150 hours of burn time for home.",
     "price": "$13.99",
     "rating": 4.6,
     "reviews": 2516
    },
    {
-    "asin": "B0CGHP95LB",
-    "name": "POMPONGO Rechargeable Hand Warmers, 20H Safe Heat, UL Certified, Smart Chips Electric Hand Warmers, 108-131\u00b0F, Pocket-Si",
-    "type": "Hand Warmers",
-    "why": "Rechargeable hand warmers keep hands warm during cold school days.",
-    "price": "$14.99",
-    "rating": 4.6,
-    "reviews": 2561
-   },
-   {
     "asin": "B09RPKGVDW",
     "name": "COLLECTIVE HOME Ceramic Jewelry Tray, Trinket Dish, Gifts for Women (M) | Mother's Day, Birthday, Christmas, Engagement ",
     "type": "Jewelry Tray",
-    "why": "Ceramic tray holds rings or paperclips neatly on a desk.",
+    "why": "Ceramic trinket dish keeps rings or paperclips organized on a desk.",
     "price": "$14.99",
     "rating": 4.8,
     "reviews": 3862
    },
    {
+    "asin": "B077Z1R28P",
+    "name": "Taco Cat Goat Cheese Pizza Card Game, Age 7+, 2-8 Players | Great stocking stuffer, 10 min rounds, Slap pile when word m",
+    "type": "Card Game",
+    "why": "Quick 10 minute rounds for 2 to 8 players, suited to breaks.",
+    "price": "$9.97",
+    "rating": 4.8,
+    "reviews": 55217
+   },
+   {
     "asin": "B0D6RRQCYT",
     "name": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | seamless toe and cushioned comfort, ideal f",
     "type": "Wool Socks",
-    "why": "Warm wool socks are cozy for home after a long day.",
+    "why": "Merino wool crew socks with cushioned comfort for cold winter days.",
     "price": "$14.99",
-    "rating": 4.4,
-    "reviews": 3967
-   },
-   {
-    "asin": "B0BJYCRS51",
-    "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women ",
-    "type": "Shower Steamers",
-    "why": "Aromatherapy shower steamers make a relaxing at-home treat.",
-    "price": "$13.99",
     "rating": 4.5,
-    "reviews": 5619
+    "reviews": 4039
    },
    {
-    "asin": "B01MRH7MR4",
-    "name": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Fre",
-    "type": "Lip Balm",
-    "why": "Beeswax lip balm fits easily in a bag or desk drawer.",
-    "price": "$10.48",
+    "asin": "B0BX2TZZWG",
+    "name": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essenti",
+    "type": "Body Scrub",
+    "why": "Vegan vanilla sugar scrub with shea butter for an at-home treat.",
+    "price": "$7.99",
     "rating": 4.8,
-    "reviews": 122712
+    "reviews": 8304
    }
   ]
  }
