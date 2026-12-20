@@ -77,7 +77,7 @@
     "media_type": "REELS",
     "image_url": "https://goldenhomeproject.com/social/instagram/ig-motion-2026-12-14-B0D9XCG47S.mp4",
     "caption": "Cozy Wrap for Taco Lovers\n\nBurrito Tortilla Throw Blanket White Elephant Gifts\u2026 for gift ideas under $25. Rated 4.6\u2605 across 2,599 reviews \u00b7 under $10. Prices were accurate when this was published and change often. Tap through for the current listing. Amazon affiliate link \u2014 we may earn a commission at no extra cost to you.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "editorial",
     "format": "motion",
     "asin": "B0D9XCG47S",
@@ -101,7 +101,7 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-12.jpg",
     "caption": "Teacher Gifts Under $15\n\nTeacher Gifts Under $15: Jewelry Tray, Woven Basket, Wool Socks, Scented Candle, Throw Blanket, Satin Pillowcase. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B09RPKGVDW",
@@ -197,11 +197,12 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-05.jpg",
     "caption": "Stocking Stuffers For Adults: Stocking Stuffers for the Home Under $15\n\nStocking Stuffers for the Home Under $15: Scented Candle, String Lights, Breakfast Tea, Pot Holder Set, Cup Sleeve, Picture Frame. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-20_stale",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B0F3DPXQP1",
-    "queued_at": "2026-12-05T11:20:02.422207+00:00"
+    "queued_at": "2026-12-05T11:20:02.422207+00:00",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "ig-gift_guide-2026-12-04",
@@ -12022,7 +12023,7 @@
   },
   {
     "name": "reel_2026-12-05_002",
-    "status": "ready",
+    "status": "superseded_2026-12-20_stale",
     "script_path": "automation/scripts/reel-2026-12-05-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-05-002.mp4",
@@ -12043,11 +12044,12 @@
       "affiliate_url": null
     },
     "hook": "Stop switching cups every time your drink changes temperature.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-05-002.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-05-002.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-05_003",
-    "status": "ready",
+    "status": "superseded_2026-12-20_stale",
     "script_path": "automation/scripts/reel-2026-12-05-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-05-003.mp4",
@@ -12068,7 +12070,8 @@
       "affiliate_url": null
     },
     "hook": "Everyone buys another candle for Christmas. That's backwards.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-05-003.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-05-003.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "carousel-2026-12-05-B0DF472VMZ",
@@ -12084,7 +12087,9 @@
     "asin": "B0DF472VMZ",
     "keyword": "SMOOTHSIP",
     "queued_at": "2026-12-05T16:02:48.538515Z",
-    "source": "carousel_generator"
+    "source": "carousel_generator",
+    "status": "superseded_2026-12-20_stale",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-06_001",
@@ -12670,11 +12675,11 @@
     "keyword": "STATE",
     "queued_at": "2026-12-12T00:02:43.066309Z",
     "source": "carousel_generator",
-    "status": "ready"
+    "status": "held_not_trending"
   },
   {
     "name": "reel_2026-12-12_001",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-20_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-12-001.json",
     "media_type": "REELS",
     "video_url": null,
@@ -12698,7 +12703,7 @@
   },
   {
     "name": "reel_2026-12-12_002",
-    "status": "held_not_trending",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-12-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-12-002.mp4",
@@ -12723,7 +12728,7 @@
   },
   {
     "name": "reel_2026-12-12_003",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-20_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-12-003.json",
     "media_type": "REELS",
     "video_url": null,
@@ -13225,7 +13230,7 @@
   },
   {
     "name": "reel_2026-12-18_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-18-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-18-001.mp4",
