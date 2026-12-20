@@ -1,6 +1,19 @@
 {
   "drops": [
     {
+      "asin": "B07H4HHNQK",
+      "title": "Sattiyrch 15 Inch Steel Wreath Hanger for Front Door",
+      "rating": 4.7,
+      "reviews": 31075,
+      "was": 8.99,
+      "now": 6.29,
+      "pct": 30.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-06",
+      "observed_to": "2026-12-20",
+      "days_tracked": 32
+    },
+    {
       "asin": "B084Y3DLFJ",
       "title": "Crayola Color Wonder Magic Light Brush, Mess Free Painting for Toddlers | Holiday Gift for Toddlers, Toddler Paint Set, ",
       "rating": 4.5,
@@ -10,8 +23,21 @@
       "pct": 29.8,
       "basis": "14-day median",
       "observed_from": "2026-12-09",
-      "observed_to": "2026-12-19",
-      "days_tracked": 9
+      "observed_to": "2026-12-20",
+      "days_tracked": 10
+    },
+    {
+      "asin": "B0C54D5NCG",
+      "title": "Dr. Brown's Milestones Baby's First Straw Cup, Blue & Yellow, 2-Pack | 9 oz/270 mL Toddler Training Cups with Weighted S",
+      "rating": 4.4,
+      "reviews": 16847,
+      "was": 12.99,
+      "now": 9.69,
+      "pct": 25.4,
+      "basis": "14-day median",
+      "observed_from": "2026-12-17",
+      "observed_to": "2026-12-20",
+      "days_tracked": 4
     },
     {
       "asin": "B0C3ZTKRGX",
@@ -23,21 +49,34 @@
       "pct": 23.1,
       "basis": "14-day median",
       "observed_from": "2026-12-10",
-      "observed_to": "2026-12-19",
-      "days_tracked": 10
+      "observed_to": "2026-12-20",
+      "days_tracked": 11
     },
     {
       "asin": "B0B2P1126K",
       "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Rustic Gauze 10FT 120in Cheese Cloth Sheer",
       "rating": 4.7,
-      "reviews": 8464,
+      "reviews": 8470,
       "was": 8.99,
       "now": 6.99,
       "pct": 22.2,
       "basis": "14-day median",
-      "observed_from": "2026-12-05",
-      "observed_to": "2026-12-19",
-      "days_tracked": 16
+      "observed_from": "2026-12-06",
+      "observed_to": "2026-12-20",
+      "days_tracked": 17
+    },
+    {
+      "asin": "B0028JURDQ",
+      "title": "FoodSaver Custom Length Vacuum Sealer Bags Multipack, 5 Count Rolls for Airtight Food Storage and Sous Vide - Compatible",
+      "rating": 4.8,
+      "reviews": 59566,
+      "was": 29.99,
+      "now": 23.37,
+      "pct": 22.1,
+      "basis": "last seen",
+      "observed_from": "2026-12-16",
+      "observed_to": "2026-12-20",
+      "days_tracked": 23
     },
     {
       "asin": "B0DHT5XZR1",
@@ -49,8 +88,8 @@
       "pct": 21.6,
       "basis": "14-day median",
       "observed_from": "2026-12-10",
-      "observed_to": "2026-12-19",
-      "days_tracked": 10
+      "observed_to": "2026-12-20",
+      "days_tracked": 11
     },
     {
       "asin": "B014I8B3LE",
@@ -62,8 +101,8 @@
       "pct": 17.3,
       "basis": "14-day median",
       "observed_from": "2026-12-06",
-      "observed_to": "2026-12-19",
-      "days_tracked": 14
+      "observed_to": "2026-12-20",
+      "days_tracked": 15
     },
     {
       "asin": "B07PBXXNCY",
@@ -75,8 +114,34 @@
       "pct": 15.0,
       "basis": "14-day median",
       "observed_from": "2026-12-09",
-      "observed_to": "2026-12-19",
-      "days_tracked": 11
+      "observed_to": "2026-12-20",
+      "days_tracked": 12
+    },
+    {
+      "asin": "B0711RQMNF",
+      "title": "Amazon Basics Collapsible Fabric Storage Cubes Organizer with Handles, Sturdy Storage Bins for Organization, 10.5\" x 10.",
+      "rating": 4.7,
+      "reviews": 121425,
+      "was": 17.84,
+      "now": 15.52,
+      "pct": 13.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-06",
+      "observed_to": "2026-12-20",
+      "days_tracked": 40
+    },
+    {
+      "asin": "B0070G7IS4",
+      "title": "Brite Star 1000 Strands 18 inch Icicles",
+      "rating": 4.6,
+      "reviews": 8443,
+      "was": 7.94,
+      "now": 7.0,
+      "pct": 11.8,
+      "basis": "14-day median",
+      "observed_from": "2026-12-09",
+      "observed_to": "2026-12-20",
+      "days_tracked": 22
     },
     {
       "asin": "B0BX2TZZWG",
@@ -88,60 +153,8 @@
       "pct": 10.6,
       "basis": "14-day median",
       "observed_from": "2026-12-09",
-      "observed_to": "2026-12-19",
-      "days_tracked": 11
-    },
-    {
-      "asin": "B0DS1S2Z7L",
-      "title": "ivoler 4-Pack Tempered Glass Screen Protector Designed for Nintendo Switch 2 2025 with [Alignment Frame] Transparent HD ",
-      "rating": 4.8,
-      "reviews": 99129,
-      "was": 8.89,
-      "now": 7.98,
-      "pct": 10.2,
-      "basis": "14-day median",
-      "observed_from": "2026-12-11",
-      "observed_to": "2026-12-19",
-      "days_tracked": 6
-    },
-    {
-      "asin": "B00YPP2LBM",
-      "title": "Thymes Frasier Fir Pine Needle Candle \u2013 Holiday Candles for Home Scented with Notes of Crisp Siberian Fir, Cedarwood & S",
-      "rating": 4.6,
-      "reviews": 9016,
-      "was": 37.0,
-      "now": 33.3,
-      "pct": 10.0,
-      "basis": "14-day median",
-      "observed_from": "2026-12-08",
-      "observed_to": "2026-12-19",
-      "days_tracked": 10
-    },
-    {
-      "asin": "B0DRCKDWD1",
-      "title": "amFilm Auto-Alignment OneTouch for Nintendo Switch 2 Screen Protector 2025 | Tempered Glass Accessories, 30s Install, Bu",
-      "rating": 4.6,
-      "reviews": 18290,
-      "was": 8.99,
-      "now": 8.09,
-      "pct": 10.0,
-      "basis": "14-day median",
-      "observed_from": "2026-12-11",
-      "observed_to": "2026-12-19",
-      "days_tracked": 6
-    },
-    {
-      "asin": "B0B7535QC3",
-      "title": "HATOKU Stylus Pen for Apple iPad 2018-2026 Magnetic for Note-Taking Drawing | 15Min Fast Charge iPad Pencil with High Pr",
-      "rating": 4.5,
-      "reviews": 10136,
-      "was": 16.98,
-      "now": 15.29,
-      "pct": 10.0,
-      "basis": "14-day median",
-      "observed_from": "2026-12-11",
-      "observed_to": "2026-12-19",
-      "days_tracked": 6
+      "observed_to": "2026-12-20",
+      "days_tracked": 12
     },
     {
       "asin": "B09FFQN924",
@@ -153,61 +166,100 @@
       "pct": 7.0,
       "basis": "14-day median",
       "observed_from": "2026-12-10",
-      "observed_to": "2026-12-19",
-      "days_tracked": 4
+      "observed_to": "2026-12-20",
+      "days_tracked": 5
     },
     {
-      "asin": "B0DWGVM7RY",
-      "title": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
-      "rating": 4.9,
-      "reviews": 6362,
-      "was": 7.42,
-      "now": 6.92,
+      "asin": "B0DTQ34TKQ",
+      "title": "60 Positive Pickle Cards Jar, Stocking Stuffers, White Elephant Gifts, Birthday Gifts For Women, Teens, Adults, Christma",
+      "rating": 4.6,
+      "reviews": 2160,
+      "was": 14.99,
+      "now": 13.99,
       "pct": 6.7,
+      "basis": "last seen",
+      "observed_from": "2026-12-19",
+      "observed_to": "2026-12-20",
+      "days_tracked": 2
+    },
+    {
+      "asin": "B0DRCKDWD1",
+      "title": "amFilm Auto-Alignment OneTouch for Nintendo Switch 2 Screen Protector 2025 | Tempered Glass Accessories, 30s Install, Bu",
+      "rating": 4.6,
+      "reviews": 18339,
+      "was": 8.54,
+      "now": 7.98,
+      "pct": 6.6,
       "basis": "14-day median",
-      "observed_from": "2026-12-09",
-      "observed_to": "2026-12-19",
-      "days_tracked": 9
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-20",
+      "days_tracked": 7
     },
     {
       "asin": "B003OAJGJO",
       "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings",
       "rating": 4.6,
-      "reviews": 63743,
+      "reviews": 63742,
       "was": 33.99,
       "now": 31.99,
       "pct": 5.9,
       "basis": "14-day median",
-      "observed_from": "2026-12-05",
-      "observed_to": "2026-12-19",
-      "days_tracked": 34
+      "observed_from": "2026-12-06",
+      "observed_to": "2026-12-20",
+      "days_tracked": 35
+    },
+    {
+      "asin": "B0DS1S2Z7L",
+      "title": "ivoler 4-Pack Tempered Glass Screen Protector Designed for Nintendo Switch 2 2025 with [Alignment Frame] Transparent HD ",
+      "rating": 4.8,
+      "reviews": 99168,
+      "was": 8.44,
+      "now": 7.98,
+      "pct": 5.4,
+      "basis": "14-day median",
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-20",
+      "days_tracked": 7
     },
     {
       "asin": "B0CFGYFCYL",
       "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs | Grey, Quick-Drying Rubber Backing, Machine Washabl",
       "rating": 4.4,
-      "reviews": 57884,
+      "reviews": 57906,
       "was": 9.49,
       "now": 8.99,
       "pct": 5.3,
       "basis": "14-day median",
-      "observed_from": "2026-12-05",
-      "observed_to": "2026-12-19",
-      "days_tracked": 19
+      "observed_from": "2026-12-06",
+      "observed_to": "2026-12-20",
+      "days_tracked": 20
+    },
+    {
+      "asin": "B0B7535QC3",
+      "title": "HATOKU Stylus Pen for Apple iPad 2018-2026 Magnetic for Note-Taking Drawing | 15Min Fast Charge iPad Pencil with High Pr",
+      "rating": 4.5,
+      "reviews": 10152,
+      "was": 16.13,
+      "now": 15.29,
+      "pct": 5.2,
+      "basis": "14-day median",
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-20",
+      "days_tracked": 7
     },
     {
       "asin": "B06X9NQ8GX",
       "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Units, Weighs up to 11 Pounds, Batteries I",
       "rating": 4.7,
-      "reviews": 121262,
+      "reviews": 121275,
       "was": 8.99,
       "now": 8.6,
       "pct": 4.3,
       "basis": "14-day median",
       "observed_from": "2026-12-08",
-      "observed_to": "2026-12-19",
+      "observed_to": "2026-12-20",
       "days_tracked": 22
     }
   ],
-  "tracked_asins": 688
+  "tracked_asins": 700
 }
