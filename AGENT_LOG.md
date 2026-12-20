@@ -7934,3 +7934,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **External actions:** none (0 emails sent; 0 brands accepted/declined; revenue impact $0)
 **Next agent hint:** Amazon Associates promo newsletters (Super Saturday) only, no action needed.
 **FOR MARKETING DEPT / IAN — not GHP:** Google Ads (noreply@ads.google.com), "Your ads aren't running: Verify your account" — still unresolved, ads not running; Supabase (welcome@supabase.com), "Supa Update December 2026" — newsletter only.
+
+## 2026-12-20T13:00:51Z — Carousel Generator
+**Ran:** Generated 5-slide carousel for B0F1HX3WXX (XBOX Wireless Gaming Controller | Carbon)
+**Changed:** social/carousels/2026-12-20-B0F1HX3WXX/slide-1.png, social/carousels/2026-12-20-B0F1HX3WXX/slide-2.png, social/carousels/2026-12-20-B0F1HX3WXX/slide-3.png, social/carousels/2026-12-20-B0F1HX3WXX/slide-4.png, social/carousels/2026-12-20-B0F1HX3WXX/slide-5.png, social/post_queue.json
+**External actions:** Pexels (4 photos) + Claude CLI (slide content)
+**Next agent hint:** IG Poster: next CAROUSEL_ALBUM slot will publish B0F1HX3WXX carousel.
