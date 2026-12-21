@@ -13395,10 +13395,10 @@
   },
   {
     "name": "reel_2026-12-20_001",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-20-001.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-20-001.mp4",
     "caption": "Stop buying card games nobody wants to learn.\n\nGame nights stall before they start because the box comes with a rulebook nobody wants to sit through. By the time everyone understands the rules, half the group has already checked out. A game only gets replayed if people can pick it up in a minute, not a chapter.\n\nFlip 7 is a quick push-your-luck card game with rules simple enough to explain in one round, which is likely why it's sitting near a 4.9-star rating across more than six thousand reviews.\n\nIt's a small, fast game that actually gets asked for again, and it's priced under $10.\n\nComment USAOPOLY and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -13415,7 +13415,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Stop buying card games nobody wants to learn."
+    "hook": "Stop buying card games nobody wants to learn.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-20-001.mp4"
   },
   {
     "name": "reel_2026-12-20_002",
