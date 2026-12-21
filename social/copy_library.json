@@ -8990,6 +8990,157 @@
         ],
         "reel_format": "countdown"
       }
+    ],
+    "MONTESSORI": [
+      {
+        "hook_category": "question",
+        "hook": "Teething toy or rattle? Why not the same toy?",
+        "beat1": "Most teethers are one smooth shape, so tiny hands drop them the second gums get sore. Rattles shake and distract, but they don't give a baby anything to actually chew on. Parents end up buying both, then digging through a toy bin for whichever one the baby isn't throwing.",
+        "turn": "This one is a single silicone ball with 12 different textured sections, built as a teether and a rattle in one grab. It's rated 4.7 stars across roughly 13,000 reviews, and it's made for the 0-6 and 6-12 month stretch when grip and gums are both still figuring things out.",
+        "result": "One toy covers chewing, shaking, and small-hand grip instead of three separate purchases, and it stays under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a baby's hand reaching for a textured silicone ball toy on a play mat, soft natural light from a nearby window",
+            "on_screen_text": "Teether or rattle?",
+            "voiceover": "Teething toy or rattle? Why not the same toy?",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A parent's hand holding a plain smooth teething ring next to a separate rattle on a nursery changing table",
+            "on_screen_text": "Two toys, one bin to dig through",
+            "voiceover": "Usually it's a smooth teether in one hand and a rattle in the other, bought separately.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Baby dropping a smooth plastic teether onto a carpeted nursery floor, toy rolling out of frame",
+            "on_screen_text": "Smooth shapes slip right out",
+            "voiceover": "Smooth shapes slide out of small hands fast, and a rattle alone doesn't give sore gums anything to bite.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Baby's small hand gripping a round silicone ball toy covered in different raised textured sections, sitting in a crib",
+            "on_screen_text": "12 textures, one grabbable ball",
+            "voiceover": "This is one silicone ball with twelve different textured sections, built to double as a teether and a rattle.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Baby on a play mat holding the textured ball toy up near their mouth while a parent's hand steadies it nearby",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Good for the 0-6 and 6-12 month stretch when grip and gums are both still developing. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "NEOPRENE": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop lifting whatever's in the kitchen for arm day.",
+        "beat1": "Soup cans, water bottles, a gallon of milk \u2014 none of them weigh the same twice, and the grip changes the second your hand sweats. That means the same exercise trains the muscle a little differently every time, so toning stalls even when the effort is there.",
+        "turn": "Amazon Basics Neoprene Dumbbell Hand Weights are built specifically for exercise and muscle toning, with a coated grip meant to stay steady in your hand. Nearly 16,000 reviews land at a 4.8 star average.",
+        "result": "A pair of weights that feel the same in your hand every single rep, for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up in a home kitchen of a hand reaching into a cupboard and pulling out a can of soup to use as an impromptu hand weight, morning light on the counter.",
+            "on_screen_text": "The can-weight habit",
+            "voiceover": "Stop lifting whatever's in the kitchen for arm day.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands mid-rep holding a water bottle during a home workout on a living room rug, slight slip of the bottle visible as the hand repositions its grip.",
+            "on_screen_text": "Grip changes, reps don't count",
+            "voiceover": "The problem is every can, bottle, or jug weighs something different, and the grip shifts the second your hand gets warm. That makes the same exercise land a little differently every single time.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A small open gym bag or basket near a yoga mat in a bedroom corner, dedicated and ready for a quick workout, nothing improvised in sight.",
+            "on_screen_text": "One set, kept by the mat",
+            "voiceover": "Instead, keep one pair of hand weights by the mat so the resistance is identical every time you pick them up.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of two neoprene-coated hand weights resting on a yoga mat in a home living room, a hand curling one up mid-rep.",
+            "on_screen_text": "Coated grip, made for toning",
+            "voiceover": "These Amazon Basics neoprene hand weights are made for exercise and muscle toning, with a coated grip built to stay steady. Nearly 16,000 people have rated them 4.8 stars.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Wide shot of a tidy home workout corner with the hand weights set neatly on the mat, soft natural light through a nearby window.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Same weight, same grip, every rep, for under thirty dollars. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "SUPER": [
+      {
+        "hook_category": "question",
+        "hook": "Why does the fitted sheet always pop off the same corner?",
+        "beat1": "Fitted sheets are cut for a standard mattress depth, so one corner usually ends up stretched tighter than the rest. On a thicker mattress or one with a topper, that corner is the first to pop loose overnight.",
+        "turn": "This Amazon Basics 4-piece sheet set has 14-inch deep pockets built for thicker mattresses, and it sits at 4.6 stars across roughly ten thousand reviews.",
+        "result": "A sheet set sized for the actual depth of your mattress means less midnight re-tucking, and it comes in under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand lifting a loose fitted sheet corner off a mattress in a sunlit bedroom, the elastic edge visibly slack",
+            "on_screen_text": "POV: that one corner again",
+            "voiceover": "Why does the fitted sheet always pop off the same corner?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Person sitting on the edge of a bed at night, reaching down to re-tuck a sheet corner that has slipped off the mattress",
+            "on_screen_text": "Same corner, every single night",
+            "voiceover": "It's usually that one corner stretched tight while the rest of the sheet sags loose."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands pulling a sheet pocket down and over a thick mattress corner, fabric stretching to fully cover the depth of the mattress",
+            "on_screen_text": "14-inch deep pockets",
+            "voiceover": "This microfiber sheet set has 14-inch deep pockets made for thicker mattresses, and it's sitting at 4.6 stars from about ten thousand reviews."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Wide shot of a neatly made bed with smooth sheets tucked evenly at every corner, morning light coming through a window",
+            "on_screen_text": "No more re-tucking at 2am",
+            "voiceover": "When the pocket actually matches the mattress, that corner just stays where you put it."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Person sitting comfortably on the made bed, smoothing a hand over the flat sheet, relaxed morning bedroom scene",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "A 4-piece set that fits deeper mattresses, under fifteen dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
     ]
   },
   "hashtag_pools": {

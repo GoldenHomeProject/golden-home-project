@@ -2685,6 +2685,51 @@
       "source": "chart",
       "keyword": "SESAME",
       "promoted_at": "2026-12-20T13:24:40Z"
+    },
+    {
+      "asin": "B0CD42KQ3K",
+      "product_name": "Baby Montessori Sensory Teething Toy 0-6 6-12 Months, Teether Ball & Rattle | 12 Textured Silicone Teething Ball, BPA Fr",
+      "categories": [
+        "home",
+        "Top Baby"
+      ],
+      "status": "live",
+      "verified_price": "$12.99",
+      "verified_stars": "4.7",
+      "verified_reviews": 13226,
+      "source": "chart",
+      "keyword": "MONTESSORI",
+      "promoted_at": "2026-12-21T13:20:24Z"
+    },
+    {
+      "asin": "B01LR5S6HK",
+      "product_name": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$26.09",
+      "verified_stars": "4.8",
+      "verified_reviews": 16039,
+      "source": "chart",
+      "keyword": "NEOPRENE",
+      "promoted_at": "2026-12-21T13:20:53Z"
+    },
+    {
+      "asin": "B06X9W2QP2",
+      "product_name": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Wr",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$13.22",
+      "verified_stars": "4.6",
+      "verified_reviews": 10103,
+      "source": "chart",
+      "keyword": "SUPER",
+      "promoted_at": "2026-12-21T13:21:26Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
