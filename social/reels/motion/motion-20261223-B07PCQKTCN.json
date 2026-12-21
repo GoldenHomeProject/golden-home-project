@@ -1,0 +1,28 @@
+{
+ "format": "motion_showcase",
+ "hook": "Duvet Cover Won't Stay Shut?",
+ "items": [
+  {
+   "asin": "B07PCQKTCN",
+   "name": "Queen Duvet Cover Set with Zipper",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-BrianNeural",
+  "source": "ltx+action",
+  "shots": [
+   "dolly",
+   "wan"
+  ],
+  "music": "ukulele_song.mp3"
+ },
+ "voiceover": "Duvet Cover Won't Stay Shut? Try a queen duvet cover set with zipper closure. under $20. Find the link on our profile.",
+ "chart": {
+  "category": "Bedding",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Bedsure Prewashed Duvet Cover Queen, Bedding Set with Zipper Closure"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}

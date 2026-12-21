@@ -514,5 +514,41 @@
   "source": "social/reels/motion/motion-20261221-B0B5H197LX.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-22 evening": {
+  "date": "2026-12-22",
+  "title": "Why Does The Bathroom Floor Always Feel Slippery?",
+  "video_file": "motion/motion-20261222-B0CBP8CL71.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Soft 30x20 Microfiber Bath Mat",
+    "price": "under $10",
+    "asin": "B0CBP8CL71"
+   }
+  ],
+  "caption_override": "Wet feet on a cold, slippery floor 🥶\n\nSoft 30x20 Microfiber Bath Mat, under $10 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261222-B0CBP8CL71.json",
+  "variant": "motion",
+  "slot": "evening"
+ },
+ "2026-12-23 evening": {
+  "date": "2026-12-23",
+  "title": "Why does the duvet insert keep slipping out?",
+  "video_file": "motion/motion-20261223-B07PCQKTCN.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Queen Duvet Cover Set with Zipper",
+    "price": "under $20",
+    "asin": "B07PCQKTCN"
+   }
+  ],
+  "caption_override": "Tired of your duvet insert sliding around inside? 😩\n\nQueen Duvet Cover Set with Zipper, under $20 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261223-B07PCQKTCN.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

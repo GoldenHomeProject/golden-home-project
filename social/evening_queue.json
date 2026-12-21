@@ -277,7 +277,7 @@
    "source": "campaign",
    "listing": "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rug, Non-Slip, Machine Washable"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-23",
@@ -296,6 +296,26 @@
    "rank": 0,
    "source": "campaign",
    "listing": "Bedsure Prewashed Duvet Cover Queen, Bedding Set with Zipper Closure"
+  },
+  "status": "rendered"
+ },
+ {
+  "date": "2026-12-24",
+  "asin": "B0BWJRJYS7",
+  "head": "Forget To Turn It Off?",
+  "sub": "Gift Pick · Under $25",
+  "name": "Candle Warmer Lamp with Timer",
+  "say": "a candle warmer lamp with a timer",
+  "band": "under $25",
+  "title": "Still Forget to Turn Off Your Candle?",
+  "cap": "Tired of leaving candles burning all night 🕯️\n\nCandle Warmer Lamp with Timer, under $25 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": false,
+  "action": "A vintage-style candle warmer lamp glows softly as the wax beneath its bulb slowly melts into a smooth, shimmering pool, the timer dial resting quietly in place, static camera, no flame, no hands.",
+  "chart": {
+   "category": "Home Decor",
+   "rank": 0,
+   "source": "campaign",
+   "listing": "Marycele Candle Warmer Lamp with Timer, Vintage Home Decor"
   },
   "status": "queued"
  }

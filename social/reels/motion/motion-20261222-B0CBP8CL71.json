@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Slippery Bathroom Floor?",
+ "items": [
+  {
+   "asin": "B0CBP8CL71",
+   "name": "Soft 30x20 Microfiber Bath Mat",
+   "band": "Under $10"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "city_sunshine.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Bath",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rug, Non-Slip, Machine Washable"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
