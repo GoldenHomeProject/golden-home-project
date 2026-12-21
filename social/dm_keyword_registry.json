@@ -11559,6 +11559,23 @@
       "verified_stars": "4.8",
       "verified_reviews": 1305,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0DDZ1DZR1",
+      "product_name": "Power Strip Tower Surge Protector with USB Ports, 12 AC Outlets Flat Plug Extension Cord 6FT with Multiple Outlets, Overload Protection Char",
+      "categories": [
+        "dorm",
+        "college",
+        "organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DDZ1DZR1?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-21",
+      "verified_method": "source_dorm/search+dp",
+      "verified_price": "$20.69",
+      "verified_stars": "4.7",
+      "verified_reviews": 1184,
+      "discovery_source": "back_to_college_2026"
     }
   ]
 }
