@@ -17,7 +17,7 @@
     "media_type": "REELS",
     "image_url": "https://goldenhomeproject.com/social/instagram/ig-motion-2026-12-20-B005O91CUE.mp4",
     "caption": "Fresh scent that fills any room\n\nEucalyptus spearmint is one of Bath & Body Works' best-selling 3-wick scents, built on a soy wax blend for a stronger, more even throw than single-wick candles. At under $20, it fits the under-$25 gift range for a hostess or housewarming pick. Tap through for current pricing. Amazon affiliate \u2014 small commission at no extra cost to you.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "editorial",
     "format": "motion",
     "asin": "B005O91CUE",
@@ -197,11 +197,12 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-06.jpg",
     "caption": "Teacher Gifts Under $15\n\nTeacher Gifts Under $15: Scented Candle, Picture Frame, Pot Holder Set, Breakfast Tea, Coffee Cup Sleeve, Throw Blanket. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-21_stale",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B0F3DPXQP1",
-    "queued_at": "2026-12-06T11:20:02.757110+00:00"
+    "queued_at": "2026-12-06T11:20:02.757110+00:00",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "ig-gift_guide-2026-12-05",
@@ -12153,7 +12154,7 @@
   },
   {
     "name": "reel_2026-12-06_003",
-    "status": "ready",
+    "status": "superseded_2026-12-21_stale",
     "script_path": "automation/scripts/reel-2026-12-06-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-06-003.mp4",
@@ -12174,7 +12175,8 @@
       "affiliate_url": null
     },
     "hook": "Why does the fitted sheet always pop off the same corner?",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-06-003.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-06-003.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_2026-12-07_001",
@@ -12361,7 +12363,7 @@
   },
   {
     "name": "reel_2026-12-08_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-08-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-08-001.mp4",
@@ -12575,7 +12577,7 @@
   },
   {
     "name": "reel_2026-12-10_003",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-10-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-10-003.mp4",
@@ -12600,7 +12602,7 @@
   },
   {
     "name": "reel_2026-12-11_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-11-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-11-001.mp4",
@@ -12764,7 +12766,7 @@
   },
   {
     "name": "reel_2026-12-13_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-13-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-13-001.mp4",
@@ -12789,7 +12791,7 @@
   },
   {
     "name": "reel_2026-12-13_002",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-21_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-13-002.json",
     "media_type": "REELS",
     "video_url": null,
@@ -12850,7 +12852,8 @@
     "asin": "B08KT2Z93D",
     "keyword": "SHEA",
     "queued_at": "2026-12-13T22:27:51.535918Z",
-    "source": "carousel_generator"
+    "source": "carousel_generator",
+    "status": "held_not_trending"
   },
   {
     "name": "reel_2026-12-14_001",
@@ -13040,7 +13043,7 @@
   },
   {
     "name": "reel_2026-12-16_003",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-16-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-16-003.mp4",
@@ -13077,7 +13080,8 @@
     "asin": "B0FQLK994V",
     "keyword": "ZIPSTRING",
     "queued_at": "2026-12-16T02:48:00.315306Z",
-    "source": "carousel_generator"
+    "source": "carousel_generator",
+    "status": "held_not_trending"
   },
   {
     "name": "reel_2026-12-16_001",
@@ -13153,7 +13157,7 @@
   },
   {
     "name": "reel_2026-12-17_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-17-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-17-001.mp4",
@@ -13403,11 +13407,12 @@
     "asin": "B0DMSPF13X",
     "keyword": "TOSY",
     "queued_at": "2026-12-19T12:55:08.090337Z",
-    "source": "carousel_generator"
+    "source": "carousel_generator",
+    "status": "held_not_trending"
   },
   {
     "name": "reel_2026-12-20_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-20-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-20-001.mp4",
