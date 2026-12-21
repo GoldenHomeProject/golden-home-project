@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-21T12:32:47.840578Z",
+  "date": "2026-12-21",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "I hid a stained, pet-hair-covered couch for $47 before the holiday guests arrived",
+      "before_state": "Stained, pet-hair-matted sofa with worn cushions that embarrasses you before hosting",
+      "after_state": "Fresh, tailored, waterproof-covered sofa that looks brand new and sheds pet hair easily",
+      "buyer_intent_keywords": [
+        "waterproof couch cover",
+        "pet hair sofa cover",
+        "stretch sofa slipcover",
+        "couch cover for dogs",
+        "sofa protector"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 37,
+      "why_now": "Holiday hosting plus Apt Therapy's living room and denim sofa content and Real Simple's pre-guest cleaning pins drive demand for fast, cheap sofa refreshes."
+    },
+    {
+      "rank": 2,
+      "product_category": "bathroom makeover",
+      "specific_product": "Peel-and-stick tile and moody paint refresh kit",
+      "brand": "Amazon generic",
+      "target_price": "$62",
+      "transformation_hook": "I turned a boring 43 sq ft bathroom grand and moody for under $65",
+      "before_state": "Plain, builder-grade bathroom with dated, dull walls and floor",
+      "after_state": "Dark, moody bathroom with peel-and-stick tile accents, rich color and new hardware",
+      "buyer_intent_keywords": [
+        "peel and stick floor tile bathroom",
+        "renter friendly bathroom makeover",
+        "moody bathroom paint",
+        "bathroom accent tile",
+        "small bathroom ideas"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 35,
+      "why_now": "Apt Therapy's $1,825 moody bathroom pin and the green paint moment show demand for dramatic budget bathroom makeovers, and the cheaper version is easy to film."
+    },
+    {
+      "rank": 3,
+      "product_category": "pillows",
+      "specific_product": "Eli & Elm side sleeper cotton pillow",
+      "brand": "Eli & Elm",
+      "target_price": "$55",
+      "transformation_hook": "I fixed my side-sleeper neck pain with one $55 pillow",
+      "before_state": "Flat, lumpy pillow, a stiff neck and restless nights",
+      "after_state": "Properly aligned neck, a made-up bed with a plush pillow and better sleep",
+      "buyer_intent_keywords": [
+        "side sleeper pillow",
+        "pillow for neck pain",
+        "best pillow for side sleepers",
+        "cooling pillow",
+        "cotton pillow"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 7,
+        "affiliate": 9,
+        "intent": 9
+      },
+      "composite_score": 32,
+      "why_now": "Winter bedding season and post-holiday gifting and sleep-reset shopping keep high-intent pillow searches steady, and the 20% commission is strong."
+    },
+    {
+      "rank": 4,
+      "product_category": "entryway and clutter organization",
+      "specific_product": "Entryway shoe rack and coat hook bench organizer",
+      "brand": "Best Choice Products",
+      "target_price": "$69",
+      "transformation_hook": "I tamed my winter-gear pile-up with a $69 entryway organizer",
+      "before_state": "Heaps of boots, coats and bags piled at the door",
+      "after_state": "Tidy entryway with shoes shelved, coats hung and a spot to sit",
+      "buyer_intent_keywords": [
+        "entryway bench with shoe storage",
+        "coat rack with bench",
+        "shoe rack organizer",
+        "mudroom organizer",
+        "entryway storage"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 8,
+        "intent": 8
+      },
+      "composite_score": 32,
+      "why_now": "Winter storm-prep pins and Real Simple's clutter-prevention and butterfly tidying content point to demand for organization before and after the holidays."
+    },
+    {
+      "rank": 5,
+      "product_category": "kitchen tools",
+      "specific_product": "Syruvia kitchen organizer and gadget set",
+      "brand": "Syruvia",
+      "target_price": "$35",
+      "transformation_hook": "I cleared my cluttered holiday-baking counter with a $35 kitchen tool setup",
+      "before_state": "Cluttered counters with gadgets and baking supplies scattered everywhere",
+      "after_state": "Clean counter with tools organized and baking ready",
+      "buyer_intent_keywords": [
+        "kitchen gadget set",
+        "kitchen utensil organizer",
+        "baking tools set",
+        "countertop organizer",
+        "kitchen storage"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 8,
+        "intent": 7
+      },
+      "composite_score": 30,
+      "why_now": "Holiday baking content (royal icing, cookies, gingerbread) is peaking on BHG and HGTV pins, so baking and kitchen tool demand is up."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
