@@ -5262,6 +5262,18 @@
       "topics": [
         "Home Organization Ideas"
       ]
+    },
+    {
+      "ts": "2026-12-21T14:42:31Z",
+      "action": "pin_published",
+      "pin_id": "howto-2026-12-21-B079M8FPTW",
+      "board": "Home Storage Solutions",
+      "link": "https://www.amazon.com/dp/B079M8FPTW?tag=ghpbranda-20&ascsubtag=pinterest_howto_brandA",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "DIY Storage"
+      ]
     }
   ]
 }
