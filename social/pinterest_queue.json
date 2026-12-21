@@ -14110,7 +14110,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-20-B07BZKPLW6-gift.png",
     "queued_at": "2026-12-20T11:11:37.739063Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "berkshire blanket peanuts\u00ae velvetloft\u00ae c",
@@ -14118,7 +14118,8 @@
     "recharted": false,
     "variant": "B",
     "layout": "poster",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-21T02:18:20Z"
   },
   {
     "id": "pin-2026-12-20-B005O91CUE-gift",

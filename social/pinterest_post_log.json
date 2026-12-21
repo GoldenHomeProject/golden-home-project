@@ -5240,6 +5240,16 @@
       "ui": "new",
       "amazon_tag": true,
       "topics": []
+    },
+    {
+      "ts": "2026-12-21T02:18:19Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-20-B07BZKPLW6-gift",
+      "board": "Gifts Under $25 for the Home",
+      "link": "https://www.amazon.com/dp/B07BZKPLW6?tag=ghpbrandb-20&ascsubtag=pinterest_brandB",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": []
     }
   ]
 }
