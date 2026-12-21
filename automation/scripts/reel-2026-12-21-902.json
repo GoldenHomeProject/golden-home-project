@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-21T18:28:54.184690Z",
+  "date": "2026-12-21",
+  "seq": 902,
+  "source": "repurpose",
+  "hook": "I doubted a $5 clay disc. 13,500 reviews disagreed.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Person squinting skeptically at a terracotta bear disc held between two fingers",
+      "on_screen_text": "A $5 clay disc? Really?",
+      "voiceover": "I did not believe a five-dollar piece of clay could fix this."
+    },
+    {
+      "n": 2,
+      "duration_sec": 3,
+      "visual_prompt": "Phone screen scrolling Amazon listing with rating count highlighted",
+      "on_screen_text": "13,500+ ratings | 4.6 stars",
+      "voiceover": "Then I saw it has more than 13,500 ratings and a 4.6 average."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Split screen: rock-hard sugar block vs soft scoopable sugar",
+      "on_screen_text": "Hard block to scoopable in ~24 hrs",
+      "voiceover": "Reviewers say a fully hardened block softens in about a day."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand folding and clipping a ragged, torn bag top that springs open",
+      "on_screen_text": "But here's the catch...",
+      "voiceover": "But in a torn, clipped bag, the moisture escapes and you're re-soaking every week or two."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "Sugar poured into a clear airtight container with a gasket lid",
+      "on_screen_text": "Sealed = 2-3 months",
+      "voiceover": "Sealed in an airtight container, the same disc is rated for two to three months."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Final shot of disc and container together on counter, price tag overlay",
+      "on_screen_text": "Total fix: about $15",
+      "voiceover": "So the whole fix runs about $15. Skeptic converted."
+    }
+  ],
+  "caption": "The disc is not the whole story. The seal is. I broke down what 13,500+ ratings actually say about the brown sugar bear, and what to pair it with so you're not re-soaking it every week. Link in bio.",
+  "hashtags": [
+    "#brownsugarsaver",
+    "#kitchenhacks",
+    "#bakinghacks",
+    "#amazonfinds",
+    "#bakingessentials",
+    "#pantryhacks"
+  ]
+}

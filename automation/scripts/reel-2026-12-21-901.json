@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-21T18:28:54.184437Z",
+  "date": "2026-12-21",
+  "seq": 901,
+  "source": "repurpose",
+  "hook": "Rock-hard brown sugar, soft by morning, for $15",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand knocking on a solid brick of brown sugar in a torn bag, kitchen counter, warm light",
+      "on_screen_text": "Brown sugar brick. $15 fix.",
+      "voiceover": "This brick of brown sugar costs me nothing to fix. Well, $15."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Terracotta bear disc submerged in a bowl of water, timer overlay reading 15 min",
+      "on_screen_text": "Step 1: Soak the disc 15-20 min",
+      "voiceover": "Step one: soak a terracotta brown sugar bear in water for 15 to 20 minutes."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand dropping the damp disc into the sugar inside a gasket-sealed container, lid closing",
+      "on_screen_text": "Step 2: Seal it. Really seal it.",
+      "voiceover": "Step two is where people fail. Put it in a container with a real gasket, not the torn bag."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Text-card style: 13,500+ ratings, 4.6 stars graphic over a stack of bear discs",
+      "on_screen_text": "13,500+ ratings. 4.6 stars.",
+      "voiceover": "The bear has over 13,500 ratings at 4.6 stars, so I stopped being a skeptic."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Time-lapse clock moving to next morning, sugar container on counter",
+      "on_screen_text": "~24 hours later",
+      "voiceover": "Reviewers report scoopable sugar within about 24 hours."
+    },
+    {
+      "n": 6,
+      "duration_sec": 4,
+      "visual_prompt": "Spoon scooping loose, soft brown sugar into a measuring bowl",
+      "on_screen_text": "Disc ~$5-6 + container = ~$15",
+      "voiceover": "A disc around five or six bucks plus one airtight container, about $15 total. Link's in the bio."
+    }
+  ],
+  "caption": "I figured a $5 clay disc couldn't be the answer. Then I looked at 13,500+ ratings and saw the catch: the disc only works as well as the container around it. Soak it, seal it, and wait one night. Full breakdown on the blog, link in bio.",
+  "hashtags": [
+    "#brownsugarhack",
+    "#bakingtips",
+    "#kitchenorganization",
+    "#pantryorganization",
+    "#holidaybaking",
+    "#amazonkitchenfinds"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-21T18:28:54.185870Z",
+  "date": "2026-12-21",
+  "seq": 904,
+  "source": "repurpose",
+  "hook": "Stop packing brown sugar: this $11.14 scale fixes cookies",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Two cookie trays, one batch spread flat, one thick, same recipe",
+      "on_screen_text": "Same recipe. Different cookies.",
+      "voiceover": "Same recipe, two totally different batches of cookies. Here's why."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hand packing brown sugar into a measuring cup, then pressing harder",
+      "on_screen_text": "Packed sugar varies up to 20%",
+      "voiceover": "Packed brown sugar by the cup can vary by as much as 20% between bakers."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Digital scale on counter, container placed on it, tare button pressed",
+      "on_screen_text": "Tare it. Zero it.",
+      "voiceover": "A digital scale skips that. Set your container on it, hit tare, and weigh."
+    },
+    {
+      "n": 4,
+      "duration_sec": 3,
+      "visual_prompt": "Scale display reading 200 g with soft brown sugar being scooped",
+      "on_screen_text": "200 g is 200 g",
+      "voiceover": "200 grams is 200 grams, packed loose or firm."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "Amazon Basics scale with overlay: $11.14, 4.7 stars, 120,509 reviews",
+      "on_screen_text": "$11.14 | 4.7 stars | 120,509 reviews",
+      "voiceover": "The Amazon Basics scale is $11.14 with 4.7 stars across over 120,000 reviews."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Two identical cookie trays side by side",
+      "on_screen_text": "Same cookies, twice",
+      "voiceover": "Soft sugar gets you scoopable. A scale gets you the same cookies twice."
+    }
+  ],
+  "caption": "Fixing hard sugar is step one. Getting consistent bakes is step two, and that's a scale, not a cup. $11.14, 120,509 reviews. Full storage-and-measuring breakdown on the blog, link in bio.",
+  "hashtags": [
+    "#kitchenscale",
+    "#bakingconsistency",
+    "#cookietips",
+    "#bakingbasics",
+    "#holidaybaking",
+    "#amazonbakingfinds"
+  ]
+}

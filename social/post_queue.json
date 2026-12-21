@@ -13571,5 +13571,90 @@
     "keyword": "PLAYSTATION",
     "queued_at": "2026-12-21T16:29:07.680401Z",
     "source": "carousel_generator"
+  },
+  {
+    "name": "reel_repurpose_2026-12-21_901",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-901.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "I figured a $5 clay disc couldn't be the answer. Then I looked at 13,500+ ratings and saw the catch: the disc only works as well as the container around it. Soak it, seal it, and wait one night. Full breakdown on the blog, link in bio.",
+    "hashtags": [
+      "#brownsugarhack",
+      "#bakingtips",
+      "#kitchenorganization",
+      "#pantryorganization",
+      "#holidaybaking",
+      "#amazonkitchenfinds"
+    ],
+    "hook": "Rock-hard brown sugar, soft by morning, for $15"
+  },
+  {
+    "name": "reel_repurpose_2026-12-21_902",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-902.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The disc is not the whole story. The seal is. I broke down what 13,500+ ratings actually say about the brown sugar bear, and what to pair it with so you're not re-soaking it every week. Link in bio.",
+    "hashtags": [
+      "#brownsugarsaver",
+      "#kitchenhacks",
+      "#bakinghacks",
+      "#amazonfinds",
+      "#bakingessentials",
+      "#pantryhacks"
+    ],
+    "hook": "I doubted a $5 clay disc. 13,500 reviews disagreed."
+  },
+  {
+    "name": "reel_repurpose_2026-12-21_903",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-903.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The bear isn't broken, the bag is. Pair a $5-6 disc with a real airtight container and you go from re-soaking every week to every couple of months. Details on the blog, link in bio.",
+    "hashtags": [
+      "#brownsugar",
+      "#airtightcontainers",
+      "#kitchenstorage",
+      "#bakingtips",
+      "#pantryorganization",
+      "#bakersofinstagram"
+    ],
+    "hook": "Why your $5 brown sugar bear quits after two weeks"
+  },
+  {
+    "name": "reel_repurpose_2026-12-21_904",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-904.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Fixing hard sugar is step one. Getting consistent bakes is step two, and that's a scale, not a cup. $11.14, 120,509 reviews. Full storage-and-measuring breakdown on the blog, link in bio.",
+    "hashtags": [
+      "#kitchenscale",
+      "#bakingconsistency",
+      "#cookietips",
+      "#bakingbasics",
+      "#holidaybaking",
+      "#amazonbakingfinds"
+    ],
+    "hook": "Stop packing brown sugar: this $11.14 scale fixes cookies"
+  },
+  {
+    "name": "reel_repurpose_2026-12-21_905",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-905.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The most overlooked part of my brown sugar fix is a $6.99 pair of shears. Clean cuts mean bags that actually close. Link in bio for the full breakdown.",
+    "hashtags": [
+      "#kitchenshears",
+      "#kitchenhacks",
+      "#pantryorganization",
+      "#bakingtips",
+      "#brownsugarhack",
+      "#kitchenessentials"
+    ],
+    "hook": "The $6.99 tool that stops sugar hardening again"
   }
 ]

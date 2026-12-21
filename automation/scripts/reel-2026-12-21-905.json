@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-21T18:28:54.186055Z",
+  "date": "2026-12-21",
+  "seq": 905,
+  "source": "repurpose",
+  "hook": "The $6.99 tool that stops sugar hardening again",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Hands tearing a bag of sugar across the top, ragged edge",
+      "on_screen_text": "Stop tearing your bags",
+      "voiceover": "Stop tearing open your sugar bags. It's part of why they harden."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of ragged torn bag top failing to fold flat or clip shut",
+      "on_screen_text": "Ragged edge = air gets in",
+      "voiceover": "A ragged edge won't fold flat or clip tight, so moisture leaks right back out."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "KitchenAid shears cutting a clean straight line across a bag of flour",
+      "on_screen_text": "Cut. Don't tear.",
+      "voiceover": "Kitchen shears give you a clean, straight cut that folds and clips flat."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Shears product shot with overlay: $6.99, 4.8 stars, 73,181 reviews",
+      "on_screen_text": "$6.99 | 4.8 stars | 73,181 reviews",
+      "voiceover": "KitchenAid shears are $6.99, 4.8 stars, over 73,000 reviews, with a sheath for the drawer."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Neatly clipped bag of rice and sugar in a tidy cabinet",
+      "on_screen_text": "Works on flour, rice, anything",
+      "voiceover": "Works on flour, rice, anything in a bag."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Brown sugar disc, container, and shears arranged together",
+      "on_screen_text": "Part of the ~$15 fix",
+      "voiceover": "It's a small piece of the $15 fix, but it stops the next bag from becoming a brick."
+    }
+  ],
+  "caption": "The most overlooked part of my brown sugar fix is a $6.99 pair of shears. Clean cuts mean bags that actually close. Link in bio for the full breakdown.",
+  "hashtags": [
+    "#kitchenshears",
+    "#kitchenhacks",
+    "#pantryorganization",
+    "#bakingtips",
+    "#brownsugarhack",
+    "#kitchenessentials"
+  ]
+}

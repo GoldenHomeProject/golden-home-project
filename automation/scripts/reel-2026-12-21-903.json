@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-21T18:28:54.185694Z",
+  "date": "2026-12-21",
+  "seq": 903,
+  "source": "repurpose",
+  "hook": "Why your $5 brown sugar bear quits after two weeks",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Hand pulling a bear disc out of sugar in a folded paper bag, sugar hardening again",
+      "on_screen_text": "Bear stopped working?",
+      "voiceover": "If your brown sugar bear stopped working after two weeks, it's probably not the bear."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Animated arrows of moisture escaping from a clipped, torn poly bag",
+      "on_screen_text": "The bag is leaking moisture",
+      "voiceover": "An opened, folded, clipped bag vents humidity faster than the disc can replace it."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Calendar graphic: 1-2 weeks in bag vs 2-3 months sealed",
+      "on_screen_text": "Bag: 1-2 weeks | Sealed: 2-3 months",
+      "voiceover": "In the bag, reviewers re-soak every one to two weeks. Sealed, it's two to three months."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Gasket lid being pressed shut on a clear container of brown sugar",
+      "on_screen_text": "Get a real gasket",
+      "voiceover": "Move the sugar to a container with an actual gasket seal."
+    },
+    {
+      "n": 5,
+      "duration_sec": 3,
+      "visual_prompt": "Text overlay on Vtopmart 24-piece set image: 4.7 stars, 28,028 ratings",
+      "on_screen_text": "Vtopmart set: 4.7 stars, 28,028 ratings",
+      "voiceover": "Reviewers on the Vtopmart 24-piece set say sugar stays soft for months."
+    },
+    {
+      "n": 6,
+      "duration_sec": 3,
+      "visual_prompt": "Finished shot: tidy container with disc visible inside",
+      "on_screen_text": "Disc + seal = fix that lasts",
+      "voiceover": "Disc plus seal. That's the fix that actually lasts."
+    }
+  ],
+  "caption": "The bear isn't broken, the bag is. Pair a $5-6 disc with a real airtight container and you go from re-soaking every week to every couple of months. Details on the blog, link in bio.",
+  "hashtags": [
+    "#brownsugar",
+    "#airtightcontainers",
+    "#kitchenstorage",
+    "#bakingtips",
+    "#pantryorganization",
+    "#bakersofinstagram"
+  ]
+}
