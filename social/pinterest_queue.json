@@ -14132,7 +14132,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-20-B005O91CUE-gift.png",
     "queued_at": "2026-12-20T11:13:35.350709Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": "bath & body works 3-wick candle, eucalyp",
@@ -14140,7 +14140,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "editorial",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-21T02:16:59Z"
   },
   {
     "id": "collage-2026-12-20-best-blackout-curtains",
