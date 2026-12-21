@@ -8054,3 +8054,17 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
 **Measure:** Post 6 Shorts of each type, with similar posting times and products. Compare median views at 72 hours and likes per 100 views. Success is a median at or above 120 views for the "Stop" group.
 
 **Honest limit:** With 12 videos total, this only shows direction, not significance. The biggest gap in this review is that we can't tie any of it to revenue yet.
+
+### 2026-12-21 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): 1 thread, Amazon "Super Saturday" newsletter. No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (web, standard search; no verified competitor uploads, view counts from vendor sites are unverified): clear-container fridge/pantry reveals, hands-only overhead restock/ASMR formats, drawer dividers and fridge bins recur as TikTok-driven products. Pros push back on tiny-bin and full color-coding trends, so favor fewer, bigger, functional containers.
+- **Content ideas (transformation, second person, no numbers in hook, price bands):**
+  1. "The fridge shelf where everything goes to be forgotten" → clear fridge bins reveal, under $40 (post-holiday leftovers reset).
+  2. "The bathroom that looks dated until the lighting and tile change" → peel-and-stick tile accent refresh, under $75, renter-friendly.
+  3. "The entryway where every coat ends up on the floor" → shoe-storage bench with hooks, under $75.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Pet-hair-resistant waterproof stretch couch cover, under $50 (Trend Scout #1 today).
+  2. Clear stackable fridge/pantry bins with lids, under $40.
+  3. Entryway shoe-storage bench with coat hooks, under $75.
+- Note: Trend Scout hooks today use first-person ("I hid", "I fixed my"); these must be rewritten second-person per honesty rules before use.
+- Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
