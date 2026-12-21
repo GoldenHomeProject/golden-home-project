@@ -277,7 +277,12 @@
       "price": "$8.62",
       "category": "Kitchen",
       "name": "Chef'n Cob Corn Stripper and Kernel Remover Tool, Yellow, Compact | Strips Corn Kernels in Seconds, Safe Family-Friendly Corn Prep, Top-Rack Dishwasher Safe",
-      "content_links_uploaded": [],
+      "content_links_uploaded": [
+        {
+          "url": "https://www.youtube.com/shorts/0CGY-ERk4gE",
+          "uploaded": "2026-12-20"
+        }
+      ],
       "img": "https://m.media-amazon.com/images/I/310z3Q4WoHL._AC_SL600_.jpg",
       "active_ad_id": "Z901J65GF80X",
       "short_link": "https://link.amazon/B03H5uHZ3",
