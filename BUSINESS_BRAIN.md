@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-20 (Affiliate Optimizer 10am)
+# Last updated: 2026-12-21 (Affiliate Optimizer 10am)
 # ============================================================
 
 ---
@@ -8068,3 +8068,7 @@ Extended scan in:inbox newer_than:3d → 3 threads (2 previously logged + 1 newl
   3. Entryway shoe-storage bench with coat hooks, under $75.
 - Note: Trend Scout hooks today use first-person ("I hid", "I fixed my"); these must be rewritten second-person per honesty rules before use.
 - Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
+
+
+### Affiliate Optimizer — 2026-12-21
+Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission changes, invitations or on-niche brand emails. Portals not accessible from this environment. Brands joined: none. Cold outreach paused. Reminders: Associates 0/3 sales by ~2027-03-18 (drive /dp/ traffic, tag goldenhomep0a-20); CJ AliExpress expires Dec 30; Dreame cutoff Dec 20-22. High-AOV scan unchanged (air purifiers, robot vacuums, linen bedding, desk accessories).
