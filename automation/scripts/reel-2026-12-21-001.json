@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-21T13:46:52.654924Z",
+  "date": "2026-12-21",
+  "seq": 1,
+  "hook_category": "question",
+  "hook": "Teething toy or rattle? Why not the same toy?",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a baby's hand reaching for a textured silicone ball toy on a play mat, soft natural light from a nearby window",
+      "on_screen_text": "Teether or rattle?",
+      "voiceover": "Teething toy or rattle? Why not the same toy?",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A parent's hand holding a plain smooth teething ring next to a separate rattle on a nursery changing table",
+      "on_screen_text": "Two toys, one bin to dig through",
+      "voiceover": "Usually it's a smooth teether in one hand and a rattle in the other, bought separately.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Baby dropping a smooth plastic teether onto a carpeted nursery floor, toy rolling out of frame",
+      "on_screen_text": "Smooth shapes slip right out",
+      "voiceover": "Smooth shapes slide out of small hands fast, and a rattle alone doesn't give sore gums anything to bite.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Baby's small hand gripping a round silicone ball toy covered in different raised textured sections, sitting in a crib",
+      "on_screen_text": "12 textures, one grabbable ball",
+      "voiceover": "This is one silicone ball with twelve different textured sections, built to double as a teether and a rattle.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Baby on a play mat holding the textured ball toy up near their mouth while a parent's hand steadies it nearby",
+      "on_screen_text": "Comment MONTESSORI for the link",
+      "voiceover": "Good for the 0-6 and 6-12 month stretch when grip and gums are both still developing. Comment MONTESSORI and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Teething toy or rattle? Why not the same toy?\n\nMost teethers are one smooth shape, so tiny hands drop them the second gums get sore. Rattles shake and distract, but they don't give a baby anything to actually chew on. Parents end up buying both, then digging through a toy bin for whichever one the baby isn't throwing.\n\nThis one is a single silicone ball with 12 different textured sections, built as a teether and a rattle in one grab. It's rated 4.7 stars across roughly 13,000 reviews, and it's made for the 0-6 and 6-12 month stretch when grip and gums are both still figuring things out.\n\nOne toy covers chewing, shaking, and small-hand grip instead of three separate purchases, and it stays under $15.\n\nComment MONTESSORI and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one is a single silicone ball with 12 different textured sections, built as a teether and a rattle in one grab. It's rated 4.7 stars across roughly 13,000 reviews, and it's made for the 0-6 and 6",
+  "affiliate_strategy": {
+    "primary_product": "Baby Montessori Sensory Teething Toy 0-6 6-12 Months, Teether Ball & Rattle | 12 Textured Silicone Teething Ball, BPA Fr",
+    "dm_keyword": "MONTESSORI",
+    "amazon_asin": "B0CD42KQ3K",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0CD42KQ3K?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

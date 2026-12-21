@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-21T13:46:52.665179Z",
+  "date": "2026-12-21",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop lifting whatever's in the kitchen for arm day.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up in a home kitchen of a hand reaching into a cupboard and pulling out a can of soup to use as an impromptu hand weight, morning light on the counter.",
+      "on_screen_text": "The can-weight habit",
+      "voiceover": "Stop lifting whatever's in the kitchen for arm day.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hands mid-rep holding a water bottle during a home workout on a living room rug, slight slip of the bottle visible as the hand repositions its grip.",
+      "on_screen_text": "Grip changes, reps don't count",
+      "voiceover": "The problem is every can, bottle, or jug weighs something different, and the grip shifts the second your hand gets warm. That makes the same exercise land a little differently every single time.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A small open gym bag or basket near a yoga mat in a bedroom corner, dedicated and ready for a quick workout, nothing improvised in sight.",
+      "on_screen_text": "One set, kept by the mat",
+      "voiceover": "Instead, keep one pair of hand weights by the mat so the resistance is identical every time you pick them up.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of two neoprene-coated hand weights resting on a yoga mat in a home living room, a hand curling one up mid-rep.",
+      "on_screen_text": "Coated grip, made for toning",
+      "voiceover": "These Amazon Basics neoprene hand weights are made for exercise and muscle toning, with a coated grip built to stay steady. Nearly 16,000 people have rated them 4.8 stars.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Wide shot of a tidy home workout corner with the hand weights set neatly on the mat, soft natural light through a nearby window.",
+      "on_screen_text": "Comment NEOPRENE for the link",
+      "voiceover": "Same weight, same grip, every rep, for under thirty dollars. Comment NEOPRENE and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop lifting whatever's in the kitchen for arm day.\n\nSoup cans, water bottles, a gallon of milk \u2014 none of them weigh the same twice, and the grip changes the second your hand sweats. That means the same exercise trains the muscle a little differently every time, so toning stalls even when the effort is there.\n\nAmazon Basics Neoprene Dumbbell Hand Weights are built specifically for exercise and muscle toning, with a coated grip meant to stay steady in your hand. Nearly 16,000 reviews land at a 4.8 star average.\n\nA pair of weights that feel the same in your hand every single rep, for under $30.\n\nComment NEOPRENE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Amazon Basics Neoprene Dumbbell Hand Weights are built specifically for exercise and muscle toning, with a coated grip meant to stay steady in your hand. Nearly 16,000 reviews land at a 4.8 star avera",
+  "affiliate_strategy": {
+    "primary_product": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+    "dm_keyword": "NEOPRENE",
+    "amazon_asin": "B01LR5S6HK",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B01LR5S6HK?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

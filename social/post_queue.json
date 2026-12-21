@@ -13483,5 +13483,77 @@
       "affiliate_url": "https://www.amazon.com/dp/B0CPLVLFK2?tag=goldenhomep0a-20"
     },
     "hook": "Stop pouring hot soup into a blender jar"
+  },
+  {
+    "name": "reel_2026-12-21_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Teething toy or rattle? Why not the same toy?\n\nMost teethers are one smooth shape, so tiny hands drop them the second gums get sore. Rattles shake and distract, but they don't give a baby anything to actually chew on. Parents end up buying both, then digging through a toy bin for whichever one the baby isn't throwing.\n\nThis one is a single silicone ball with 12 different textured sections, built as a teether and a rattle in one grab. It's rated 4.7 stars across roughly 13,000 reviews, and it's made for the 0-6 and 6-12 month stretch when grip and gums are both still figuring things out.\n\nOne toy covers chewing, shaking, and small-hand grip instead of three separate purchases, and it stays under $15.\n\nComment MONTESSORI and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Baby Montessori Sensory Teething Toy 0-6 6-12 Months, Teether Ball & Rattle | 12 Textured Silicone Teething Ball, BPA Fr",
+      "dm_keyword": "MONTESSORI",
+      "amazon_asin": "B0CD42KQ3K",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0CD42KQ3K?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Teething toy or rattle? Why not the same toy?"
+  },
+  {
+    "name": "reel_2026-12-21_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop lifting whatever's in the kitchen for arm day.\n\nSoup cans, water bottles, a gallon of milk \u2014 none of them weigh the same twice, and the grip changes the second your hand sweats. That means the same exercise trains the muscle a little differently every time, so toning stalls even when the effort is there.\n\nAmazon Basics Neoprene Dumbbell Hand Weights are built specifically for exercise and muscle toning, with a coated grip meant to stay steady in your hand. Nearly 16,000 reviews land at a 4.8 star average.\n\nA pair of weights that feel the same in your hand every single rep, for under $30.\n\nComment NEOPRENE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "dm_keyword": "NEOPRENE",
+      "amazon_asin": "B01LR5S6HK",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01LR5S6HK?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop lifting whatever's in the kitchen for arm day."
+  },
+  {
+    "name": "reel_2026-12-21_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-21-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Both hands are full and the light just shut off.\n\nCarrying firewood, gear, or a laundry basket means you don't have a free hand for a flashlight. Phone lights drain the battery you need for everything else, and a dropped flashlight rolls somewhere you can't see anyway.\n\nThis headlamp straps on, throws a 230\u00b0 wide beam so you're not tunnel-visioned, and turns on by motion sensor the second your hand moves near it. It comes as a rechargeable two-pack, rated 4.5 stars from over 18,000 reviews.\n\nYour hands stay free and the light follows wherever you look, with a second one for whoever's with you. It's listed under $30.\n\nComment HEADLAMP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Headlamp Rechargeable 2PCS, 230\u00b0 Wide Beam Head Lamp LED with Motion Sensor for Adults - Camping Accessories Gear, Water",
+      "dm_keyword": "HEADLAMP",
+      "amazon_asin": "B0B4KK73NB",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0B4KK73NB?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Both hands are full and the light just shut off."
   }
 ]

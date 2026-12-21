@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-21T13:46:52.674821Z",
+  "date": "2026-12-21",
+  "seq": 3,
+  "hook_category": "constraint",
+  "hook": "Both hands are full and the light just shut off.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A person at dusk outside a tent, arms full of camping gear, forehead bare with no light on, looking down at the dark ground.",
+      "on_screen_text": "POV: hands full, no free light",
+      "voiceover": "Your hands are full and the light's already gone."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand fumbling a phone flashlight while trying to unzip a tent bag in low light.",
+      "on_screen_text": "Phone light, zero free hands",
+      "voiceover": "A phone light means one less hand for everything else."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A person strapping a rechargeable headlamp onto their forehead outdoors at night, the wide beam lighting up the path and trees ahead.",
+      "on_screen_text": "230\u00b0 beam, lights where you look",
+      "voiceover": "This headlamp straps on and throws a wide beam exactly where you're looking."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A hand reaching toward a dark garage shelf and the headlamp on a hook clicking on by itself from the motion sensor.",
+      "on_screen_text": "Motion sensor turns it on for you",
+      "voiceover": "The motion sensor turns it on the second your hand gets close, no button, and it comes as two so there's one for someone else too."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Two headlamps side by side on a kitchen counter charging from a cable, soft indoor lighting.",
+      "on_screen_text": "Comment HEADLAMP for the link",
+      "voiceover": "Hands free, light where you need it. Comment HEADLAMP and I'll send the link."
+    }
+  ],
+  "caption": "Both hands are full and the light just shut off.\n\nCarrying firewood, gear, or a laundry basket means you don't have a free hand for a flashlight. Phone lights drain the battery you need for everything else, and a dropped flashlight rolls somewhere you can't see anyway.\n\nThis headlamp straps on, throws a 230\u00b0 wide beam so you're not tunnel-visioned, and turns on by motion sensor the second your hand moves near it. It comes as a rechargeable two-pack, rated 4.5 stars from over 18,000 reviews.\n\nYour hands stay free and the light follows wherever you look, with a second one for whoever's with you. It's listed under $30.\n\nComment HEADLAMP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This headlamp straps on, throws a 230\u00b0 wide beam so you're not tunnel-visioned, and turns on by motion sensor the second your hand moves near it. It comes as a rechargeable two-pack, rated 4.5 stars f",
+  "affiliate_strategy": {
+    "primary_product": "Headlamp Rechargeable 2PCS, 230\u00b0 Wide Beam Head Lamp LED with Motion Sensor for Adults - Camping Accessories Gear, Water",
+    "dm_keyword": "HEADLAMP",
+    "amazon_asin": "B0B4KK73NB",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0B4KK73NB?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
