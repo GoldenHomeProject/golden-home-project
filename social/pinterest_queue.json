@@ -14260,5 +14260,21 @@
   "source": "generate_howto_pins",
   "format": "howto",
   "variant": "A"
+ },
+ {
+  "id": "checklist-2026-12-21",
+  "asin": "B0113UZJE2",
+  "board": "Kitchen Organization Ideas",
+  "title": "Room Refresh Checklist: Quick Steps to Reset Any Space",
+  "description": "Your Simple Room Refresh Checklist: Clear every surface and sort items into keep or donate piles; Wipe down walls, baseboards, and light switches before decorating; Swap out throw pillow covers to change the color palette; Rearrange furniture to open up walking space in the room; Add a floor mirror to bounce light around the space; Group candles or books into small vignettes on shelves. Tap through to see it on Amazon. Amazon affiliate \u2014 small commission at no extra cost to you.",
+  "link": "https://www.amazon.com/dp/B0113UZJE2?tag=ghpbranda-20&ascsubtag=pinterest_cl_brandA",
+  "image_path": "social/pinterest/checklist-2026-12-21.png",
+  "image_url": "https://goldenhomeproject.com/social/pinterest/checklist-2026-12-21.png",
+  "queued_at": "2026-12-21T11:20:08.336038Z",
+  "posted": false,
+  "source": "generate_format_pins",
+  "format": "checklist",
+  "variant": "A",
+  "guide": "a room refresh"
  }
 ]
