@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-21T08:15",
+ "updated": "2026-12-22T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
-   "reels": 37,
+   "reels": 38,
    "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": null
   },
   "v2": {
-   "reels": 23,
+   "reels": 24,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1088,6 +1088,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhMZkP3KPxo/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-21",
+   "variant": "v1",
+   "title": "Stop buying a controller that drops connection mid-fight",
+   "ig_media": "18131599094317446",
+   "youtube": "_CDplQKijDs",
+   "length_s": 19.9,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhOp2QJBVPi/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-21",
+   "variant": "v2",
+   "title": "Still Drinking Plain Old Fashioneds? Try Smoking Them",
+   "ig_media": "17922224898508232",
+   "youtube": "qdp1-v_uJxk",
+   "length_s": 10.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhPJeF-yAyp/",
    "plays": null,
    "saves": null,
    "shares": null,
