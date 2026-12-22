@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-22T13:16:01.114148Z",
+  "date": "2026-12-22",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "Your toddler's cup leaks in the diaper bag again.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A parent unzips a diaper bag and finds a damp ring on the fabric where a sippy cup rolled on its side",
+      "on_screen_text": "The damp diaper bag surprise",
+      "voiceover": "Your toddler's cup leaks in the diaper bag again."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A toddler in a car seat gripping a straw cup tightly, the straw bent at an angle",
+      "on_screen_text": "A tight grip bends the straw",
+      "voiceover": "That happens when a small hand squeezes and the straw collapses."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of adult hands twisting a sippy cup lid on a kitchen counter, the lid sitting slightly askew",
+      "on_screen_text": "A lid that never fully locks",
+      "voiceover": "Or the lid never quite clicks all the way down."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A toddler at a kitchen table drinking from a straw cup with a Sesame Street character on it, the table dry around the cup",
+      "on_screen_text": "Leak-proof, 15oz, fits a cupholder",
+      "voiceover": "The Zak Designs Sesame Street straw cups are leak-proof, hold fifteen ounces, and fit right in a cupholder, with two in the pack."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A parent setting two matching Sesame Street straw cups side by side in a dishwasher rack",
+      "on_screen_text": "Comment SESAME for the link",
+      "voiceover": "All under twenty dollars. Comment SESAME and I'll send the link."
+    }
+  ],
+  "caption": "Your toddler's cup leaks in the diaper bag again.\n\nToddler straw cups often leak because the valve doesn't fully seal, the lid doesn't lock down, or the straw collapses the moment a small hand squeezes it. One loose cup in a diaper bag turns into a wet snack bag and a damp car seat.\n\nThe Zak Designs Sesame Street Kelso straw cups are built leak-proof in a 15oz, BPA-free, cupholder-friendly design, sold as a 2-pack so there's always a backup while one is in the wash. Over 33,000 reviews average 4.6 stars.\n\nFor a toddler who tosses cups across the stroller and the back seat, a leak-proof pair means fewer bag changes and one less thing to wipe down, all for under $20.\n\nComment SESAME and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Zak Designs Sesame Street Kelso straw cups are built leak-proof in a 15oz, BPA-free, cupholder-friendly design, sold as a 2-pack so there's always a backup while one is in the wash. Over 33,000 re",
+  "affiliate_strategy": {
+    "primary_product": "Zak Designs Sesame Street Kelso 15oz Leak-Proof Toddler Straw Cups, 2-Pack | BPA Free, Plastic, Sippy Cups, Cupholder Fr",
+    "dm_keyword": "SESAME",
+    "amazon_asin": "B0DVT3XL2L",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DVT3XL2L?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

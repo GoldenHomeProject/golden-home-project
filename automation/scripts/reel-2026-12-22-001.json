@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-22T13:16:01.101444Z",
+  "date": "2026-12-22",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop wiping muddy paws with regular baby wipes.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands wiping a dog's muddy paw with a plain wipe on a kitchen floor",
+      "on_screen_text": "Not baby wipes for paws",
+      "voiceover": "Stop wiping muddy paws with regular baby wipes."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Dog paw prints tracked across a doormat and onto a hardwood floor near an entryway",
+      "on_screen_text": "Fragrance wipes irritate dog skin",
+      "voiceover": "Dogs track dirt on every walk, and wipes made for people carry chemicals and fragrance their skin isn't built for."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand pulling a wipe from a pop-top pack and cleaning a dog's paw and back end on a towel",
+      "on_screen_text": "Unscented, 3-in-1 clean pack",
+      "voiceover": "These are unscented, hypoallergenic, and built as a 3-in-1 clean and deodorize for both paws and butt, a hundred to a pack."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Wipe pack sitting on an entryway bench next to a leash and collar",
+      "on_screen_text": "Over 70,000 reviews, 4.7 stars",
+      "voiceover": "It's rated 4.7 stars across more than seventy thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Clean dog curled up on a couch after a walk, owner's hand resting near its paw",
+      "on_screen_text": "Comment EARTH for the link",
+      "voiceover": "Keep a pack by the door for every walk home, for under fifteen dollars. Comment EARTH and I'll send the link."
+    }
+  ],
+  "caption": "Stop wiping muddy paws with regular baby wipes.\n\nDogs track dirt, grass, and whatever they rolled in straight onto the paws and the fur underneath, and that mess usually gets wiped up with whatever's on the counter. Most wipes made for people carry fragrance and chemicals that aren't meant for a dog's skin, so the smell and the itching just come back.\n\nEarth Rated's wipes are unscented and hypoallergenic, built as a 3-in-1 clean that also deodorizes and hydrates, in a 100 count pack sized for paws and butt. They're rated 4.7 stars across over seventy thousand reviews.\n\nThat's a pack worth keeping by the door for every walk, and it runs under fifteen dollars.\n\nComment EARTH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Earth Rated's wipes are unscented and hypoallergenic, built as a 3-in-1 clean that also deodorizes and hydrates, in a 100 count pack sized for paws and butt. They're rated 4.7 stars across over sevent",
+  "affiliate_strategy": {
+    "primary_product": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoallergenic, 3-in-1 Cleaning and Hydrating, fo",
+    "dm_keyword": "EARTH",
+    "amazon_asin": "B07NHL31CC",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B07NHL31CC?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

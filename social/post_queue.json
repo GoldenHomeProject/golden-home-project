@@ -13669,5 +13669,53 @@
     ],
     "hook": "The $6.99 tool that stops sugar hardening again",
     "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-905.mp4"
+  },
+  {
+    "name": "reel_2026-12-22_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-22-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop wiping muddy paws with regular baby wipes.\n\nDogs track dirt, grass, and whatever they rolled in straight onto the paws and the fur underneath, and that mess usually gets wiped up with whatever's on the counter. Most wipes made for people carry fragrance and chemicals that aren't meant for a dog's skin, so the smell and the itching just come back.\n\nEarth Rated's wipes are unscented and hypoallergenic, built as a 3-in-1 clean that also deodorizes and hydrates, in a 100 count pack sized for paws and butt. They're rated 4.7 stars across over seventy thousand reviews.\n\nThat's a pack worth keeping by the door for every walk, and it runs under fifteen dollars.\n\nComment EARTH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoallergenic, 3-in-1 Cleaning and Hydrating, fo",
+      "dm_keyword": "EARTH",
+      "amazon_asin": "B07NHL31CC",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07NHL31CC?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop wiping muddy paws with regular baby wipes."
+  },
+  {
+    "name": "reel_2026-12-22_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-22-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your toddler's cup leaks in the diaper bag again.\n\nToddler straw cups often leak because the valve doesn't fully seal, the lid doesn't lock down, or the straw collapses the moment a small hand squeezes it. One loose cup in a diaper bag turns into a wet snack bag and a damp car seat.\n\nThe Zak Designs Sesame Street Kelso straw cups are built leak-proof in a 15oz, BPA-free, cupholder-friendly design, sold as a 2-pack so there's always a backup while one is in the wash. Over 33,000 reviews average 4.6 stars.\n\nFor a toddler who tosses cups across the stroller and the back seat, a leak-proof pair means fewer bag changes and one less thing to wipe down, all for under $20.\n\nComment SESAME and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Zak Designs Sesame Street Kelso 15oz Leak-Proof Toddler Straw Cups, 2-Pack | BPA Free, Plastic, Sippy Cups, Cupholder Fr",
+      "dm_keyword": "SESAME",
+      "amazon_asin": "B0DVT3XL2L",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0DVT3XL2L?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your toddler's cup leaks in the diaper bag again."
   }
 ]
