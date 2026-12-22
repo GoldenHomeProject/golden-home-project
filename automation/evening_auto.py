@@ -147,7 +147,9 @@ def write_copy(item: dict) -> dict | None:
         ' "gain": "2-5 words, the one feature from the title that answers the problem, Title Case, '
         'e.g. Leakproof Flip Lid or Deep 16-Inch Pocket",'
         ' "action": "one sentence for an AI video model: a gentle, realistic motion of THIS product '
-        'being used or settling in place, no people, no hands, static camera. Only mechanisms the '
+        'gently, no people, no hands, static camera. The product stays upright and in place: it never '
+        'flips, tips, falls, opens on its own or moves across the frame. Only soft secondary motion '
+        '(steam, light, a fabric ripple, wax melting). Only mechanisms the '
         'title states (a lid lifts OFF unless the title says hinged; no lights, buttons or moving '
         'parts it does not mention). Fabric drapes, settles, ripples; containers fill; covers smooth."}')
     for _try in range(2):
@@ -244,12 +246,56 @@ def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
     return made
 
 
+def clip_ok(clip: Path, photo: Path) -> bool:
+    """Look at an action clip before using it. On 2026-12-22 a "board flips over" clip had the
+    whole cutting-board set topple onto the counter."""
+    from pinterest_pipeline import _claude_text
+    strip = clip.with_suffix(".check.jpg")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(clip), "-vf",
+                    "fps=1.5,scale=300:-1,tile=6x1", "-frames:v", "1", "-update", "1", str(strip)],
+                   capture_output=True, timeout=60)
+    out = _claude_text(
+        f"Read the image file {strip}: frames of one short product video, left to right in time. Then "
+        f"read {photo}: how the product should look. Reply ONLY JSON: {{\"ok\": true/false, "
+        "\"note\": \"<10 words>\"}. ok is false if the product falls, tips, flips, floats, melts, "
+        "changes shape or colour, multiplies or leaves the frame, if a new object, person or hand "
+        "appears, or if anything looks broken or unappealing to a shopper.", tools=True)
+    strip.unlink(missing_ok=True)
+    m = re.search(r"\{.*\}", out, re.S)
+    try:
+        v = json.loads(m.group()) if m else {}
+    except ValueError:
+        v = {}
+    print(f"  [action] {'ok' if v.get('ok') is True else 'REJECTED'} {str(v.get('note', 'unchecked'))[:80]}")
+    return v.get("ok") is True
+
+
+def write_vo(e: dict) -> str:
+    """One natural spoken line, from the entry's own facts. Empty if it fails the checks."""
+    from pinterest_pipeline import _claude_text
+    from content_quality_gate import fabrication_match
+    prompt = (
+        "Write the voiceover for a 9-second product video, 20 to 28 words, the way a friendly person "
+        f"talks. Open with this problem in your own words: {e['head']!r}. Then say how this product "
+        f"answers it, using only these facts: product = {e['say']}; feature = {e.get('gain')}; price = "
+        f"{e['band']}{'; it is an Amazon best-seller' if e['best'] else ''}. End with: Link in our "
+        "profile. No other facts or promises, no 'I' or 'we', no exclamation marks, no brand name. "
+        "Reply with the voiceover only.")
+    for _try in range(3):
+        t = _claude_text(prompt).strip().strip('"')
+        said = re.search(r"under (\$?\d+|[a-z-]+ ?[a-z]* dollars)", t, re.I)
+        if (14 <= len(t.split()) <= 36 and said and "profile" in t.lower() and not fabrication_match(t)
+                and not re.search(r"\d+%|stars?\b|reviews?|guarantee|longer|forever|\balways|never", t, re.I)):
+            return t
+    return ""
+
+
 def vo_script(e: dict) -> str:
     """Problem, the feature that answers it, product + price. Same order as the on-screen beats."""
     head = e["head"].rstrip(".!") + ("" if e["head"].rstrip().endswith("?") else ".")
-    gain = f" {e['gain'].rstrip('.')}." if e.get("gain") else ""
-    best = " It's an Amazon best-seller," if e["best"] else " It's"
-    return f"{head}{gain} That's {e['say']}.{best} {e['band']}. The link is in our profile."
+    gain = f", with {e['gain'].rstrip('.').lower()}" if e.get("gain") else ""
+    best = " It's an Amazon best-seller," if e["best"] else ""
+    return f"{head} Try {e['say']}{gain}.{best} {e['band']}. Link in our profile."
 
 
 def render(today: date, sched: dict, queue: list, dry: bool) -> list:
@@ -264,7 +310,7 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
             e["status"] = "missed"
             continue
         clips = list((LTX_CLIPS / ref).glob("*.mp4"))
-        if len(clips) < 2 and (d - today).days > 1:
+        if len(clips) < 2 and d > today:      # the 07:05 run on the day itself renders regardless
             print(f"  [render] {e['asin']} for {d}: waiting for the Mac's LTX clips")
             continue
         if dry:
@@ -273,27 +319,36 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
         stem = f"motion-{e['date'].replace('-', '')}-{e['asin']}"
         out = MOTION / f"{stem}.mp4"
         MOTION.mkdir(parents=True, exist_ok=True)
-        voice = vo_script(e)     # every video since 2026-12-22 (was every other one)
+        voice = write_vo(e) or vo_script(e)     # every video since 2026-12-22 (was every other one)
         # the product actually doing something (Ian 2026-12-04: "shouldnt just be photo pans"):
         # one Wan 2.2 action clip from the free HF quota, joined to an LTX camera move
         act = LTX_CLIPS / ref / "action" / "wan.mp4"
-        if not act.exists() and e.get("action"):
+        if not act.exists() and not act.with_suffix(".rejected").exists() and e.get("action"):
             act.parent.mkdir(parents=True, exist_ok=True)
             if not motion_post.wan_clip(REFS / f"{ref}.jpg", act,
                                         e["action"].rstrip(". ") + "." + motion_post.ACTION_KEEP):
                 act.unlink(missing_ok=True)
-        used = motion_post.make(REFS / f"{ref}.jpg", out, e["head"], e["sub"], key=ref,
-                                kind="reel_evening", dur=10.0, kicker="Golden Home picks", voice=voice,
-                                action=act if act.exists() else None,
-                                beats=(e["gain"], e["name"], e["band"].title(), "Link in our profile")
-                                if e.get("gain") else None)
+        if act.exists() and not act.with_suffix(".ok").exists():     # every clip, whoever made it
+            if clip_ok(act, REFS / f"{ref}.jpg"):
+                act.with_suffix(".ok").touch()
+            else:
+                act.rename(act.with_suffix(".rejected"))              # kept, and not retried
+        meta = MOTION / f"{stem}.json"
+        if out.exists() and meta.exists() and json.loads(meta.read_text()).get("layout") == "full":
+            used, motion_post.LAST = "full", json.loads(meta.read_text())["motion"]   # done, not scheduled
+        else:
+            used = motion_post.make(REFS / f"{ref}.jpg", out, e["head"], e["sub"], key=ref,
+                                    kind="reel_evening", dur=10.0, kicker="Golden Home picks", voice=voice,
+                                    action=act if act.exists() else None,
+                                    beats=(e["gain"], e["name"], e["band"].title(), "Link in our profile")
+                                    if e.get("gain") else None)
         info = dict(motion_post.LAST)
         print(f"  [render] {d} {e['asin']} layout={used} {info}")
         if not used:
             continue
         variant = "motion_voice" if info.get("voice") else "motion"
         (MOTION / f"{stem}.json").write_text(json.dumps({
-            "format": "motion_showcase", "hook": e["head"],
+            "format": "motion_showcase", "layout": used, "hook": e["head"],
             "items": [{"asin": e["asin"], "name": e["name"], "band": e["band"].title()}],
             "motion": info, "voiceover": voice if info.get("voice") else "", "chart": e["chart"],
             "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"}, indent=1))
@@ -304,6 +359,10 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
             "variant": variant, "slot": slot}
         e["status"] = "rendered"
         done.append(stem)
+        fresh = _load(SCHED, {})
+        fresh[slot_key(e["date"], slot)] = sched[slot_key(e["date"], slot)]
+        SCHED.write_text(json.dumps(fresh, indent=1, ensure_ascii=False) + "\n")
+        QUEUE.write_text(json.dumps(queue, indent=1, ensure_ascii=False) + "\n")
     return done
 
 

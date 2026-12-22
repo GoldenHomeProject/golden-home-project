@@ -109,17 +109,23 @@ def voiceover(text: str, out: Path, key: str) -> float:
     """edge-tts voice (free, no key) in the least-recently-used voice. Returns seconds, 0 on failure."""
     st = _state()
     hist = st.get("_voices", [])
-    voice = sorted(VOICES, key=lambda v: (hist[::-1].index(v) * -1 if v in hist else -99,
-                                          random.Random(key + v).random()))[0]
-    try:
-        subprocess.run(["/usr/bin/python3", "-m", "edge_tts", "--voice", voice, "--rate", "+4%",
-                        "--text", text, "--write-media", str(out)], check=True,
-                       capture_output=True, timeout=90)
-        secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                                     "-of", "csv=p=0", str(out)], capture_output=True,
-                                    text=True).stdout.strip() or 0)
-    except Exception as e:  # noqa: BLE001
-        print(f"  [motion] voice failed: {str(e)[:160]}")
+    secs = 0.0
+    # Try every voice: one can be down while the rest work (Andrew returned no audio, 2026-12-22).
+    for voice in sorted(VOICES, key=lambda v: (hist[::-1].index(v) * -1 if v in hist else -99,
+                                               random.Random(key + v).random())):
+        try:
+            subprocess.run(["/usr/bin/python3", "-m", "edge_tts", "--voice", voice, "--rate", "+4%",
+                            "--text", text, "--write-media", str(out)], check=True,
+                           capture_output=True, timeout=60)
+            secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                         "-of", "csv=p=0", str(out)], capture_output=True,
+                                        text=True).stdout.strip() or 0)
+        except Exception as e:  # noqa: BLE001
+            print(f"  [motion] voice {voice} failed: {type(e).__name__}")
+            secs = 0.0
+        if secs > 1:
+            break
+    else:
         return 0.0
     st["_voices"] = (hist + [voice])[-8:]
     _save_state(st)

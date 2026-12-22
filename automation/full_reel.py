@@ -30,8 +30,10 @@ h1{font:800 132px/1.0 "Bricolage Grotesque",sans-serif;letter-spacing:-.025em;te
 .cta{margin-top:32px;font:700 56px/1.15 Montserrat,sans-serif;text-shadow:0 3px 18px rgba(0,0,0,.6)}
 .brand{position:absolute;left:%dpx;bottom:%dpx;font:400 42px/1 "DM Serif Display",serif;text-shadow:0 2px 12px rgba(0,0,0,.7)}
 """ % (TOP, SIDE, SIDE, SIDE, BOTTOM)
-FIT = """()=>{const h=document.querySelector('h1');if(!h)return;let s=132;
-while(s>60&&(h.getBoundingClientRect().height>s*3.2||h.scrollWidth>h.clientWidth+1)){s-=4;h.style.fontSize=s+'px'}}"""
+FIT = """()=>{const h=document.querySelector('h1');let s=132;
+while(h&&s>60&&(h.getBoundingClientRect().height>s*3.2||h.scrollWidth>h.clientWidth+1)){s-=4;h.style.fontSize=s+'px'}
+const t=document.querySelector('.tag');if(t){t.style.whiteSpace='nowrap';let z=42;
+while(z>28&&t.getBoundingClientRect().right>1010){z-=1;t.style.fontSize=z+'px'}}}"""
 
 
 def _overlays(head: str, name: str, proof: str, price: str, cta: str, td: Path) -> list[Path]:
