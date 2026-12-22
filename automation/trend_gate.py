@@ -120,9 +120,20 @@ def entry_date(e: dict) -> date | None:
         return None
 
 
+def has_text_card(e: dict) -> bool:
+    """The entry's video is a reel with text-only cream cards in it (Ian, 2026-12-22: "why am I
+    still seeing Instagram posts in this drab style?"). reel_producer holds such reels now;
+    this list covers the ones rendered before that."""
+    blocked = set(_load(SOCIAL / "reels_text_cards.json", {}).get("files", []))
+    return any(str(e.get(k) or "").rsplit("/", 1)[-1] in blocked
+               for k in ("video_url", "image_url", "video_file"))
+
+
 def is_current(e: dict, today: date | None = None) -> tuple[bool, str]:
     """(ok, reason). reason is for the log line."""
     today = today or datetime.now(timezone.utc).date()
+    if has_text_card(e):
+        return False, "reel has a text-only card scene"
     made = entry_date(e)
     age = (today - made).days if made else None
     if age is not None and age > MAX_AGE_DAYS:

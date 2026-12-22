@@ -198,7 +198,8 @@ def pick_dynamic_entry(date_str, lookback_days=7):
             print(f"  [dynamic] {script_path.name} has no amazon_asin — skipping")
             continue
         # Only products selling NOW (Ian, 2026-11-04: "only post trending ones").
-        ok, why = trend_gate.is_current({"asin": asin, "date": script_day})
+        ok, why = trend_gate.is_current({"asin": asin, "date": script_day,
+                                         "video_file": video_path.name})
         if not ok:
             print(f"  [dynamic] {script_path.name} not current ({why}) - skipping")
             continue

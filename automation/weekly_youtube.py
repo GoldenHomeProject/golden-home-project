@@ -73,7 +73,7 @@ def week_items(days: int = 7, max_items: int = 8) -> list[dict]:
         if not asin or asin in seen or key in seen or not video.is_file():
             continue
         # The weekly video's links are the clickable ones: only products still selling.
-        if not trend_gate.is_current({"asin": asin, "date": d["date"]})[0]:
+        if not trend_gate.is_current({"asin": asin, "date": d["date"], "video_file": d.get("video")})[0]:
             continue
         seen.update({asin, key})                      # one fitted sheet a week, not two
         out.append({"date": d["date"], "asin": asin, "video": video, "short": d.get("youtube"),

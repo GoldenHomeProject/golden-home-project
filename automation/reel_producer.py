@@ -1022,8 +1022,8 @@ def ffmpeg_kenburns_scene(frame_path: Path, duration: float, out_path: Path,
 # 2026-10-16, Ian: "the previous ken burns image posts were not good, stop doing them".
 # A scene is now REAL MOTION: an HD Pexels video clip (free commercial licence) that
 # Claude has looked at (3 frames: shows the scene, no faces, appealing), with the
-# caption laid over it. If no clip passes, the scene is a clean animated brand card —
-# never a still photo with a zoom.
+# caption laid over it. If no clip passes, the whole reel is held (2026-12-22): the cream
+# text card that used to fill the gap was opening reels, and Ian called it drab.
 CARD_BG = (18, 18, 18)
 
 
@@ -1494,31 +1494,25 @@ def produce_reel(script_path: Path) -> Path | None:
             print(f"    style: {REEL_STYLE['name']} (format: {script.get('reel_format') or '-'})")
             _SEEN_THIS_REEL.clear()
             sq = scene_queries(scenes, product_hint)
-            real = 0
         if i == len(scenes) - 1 and i > 0 and product_card_scene(script, duration, clip_path,
                                                                   work_dir):
             print("    closing scene: editorial product card")
-            real += 1     # a photo of the product, not a text card
         elif visual and scene_video_clip(visual, product_hint, on_text, n == 1,
                                          duration, clip_path, work_dir,
                                          queries=sq.get(n) or sq.get(i + 1),
                                          room=sq.get(0)):
-            real += 1
+            pass
         else:
-            print("    no clip passed — animated brand card")
-            kinetic_card_scene(on_text, n == 1, duration, clip_path, work_dir)
+            # No text-only cards, in any scene (Ian, 2026-12-22, on a reel that opened on
+            # one). The old rule let a reel out with up to half its scenes as cards.
+            for f in work_dir.iterdir():
+                f.unlink()
+            work_dir.rmdir()
+            raise ReelHeld(f"scene {n}/{len(scenes)} found no real footage")
         scene_clips.append(clip_path)
 
         if vo:
             voiceover_full.append(vo)
-
-    # At least half the scenes must be real footage, or the reel is a slideshow of text
-    # cards (reel-2026-10-18-003 went out with 4 of 6). Hold it; the poster uses another.
-    if real * 2 < len(scenes):
-        for f in work_dir.iterdir():
-            f.unlink()
-        work_dir.rmdir()
-        raise ReelHeld(f"only {real}/{len(scenes)} scenes found real footage")
 
     audio_path = work_dir / "voiceover.mp3"
     vo_text = " ... ".join(voiceover_full) if voiceover_full else script.get("hook", "")
