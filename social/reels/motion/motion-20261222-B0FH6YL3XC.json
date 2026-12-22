@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "No Clean Side Left?",
+ "items": [
+  {
+   "asin": "B0FH6YL3XC",
+   "name": "Bamboo Cutting Board Set",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx",
+  "shots": [
+   "pull_back",
+   "push_in"
+  ],
+  "music": "happy_whistling_ukulele.mp3"
+ },
+ "voiceover": "No Clean Side Left? That sticky spot everyone fights for. This reversible bamboo cutting board set flips over for a fresh surface, and the whole set runs under $25. Link in our profile.",
+ "chart": {
+  "category": "Kitchen",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Astercook Bamboo Cutting Boards for Kitchen, Reversible"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

@@ -514,5 +514,41 @@
   "source": "social/reels/motion/motion-20261221-B0B5H197LX.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-22": {
+  "date": "2026-12-22",
+  "title": "Why Wash Your Board Mid-Prep? Just Flip It",
+  "video_file": "motion/motion-20261222-B0FH6YL3XC.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Bamboo Cutting Board Set",
+    "price": "under $25",
+    "asin": "B0FH6YL3XC"
+   }
+  ],
+  "caption_override": "Tired of washing your board mid-meal prep? 🔪\n\nAstercook Reversible Bamboo Cutting Board, under $25 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#bambooboard #kitchenprep #reversibleboard #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261222-B0FH6YL3XC.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-22 evening": {
+  "date": "2026-12-22",
+  "title": "Why Does Your Bath Mat Keep Sliding?",
+  "video_file": "motion/motion-20261222-B0CBP8CL71.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Extra Soft Microfiber Bath Rug",
+    "price": "under $10",
+    "asin": "B0CBP8CL71"
+   }
+  ],
+  "caption_override": "Wet Bathroom Floors Can Be Dangerously Slippery 😬\n\nExtra Soft Microfiber Bath Rug, under $10 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261222-B0CBP8CL71.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

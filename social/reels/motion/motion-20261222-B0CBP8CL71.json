@@ -1,27 +1,29 @@
 {
  "format": "motion_showcase",
- "hook": "Slippery Bathroom Floor?",
+ "layout": "full",
+ "hook": "Bath Mat Keeps Sliding?",
  "items": [
   {
    "asin": "B0CBP8CL71",
-   "name": "Soft 30x20 Microfiber Bath Mat",
+   "name": "Extra Soft Microfiber Bath Rug",
    "band": "Under $10"
   }
  ],
  "motion": {
+  "voice": "en-US-BrianNeural",
   "source": "ltx+action",
   "shots": [
    "push_in",
    "wan"
   ],
-  "music": "city_sunshine.mp3"
+  "music": "funshine.mp3"
  },
- "voiceover": "",
+ "voiceover": "Bath mat keeps sliding around? This extra soft microfiber bath rug has a non-slip grip so it stays put, and it's under ten dollars. Link in our profile.",
  "chart": {
   "category": "Bath",
   "rank": 0,
   "source": "campaign",
   "listing": "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rug, Non-Slip, Machine Washable"
  },
- "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
 }
