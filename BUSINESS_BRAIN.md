@@ -8085,3 +8085,8 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
   2. Pet-hair-resistant waterproof stretch couch cover, under $50.
   3. Zippered holiday ornament storage box with dividers, under $40.
 - Note: Trend Scout hooks contain exact prices ("$35", "$47") and must be converted to price bands before use. Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
+
+## December 22 Affiliate Updates (Affiliate Optimizer 10am ET)
+- Gmail newer_than:3d: only Amazon Associates promo newsletter ("last-minute gift guide") plus outbound internal mail (non-GHP, not touched). No commission changes, invitations, or on-niche inbound brand emails. Nothing to reply to.
+- Amazon Associates (goldenhomep0a-20): still 0/3 qualifying sales, closure ~2027-03-18. Impact/CJ/Awin portals not accessible from this environment.
+- NEXT ACTIONS (Ian): (1) CJ AliExpress reactivation: one AliExpress link in a script before Dec 30 (8 days). (2) Rewarx (Awin 129153, 50%) and Promeed (Awin 100833) portal accepts. (3) Best Choice 15% 1-click accept on Impact. (4) Drive /dp/ links via Pinterest/IG for Associates. Cold outreach remains paused.
