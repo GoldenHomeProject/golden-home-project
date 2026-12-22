@@ -17,7 +17,7 @@
     "media_type": "REELS",
     "image_url": "https://goldenhomeproject.com/social/instagram/ig-motion-2026-12-20-B005O91CUE.mp4",
     "caption": "Fresh scent that fills any room\n\nEucalyptus spearmint is one of Bath & Body Works' best-selling 3-wick scents, built on a soy wax blend for a stronger, more even throw than single-wick candles. At under $20, it fits the under-$25 gift range for a hostess or housewarming pick. Tap through for current pricing. Amazon affiliate \u2014 small commission at no extra cost to you.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo",
-    "status": "held_not_trending",
+    "status": "ready",
     "source": "editorial",
     "format": "motion",
     "asin": "B005O91CUE",
@@ -101,7 +101,7 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-14.jpg",
     "caption": "Last-Minute First Apartment Gifts Under $30\n\nLast-Minute First Apartment Gifts Under $30: Candle Warmer Lamp, Scented Candle, Throw Blanket, Coffee Tumbler, Satin Pillowcase, Shower Steamers. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "ready",
+    "status": "held_not_trending",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B0DZFGTCLR",
@@ -185,11 +185,12 @@
     "media_type": "IMAGE",
     "image_url": "https://goldenhomeproject.com/social/instagram/gift_guide-2026-12-07.jpg",
     "caption": "Housewarming Gifts for New Homeowners Under $25\n\nHousewarming Gifts for New Homeowners Under $25: Throw Blanket, Candle Warmer Lamp, Insulated Tumbler, Scented Candle, Satin Pillowcase, S'mores Maker. Each one rated 4.5 stars or higher across thousands of ratings. Order by mid-December for the best chance of Christmas delivery.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#homeorganization #organizedhome #amazonfinds #homefinds",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-22_stale",
     "source": "generate_format_pins",
     "format": "gift_guide",
     "asin": "B07X3BX7WM",
-    "queued_at": "2026-12-07T11:20:02.185846+00:00"
+    "queued_at": "2026-12-07T11:20:02.185846+00:00",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "ig-gift_guide-2026-12-06",
@@ -12180,7 +12181,7 @@
   },
   {
     "name": "reel_2026-12-07_001",
-    "status": "ready",
+    "status": "superseded_2026-12-22_stale",
     "script_path": "automation/scripts/reel-2026-12-07-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-001.mp4",
@@ -12201,11 +12202,12 @@
       "affiliate_url": null
     },
     "hook": "Stop buying candles that vanish in a week.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-001.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-001.mp4",
+    "retired_reason": "15d old; reel has a text-only card scene"
   },
   {
     "name": "reel_2026-12-07_002",
-    "status": "ready",
+    "status": "superseded_2026-12-22_stale",
     "script_path": "automation/scripts/reel-2026-12-07-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-002.mp4",
@@ -12226,7 +12228,8 @@
       "affiliate_url": null
     },
     "hook": "That one wall above the couch is still bare",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-002.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-002.mp4",
+    "retired_reason": "15d old; reel has a text-only card scene"
   },
   {
     "name": "reel_2026-12-07_003",
@@ -12268,7 +12271,8 @@
     "keyword": "YANKEE",
     "queued_at": "2026-12-07T20:25:21.974553Z",
     "source": "carousel_generator",
-    "status": "ready"
+    "status": "superseded_2026-12-22_stale",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_repurpose_2026-12-07_901",
@@ -12289,7 +12293,7 @@
   },
   {
     "name": "reel_repurpose_2026-12-07_902",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-22_stale",
     "script_path": "automation/scripts/reel-2026-12-07-902.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-902.mp4",
@@ -12304,11 +12308,12 @@
       "#underthesink"
     ],
     "hook": "The $35 piece doing more than the $28 caddy.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-902.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-902.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_repurpose_2026-12-07_903",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-22_stale",
     "script_path": "automation/scripts/reel-2026-12-07-903.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-903.mp4",
@@ -12322,11 +12327,12 @@
       "#smallkitchenideas"
     ],
     "hook": "Mug wall for $19.99, zero drill holes, rental-safe.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-903.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-903.mp4",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "name": "reel_repurpose_2026-12-07_904",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-22_stale",
     "script_path": "automation/scripts/reel-2026-12-07-904.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-904.mp4",
@@ -12341,11 +12347,12 @@
       "#frenchpress"
     ],
     "hook": "Skip the caddy, buy the $11 scale first.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-904.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-904.mp4",
+    "retired_reason": "15d old; reel has a text-only card scene"
   },
   {
     "name": "reel_repurpose_2026-12-07_905",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-22_stale",
     "script_path": "automation/scripts/reel-2026-12-07-905.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-905.mp4",
@@ -12359,7 +12366,8 @@
       "#kitchenorganization"
     ],
     "hook": "Cheapest real coffee bar: $34, not $28, not $100.",
-    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-905.mp4"
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-07-905.mp4",
+    "retired_reason": "15d old; reel has a text-only card scene"
   },
   {
     "name": "reel_2026-12-08_001",
@@ -12461,7 +12469,7 @@
   },
   {
     "name": "reel_2026-12-09_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-09-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-09-002.mp4",
@@ -12627,7 +12635,7 @@
   },
   {
     "name": "reel_2026-12-11_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-11-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-11-002.mp4",
@@ -12717,7 +12725,7 @@
   },
   {
     "name": "reel_2026-12-12_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-12-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-12-002.mp4",
@@ -12857,7 +12865,7 @@
   },
   {
     "name": "reel_2026-12-14_001",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-22_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-14-001.json",
     "media_type": "REELS",
     "video_url": null,
@@ -12881,7 +12889,7 @@
   },
   {
     "name": "reel_2026-12-14_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-14-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-14-002.mp4",
@@ -12906,7 +12914,7 @@
   },
   {
     "name": "reel_2026-12-14_003",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-22_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-14-003.json",
     "media_type": "REELS",
     "video_url": null,
@@ -13271,7 +13279,7 @@
   },
   {
     "name": "reel_2026-12-18_002",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-18-002.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-18-002.mp4",
@@ -13320,7 +13328,7 @@
   },
   {
     "name": "reel_2026-12-19_001",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-19-001.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-19-001.mp4",
@@ -13534,7 +13542,7 @@
   },
   {
     "name": "reel_2026-12-21_003",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-21-003.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-003.mp4",
@@ -13592,7 +13600,7 @@
   },
   {
     "name": "reel_repurpose_2026-12-21_902",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-21-902.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-902.mp4",
@@ -13628,7 +13636,7 @@
   },
   {
     "name": "reel_repurpose_2026-12-21_904",
-    "status": "ready",
+    "status": "held_not_trending",
     "script_path": "automation/scripts/reel-2026-12-21-904.json",
     "media_type": "REELS",
     "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-904.mp4",
