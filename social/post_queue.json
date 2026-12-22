@@ -13522,10 +13522,10 @@
   },
   {
     "name": "reel_2026-12-21_003",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-21-003.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-003.mp4",
     "caption": "Both hands are full and the light just shut off.\n\nCarrying firewood, gear, or a laundry basket means you don't have a free hand for a flashlight. Phone lights drain the battery you need for everything else, and a dropped flashlight rolls somewhere you can't see anyway.\n\nThis headlamp straps on, throws a 230\u00b0 wide beam so you're not tunnel-visioned, and turns on by motion sensor the second your hand moves near it. It comes as a rechargeable two-pack, rated 4.5 stars from over 18,000 reviews.\n\nYour hands stay free and the light follows wherever you look, with a second one for whoever's with you. It's listed under $30.\n\nComment HEADLAMP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
     "hashtags": [
       "#amazonhomefinds",
@@ -13542,7 +13542,8 @@
       "affiliate_network": "amazon",
       "affiliate_url": null
     },
-    "hook": "Both hands are full and the light just shut off."
+    "hook": "Both hands are full and the light just shut off.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-003.mp4"
   },
   {
     "id": "carousel-2026-12-21-B0FY6Y9WZT",
