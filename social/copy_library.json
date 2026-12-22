@@ -9141,6 +9141,152 @@
         ],
         "reel_format": "pov"
       }
+    ],
+    "LOST": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying two bottles for two kinds of thirst.",
+        "beat1": "Some days you want a quick, careful sip at your desk. Other days you just want to gulp it fast after a workout. So people end up with a straw bottle in one bag and a chug bottle in another.",
+        "turn": "This one has a push-button spout that switches between a sip side and a swig side, and it locks so it won't leak in your bag. It's stainless steel, 32 ounces, and sits around 4.6 stars from close to 152,000 reviews.",
+        "result": "One bottle covers the desk sip and the post-workout gulp instead of two, and it stays under $40.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand hovering between two different water bottles on a kitchen counter, unsure which to grab, morning light",
+            "on_screen_text": "Two bottles, one problem",
+            "voiceover": "Stop buying two bottles for two kinds of thirst."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of someone taking a small careful sip from a straw-style bottle while typing at a desk",
+            "on_screen_text": "Desk sips vs gym gulps",
+            "voiceover": "Some days you want a slow sip at your desk, other days you just want to gulp it fast after a workout, so you end up owning one bottle for each."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A hand pressing a push-button spout on a stainless steel water bottle, switching the top open",
+            "on_screen_text": "One push-button, two spouts",
+            "voiceover": "This one has a push-button spout that switches between a sip side and a swig side, and locks shut so it won't leak in your bag."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A person glancing at their phone while holding the water bottle at a kitchen counter, natural light",
+            "on_screen_text": "4.6 stars, nearly 152,000 reviews",
+            "voiceover": "It's stainless steel, 32 ounces, and sits around 4.6 stars from close to 152,000 reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Someone tossing the water bottle into a gym bag next to sneakers, ready to head out",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "One bottle for the desk and the gym, under $40. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "LOGITECH": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop blaming your aim. Blame the mouse.",
+        "beat1": "Cords snag and drag right when you need a fast, clean swipe. Budget wireless mice often add a split second of input lag you can feel but can't explain. And a mouse that's too heavy wears down your hand over a long session.",
+        "turn": "This is a wireless gaming mouse with a Hero 12K sensor and 12,000 DPI, built lightweight with six buttons you can program yourself. It holds 4.6 stars across over 41,000 reviews.",
+        "result": "Less cord drag, less tracking lag, and a grip that doesn't wear out your hand mid-session, all for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up over-the-shoulder shot of a hand gripping a mouse at a desk, cord tangled near the keyboard, monitor glow reflecting off the desk surface",
+            "on_screen_text": "Signs your mouse is the problem",
+            "voiceover": "Stop blaming your aim. Blame the mouse."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand swiping a corded mouse fast across a desk mat, the cord catching and tugging against a keyboard edge",
+            "on_screen_text": "Cord catches on every swipe",
+            "voiceover": "If the cord catches every time you swipe, that split second costs you."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a finger pressing a mouse button, screen in soft focus behind showing a game paused mid-action",
+            "on_screen_text": "Clicks lag at the worst moment",
+            "voiceover": "A cheap sensor can lag just enough to miss the shot."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand resting on a mouse at a desk, fingers stretching out as if easing tension after a long stretch at the computer",
+            "on_screen_text": "Heavy mouse, tired hand",
+            "voiceover": "A heavy mouse wears your hand down over a long session. This one's built lightweight with a 12,000 DPI sensor and six buttons you set yourself."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand gliding a slim black wireless mouse smoothly across a clean desk, no cord in frame, monitor glow in the background",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "It's a wireless gaming mouse with a fast sensor and buttons you program yourself, rated 4.6 stars from over 41,000 reviews, and it's under $30. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "NINTENDO": [
+      {
+        "hook_category": "scene",
+        "hook": "Everyone wants a turn on the same console.",
+        "beat1": "One console means one queue. Whoever got there first keeps the controller, and everyone else waits on the couch or wanders off to do something else. A single TV hookup turns game night into a scheduling problem.",
+        "turn": "The usual fix is a sign-up sheet or a kitchen timer, which just moves the waiting around instead of solving it. The Nintendo Switch 2 System is a separate console of its own, rated 4.7 stars from close to 6,900 reviews.",
+        "result": "A second system means a second player gets to actually play instead of watching. It lands in the under $500 range.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Two kids on a living room couch, one holding a game controller tightly while the other reaches for it, TV glow on their faces",
+            "on_screen_text": "Whose turn is it, again?",
+            "voiceover": "Everyone wants a turn on the same console.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A handwritten turn-taking schedule taped to a wall next to a TV stand, a kitchen timer sitting on top of the console",
+            "on_screen_text": "The sign-up sheet trick",
+            "voiceover": "Families try sign-up sheets, timers, turns by the clock, anything to keep it fair.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A kid sitting on the floor with arms crossed, staring at the TV while someone else plays, remote controller just out of reach",
+            "on_screen_text": "Still only one screen",
+            "voiceover": "It only manages the wait. There is still one console, one TV, and someone always sitting out.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands unboxing a Nintendo Switch 2 System on a living room rug, the box and console next to an existing TV setup",
+            "on_screen_text": "A second system of its own",
+            "voiceover": "The Nintendo Switch 2 System is a console on its own, rated 4.7 stars from close to 6,900 reviews.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Two kids each holding their own controller on opposite ends of the couch, both relaxed and playing at the same time",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Worth it if more than one person in the house wants to play at once. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
     ]
   },
   "hashtag_pools": {
