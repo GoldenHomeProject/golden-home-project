@@ -1526,6 +1526,19 @@ def main() -> int:
                         for p in queue):
             continue          # already pinned THIS drop; don't repeat it
         board, board_q = GIFT_BOARD if gift else board_for(entry)
+        # Photo first, words second (2026-12-22): most products that fail, fail here, and the
+        # copy took a minute or more each. The product or nothing: the stock-photo and AI-room
+        # fallbacks put a tea tray under "Light Up Backyard Game Night".
+        bg_path = PINS_DIR / f"bg-{date_str}-{asin}{'-gift' if gift else ''}.jpg"
+        ok_photo, _note = product_pin_ai(str(entry.get("product_name") or ""), board, bg_path,
+                                         asin=asin, allow_dev=False)
+        print(f"  [ai-product] {asin}: {'OK' if ok_photo else 'reject'} — {_note}")
+        if not ok_photo or "no listing photo" in _note:
+            tried += 1
+            if tried >= 12:      # ~2 renders each; leaves free quota for the reels and grids
+                print("  [pin] 12 photos rejected today, stopping")
+                break
+            continue
         copy = claude_copy(entry, board)
         if not copy:   # say so: a silent template fallback shipped brand-name pins 2026-10-20
             print(f"  [copy] {asin} Claude copy unavailable — template copy")
@@ -1591,43 +1604,7 @@ def main() -> int:
         if not pexels_q or not _photo_matches_product(pexels_q, name):
             pexels_q = _product_photo_query(name, board_q)
 
-        bg_path = PINS_DIR / f"bg-{date_str}-{asin}{'-gift' if gift else ''}.jpg"
-        # Product image FIRST, stock photo second. A pin whose picture does not contain
-        # the product cannot be saved or clicked, which is what our own pins were doing.
-        pname = str(entry.get("product_name") or "")
-        # Real photo FIRST (judged: the item visible, 8+/10). AI never renders the product
-        # (marketing dept, 2026-10-18) — if no real photo fits, an AI room for its space.
-        ai_bg = False
-        # 2026-11-30 (Ian): an AI photo OF THE PRODUCT comes first. Stock photos and AI
-        # rooms never showed the actual item, and pins nobody could see got no clicks.
-        bg_ok, _note = product_pin_ai(pname or name, board, bg_path, asin=asin, allow_dev=False)
-        print(f"  [ai-product] {asin}: {'OK' if bg_ok else 'reject'} — {_note}")
-        ai_bg = ai_product = bg_ok
-        # The product or nothing (Ian, 2026-12-22). The stock-photo and AI-room fallbacks put a
-        # tea tray under "Light Up Backyard Game Night"; skip to the next product instead.
-        if not bg_ok:
-            tried += 1
-            if tried >= 12:      # ~2 renders each; leaves free quota for the reels and grids
-                print("  [pin] 12 photos rejected today, stopping")
-                break
-            continue
-        if not bg_ok:
-            bg_ok = fetch_pexels(pexels_q, bg_path, product=pname)
-        if bg_ok and not ai_bg and not _photo_matches_product(pexels_q, name):
-            print(f"  [pin] {asin} no relevant photo for {pexels_q!r}")
-            bg_ok = False
-        if not bg_ok:
-            bg_ok = scene_pin_image(f"{board} {name}", bg_path, seed=7000 + (made * 37))
-            if bg_ok:
-                bg_ok, _note = _judge_scene(bg_path)
-                ai_bg = bg_ok
-                print(f"  [ai-scene] {asin}: {'OK' if bg_ok else 'reject'} — {_note}")
-        # No photo, no pin. The "text-only card" is the product layout with an empty grey
-        # photo box, and on Pinterest it reads as a broken pin — two gift pins went live
-        # that way on 2026-10-02. Skip the product today; it can be tried again tomorrow.
-        if not bg_ok:
-            print(f"  [skip] {asin} no usable photo — not publishing a blank card")
-            continue
+        bg_ok = ai_bg = ai_product = True      # judged above
 
         price = entry.get("verified_price", "")
         img_path = PINS_DIR / f"pin-{date_str}-{asin}{'-gift' if gift else ''}.png"
