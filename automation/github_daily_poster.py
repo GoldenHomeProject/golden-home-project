@@ -660,9 +660,8 @@ def main():
     if not entry:
         entry = pick_v2_entry(today)
         source = "reel_v2" if entry else None
-    if not entry:
-        entry = pick_dynamic_entry(today)
-        source = "reel_producer" if entry else None
+    # pick_dynamic_entry() (the stock-clip reels) is retired: Ian, 2026-12-22. Both slots now
+    # come from evening_auto.py on the Pi through the schedule above.
     if not entry:
         # Loud, machine-visible warning so gaps in the content pipeline don't hide
         # behind a silent green GitHub Actions run.

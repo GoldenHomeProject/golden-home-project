@@ -349,12 +349,12 @@ IG_TAGS = {"Bath": "#bathroomorganization #smallbathroomideas", "Bedding": "#bed
            "Kitchen": "#kitchenorganization #kitchenhacks", "Cleaning": "#cleaningtips #cleaninghacks"}
 
 
-def queue_ig(fmt: str, pin_id: str, meta: dict) -> None:
+def queue_ig(fmt: str, pin_id: str, meta: dict, draw=None) -> None:
     """First in line on Instagram: the IG poster takes the first ready entry, so one rotating
     format a day replaces the same-template carousel/reel backlog (Ian, 2026-11-03)."""
     png = SOCIAL / "instagram" / f"{pin_id}.png"
     png.parent.mkdir(parents=True, exist_ok=True)
-    if not render_ig(png):
+    if not (draw(png) if draw else render_ig(png)):
         return
     # Instagram's Graph API takes JPEG only ("Only photo or video can be accepted",
     # 2026-11-05 with a PNG). Convert, keep the JPEG, drop the intermediate PNG.
@@ -495,11 +495,13 @@ def main() -> int:
     if not args.only:
         # 2026-12-12: checklist and collage pins earn the views (checklist 140, collage 75 avg
         # vs 53 for a single-product pin, 0 saves anywhere), so they lead every day.
-        order = ["checklist", "collage"] + [f for f in order if f not in ("checklist", "collage")]
+        # 2026-12-22 (Ian: "this drab style"): the text-only formats are off. Checklists averaged
+        # 39 views over 3 pins, nothing here has a save, and none of them show a product.
+        order = ["collage"]
     if not args.only and gift_season():
-        order = ["gift_guide"] + order          # Q4: one of each day's slots is a gift guide
+        pass          # text-only gift guide off 2026-12-22; was Q4: one of each day's slots is a gift guide
     if not args.only and deals_window():
-        order = ["deals"] + order               # Nov 25-30: verified price-drop roundup
+        pass  # text-only deals card off 2026-12-22; was              # Nov 25-30: verified price-drop roundup
     items = chart_items()
     if not items:
         print("[fmt] no fresh chart scan — nothing to build")

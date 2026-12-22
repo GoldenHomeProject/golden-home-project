@@ -150,7 +150,8 @@ def parallax_clip(photo: Path, out: Path, key: str, dur: float = 8.0) -> bool:
 def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
          kind: str = "ig_motion", dur: float = 8.0, kicker: str = "",
          clip: Path | None = None, voice: str = "", action: Path | None = None,
-         options: tuple[str, ...] = ("arch", "poster")) -> str | None:
+         options: tuple[str, ...] = ("arch", "poster"),
+         beats: tuple | None = None) -> str | None:
     """Returns the layout used, or None (caller falls back to the still post).
     `clip`: a ready-made motion clip (e.g. the Mac's depth-parallax render) used
     instead of asking the Wan Space — no ZeroGPU quota spent.
@@ -160,6 +161,11 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
     so both meet on the photo frame): the camera glides in, then the product moves."""
     import studio
     LAST.clear()
+    from PIL import Image
+    with Image.open(photo) as _im:
+        tall = bool(beats) and _im.height > _im.width * 1.4
+    # A tall photo makes tall clips, which fill the 9:16 screen (full_reel.py, 2026-12-22).
+    fit = ("scale=480:832:force_original_aspect_ratio=increase,crop=480:832" if tall else "scale=512:512")
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         raw, webm, silent, vo = td / "wan.mp4", td / "clip.webm", td / "silent.mp4", td / "vo.mp3"
@@ -189,8 +195,8 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(shots[0]), "-i", str(shots[1]),
                             "-filter_complex",
                             # fps AFTER reverse: reverse leaves the frame rate unset and xfade refuses it
-                            "[0:v]scale=512:512,setsar=1,reverse,setpts=PTS-STARTPTS,fps=24[a];"
-                            "[1:v]scale=512:512,setsar=1,setpts=PTS-STARTPTS,"
+                            f"[0:v]{fit},setsar=1,reverse,setpts=PTS-STARTPTS,fps=24[a];"
+                            f"[1:v]{fit},setsar=1,setpts=PTS-STARTPTS,"
                             + ("minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
                                if action else "fps=24") + "[b];"
                             f"[a][b]xfade=transition=fade:duration={fade}:offset={a_len - fade:.3f}[v]",
@@ -212,15 +218,19 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
                                     "-of", "csv=p=0", str(raw)], capture_output=True,
                                    text=True).stdout.strip() or 4)
         k = min(max(0.8, dur / max(src, 1)), 2.5) if shots else max(1.0, dur / max(src, 1))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-vf",
-                        # slowed clips get real in-between frames (motion interpolation), not
-                        # duplicated ones: Wan is 16 fps and stepped visibly when slowed (12/4)
-                        f"setpts={k:.3f}*PTS,"
-                        + ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
-                           if k > 1.05 else "fps=30") + ",scale=1080:-2:flags=lanczos", "-an",
-                        "-c:v", "libvpx-vp9", "-g", "1", "-crf", "28", "-b:v", "0",
-                        "-deadline", "realtime", "-cpu-used", "8", str(webm)], check=True, timeout=300)
-        used = studio.render_varied(kind, Path(photo), silent, headline, subline, fmt="story",
+        if tall:
+            import full_reel
+            used = "full" if full_reel.compose(raw, silent, dur, k, headline, beats) else None
+        else:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-vf",
+                            # slowed clips get real in-between frames (motion interpolation), not
+                            # duplicated ones: Wan is 16 fps and stepped visibly when slowed (12/4)
+                            f"setpts={k:.3f}*PTS,"
+                            + ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+                               if k > 1.05 else "fps=30") + ",scale=1080:-2:flags=lanczos", "-an",
+                            "-c:v", "libvpx-vp9", "-g", "1", "-crf", "28", "-b:v", "0",
+                            "-deadline", "realtime", "-cpu-used", "8", str(webm)], check=True, timeout=300)
+            used = studio.render_varied(kind, Path(photo), silent, headline, subline, fmt="story",
                                     kicker=kicker, key=key, motion=True, dur=dur,
                                     options=options, video=webm)
         if not used:

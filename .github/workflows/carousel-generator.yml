@@ -12,8 +12,10 @@ name: GHP Carousel Generator (Agent 2b — saves-driven format)
 # slot then picks it up.
 
 on:
-  schedule:
-    - cron: '0 7 * * *'
+  # Retired 2026-12-22 (Ian): stock rooms, never the product. Instagram's daily image is now a
+  # product photo or a photo grid from the Pi. Manual runs still work.
+  # schedule:
+  #   - cron: '0 7 * * *'
   workflow_dispatch:
 
 permissions:

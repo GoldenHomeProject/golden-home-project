@@ -164,13 +164,21 @@ def main() -> int:
 
         # Only pin products the hub actually lists right now.
         html = hub.read_text(errors="ignore")
-        picks = [p for p in picks if p["asin"] in html]
+        picks = [p for p in raw if in_category(p.get("name") or p.get("title") or "", cat) and p["asin"] in html]
+        picks_all = picks
         if len(picks) < 4:
             print(f"  [skip] {slug}: hub no longer lists 4 of these picks")
             continue
 
         picks = picks[:len(picks) // 2 * 2]   # 4 or 6: a 2-column grid with a hole looks broken
         print(f"  [collage] {slug} from {f.name} ({cat})")
+        # Photos of the products, best earners first (2026-12-22; it was a text-only grid).
+        import photo_grid, product_value
+        picks = photo_grid.photos(product_value.ranked([dict(p, name=str(p.get("name") or "")) for p in picks_all]),
+                                  PINS_DIR)
+        if len(picks) < 4:
+            print(f"  [skip] {slug}: only {len(picks)} products have a photo that matches the listing")
+            continue
         types = tile_types([str(p.get("name") or "") for p in picks])
         tiles = [{"type": t, "why": tile_why(p), "band": price_band(str(p.get("price") or ""))}
                  for t, p in zip(types, picks)]
@@ -181,10 +189,16 @@ def main() -> int:
         kicker = HUB_HEADLINES.get(slug, ("", "home"))[1]
         out = PINS_DIR / f"{pin_id}.png"
         variant = brand_ab.variant_for(pin_id)   # brand A/B test, see brand_ab.py
-        if variant == "A":
-            brand_ab.a_collage(headline, kicker, tiles, out)
-        else:
-            brand_ab.b_collage(headline, tiles, out, kicker=kicker)
+        cells = [dict(t, photo=p["photo"]) for t, p in zip(tiles, picks)]
+        photo_grid.render(headline, cells, out)
+        try:      # the same grid leads Instagram that day
+            import generate_format_pins as gf
+            gf.queue_ig("collage", pin_id, dict(title=headline, asin=picks[0]["asin"],
+                        desc=", ".join(f"{t['type']} ({t['band'].lower()})" for t in tiles)
+                             + ". All on Amazon's best-seller charts.", name=types[0]),
+                        draw=lambda o: photo_grid.render(headline, cells, o, "ig"))
+        except Exception as e:  # noqa: BLE001
+            print(f"    instagram copy failed: {str(e)[:160]}")
 
         # Say only what the picks show (the old line claimed "4.5 stars or higher across
         # thousands of ratings" for every collage without checking).

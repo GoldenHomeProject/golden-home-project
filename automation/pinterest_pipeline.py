@@ -1135,8 +1135,12 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
             "styled with subtle seasonal touches (a pine sprig, warm fairy-light bokeh in the "
             "background), warm evening light, shallow depth of field",
         ], weights=[4, 3, 2, 2])[0]
-        prompt = (f"{shot}: {desc} The product is the sharp hero subject in the centre of "
-                  "the frame, fully visible. Photorealistic, high detail. "
+        # Tall photos carry the reel headline up top (full_reel.py): keep that part empty.
+        place = ("in the LOWER HALF of the tall vertical frame, fully visible, with a plain, "
+                 "uncluttered, softly blurred background filling the whole top 45% of the frame"
+                 if size[1] > size[0] * 1.4 else "in the centre of the frame, fully visible")
+        prompt = (f"{shot}: {desc} The product is the sharp hero subject {place}. "
+                  "It is set up the way it is really used. Photorealistic, high detail. "
                   "No text, no logos, no lettering, no labels, no people, no hands, no faces.")
         # Render larger than the pin's photo area (1000x1030) so it is downscaled, never
         # stretched (Ian: "make sure they are good high resolution"). klein at 1280x1280
@@ -1165,7 +1169,8 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
         f"Read the image file {out_path}. It should be a product photo of: {desc}\n{cmp}"
         "Reply with ONLY JSON: {\"product\": true/false - that product is clearly the main "
         "subject and fully visible; \"people\": true/false - any person, face, hand or body "
-        "part; \"text\": true/false - any letters, logos, labels or numbers; \"score\": 1-10 "
+        "part; \"misuse\": true/false - shown used wrongly or doing something it cannot do (a "
+        "burning wick under a candle warmer, an item that would fall or spill); \"text\": true/false - any letters, logos, labels or numbers; \"score\": 1-10 "
         "how real, appealing and click-worthy it looks; "
         + ("\"match\": 1-10; " if ref else "") + "\"note\": \"<10 words>\"}", tools=True)
     m = re.search(r"\{.*\}", j, re.S)
@@ -1175,7 +1180,7 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
         v = None
     if not v:
         return False, "unchecked"
-    ok = (v.get("product") and not v.get("people") and not v.get("text")
+    ok = (v.get("product") and not v.get("people") and not v.get("text") and not v.get("misuse")
           and int(v.get("score") or 0) >= 7)
     note = f"{v.get('score')}/10 {str(v.get('note'))[:60]}"
     if ref:
@@ -1265,7 +1270,9 @@ def queue_ig_editorial(photo: Path, headline: str, subline: str, asin: str, name
     # Wan 2.2) inside a designed layout with music. Odd days already go to carousels.
     # Any failure (ZeroGPU quota, Space down) falls through to the still post below.
     media, fmt_name = "IMAGE", "editorial"
-    if datetime.now(timezone.utc).toordinal() % 2 == 0:
+    # Off since 2026-12-22: Instagram gets two product reels a day from the daily poster, and
+    # the free video quota (about 2 clips a day) goes to those.
+    if False:
         try:
             import motion_post
             mp4 = SOCIAL / "instagram" / f"ig-motion-{datetime.now():%Y-%m-%d}-{asin}.mp4"
@@ -1436,7 +1443,10 @@ def main() -> int:
     chart_rank = {it["asin"]: i for i, it in enumerate(chart_now())}
     trend_now |= set(chart_rank)
     hot = [e for e in entries if e.get("asin") in trend_now]
-    hot.sort(key=lambda e: chart_rank.get(e.get("asin"), 10**6))   # best-ranked first
+    # Most likely to earn first (product_value.py, 2026-12-22; it was chart rank alone).
+    import product_value
+    _ch = {it["asin"]: it for it in chart_now()}
+    hot.sort(key=lambda e: -product_value.value(dict(e, **_ch.get(e.get("asin"), {}))))
     entries = hot + [e for e in entries if e.get("asin") not in trend_now]
     print(f"  [trending] {len(hot)} products on this week's charts lead the run")
     if not entries:
@@ -1447,6 +1457,7 @@ def main() -> int:
     queue = load_json(QUEUE_PATH, [])
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     made = 0
+    tried = 0
     ig_done = False   # one editorial Instagram post per run (queue_ig_editorial)
 
     # Gift lane: in season, 1 in every N slots goes to a gift pin, best-reviewed first,
@@ -1587,9 +1598,17 @@ def main() -> int:
         ai_bg = False
         # 2026-11-30 (Ian): an AI photo OF THE PRODUCT comes first. Stock photos and AI
         # rooms never showed the actual item, and pins nobody could see got no clicks.
-        bg_ok, _note = product_pin_ai(pname or name, board, bg_path, asin=asin)
+        bg_ok, _note = product_pin_ai(pname or name, board, bg_path, asin=asin, allow_dev=False)
         print(f"  [ai-product] {asin}: {'OK' if bg_ok else 'reject'} — {_note}")
         ai_bg = ai_product = bg_ok
+        # The product or nothing (Ian, 2026-12-22). The stock-photo and AI-room fallbacks put a
+        # tea tray under "Light Up Backyard Game Night"; skip to the next product instead.
+        if not bg_ok:
+            tried += 1
+            if tried >= 12:      # ~2 renders each; leaves free quota for the reels and grids
+                print("  [pin] 12 photos rejected today, stopping")
+                break
+            continue
         if not bg_ok:
             bg_ok = fetch_pexels(pexels_q, bg_path, product=pname)
         if bg_ok and not ai_bg and not _photo_matches_product(pexels_q, name):
@@ -1638,6 +1657,21 @@ def main() -> int:
         if _POINTS_AT_PHOTO.search(headline):
             from video_pin import clean_headline
             headline = clean_headline(_strip_brand(_short_name(name, limit=80)), limit=44)
+        # Does the line make sense for THIS product? "Lost Signal that still won't leak" (12/22)
+        # read a colour name as a feature; "Fresh scent that fills any room" promised a result.
+        v = re.search(r"\{.*\}", _claude_text(
+            f"Amazon listing title: {name}\nPin headline: {headline}\nFix the headline if needed. It "
+            "must make sense to a shopper who has not seen the listing, name or clearly imply the "
+            "kind of product, claim nothing the title does not state, and never use a colour, "
+            "pattern or model name (e.g. 'Lost Signal') as if it were a feature. 3-8 words, no "
+            'price, no brand. Reply ONLY JSON: {"ok": true/false, "headline": "<same or fixed>"}'), re.S)
+        try:
+            fixed = str(json.loads(v.group())["headline"]).strip() if v else ""
+        except (ValueError, KeyError):
+            fixed = ""
+        if 2 < len(fixed.split()) <= 9 and fixed != headline and not fabrication_match(fixed):
+            print(f"  [headline] {headline!r} -> {fixed!r}")
+            headline = fixed
         if "$" in headline:   # bands live in the chip, never an exact-ish "$8" headline
             headline = re.sub(r"\s*(under|for|just|only)?\s*\$\d[\d.,]*", "", headline, flags=re.I).strip(" -—,:")
         band = price_band(price)
@@ -1740,7 +1774,7 @@ def main() -> int:
         })
         made += 1
         print(f"  [pin] {asin} board={board!r} link={'blog' if link.startswith(SITE) else 'amazon'} -> {rel}")
-        if layout == "editorial" and not ig_done:
+        if ai_product and not ig_done:    # any product-photo layout, not only "editorial"
             ig_done = queue_ig_editorial(photo, headline, editorial_sub, asin, name,
                                          copy["title"], copy["description"])
 

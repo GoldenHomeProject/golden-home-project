@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""evening_auto.py — keeps the evening video slot filled with no hand-written list.
+"""evening_auto.py — keeps BOTH daily video slots (noon, evening) filled, no hand-written list.
+
+Ian 2026-12-22: retire the old noon reels, make a second product video a day, and favour
+products likely to convert. So: two slots a day; products ordered by product_value.py
+(chance to buy x what the sale pays); photos are tall (<ASIN>v.jpg) and the video fills the
+screen (full_reel.py).
 
 Ian 2026-12-04: "yes automate the products". Until now the evening reels came from a
 list typed into ~/studio-test/evening_batch.py, which ran out on 12/8.
@@ -34,6 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOCIAL = ROOT / "social"
 sys.path.insert(0, str(ROOT / "automation"))
+import product_value  # noqa: E402
 
 SCHED = SOCIAL / "reel_v2_schedule.json"
 QUEUE = SOCIAL / "evening_queue.json"
@@ -42,6 +48,8 @@ CC = SOCIAL / "creator_connections.json"
 REFS = SOCIAL / "video_refs"
 MOTION = SOCIAL / "reels" / "motion"
 LTX_CLIPS = Path.home() / ".ghp-ltx" / "clips"
+SLOTS = ("noon", "evening")
+FIRST = 1           # first day to fill; --today sets 0
 LEAD = 3            # prepare this many days ahead (the Mac needs one night for LTX clips)
 REPEAT_DAYS = 45
 # 2026-12-09: the AVOID list (drinkware, electronics, appliances, candles...) is gone.
@@ -71,6 +79,11 @@ def band(price: str) -> str:
     return ""
 
 
+def slot_key(d: str, slot: str) -> str:
+    """Schedule key. Noon entries use the bare date: github_daily_poster.pick_v2_entry."""
+    return f"{d} evening" if slot == "evening" else d
+
+
 def recent_asins(sched: dict, queue: list, today: date) -> set:
     cut = (today - timedelta(days=REPEAT_DAYS)).isoformat()
     out = {q["asin"] for q in queue}
@@ -89,7 +102,8 @@ def campaign_items(today: date) -> list[dict]:
     for c in _load(CC, {}).get("campaigns", []):
         if c.get("asin") and c.get("ends", "") >= today.isoformat():
             out.append({"asin": c["asin"], "name": c["name"], "price": c["price"],
-                        "category": c.get("category", "Gifts"), "rank": 0, "source": "campaign"})
+                        "category": c.get("category", "Gifts"), "rank": 0, "source": "campaign",
+                        "reviews": c.get("reviews"), "rating": c.get("rating")})
     return out
 
 
@@ -97,10 +111,11 @@ def candidates(today: date, sched: dict, queue: list) -> list[dict]:
     items = campaign_items(today) + _load(CHART, {}).get("items", [])
     seen = recent_asins(sched, queue, today)
     ok = [i for i in items if i.get("asin") and i["asin"] not in seen and band(i.get("price", ""))]
-    # Best rank on ANY chart wins (no home-first ordering since 2026-12-09); variety: a
-    # category used by either of the last two queued videos drops to the back.
-    last = [q["chart"]["category"] for q in sorted(queue, key=lambda q: q["date"])[-2:]]
-    return sorted(ok, key=lambda i: (i.get("category") in last, i.get("rank", 99)))
+    # Most likely to earn first (product_value.py, 2026-12-22; it was chart rank). Variety: the
+    # same KIND of item (last word of the plain name) as one of the last six videos waits.
+    kinds = {q["name"].lower().split()[-1] for q in sorted(queue, key=lambda q: q["date"])[-6:]}
+    words = lambda i: set(re.findall(r"[a-z]+", i["name"].lower()[:70]))
+    return sorted(ok, key=lambda i: (bool(kinds & words(i)), -product_value.value(i, today)))
 
 
 def write_copy(item: dict) -> dict | None:
@@ -129,6 +144,8 @@ def write_copy(item: dict) -> dict | None:
         'always pop off the corner?",'
         ' "hook": "first caption line, max 10 words, the same problem in other words, ends with one fitting emoji",'
         ' "tags": ["#tag1", "#tag2", "#tag3"],'
+        ' "gain": "2-5 words, the one feature from the title that answers the problem, Title Case, '
+        'e.g. Leakproof Flip Lid or Deep 16-Inch Pocket",'
         ' "action": "one sentence for an AI video model: a gentle, realistic motion of THIS product '
         'being used or settling in place, no people, no hands, static camera. Only mechanisms the '
         'title states (a lid lifts OFF unless the title says hinged; no lights, buttons or moving '
@@ -152,10 +169,10 @@ def _parse_copy(out: str, item: dict) -> dict | None:
         c = None
     if not c:
         return None
-    for k, n in (("head", 40), ("short", 60), ("say", 70), ("title", 70), ("hook", 90), ("action", 400)):
+    for k, n in (("head", 40), ("short", 60), ("say", 70), ("title", 70), ("hook", 90), ("gain", 40), ("action", 400)):
         if not isinstance(c.get(k), str) or not c[k].strip() or len(c[k]) > n:
             return None
-    if re.search(r"\$|\d+%|\bstars?\b|reviews?", c["head"] + c["title"] + c["hook"] + c["say"], re.I):
+    if re.search(r"\$|\d+%|\bstars?\b|reviews?", c["head"] + c["gain"] + c["title"] + c["hook"] + c["say"], re.I):
         return None
     brand = (item.get("name") or "").split()[:1]
     for k in ("title", "head"):
@@ -166,7 +183,7 @@ def _parse_copy(out: str, item: dict) -> dict | None:
     return c
 
 
-def entry_for(d: date, item: dict, c: dict) -> dict:
+def entry_for(d: date, item: dict, c: dict, slot: str = "evening") -> dict:
     b = band(item["price"])
     best = item.get("source") in ("bestsellers", "top")
     where = {"Top Home": "Home & Kitchen", "Top Kitchen": "Kitchen"}.get(
@@ -175,10 +192,11 @@ def entry_for(d: date, item: dict, c: dict) -> dict:
     fact = (f"{c['short']} is on Amazon's {where} best-seller list right now, {b}." if best
             else f"{c['short']} is climbing Amazon's {where} charts right now, {b}.")
     if item.get("source") == "campaign":   # not on a chart: make no chart claim
-        sub = f"Gift Pick · {b.title()}"
+        sub = f"{'Gift Pick' if d.strftime('%m-%d') <= '12-24' else 'Amazon Find'} · {b.title()}"
         fact = f"{c['short']}, {b} on Amazon."
     tags = " ".join((c["tags"] + ["#amazonfinds", "#amazonhome"])[:5])
-    return {"date": d.isoformat(), "asin": item["asin"], "head": c["head"], "sub": sub,
+    return {"date": d.isoformat(), "slot": slot, "asin": item["asin"], "ref": item["asin"] + "v",
+            "gain": c["gain"], "head": c["head"], "sub": sub,
             "name": c["short"], "say": c["say"], "band": b, "title": c["title"],
             "cap": f"{c['hook']}\n\n{fact}{DIS}{tags}", "best": best, "action": c["action"],
             "chart": {"category": item["category"], "rank": item.get("rank"),
@@ -188,70 +206,64 @@ def entry_for(d: date, item: dict, c: dict) -> dict:
 
 def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
     from pinterest_pipeline import product_pin_ai
-    made = []
-    queued = {q["date"] for q in queue}
-    for k in range(1, LEAD + 1):
-        d = today + timedelta(days=k)
-        if f"{d.isoformat()} evening" in sched or d.isoformat() in queued:
+    made, failed = [], set()      # failed: photo rejected today, do not retry for the next slot
+    queued = {(q["date"], q.get("slot", "evening")) for q in queue}
+    for d, slot in [(today + timedelta(days=k), s) for k in range(FIRST, LEAD + 1) for s in SLOTS]:
+        if slot_key(d.isoformat(), slot) in sched or (d.isoformat(), slot) in queued:
             continue
-        for item in candidates(today, sched, queue)[:4]:
+        # 8 tries (was 4): the photo judge rejects renders that do not match the listing, and
+        # the shapes it rejects most (gadgets, lids, handles) are common at the top of the list.
+        for item in [i for i in candidates(today, sched, queue) if i["asin"] not in failed][:8]:
             c = write_copy(item)
             if not c:
                 print(f"  [pick] {item['asin']}: copy failed validation, next")
                 continue
             if dry:
-                e = entry_for(d, item, c)
-                print(f"  [pick] DRY {d} {item['asin']} {c['head']} | {c['say']} | {c['action'][:80]}")
+                e = entry_for(d, item, c, slot)
+                print(f"  [pick] DRY {d} {slot} {item['asin']} {c['head']} | {c['say']} | {c['action'][:80]}")
                 print("        " + e["cap"].replace("\n", " / ")[:300])
                 made.append(e)
                 queue.append(e)
                 break
-            photo = REFS / f"{item['asin']}.jpg"
+            photo = REFS / f"{item['asin']}v.jpg"
             if not photo.exists():
-                ok, note = product_pin_ai(item["name"], item["category"], photo, size=(1024, 1024),
+                ok, note = product_pin_ai(item["name"], item["category"], photo, size=(768, 1344),
                                           allow_dev=False, asin=item["asin"])
                 print(f"  [pick] {item['asin']} photo: {note}")
                 if not ok:
                     photo.unlink(missing_ok=True)
+                    failed.add(item["asin"])
                     continue
-            e = entry_for(d, item, c)
+            e = entry_for(d, item, c, slot)
             queue.append(e)
             made.append(e)
-            print(f"  [pick] {d} -> {item['asin']} {c['head']!r}")
+            print(f"  [pick] {d} {slot} -> {item['asin']} {c['head']!r}")
             break
         else:
-            print(f"  [pick] {d}: no usable product today")
+            print(f"  [pick] {d} {slot}: no usable product today")
     return made
 
 
 def vo_script(e: dict) -> str:
-    # Both variants open on the problem line (2026-12-12): the old second variant opened on
-    # the product name, the pattern that loses the swipe.
+    """Problem, the feature that answers it, product + price. Same order as the on-screen beats."""
     head = e["head"].rstrip(".!") + ("" if e["head"].rstrip().endswith("?") else ".")
-    t = [f"{head} {e['say']}{', a best-seller on Amazon right now' if e['best'] else ''}, "
-         f"{e['band']}. The link is on our profile.",
-         f"{head} Try {e['say']}. {'One of Amazon’s best-sellers, ' if e['best'] else ''}{e['band']}. "
-         f"Find the link on our profile."]
-    return t[sum(map(ord, e["asin"])) % len(t)]
-
-
-def voiced_next(sched: dict, d: str) -> bool:
-    prev = [v for k, v in sorted(sched.items()) if k.endswith(" evening") and v.get("date", "") < d
-            and str(v.get("variant", "")).startswith("motion")]
-    return not prev or prev[-1].get("variant") != "motion_voice"
+    gain = f" {e['gain'].rstrip('.')}." if e.get("gain") else ""
+    best = " It's an Amazon best-seller," if e["best"] else " It's"
+    return f"{head}{gain} That's {e['say']}.{best} {e['band']}. The link is in our profile."
 
 
 def render(today: date, sched: dict, queue: list, dry: bool) -> list:
     import motion_post
     done = []
-    for e in sorted(queue, key=lambda q: q["date"]):
-        if e.get("status") != "queued" or f"{e['date']} evening" in sched:
+    for e in sorted(queue, key=lambda q: (q["date"], q.get("slot", "evening") == "evening")):
+        slot, ref = e.get("slot", "evening"), e.get("ref") or e["asin"]
+        if e.get("status") != "queued" or slot_key(e["date"], slot) in sched:
             continue
         d = date.fromisoformat(e["date"])
-        if d <= today:
+        if d < today or (d == today and FIRST):
             e["status"] = "missed"
             continue
-        clips = list((LTX_CLIPS / e["asin"]).glob("*.mp4"))
+        clips = list((LTX_CLIPS / ref).glob("*.mp4"))
         if len(clips) < 2 and (d - today).days > 1:
             print(f"  [render] {e['asin']} for {d}: waiting for the Mac's LTX clips")
             continue
@@ -261,18 +273,20 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
         stem = f"motion-{e['date'].replace('-', '')}-{e['asin']}"
         out = MOTION / f"{stem}.mp4"
         MOTION.mkdir(parents=True, exist_ok=True)
-        voice = vo_script(e) if voiced_next(sched, e["date"]) else ""
+        voice = vo_script(e)     # every video since 2026-12-22 (was every other one)
         # the product actually doing something (Ian 2026-12-04: "shouldnt just be photo pans"):
         # one Wan 2.2 action clip from the free HF quota, joined to an LTX camera move
-        act = LTX_CLIPS / e["asin"] / "action" / "wan.mp4"
+        act = LTX_CLIPS / ref / "action" / "wan.mp4"
         if not act.exists() and e.get("action"):
             act.parent.mkdir(parents=True, exist_ok=True)
-            if not motion_post.wan_clip(REFS / f"{e['asin']}.jpg", act,
+            if not motion_post.wan_clip(REFS / f"{ref}.jpg", act,
                                         e["action"].rstrip(". ") + "." + motion_post.ACTION_KEEP):
                 act.unlink(missing_ok=True)
-        used = motion_post.make(REFS / f"{e['asin']}.jpg", out, e["head"], e["sub"], key=e["asin"],
+        used = motion_post.make(REFS / f"{ref}.jpg", out, e["head"], e["sub"], key=ref,
                                 kind="reel_evening", dur=10.0, kicker="Golden Home picks", voice=voice,
-                                action=act if act.exists() else None)
+                                action=act if act.exists() else None,
+                                beats=(e["gain"], e["name"], e["band"].title(), "Link in our profile")
+                                if e.get("gain") else None)
         info = dict(motion_post.LAST)
         print(f"  [render] {d} {e['asin']} layout={used} {info}")
         if not used:
@@ -282,12 +296,12 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
             "format": "motion_showcase", "hook": e["head"],
             "items": [{"asin": e["asin"], "name": e["name"], "band": e["band"].title()}],
             "motion": info, "voiceover": voice if info.get("voice") else "", "chart": e["chart"],
-            "approved_by": "Ian in chat 2026-12-04 (automate the products)"}, indent=1))
-        sched[f"{e['date']} evening"] = {
+            "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"}, indent=1))
+        sched[slot_key(e["date"], slot)] = {
             "date": e["date"], "title": e["title"], "video_file": f"motion/{stem}.mp4",
             "video_dir": "reels", "products": [{"name": e["name"], "price": e["band"], "asin": e["asin"]}],
             "caption_override": e["cap"], "ig": True, "source": f"social/reels/motion/{stem}.json",
-            "variant": variant, "slot": "evening"}
+            "variant": variant, "slot": slot}
         e["status"] = "rendered"
         done.append(stem)
     return done
@@ -312,8 +326,10 @@ def main() -> None:
     ap.add_argument("--pick-only", action="store_true")
     ap.add_argument("--render-only", action="store_true")
     ap.add_argument("--lead", type=int, default=LEAD)
+    ap.add_argument("--today", action="store_true", help="also fill today's open slots")
     a = ap.parse_args()
     globals()["LEAD"] = a.lead
+    globals()["FIRST"] = 0 if a.today else 1
     today = date.today()
     subprocess.run(["git", "-C", str(ROOT), "-c", "rebase.autoStash=true", "pull", "--rebase", "-q",
                     "origin", "main"], capture_output=True)
@@ -327,11 +343,11 @@ def main() -> None:
     # re-read the schedule right before writing: the daily poster's workflow edits it too
     fresh = _load(SCHED, {})
     for k, v in sched.items():
-        if k.endswith(" evening") and k not in fresh:
+        if k not in fresh:
             fresh[k] = v
     SCHED.write_text(json.dumps(fresh, indent=1, ensure_ascii=False) + "\n")
     paths = ["social/evening_queue.json", "social/reel_v2_schedule.json"]
-    paths += [f"social/video_refs/{e['asin']}.jpg" for e in picked]
+    paths += [f"social/video_refs/{e['ref']}.jpg" for e in picked]
     paths += [f"social/reels/motion/{s}.mp4" for s in rendered] + [f"social/reels/motion/{s}.json" for s in rendered]
     commit(f"evening: picked {len(picked)}, rendered {len(rendered)} ({today})", paths)
 

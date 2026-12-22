@@ -8,8 +8,10 @@ on:
   # Re-enabled 2026-05-11 per CEO directive. Downstream of content-generator.
   # Per-channel attribution: render output URLs flow through daily-poster, which now stamps
   # ascsubtag=ghp-reel-YYYYMMDD on the embedded Amazon affiliate link for attribution.
-  schedule:
-    - cron: '0 12 * * *'  # 07:00 ET: fallback; the Pi renders first at 03:30 ET (editorial product card) since 2026-11-30
+  # Retired 2026-12-22 (Ian): stock-clip reels that rarely showed the product. The Pi's
+  # evening_auto.py now makes both daily videos. Manual runs still work.
+  # schedule:
+  #   - cron: '0 12 * * *'  # 07:00 ET: fallback; the Pi renders first at 03:30 ET (editorial product card) since 2026-11-30
   workflow_dispatch:
 
 permissions:
