@@ -15,7 +15,7 @@ from pathlib import Path
 SIZES = {"pin": (1000, 1500), "ig": (1080, 1350)}
 
 
-def photos(items: list[dict], out_dir: Path, need: int = 4, tries: int = 7) -> list[dict]:
+def photos(items: list[dict], out_dir: Path, need: int = 4, tries: int = 10) -> list[dict]:
     """The first `need` items whose photo passes, each with a "photo" path."""
     import pinterest_pipeline as pp
     ok = []

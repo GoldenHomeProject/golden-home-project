@@ -1134,7 +1134,8 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
             f"Cosy holiday lifestyle product photograph. Setting: {setting or 'a warm living room'}, "
             "styled with subtle seasonal touches (a pine sprig, warm fairy-light bokeh in the "
             "background), warm evening light, shallow depth of field",
-        ], weights=[4, 3, 2, 2])[0]
+        ], weights=[4, 3, 2, 2 if (datetime.now().month, datetime.now().day) <= (12, 24)
+                    and datetime.now().month >= 11 else 0])[0]
         # Tall photos carry the reel headline up top (full_reel.py): keep that part empty.
         place = ("in the LOWER HALF of the tall vertical frame, fully visible, with a plain, "
                  "uncluttered, softly blurred background filling the whole top 45% of the frame"
@@ -1170,7 +1171,8 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
         "Reply with ONLY JSON: {\"product\": true/false - that product is clearly the main "
         "subject and fully visible; \"people\": true/false - any person, face, hand or body "
         "part; \"misuse\": true/false - shown used wrongly or doing something it cannot do (a "
-        "burning wick under a candle warmer, an item that would fall or spill); \"text\": true/false - any letters, logos, labels or numbers; \"score\": 1-10 "
+        "burning wick under a candle warmer, an item that would fall or spill); \"text\": true/false - any letters, logos, labels or numbers, "
+        "including garbled digits on a screen; \"score\": 1-10 "
         "how real, appealing and click-worthy it looks; "
         + ("\"match\": 1-10; " if ref else "") + "\"note\": \"<10 words>\"}", tools=True)
     m = re.search(r"\{.*\}", j, re.S)
@@ -1181,7 +1183,7 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
     if not v:
         return False, "unchecked"
     ok = (v.get("product") and not v.get("people") and not v.get("text") and not v.get("misuse")
-          and int(v.get("score") or 0) >= 7)
+          and int(v.get("score") or 0) >= 8)     # 7 until 2026-12-22: let a garbled display through
     note = f"{v.get('score')}/10 {str(v.get('note'))[:60]}"
     if ref:
         ok = ok and int(v.get("match") or 0) >= 7
