@@ -13579,10 +13579,10 @@
   },
   {
     "name": "reel_repurpose_2026-12-21_902",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-21-902.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-902.mp4",
     "caption": "The disc is not the whole story. The seal is. I broke down what 13,500+ ratings actually say about the brown sugar bear, and what to pair it with so you're not re-soaking it every week. Link in bio.",
     "hashtags": [
       "#brownsugarsaver",
@@ -13592,14 +13592,15 @@
       "#bakingessentials",
       "#pantryhacks"
     ],
-    "hook": "I doubted a $5 clay disc. 13,500 reviews disagreed."
+    "hook": "I doubted a $5 clay disc. 13,500 reviews disagreed.",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-902.mp4"
   },
   {
     "name": "reel_repurpose_2026-12-21_903",
-    "status": "awaiting_video",
+    "status": "ready",
     "script_path": "automation/scripts/reel-2026-12-21-903.json",
     "media_type": "REELS",
-    "video_url": null,
+    "video_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-903.mp4",
     "caption": "The bear isn't broken, the bag is. Pair a $5-6 disc with a real airtight container and you go from re-soaking every week to every couple of months. Details on the blog, link in bio.",
     "hashtags": [
       "#brownsugar",
@@ -13609,7 +13610,8 @@
       "#pantryorganization",
       "#bakersofinstagram"
     ],
-    "hook": "Why your $5 brown sugar bear quits after two weeks"
+    "hook": "Why your $5 brown sugar bear quits after two weeks",
+    "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-903.mp4"
   },
   {
     "name": "reel_repurpose_2026-12-21_904",
