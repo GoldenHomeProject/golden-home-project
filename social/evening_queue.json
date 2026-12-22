@@ -419,5 +419,28 @@
    "listing": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip "
   },
   "status": "queued"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "noon",
+  "asin": "B0B7JGC67R",
+  "ref": "B0B7JGC67Rv",
+  "gain": "Collapsible Design",
+  "head": "No Room For A Hamper?",
+  "sub": "Gift Pick · Under $15",
+  "name": "Lifewit 80L Collapsible Laundry Baskets 2 Pack",
+  "say": "a pair of eighty-liter collapsible laundry hampers",
+  "band": "under $15",
+  "title": "No Room For A Hamper When It's Empty?",
+  "cap": "Tired of bulky hampers eating up your closet space? 😩\n\nLifewit 80L Collapsible Laundry Baskets 2 Pack, under $15 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": false,
+  "action": "An empty fabric laundry basket's round sides gently spring open and settle into shape on the floor, fabric rippling slightly, with no lid or moving parts, static camera.",
+  "chart": {
+   "category": "Home",
+   "rank": 0,
+   "source": "campaign",
+   "listing": "Lifewit 80L Large Laundry Baskets, Collapsible Laundry Hampers, 2 Pack"
+  },
+  "status": "queued"
  }
 ]
