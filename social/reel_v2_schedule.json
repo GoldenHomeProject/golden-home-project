@@ -550,5 +550,23 @@
   "source": "social/reels/motion/motion-20261223-B07PCQKTCN.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-24 evening": {
+  "date": "2026-12-24",
+  "title": "Still Forget to Turn Off Your Candle?",
+  "video_file": "motion/motion-20261224-B0BWJRJYS7.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Candle Warmer Lamp with Timer",
+    "price": "under $25",
+    "asin": "B0BWJRJYS7"
+   }
+  ],
+  "caption_override": "Tired of leaving candles burning all night 🕯️\n\nCandle Warmer Lamp with Timer, under $25 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261224-B0BWJRJYS7.json",
+  "variant": "motion",
+  "slot": "evening"
  }
 }

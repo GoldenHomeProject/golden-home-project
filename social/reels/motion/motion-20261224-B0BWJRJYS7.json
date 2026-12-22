@@ -1,0 +1,27 @@
+{
+ "format": "motion_showcase",
+ "hook": "Forget To Turn It Off?",
+ "items": [
+  {
+   "asin": "B0BWJRJYS7",
+   "name": "Candle Warmer Lamp with Timer",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "source": "ltx+action",
+  "shots": [
+   "pull_back",
+   "wan"
+  ],
+  "music": "inspiration.mp3"
+ },
+ "voiceover": "",
+ "chart": {
+  "category": "Home Decor",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Marycele Candle Warmer Lamp with Timer, Vintage Home Decor"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products)"
+}
