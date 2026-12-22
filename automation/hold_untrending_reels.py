@@ -48,12 +48,31 @@ def _done(e: dict) -> bool:
                 or s.startswith("superseded") or e.get("blocked"))
 
 
+def _on_instagram_already() -> set:
+    """Reel files the daily poster has put on Instagram. It never touches this queue, so they
+    stayed "ready" here and could go out a second time (found 2026-12-22)."""
+    out = set()
+    for f in (ROOT / "automation" / "logs").glob("gh_post_*.json"):
+        try:
+            d = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        if d.get("instagram") and d.get("video"):
+            out.add(str(d["video"]).rsplit("/", 1)[-1])
+    return out
+
+
 def sweep_instagram(today, stamp) -> Counter:
     raw = json.loads(IGQ.read_text())
     q = raw if isinstance(raw, list) else raw.get("queue", [])
     n = Counter()
+    shipped = _on_instagram_already()
     for e in q:
         if not isinstance(e, dict) or _done(e):
+            continue
+        if str(e.get("video_url") or "").rsplit("/", 1)[-1] in shipped:
+            e["status"] = f"superseded_{stamp}_already_posted"
+            n["retired_posted"] += 1
             continue
         made = trend_gate.entry_date(e)
         age = (today - made).days if made else 999
@@ -120,7 +139,7 @@ def main() -> int:
         return 0
     changed = []
     for path, data, n in ((IGQ, ig, n_ig), (PINQ, pins, n_pin)):
-        if any(n[k] for k in ("released", "held", "retired_stale", "retired_unrendered")):
+        if any(n[k] for k in ("released", "held", "retired_stale", "retired_unrendered", "retired_posted")):
             path.write_text(json.dumps(data, indent=2))
             changed.append(str(path))
     if changed:
