@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-22T12:22:58.218098Z",
+  "date": "2026-12-22",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "closet and pantry organizers",
+      "specific_product": "Clear stackable storage bins with lids and labels (multi-pack)",
+      "brand": "Amazon generic",
+      "target_price": "$35",
+      "transformation_hook": "$35 took this closet from avalanche to labeled. New year, found floor.",
+      "before_state": "Closet or pantry with toppling piles, mixed loose items, half-empty bags and no visible floor or shelf space",
+      "after_state": "Matching clear bins stacked in zones, front labels facing out, clear floor and one empty shelf to spare",
+      "buyer_intent_keywords": [
+        "clear storage bins with lids",
+        "closet organization bins",
+        "pantry organizer set",
+        "stackable storage containers",
+        "declutter organizers"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 35,
+      "why_now": "A Real Simple clutter-prevention pin and HGTV donation pins fit the run-up to New Year resets; this rests on pins and seasonality, as the signals provided show no Amazon Movers & Shakers or Reddit data."
+    },
+    {
+      "rank": 2,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "Pet hair and stains to guest-ready for $47. No new couch needed.",
+      "before_state": "Faded sofa covered in pet hair, drink stains and sagging throws, with holiday guests on the way",
+      "after_state": "Smooth, fitted solid-color cover with two pillows and a folded throw, photo-ready and protected from spills",
+      "buyer_intent_keywords": [
+        "waterproof couch cover for dogs",
+        "stretch sofa cover",
+        "pet proof couch cover",
+        "couch cover for stains"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 34,
+      "why_now": "Holiday hosting and living room refresh pins from Apartment Therapy support a guest-ready angle, and the 24-30% commission makes this the strongest earner; confirm delivery dates before promising arrival by Christmas."
+    },
+    {
+      "rank": 3,
+      "product_category": "holiday decor storage",
+      "specific_product": "Zippered ornament storage box with dividers plus Christmas tree storage bag",
+      "brand": "Amazon generic",
+      "target_price": "$40",
+      "transformation_hook": "$40 so next December doesn't start with broken ornaments and tangled lights",
+      "before_state": "Torn cardboard boxes, loose ornaments, knotted string lights and a tree crammed into a split carton",
+      "after_state": "Ornaments in divided compartments, lights wound on holders, tree zipped into one labeled bag on a tidy shelf",
+      "buyer_intent_keywords": [
+        "ornament storage box with dividers",
+        "christmas tree storage bag",
+        "christmas light storage reel",
+        "holiday decoration storage"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 33,
+      "why_now": "Holiday decor is heavy across HGTV and BHG pins, and take-down starts within days, so publish from December 26; the storage demand itself is a seasonal inference."
+    },
+    {
+      "rank": 4,
+      "product_category": "weatherproofing",
+      "specific_product": "Under-door draft stopper and self-adhesive weatherstripping kit",
+      "brand": "Amazon generic",
+      "target_price": "$18",
+      "transformation_hook": "That freezing gap under your door? Sealed for $18 in 10 minutes.",
+      "before_state": "Visible daylight under the front door, cold floor, blanket stuffed against the gap",
+      "after_state": "Snug door seal and neat draft stopper, blanket gone and entryway looking finished",
+      "buyer_intent_keywords": [
+        "door draft stopper",
+        "weather stripping for doors",
+        "how to stop drafts under door",
+        "window insulation kit"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 6,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 31,
+      "why_now": "HGTV is pinning winter weatherproofing projects and it is the start of winter; the 'nws' search spike hints at weather interest but does not show demand for this product."
+    },
+    {
+      "rank": 5,
+      "product_category": "bathroom refresh",
+      "specific_product": "Dark green peel-and-stick wallpaper with matte black accessory set",
+      "brand": "Amazon generic",
+      "target_price": "$60",
+      "transformation_hook": "Builder-beige bathroom to moody green for $60. Renter friendly.",
+      "before_state": "Small bare beige bathroom with cluttered counter and mismatched accessories",
+      "after_state": "Deep green accent wall, matching black dispenser and tray, clear counter and a warm boutique-hotel feel",
+      "buyer_intent_keywords": [
+        "green peel and stick wallpaper",
+        "renter friendly bathroom makeover",
+        "matte black bathroom accessories set",
+        "small bathroom decor"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 9,
+        "intent": 6
+      },
+      "composite_score": 31,
+      "why_now": "Apartment Therapy is featuring a moody small-bathroom makeover and green paint, an early aesthetic signal with weaker proof of immediate buying."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
