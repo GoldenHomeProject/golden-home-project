@@ -230,7 +230,7 @@ def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
                 ok, note = product_pin_ai(item["name"], item["category"], photo, size=(768, 1344),
                                           allow_dev=False, asin=item["asin"])
                 print(f"  [pick] {item['asin']} photo: {note}")
-                if not ok:
+                if not ok or "no listing photo" in note:   # unchecked = could be the wrong product
                     photo.unlink(missing_ok=True)
                     failed.add(item["asin"])
                     continue
