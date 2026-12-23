@@ -8090,3 +8090,16 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
 - Gmail newer_than:3d: only Amazon Associates promo newsletter ("last-minute gift guide") plus outbound internal mail (non-GHP, not touched). No commission changes, invitations, or on-niche inbound brand emails. Nothing to reply to.
 - Amazon Associates (goldenhomep0a-20): still 0/3 qualifying sales, closure ~2027-03-18. Impact/CJ/Awin portals not accessible from this environment.
 - NEXT ACTIONS (Ian): (1) CJ AliExpress reactivation: one AliExpress link in a script before Dec 30 (8 days). (2) Rewarx (Awin 129153, 50%) and Promeed (Awin 100833) portal accepts. (3) Best Choice 15% 1-click accept on Impact. (4) Drive /dp/ links via Pinterest/IG for Associates. Cold outreach remains paused.
+
+### 2026-12-23 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): 2 threads (Pinterest "Your 2026 on Pinterest" recap: Pins seen 37.1K times in 2026; Amazon last-minute gift guide newsletter). No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (web, standard; no verified competitor uploads; view-count claims from listicle sites unverified): post-holiday "home reset" and Sunday-reset formats dominate; pros push small repeatable tidy-ups over matching-bin aesthetics. Takedown + fridge/pantry reset fits the window (Dec 26 - Jan).
+- **Content ideas (transformation, second person, no numbers in hook, price bands):**
+  1. "The tree comes down and the ornaments go into a tangled heap" → lidded ornament/decor storage reveal, under $40.
+  2. "The pantry that swallowed every holiday baking leftover" → pantry canister + shelf riser reset, under $40.
+  3. "The couch that hosted every guest and kept every hair" → waterproof pet-hair couch cover reveal, under $50.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Lidded holiday ornament/decor storage box with dividers, under $40.
+  2. Airtight pantry canisters / clear stackable bins, under $40.
+  3. Pet-hair-resistant waterproof couch cover, under $50.
+- Note: Trend Scout hooks with "$35 ended our..." use prices/first-person; Content Engine must rewrite to second person, price bands. Associates 0/3 sales, closure ~2027-03-18.
