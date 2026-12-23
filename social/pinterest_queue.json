@@ -13001,7 +13001,9 @@
     "recharted": false,
     "variant": "A",
     "layout": "poster",
-    "ai_image": true
+    "ai_image": true,
+    "blocked": true,
+    "blocked_reason": "stale_2026-12-23: 15d old; made 15d ago (limit 14)"
   },
   {
     "id": "pin-2026-12-08-B0CPLVLFK2",
