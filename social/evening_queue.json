@@ -329,7 +329,7 @@
   "status": "rendered"
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-23",
   "slot": "noon",
   "asin": "B07PCQKTCN",
   "ref": "B07PCQKTCNv",
@@ -353,7 +353,7 @@
  },
  {
   "date": "2026-12-24",
-  "slot": "evening",
+  "slot": "held",
   "asin": "B08CRPWQHB",
   "ref": "B08CRPWQHBv",
   "gain": "Mildew Resistant",
@@ -372,10 +372,11 @@
    "source": "campaign",
    "listing": "BigFoot Clear Shower Curtain Liner 72x72, Odorless, Mildew Resistant"
   },
-  "status": "rendered"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-24 evening"
  },
  {
-  "date": "2026-12-25",
+  "date": "2026-12-24",
   "slot": "noon",
   "asin": "B0DF472VMZ",
   "ref": "B0DF472VMZv",
@@ -399,7 +400,7 @@
  },
  {
   "date": "2026-12-25",
-  "slot": "evening",
+  "slot": "held",
   "asin": "B0H4WB5B3G",
   "ref": "B0H4WB5B3Gv",
   "gain": "Triple Wall Insulation",
@@ -418,11 +419,12 @@
    "source": "top",
    "listing": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip "
   },
-  "status": "rendered"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-25 evening"
  },
  {
   "date": "2026-12-23",
-  "slot": "noon",
+  "slot": "held",
   "asin": "B0B7JGC67R",
   "ref": "B0B7JGC67Rv",
   "gain": "Collapsible Design",
@@ -441,7 +443,8 @@
    "source": "campaign",
    "listing": "Lifewit 80L Large Laundry Baskets, Collapsible Laundry Hampers, 2 Pack"
   },
-  "status": "rendered"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-23 noon"
  },
  {
   "date": "2026-12-26",
@@ -468,7 +471,7 @@
  },
  {
   "date": "2026-12-26",
-  "slot": "evening",
+  "slot": "held",
   "asin": "B09BDGQYW5",
   "ref": "B09BDGQYW5v",
   "gain": "Spill-Free Lid",
@@ -487,6 +490,7 @@
    "source": "top",
    "listing": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch"
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-26 evening"
  }
 ]

@@ -1159,13 +1159,21 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
 
 def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[bool, str]:
     """With the listing photo (ref), the render must also MATCH the real product: same kind
-    of item, shape, proportions, key parts and colour (match 7+/10). Without one, the old
-    title-description check only."""
+    of item, shape, proportions, key parts and colour (match 8+/10). Without one, the old
+    title-description check only.
+
+    7+ until 2026-12-23: penguin-shaped hand warmers scored 8 and a bottle with an invented side
+    handle scored 9 ("no handle on real one"). Listing the differences first fixes that."""
     cmp = (f"Then read the image file {ref}: the REAL product's listing photo. A shopper "
-           "who sees the first image and clicks through must get what they saw. "
+           "who sees the first image and clicks through must get what they saw. Compare part by "
+           "part: outline, lid, handle, spout, straw, buttons, legs, number of pieces. "
+           "\"differs\": every part the FIRST image adds, drops or shapes differently from the real "
+           "product, [] if none (ignore background, props, angle, lighting, logos, packaging, and a "
+           "lid or door simply being open); "
            "\"match\": 1-10 how closely the product in the FIRST image matches the real one "
            "(same type of item, shape, proportions, size cues, key parts, colour; ignore "
-           "background, lighting, branding and packaging); " if ref else "")
+           "background, lighting, branding and packaging). A main part that is added, missing or a "
+           "clearly different shape means match 5 or lower; " if ref else "")
     j = _claude_text(
         f"Read the image file {out_path}. It should be a product photo of: {desc}\n{cmp}"
         "Reply with ONLY JSON: {\"product\": true/false - that product is clearly the main "
@@ -1174,7 +1182,7 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
         "burning wick under a candle warmer, an item that would fall or spill); \"text\": true/false - any letters, logos, labels or numbers, "
         "including garbled digits on a screen; \"score\": 1-10 "
         "how real, appealing and click-worthy it looks; "
-        + ("\"match\": 1-10; " if ref else "") + "\"note\": \"<10 words>\"}", tools=True)
+        + ("\"differs\": [\"...\"]; \"match\": 1-10; " if ref else "") + "\"note\": \"<10 words>\"}", tools=True)
     m = re.search(r"\{.*\}", j, re.S)
     try:
         v = json.loads(m.group()) if m else None
@@ -1186,8 +1194,8 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
           and int(v.get("score") or 0) >= 8)     # 7 until 2026-12-22: let a garbled display through
     note = f"{v.get('score')}/10 {str(v.get('note'))[:60]}"
     if ref:
-        ok = ok and int(v.get("match") or 0) >= 7
-        note = f"match {v.get('match')}/10, " + note
+        ok = ok and int(v.get("match") or 0) >= 8
+        note = f"match {v.get('match')}/10, differs {str(v.get('differs') or 'none')[:110]}, " + note
     else:
         note = "no listing photo, " + note
     return bool(ok), note
