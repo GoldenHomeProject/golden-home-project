@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-23",
+  "category": "Home D\u00e9cor",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-home-decor-finds.html",
+  "picks": [
+    {
+      "asin": "B0BQR2BQYZ",
+      "name": "upsimples 11x14 Picture Frame",
+      "price": "$6.29",
+      "rating": 4.4,
+      "reviews": 46763,
+      "rank": 1
+    },
+    {
+      "asin": "B0CTJGJL2T",
+      "name": "GODONLIF Candle Warmer Lamp with Timer",
+      "price": "$18.99",
+      "rating": 4.6,
+      "reviews": 13297,
+      "rank": 2
+    },
+    {
+      "asin": "B0BFC7WQ6R",
+      "name": "Amazon Echo Spot",
+      "price": "$44.99",
+      "rating": 4.5,
+      "reviews": 48372,
+      "rank": 3
+    },
+    {
+      "asin": "B0F3DQSZKT",
+      "name": "Yankee Candle MidSummer's Night Scented Candle",
+      "price": "$19.97",
+      "rating": 4.6,
+      "reviews": 2573,
+      "rank": 5
+    },
+    {
+      "asin": "B0CFGYFCYL",
+      "name": "OLANLY Bathroom Rugs 30x20",
+      "price": "$8.99",
+      "rating": 4.4,
+      "reviews": 58028,
+      "rank": 10
+    },
+    {
+      "asin": "B09F2J4SX1",
+      "name": "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light",
+      "price": "$29.99",
+      "rating": 4.3,
+      "reviews": 22240,
+      "rank": 11
+    }
+  ]
+}
