@@ -13702,5 +13702,29 @@
       "affiliate_url": null
     },
     "hook": "Your toddler's cup leaks in the diaper bag again."
+  },
+  {
+    "name": "reel_2026-12-23_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-23-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying two bottles for two kinds of thirst.\n\nSome days you want a quick, careful sip at your desk. Other days you just want to gulp it fast after a workout. So people end up with a straw bottle in one bag and a chug bottle in another.\n\nThis one has a push-button spout that switches between a sip side and a swig side, and it locks so it won't leak in your bag. It's stainless steel, 32 ounces, and sits around 4.6 stars from close to 152,000 reviews.\n\nOne bottle covers the desk sip and the post-workout gulp instead of two, and it stays under $40.\n\nComment LOST and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala FreeSip Stainless Steel Water Bottle 32 oz Lost Signal | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-B",
+      "dm_keyword": "LOST",
+      "amazon_asin": "B0FFTP9BNY",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0FFTP9BNY?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying two bottles for two kinds of thirst."
   }
 ]

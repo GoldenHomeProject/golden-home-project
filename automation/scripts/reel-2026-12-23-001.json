@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-23T12:56:53.051084Z",
+  "date": "2026-12-23",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop buying two bottles for two kinds of thirst.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand hovering between two different water bottles on a kitchen counter, unsure which to grab, morning light",
+      "on_screen_text": "Two bottles, one problem",
+      "voiceover": "Stop buying two bottles for two kinds of thirst."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of someone taking a small careful sip from a straw-style bottle while typing at a desk",
+      "on_screen_text": "Desk sips vs gym gulps",
+      "voiceover": "Some days you want a slow sip at your desk, other days you just want to gulp it fast after a workout, so you end up owning one bottle for each."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A hand pressing a push-button spout on a stainless steel water bottle, switching the top open",
+      "on_screen_text": "One push-button, two spouts",
+      "voiceover": "This one has a push-button spout that switches between a sip side and a swig side, and locks shut so it won't leak in your bag."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A person glancing at their phone while holding the water bottle at a kitchen counter, natural light",
+      "on_screen_text": "4.6 stars, nearly 152,000 reviews",
+      "voiceover": "It's stainless steel, 32 ounces, and sits around 4.6 stars from close to 152,000 reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Someone tossing the water bottle into a gym bag next to sneakers, ready to head out",
+      "on_screen_text": "Comment LOST for the link",
+      "voiceover": "One bottle for the desk and the gym, under $40. Comment LOST and I'll send the link."
+    }
+  ],
+  "caption": "Stop buying two bottles for two kinds of thirst.\n\nSome days you want a quick, careful sip at your desk. Other days you just want to gulp it fast after a workout. So people end up with a straw bottle in one bag and a chug bottle in another.\n\nThis one has a push-button spout that switches between a sip side and a swig side, and it locks so it won't leak in your bag. It's stainless steel, 32 ounces, and sits around 4.6 stars from close to 152,000 reviews.\n\nOne bottle covers the desk sip and the post-workout gulp instead of two, and it stays under $40.\n\nComment LOST and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one has a push-button spout that switches between a sip side and a swig side, and it locks so it won't leak in your bag. It's stainless steel, 32 ounces, and sits around 4.6 stars from close to 1",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Stainless Steel Water Bottle 32 oz Lost Signal | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-B",
+    "dm_keyword": "LOST",
+    "amazon_asin": "B0FFTP9BNY",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0FFTP9BNY?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
