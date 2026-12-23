@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:15",
+ "updated": "2026-12-23T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 24,
+   "reels": 26,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1124,6 +1124,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhPJeF-yAyp/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-22",
+   "variant": "v2",
+   "title": "Why Wash Your Board Mid-Prep? Just Flip It",
+   "ig_media": "18228951721353479",
+   "youtube": "1pmjH1GijM0",
+   "length_s": 11.9,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhRD41IIS0K/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-22",
+   "variant": "v2",
+   "title": "Why Does Your Bath Mat Keep Sliding?",
+   "ig_media": "18123400178106269",
+   "youtube": "hCtUoEAWqbU",
+   "length_s": 10.7,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhRqf8OM2u_/",
    "plays": null,
    "saves": null,
    "shares": null,
