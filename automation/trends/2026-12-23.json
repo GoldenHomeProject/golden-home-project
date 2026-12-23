@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-23T11:58:55.729996Z",
+  "date": "2026-12-23",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "holiday decor storage",
+      "specific_product": "Zippered ornament storage box with dividers, plus wreath storage bag",
+      "brand": "Amazon generic",
+      "target_price": "$35",
+      "transformation_hook": "$35 ended our tangled, crushed-ornament mess before next December",
+      "before_state": "Loose ornaments in torn cardboard boxes, a crushed wreath and knotted lights piled in a closet",
+      "after_state": "Ornaments in divided compartments, wreath zipped in its bag, labeled containers stacked on one shelf",
+      "buyer_intent_keywords": [
+        "ornament storage box with dividers",
+        "christmas decoration storage",
+        "wreath storage bag",
+        "christmas light storage reel"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 35,
+      "why_now": "Take-down season starts within days, making this a seasonal inference from the holiday-decor pins; the supplied signals had no Amazon Movers & Shakers or Reddit data to confirm demand, and prices here are unverified estimates."
+    },
+    {
+      "rank": 2,
+      "product_category": "closet and pantry organizers",
+      "specific_product": "Stackable clear bins with labels",
+      "brand": "Amazon generic",
+      "target_price": "$40",
+      "transformation_hook": "$40 turned our chaotic pantry into a New Year reset",
+      "before_state": "Half-open bags, duplicate snacks and items lost at the back of crowded shelves",
+      "after_state": "Grouped, labeled clear bins with everything visible and within reach",
+      "buyer_intent_keywords": [
+        "clear pantry organizer bins",
+        "stackable storage bins with labels",
+        "pantry organization set",
+        "closet shelf organizer"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 34,
+      "why_now": "New Year organizing resolutions are about to begin, and Apartment Therapy is already using 2027 resolution framing."
+    },
+    {
+      "rank": 3,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "$47 hid the pet hair and holiday spills on our tired couch",
+      "before_state": "Stained, fur-covered sofa with sagging throws after holiday hosting",
+      "after_state": "Smooth, fitted, solid-color sofa with two pillows and a folded throw",
+      "buyer_intent_keywords": [
+        "waterproof couch cover for dogs",
+        "stretch sofa slipcover",
+        "pet proof couch cover",
+        "couch cover for stains"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 10,
+        "affiliate": 8,
+        "intent": 8
+      },
+      "composite_score": 32,
+      "why_now": "Holiday guests and spills make the problem timely, and this carries the highest commission on your list (24-30%), though the product itself is largely evergreen."
+    },
+    {
+      "rank": 4,
+      "product_category": "under-sink organizers",
+      "specific_product": "2-tier pull-out under-sink organizer",
+      "brand": "Amazon generic",
+      "target_price": "$28",
+      "transformation_hook": "$28 fixed the worst cabinet in our bathroom",
+      "before_state": "Toppled bottles, tangled cords and leaky products jammed around the drain pipe",
+      "after_state": "Two sliding tiers with products upright, sorted and easy to grab",
+      "buyer_intent_keywords": [
+        "under sink organizer",
+        "pull out cabinet organizer",
+        "bathroom cabinet storage",
+        "2 tier sliding organizer"
+      ],
+      "scores": {
+        "trend": 5,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 31,
+      "why_now": "It is an evergreen product with a strong visual payoff that fits the coming January declutter period."
+    },
+    {
+      "rank": 5,
+      "product_category": "weatherproofing",
+      "specific_product": "Door draft stopper and weatherstripping kit",
+      "brand": "Amazon generic",
+      "target_price": "$18",
+      "transformation_hook": "$18 sealed the freezing gap under our front door",
+      "before_state": "Visible daylight under the door and cold air reaching the entryway",
+      "after_state": "Gap fully sealed, with a tidy, cozy entryway",
+      "buyer_intent_keywords": [
+        "door draft stopper",
+        "weather stripping for doors",
+        "under door seal",
+        "how to stop cold air from door"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 6,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 31,
+      "why_now": "HGTV is pinning winter weatherproofing projects just as cold-weather drafts become a pressing problem."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
