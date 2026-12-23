@@ -9287,6 +9287,152 @@
         ],
         "reel_format": "versus"
       }
+    ],
+    "ALPHA": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop cutting into your steak to check if it's done.",
+        "beat1": "Cutting into meat to check doneness lets the juices run out before you even plate it. Guessing by time on the grill or color on the outside leaves you with dry edges or a raw center more often than not.",
+        "turn": "A digital meat thermometer gives an internal-temperature reading in one to two seconds on a bright display, so there's no more guessing by time or color. It's rated 4.8 stars from about 94,000 reviews.",
+        "result": "That means fewer overcooked edges and raw centers at the table, for a price under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands slicing into a grilled steak on a wooden cutting board, juices pooling out onto the board",
+            "on_screen_text": "Stop cutting to check doneness",
+            "voiceover": "Stop cutting into your steak to see if it's done.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a cutting board with sliced meat and a visible puddle of juice spreading across the wood",
+            "on_screen_text": "Cut meat loses its juices",
+            "voiceover": "Every slice lets juice escape, and guessing by time or color just means overcooked edges or a raw center.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand holding a thermometer probe near thick-cut meat on a backyard grill, flames visible in the background",
+            "on_screen_text": "Check temp, not time",
+            "voiceover": "The only way to really know is checking the internal temperature, not the clock and not the color.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a digital thermometer probe inserted into a steak on the grill, lit display showing a readout in someone's hand",
+            "on_screen_text": "Reads in one to two seconds",
+            "voiceover": "This digital meat thermometer gives a reading in one to two seconds on a bright display, rated 4.8 stars by around ninety-four thousand reviewers.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Family gathered around an outdoor table passing a plate of grilled meat, evening backyard setting",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "ELECTRIC": [
+      {
+        "hook_category": "scene",
+        "hook": "Your desk lunch goes cold before you even sit down.",
+        "beat1": "Mornings are rushed, so lunch gets packed and forgotten in a bag for hours. By the time midday hits, it's sitting at room temperature or colder. The office microwave doesn't help much either, since it's usually shared, dirty, or has a line.",
+        "turn": "This Crock-Pot Electric Lunch Box plugs in and warms a personal 20-ounce portion right at your desk, with a spill-free lid so it travels without a mess. It's rated 4.6 stars across over 14,000 reviews.",
+        "result": "You get a warm lunch without waiting on a shared microwave, in a soft-touch blush pink case, for under $35.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands packing a lunch container into a bag on a kitchen counter in the morning light",
+            "on_screen_text": "POV: lunch goes cold again",
+            "voiceover": "You pack lunch in the morning, and by noon it's cold."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Office break room with a small crowd waiting near a shared microwave, someone checking their watch",
+            "on_screen_text": "The office microwave always has a line",
+            "voiceover": "By the time you reach the microwave, your break's half over."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up on a desk of a blush pink electric lunch box plugged into an outlet, hand lifting the spill-free lid",
+            "on_screen_text": "Plugs in right at your desk",
+            "voiceover": "This one plugs in at your desk and warms a personal twenty-ounce portion with a spill-free lid."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Person at a desk eating warm food straight from the open blush pink soft-touch lunch box",
+            "on_screen_text": "Soft-touch, blush pink, no microwave line",
+            "voiceover": "No waiting, no shared microwave, just a warm lunch wherever your desk is."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Person smiling and closing the lid of the blush pink electric lunch box on their desk setup",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your lunch always goes cold, comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "INNQOO": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop lighting candles with a match every single night.",
+        "beat1": "Every time a candle is lit with an open flame, the wax near the edges never fully melts, leaving a ring of wasted wax and a blackened rim by the time it's gone. An open flame also means never walking away from the room while it burns.",
+        "turn": "This candle warmer lamp sits above the jar and melts the wax with a dimmable bulb and a built-in timer, so there's no flame at all. It sits around 4.6 stars across roughly 8,000 reviews from people using it on nightstands and shelves.",
+        "result": "That means the whole candle melts evenly instead of just the center, and it can run without an open flame nearby, all for under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand holding a lit match near a jar candle on a nightstand, warm evening light, about to light it",
+            "on_screen_text": "Stop lighting it with a match",
+            "voiceover": "Stop lighting candles with a match every single night."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A half-burned jar candle with wax pooled unevenly near the edges and a blackened rim, sitting on a bathroom shelf",
+            "on_screen_text": "Edges never fully melt",
+            "voiceover": "The wax near the edges never fully melts, so you're left with a wasted ring and a blackened rim, plus a flame you can't just walk away from."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a candle warmer lamp with a jar candle underneath, the bulb glowing warm and the wax melting evenly, a dimmer switch visible on the base",
+            "on_screen_text": "No flame, just a warm bulb",
+            "voiceover": "This candle warmer lamp sits above the jar and melts the wax with a dimmable bulb and a timer, so there's no flame at all."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A cozy nightstand scene with the candle warmer lamp glowing softly beside a book and a dimly lit bedroom at dusk",
+            "on_screen_text": "Rated well by thousands of homes",
+            "voiceover": "It's sitting around 4.6 stars from about eight thousand reviews, mostly people using it right on a nightstand or shelf."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand turning the dimmer dial down low on the candle warmer lamp, soft glow filling a quiet room at night",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "The whole candle melts evenly instead of just the center, no open flame to watch, and it's under twenty-five dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
     ]
   },
   "hashtag_pools": {

@@ -2775,6 +2775,51 @@
       "source": "chart",
       "keyword": "NINTENDO",
       "promoted_at": "2026-12-22T13:22:10Z"
+    },
+    {
+      "asin": "B00S93EQUK",
+      "product_name": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright B",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$14.97",
+      "verified_stars": "4.8",
+      "verified_reviews": 94234,
+      "source": "chart",
+      "keyword": "ALPHA",
+      "promoted_at": "2026-12-23T13:21:13Z"
+    },
+    {
+      "asin": "B09BDGQYW5",
+      "product_name": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch",
+      "categories": [
+        "home",
+        "Top Kitchen"
+      ],
+      "status": "live",
+      "verified_price": "$29.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 14248,
+      "source": "chart",
+      "keyword": "ELECTRIC",
+      "promoted_at": "2026-12-23T13:22:19Z"
+    },
+    {
+      "asin": "B0DZFGTCLR",
+      "product_name": "Innqoo Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Heigh",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$18.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 8068,
+      "source": "chart",
+      "keyword": "INNQOO",
+      "promoted_at": "2026-12-23T13:23:00Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -4576,22 +4621,6 @@
       "discovery_source": "harvest_catalogue"
     },
     {
-      "asin": "B00S93EQUK",
-      "product_name": "Alpha Grillers Instant Read Meat Thermometer Digital, Cooking, Food, Grill | 1-2 Second Ultra-Fast Response Time, Bright",
-      "categories": [
-        "kitchen",
-        "Kitchen Storage"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00S93EQUK?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-08-26",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$12.31",
-      "verified_stars": "4.8",
-      "verified_reviews": 91526,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
       "asin": "B0GSH7JDR8",
       "product_name": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Out of the Blue",
       "categories": [
@@ -5367,22 +5396,6 @@
       "verified_price": "$11.98",
       "verified_stars": "4.5",
       "verified_reviews": 26211,
-      "discovery_source": "harvest_catalogue"
-    },
-    {
-      "asin": "B0DZFGTCLR",
-      "product_name": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjus",
-      "categories": [
-        "home",
-        "Home D\u00e9cor"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DZFGTCLR?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-09-04",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$19.99",
-      "verified_stars": "4.5",
-      "verified_reviews": 5354,
       "discovery_source": "harvest_catalogue"
     },
     {
@@ -10561,22 +10574,6 @@
       "verified_stars": "4.8",
       "verified_reviews": 2018,
       "discovery_source": "back_to_college_2026"
-    },
-    {
-      "asin": "B09BDGQYW5",
-      "product_name": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch",
-      "categories": [
-        "kitchen",
-        "Kitchen"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09BDGQYW5?tag=goldenhomep0a-20",
-      "status": "live",
-      "verified_at": "2026-12-10",
-      "verified_method": "best_seller_grid",
-      "verified_price": "$33.07",
-      "verified_stars": "4.6",
-      "verified_reviews": 14147,
-      "discovery_source": "harvest_catalogue"
     },
     {
       "asin": "B0915BF3GJ",
