@@ -1015,7 +1015,7 @@ def _claude_text(prompt: str, tools: bool = False, timeout: int = 150) -> str:
     except Exception:
         pass
     import subprocess as _sp
-    cmd = ["claude", "-p", "--max-turns", "3"] + (["--allowedTools", "Read"] if tools else [])
+    cmd = ["claude", "-p", "--max-turns", "5"] + (["--allowedTools", "Read"] if tools else [])
     try:
         return _sp.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout).stdout
     except Exception as e:  # noqa: BLE001
@@ -1198,7 +1198,29 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
         note = f"match {v.get('match')}/10, differs {str(v.get('differs') or 'none')[:110]}, " + note
     else:
         note = "no listing photo, " + note
+    if ok and ref:      # second, blind look: the first pass knows the description and is lenient
+        ok, why = _same_product(out_path, ref)
+        note += f"; second look {'same' if ok else 'DIFFERENT'}: {why}"
     return bool(ok), note
+
+
+def _same_product(render: Path, ref: Path) -> tuple[bool, str]:
+    """Would a shopper believe both photos show the same model? No description, no scores."""
+    out = _claude_text(
+        f"Read these two image files: {render} and {ref}. Ignore background, props, camera angle, logos, "
+        "printed text and packaging. First describe the silhouette and front details of the main "
+        "product in each, separately. Then decide: would a careful shopper believe they are the SAME "
+        "model, or a different design of the same kind of thing? Different body shape (flat vs "
+        "round, tapered vs straight), face-like or animal-like styling in only one, a different lid, or an "
+        "extra or missing handle, spout or straw all mean different. If the second photo shows only the box, "
+        "judge by the product pictured on it. Reply ONLY JSON: {\"first\": \"...\", \"second\": \"...\", "
+        "\"same\": true/false, \"why\": \"<12 words>\"}", tools=True)
+    m = re.search(r"\{.*\}", out, re.S)
+    try:
+        v = json.loads(m.group()) if m else {}
+    except ValueError:
+        v = {}
+    return v.get("same") is True, str(v.get("why") or "unchecked")[:90]
 
 
 def _judge_scene(path: Path) -> tuple[bool, str]:

@@ -448,7 +448,7 @@
  },
  {
   "date": "2026-12-26",
-  "slot": "noon",
+  "slot": "held",
   "asin": "B0CFGYFCYL",
   "ref": "B0CFGYFCYLv",
   "gain": "Extra Soft Absorbent",
@@ -467,7 +467,8 @@
    "source": "campaign",
    "listing": "OLANLY Chenille Bathroom Rug 30x20, Extra Soft Absorbent Bath Mat"
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-26 noon"
  },
  {
   "date": "2026-12-26",

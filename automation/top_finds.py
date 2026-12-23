@@ -55,21 +55,28 @@ def candidates(queue: list[dict]) -> list[dict]:
 def photo_for(it: dict, out: Path) -> bool:
     """Square product photo: reuse the video photo, else render one."""
     from PIL import Image
+    import pinterest_pipeline as pp
     if out.exists() and time.time() - out.stat().st_mtime < 14 * 86400:
         return True                       # passed the judge for a recent grid
     sq, tall = REFS / f"{it['asin']}.jpg", REFS / f"{it['asin']}v.jpg"
-    if tall.exists():                     # product sits in the lower half of the tall frame
-        im = Image.open(tall).convert("RGB")
-        im.crop((0, im.height - im.width, im.width, im.height)).save(out, "JPEG", quality=94)
-        return True
-    if sq.exists():
-        Image.open(sq).convert("RGB").save(out, "JPEG", quality=94)
-        return True
+    src = tall if tall.exists() else sq if sq.exists() else None
+    if src:                               # older ones passed a looser check: look again
+        im = Image.open(src).convert("RGB")
+        if src == tall:                   # product sits in the lower half of the tall frame
+            im = im.crop((0, im.height - im.width, im.width, im.height))
+        im.save(out, "JPEG", quality=94)
+        ref = pp._fetch_listing_photo(it["asin"])
+        good, note = pp._judge_product(out, it["name"], ref) if ref else (False, "no listing photo")
+        if ref:
+            ref.unlink(missing_ok=True)
+        print(f"    [top] {it['asin']} existing photo {'OK' if good else 'reject'} {note[:160]}")
+        if good:
+            return True
+        out.unlink(missing_ok=True)
     import reel_producer as rp
     if rp.cf_left() < MIN_LEFT:
         print(f"    [top] image allowance low ({rp.cf_left()} left), no new render")
         return False
-    import pinterest_pipeline as pp
     good, note = pp.product_pin_ai(it["name"], it.get("category", ""), out, size=(896, 896),
                                    allow_dev=False, asin=it["asin"])
     print(f"    [top] {it['asin']} {'OK' if good else 'reject'} {note[:110]}")
