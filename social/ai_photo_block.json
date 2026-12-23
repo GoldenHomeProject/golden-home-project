@@ -1,0 +1,11 @@
+{
+ "note": "Products the image model keeps drawing wrong (seen by eye). product_pin_ai refuses them: no AI photo, so no pin or video.",
+ "asins": {
+  "B0CG65PYBV": "drawn as a bird or an egg every time; real ones are flat ovals",
+  "B0D3ZBFMW6": "drawn as a thin pen; real one is a thick wand",
+  "B0CTJGJL2T": "drawn with a lit flame under a warmer",
+  "B0DF472VMZ": "drawn as a paper coffee cup",
+  "B0H4WB5B3G": "drawn as a pitcher",
+  "B0FFTP9BNY": "drawn with a side handle it does not have"
+ }
+}

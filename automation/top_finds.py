@@ -43,12 +43,13 @@ RETAG = ('<script>(function(){var s=new URLSearchParams(location.search).get("sr
 def candidates(queue: list[dict]) -> list[dict]:
     import product_value as pv
     from pinterest_pipeline import _blocked_product
+    block = json.loads((SOCIAL / "ai_photo_block.json").read_text())["asins"]
     cut = (datetime.now(timezone.utc) - timedelta(days=REPEAT_DAYS)).isoformat()
     used = {a for p in queue if p.get("format") == "collage" and str(p.get("queued_at", "")) >= cut
             for a in p.get("asins", [])}
     items = json.loads((SOCIAL / "chart_now.json").read_text())["items"]
     ok = [i for i in items if i["asin"] not in used and 0 < pv._num(i.get("price")) <= MAX_PRICE
-          and not pv.RESTOCK.search(i["name"]) and not _blocked_product(i["name"])]
+          and not pv.RESTOCK.search(i["name"]) and not _blocked_product(i["name"]) and i["asin"] not in block]
     return pv.ranked(ok)
 
 

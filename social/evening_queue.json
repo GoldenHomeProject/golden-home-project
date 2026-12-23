@@ -377,7 +377,7 @@
  },
  {
   "date": "2026-12-24",
-  "slot": "noon",
+  "slot": "held",
   "asin": "B0DF472VMZ",
   "ref": "B0DF472VMZv",
   "gain": "Leakproof Slider Lid",
@@ -396,7 +396,8 @@
    "source": "top",
    "listing": "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holde"
   },
-  "status": "rendered"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-24 noon"
  },
  {
   "date": "2026-12-25",
@@ -519,7 +520,7 @@
  },
  {
   "date": "2026-12-25",
-  "slot": "noon",
+  "slot": "held",
   "asin": "B0CG65PYBV",
   "ref": "B0CG65PYBVv",
   "gain": "Rechargeable Pocket Heater",
@@ -538,11 +539,12 @@
    "source": "top",
    "listing": "Hand Warmers Rechargeable 2 Pack, Smart Chips Electric Hand Warmers, 20Hrs Long Safe Heat, Portable Pocket Heater, Gifts"
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-25 noon"
  },
  {
   "date": "2026-12-25",
-  "slot": "evening",
+  "slot": "held",
   "asin": "B0D3ZBFMW6",
   "ref": "B0D3ZBFMW6v",
   "gain": "Powerful Handheld Vacuum",
@@ -561,11 +563,12 @@
    "source": "top",
    "listing": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusable Vacuum Bags) Powerful Handheld Vacuum "
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-25 evening"
  },
  {
   "date": "2026-12-26",
-  "slot": "noon",
+  "slot": "held",
   "asin": "B0CTJGJL2T",
   "ref": "B0CTJGJL2Tv",
   "gain": "24-Hour Cycle Timer",
@@ -584,11 +587,12 @@
    "source": "top",
    "listing": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer w"
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-23",
+  "was": "2026-12-26 noon"
  },
  {
-  "date": "2026-12-26",
-  "slot": "evening",
+  "date": "2026-12-24",
+  "slot": "noon",
   "asin": "B01LR5S6HK",
   "ref": "B01LR5S6HKv",
   "gain": "Neoprene Coated Grip",

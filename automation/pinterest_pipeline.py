@@ -1068,6 +1068,9 @@ def _fetch_listing_photo(asin: str) -> Path | None:
 def product_pin_ai(name: str, board: str, out_path: Path,
                    size: tuple[int, int] = (1280, 1280),
                    allow_dev: bool = True, asin: str = "") -> tuple[bool, str]:
+    # Seen by eye to come out as the wrong object, and able to fool the judge (2026-12-23).
+    if asin and asin in (load_json(SOCIAL / "ai_photo_block.json", {}) or {}).get("asins", {}):
+        return False, "on ai_photo_block.json (the model draws it wrong)"
     ref = _fetch_listing_photo(asin)
     try:
         return _product_pin_ai(name, board, out_path, size, allow_dev, ref)
