@@ -13566,22 +13566,6 @@
     "image_url": "https://goldenhomeproject.com/social/reels/reel-2026-12-21-003.mp4"
   },
   {
-    "id": "carousel-2026-12-21-B0FY6Y9WZT",
-    "media_type": "CAROUSEL_ALBUM",
-    "image_urls": [
-      "https://goldenhomeproject.com/social/carousels/2026-12-21-B0FY6Y9WZT/slide-1.png",
-      "https://goldenhomeproject.com/social/carousels/2026-12-21-B0FY6Y9WZT/slide-2.png",
-      "https://goldenhomeproject.com/social/carousels/2026-12-21-B0FY6Y9WZT/slide-3.png",
-      "https://goldenhomeproject.com/social/carousels/2026-12-21-B0FY6Y9WZT/slide-4.png",
-      "https://goldenhomeproject.com/social/carousels/2026-12-21-B0FY6Y9WZT/slide-5.png"
-    ],
-    "caption": "The controller drawer that never closes right? Let's fix that.\n\nSave this for later, because the clutter around your TV is usually a system problem, not a space problem. One home for controllers, one zone for gear, and one controller that works across PS5, PC, Mac and mobile.\n\nComment PLAYSTATION or DM me PLAYSTATION for the link to the DualSense Wireless Controller in Midnight Black. \ud83c\udfae\n\n#homeorganization #organizedhome #entertainmentcenter #declutter #homeorganizing",
-    "asin": "B0FY6Y9WZT",
-    "keyword": "PLAYSTATION",
-    "queued_at": "2026-12-21T16:29:07.680401Z",
-    "source": "carousel_generator"
-  },
-  {
     "name": "reel_repurpose_2026-12-21_901",
     "status": "superseded_2026-12-22_old_style",
     "script_path": "automation/scripts/reel-2026-12-21-901.json",
