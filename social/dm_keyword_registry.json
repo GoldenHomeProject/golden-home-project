@@ -11906,6 +11906,22 @@
       "verified_stars": "4.6",
       "verified_reviews": 4457,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B06ZY67P16",
+      "product_name": "Franklin Sports NFL Buffalo Bills Collapsible Storage Bin | Fits Cube Organizers, Chrome Carry Handle, Folds Flat For Ea",
+      "categories": [
+        "home",
+        "Home Storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B06ZY67P16?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-23",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$19.99",
+      "verified_stars": "4.8",
+      "verified_reviews": 8849,
+      "discovery_source": "harvest_catalogue"
     }
   ]
 }
