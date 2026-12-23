@@ -8103,3 +8103,8 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
   2. Airtight pantry canisters / clear stackable bins, under $40.
   3. Pet-hair-resistant waterproof couch cover, under $50.
 - Note: Trend Scout hooks with "$35 ended our..." use prices/first-person; Content Engine must rewrite to second person, price bands. Associates 0/3 sales, closure ~2027-03-18.
+
+## December 2026 Affiliate Updates — Dec 23 (Affiliate Optimizer 10am ET)
+- Gmail in:inbox newer_than:2d: Pinterest 2026 recap (37.1K Pin impressions) and Amazon last-minute gift guide newsletter. No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. Brands joined: none.
+- NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (7 days): one AliExpress CJ link in a script. (2) Rewarx (Awin 129153, 50%) and Promeed (Awin 100833, 12% silk pillowcase) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic, tag goldenhomep0a-20. Cold outreach remains PAUSED.
+- High-AOV scan unchanged: air purifiers, robot vacuums, linen bedding, desk accessories, kitchen appliances.
