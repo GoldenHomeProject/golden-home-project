@@ -19,6 +19,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -54,6 +55,8 @@ def candidates(queue: list[dict]) -> list[dict]:
 def photo_for(it: dict, out: Path) -> bool:
     """Square product photo: reuse the video photo, else render one."""
     from PIL import Image
+    if out.exists() and time.time() - out.stat().st_mtime < 14 * 86400:
+        return True                       # passed the judge for a recent grid
     sq, tall = REFS / f"{it['asin']}.jpg", REFS / f"{it['asin']}v.jpg"
     if tall.exists():                     # product sits in the lower half of the tall frame
         im = Image.open(tall).convert("RGB")
@@ -70,7 +73,10 @@ def photo_for(it: dict, out: Path) -> bool:
     good, note = pp.product_pin_ai(it["name"], it.get("category", ""), out, size=(896, 896),
                                    allow_dev=False, asin=it["asin"])
     print(f"    [top] {it['asin']} {'OK' if good else 'reject'} {note[:110]}")
-    return bool(good) and "no listing photo" not in note
+    good = bool(good) and "no listing photo" not in note
+    if not good:
+        out.unlink(missing_ok=True)       # so a rejected render is never reused
+    return good
 
 
 def pick(cands: list[dict], types: list[str], folder: Path) -> list[dict]:
@@ -157,7 +163,7 @@ def main() -> int:
         print(f"[top] built 0: only {len(picks)} products have a good photo")
         return 0
     band = price_band(str(max(pv._num(p["price"]) for p in picks)))
-    title = f"4 Amazon Best-Sellers {band}"
+    title = f"4 Amazon Bestsellers {band}"
     cells = [{"photo": p["photo"], "type": p["type"], "band": price_band(p["price"])} for p in picks]
     out = folder / f"{slug}.png"
     photo_grid.render(title, cells, out)
@@ -170,7 +176,7 @@ def main() -> int:
     (ROOT / "r" / f"{slug}.html").write_text(doc)
     names = ", ".join(p["type"] for p in picks)
     low = min(float(p["rating"]) for p in picks)
-    desc = f"{names}. Every pick is rated {low:g} stars or higher and on Amazon's best-seller charts."
+    desc = f"{names}. Every pick is rated {low:g} stars or higher and on Amazon's best-seller charts. Shown as styled renders; check the listing for details."
     queue.append({"id": slug, "asin": picks[0]["asin"], "asins": [p["asin"] for p in picks],
                   "board": "Home Organization Finds", "title": f"{title}: {names}"[:100],
                   "description": (desc + " Tap through for all four. " + gf.DISCLOSURE)[:500],
