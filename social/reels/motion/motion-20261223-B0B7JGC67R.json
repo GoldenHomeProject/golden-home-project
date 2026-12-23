@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "No Room For A Hamper?",
+ "items": [
+  {
+   "asin": "B0B7JGC67R",
+   "name": "Lifewit 80L Collapsible Laundry Baskets 2 Pack",
+   "band": "Under $15"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "ltx",
+  "shots": [
+   "push_in",
+   "pull_back"
+  ],
+  "music": "city_sunshine.mp3"
+ },
+ "voiceover": "No Room For A Hamper? These eighty-liter collapsible laundry hampers fold flat when empty, so they tuck away anywhere small spaces allow. Under fifteen dollars for the pair. Link in our profile.",
+ "chart": {
+  "category": "Home",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Lifewit 80L Large Laundry Baskets, Collapsible Laundry Hampers, 2 Pack"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

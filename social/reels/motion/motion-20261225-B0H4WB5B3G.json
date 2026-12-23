@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Water Gone Warm By Noon?",
+ "items": [
+  {
+   "asin": "B0H4WB5B3G",
+   "name": "HydroJug Traveler 40oz Water Bottle",
+   "band": "Under $30"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AndrewNeural",
+  "source": "ltx+action",
+  "shots": [
+   "pull_back",
+   "wan"
+  ],
+  "music": "happy_whistling_ukulele.mp3"
+ },
+ "voiceover": "Water gone warm by noon? The forty-ounce insulated water bottle keeps drinks cold with triple wall insulation. It's an Amazon best-seller, priced under thirty dollars. Link in our profile.",
+ "chart": {
+  "category": "Top Home",
+  "rank": 6,
+  "source": "top",
+  "listing": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip "
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

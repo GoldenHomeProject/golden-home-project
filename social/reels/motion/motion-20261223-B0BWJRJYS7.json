@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Left The Candle Burning?",
+ "items": [
+  {
+   "asin": "B0BWJRJYS7",
+   "name": "Candle Warmer Lamp With Timer",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "ukulele_song.mp3"
+ },
+ "voiceover": "Left the candle warming lamp burning again? This one's got a built-in timer, so it shuts off on its own and keeps things safer. It's under twenty-five dollars. Link in our profile.",
+ "chart": {
+  "category": "Home Decor",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Marycele Candle Warmer Lamp with Timer, Vintage Home Decor"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

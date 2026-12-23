@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Comforter Slipping Out?",
+ "items": [
+  {
+   "asin": "B07PCQKTCN",
+   "name": "Bedsure Queen Duvet Cover",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-BrianNeural",
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "shining_stars.mp3"
+ },
+ "voiceover": "Comforter keeps slipping around at night? This queen duvet cover has a zipper closure that holds it snug, all for under twenty dollars. Link in our profile.",
+ "chart": {
+  "category": "Bedding",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "Bedsure Prewashed Duvet Cover Queen, Bedding Set with Zipper Closure"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

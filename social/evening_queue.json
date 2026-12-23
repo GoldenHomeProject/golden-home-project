@@ -326,7 +326,7 @@
    "source": "campaign",
    "listing": "Marycele Candle Warmer Lamp with Timer, Vintage Home Decor"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-24",
@@ -349,7 +349,7 @@
    "source": "campaign",
    "listing": "Bedsure Prewashed Duvet Cover Queen, Bedding Set with Zipper Closure"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-24",
@@ -372,7 +372,7 @@
    "source": "campaign",
    "listing": "BigFoot Clear Shower Curtain Liner 72x72, Odorless, Mildew Resistant"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-25",
@@ -395,7 +395,7 @@
    "source": "top",
    "listing": "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holde"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-25",
@@ -418,7 +418,7 @@
    "source": "top",
    "listing": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip "
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-23",
@@ -440,6 +440,52 @@
    "rank": 0,
    "source": "campaign",
    "listing": "Lifewit 80L Large Laundry Baskets, Collapsible Laundry Hampers, 2 Pack"
+  },
+  "status": "rendered"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "noon",
+  "asin": "B0CFGYFCYL",
+  "ref": "B0CFGYFCYLv",
+  "gain": "Extra Soft Absorbent",
+  "head": "Cold Wet Bathroom Floor?",
+  "sub": "Amazon Find · Under $10",
+  "name": "Chenille Bathroom Bath Mat",
+  "say": "a soft chenille bathroom bath mat",
+  "band": "under $10",
+  "title": "Why Is Your Bathroom Floor Still Wet After Showers?",
+  "cap": "Stepping Onto A Cold Wet Floor Again 🥶\n\nChenille Bathroom Bath Mat, under $10 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#bathmat #chenillerug #bathroomdecor #amazonfinds #amazonhome",
+  "best": false,
+  "action": "The chenille bath mat lies flat and still on the bathroom floor while its soft fibers gently ripple and settle, with no other movement in the frame.",
+  "chart": {
+   "category": "Bath",
+   "rank": 0,
+   "source": "campaign",
+   "listing": "OLANLY Chenille Bathroom Rug 30x20, Extra Soft Absorbent Bath Mat"
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "evening",
+  "asin": "B09BDGQYW5",
+  "ref": "B09BDGQYW5v",
+  "gain": "Spill-Free Lid",
+  "head": "Lunch Spilling In Your Bag?",
+  "sub": "Amazon Best-Seller · Under $30",
+  "name": "Crock-Pot Electric Lunch Box",
+  "say": "Crock-Pot Electric Lunch Box",
+  "band": "under $30",
+  "title": "Why Does Lunch Always Spill In Your Bag?",
+  "cap": "Tired of lunch leaking all over your bag 😩\n\nCrock-Pot Electric Lunch Box is on Amazon's Kitchen best-seller list right now, under $30.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": true,
+  "action": "A blush pink electric lunch box sits closed and upright on a table as gentle steam softly rises from the sealed lid, with no other movement and a static camera.",
+  "chart": {
+   "category": "Top Kitchen",
+   "rank": 11,
+   "source": "top",
+   "listing": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch"
   },
   "status": "queued"
  }

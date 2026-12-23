@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Mildew On Your Curtain?",
+ "items": [
+  {
+   "asin": "B08CRPWQHB",
+   "name": "Clear 72x72 Shower Curtain Liner",
+   "band": "Under $10"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "inspiration.mp3"
+ },
+ "voiceover": "Mildew on your curtain? This liner's mildew resistant and stays clear, so your shower stays fresh without the fuss. Under $10. Link in our profile.",
+ "chart": {
+  "category": "Bath",
+  "rank": 0,
+  "source": "campaign",
+  "listing": "BigFoot Clear Shower Curtain Liner 72x72, Odorless, Mildew Resistant"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

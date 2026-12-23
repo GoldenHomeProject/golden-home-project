@@ -550,5 +550,113 @@
   "source": "social/reels/motion/motion-20261222-B0CBP8CL71.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-23": {
+  "date": "2026-12-23",
+  "title": "No Room For A Hamper When It's Empty?",
+  "video_file": "motion/motion-20261223-B0B7JGC67R.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Lifewit 80L Collapsible Laundry Baskets 2 Pack",
+    "price": "under $15",
+    "asin": "B0B7JGC67R"
+   }
+  ],
+  "caption_override": "Tired of bulky hampers eating up your closet space? 😩\n\nLifewit 80L Collapsible Laundry Baskets 2 Pack, under $15 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261223-B0B7JGC67R.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-23 evening": {
+  "date": "2026-12-23",
+  "title": "Still worried you left a candle burning too long?",
+  "video_file": "motion/motion-20261223-B0BWJRJYS7.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Candle Warmer Lamp With Timer",
+    "price": "under $25",
+    "asin": "B0BWJRJYS7"
+   }
+  ],
+  "caption_override": "Forgetting to switch off your candle again? 🕯️\n\nCandle Warmer Lamp With Timer, under $25 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261223-B0BWJRJYS7.json",
+  "variant": "motion_voice",
+  "slot": "evening"
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "title": "Why Does Your Duvet Insert Keep Sliding Out?",
+  "video_file": "motion/motion-20261224-B07PCQKTCN.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Bedsure Queen Duvet Cover",
+    "price": "under $20",
+    "asin": "B07PCQKTCN"
+   }
+  ],
+  "caption_override": "Tired of your comforter bunching inside the cover? 😤\n\nBedsure Queen Duvet Cover, under $20 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261224-B07PCQKTCN.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-24 evening": {
+  "date": "2026-12-24",
+  "title": "Why Does Your Shower Curtain Keep Growing Mildew?",
+  "video_file": "motion/motion-20261224-B08CRPWQHB.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Clear 72x72 Shower Curtain Liner",
+    "price": "under $10",
+    "asin": "B08CRPWQHB"
+   }
+  ],
+  "caption_override": "Mold Spots Taking Over Your Shower Curtain 🦠\n\nClear 72x72 Shower Curtain Liner, under $10 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261224-B08CRPWQHB.json",
+  "variant": "motion_voice",
+  "slot": "evening"
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "title": "Why Does Coffee Always Leak In The Car?",
+  "video_file": "motion/motion-20261225-B0DF472VMZ.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Insulated Leakproof Stainless Steel Travel Cup",
+    "price": "under $25",
+    "asin": "B0DF472VMZ"
+   }
+  ],
+  "caption_override": "Spilling coffee again on your morning commute? ☕\n\nInsulated Leakproof Stainless Steel Travel Cup is on Amazon's Home & Kitchen best-seller list right now, under $25.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#travelcoffee #leakproof #nospills #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261225-B0DF472VMZ.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-25 evening": {
+  "date": "2026-12-25",
+  "title": "Why Does Your Water Go Warm By Noon?",
+  "video_file": "motion/motion-20261225-B0H4WB5B3G.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "HydroJug Traveler 40oz Water Bottle",
+    "price": "under $30",
+    "asin": "B0H4WB5B3G"
+   }
+  ],
+  "caption_override": "Your Water Always Turns Warm Too Fast 🥵\n\nHydroJug Traveler 40oz Water Bottle is on Amazon's Home & Kitchen best-seller list right now, under $30.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261225-B0H4WB5B3G.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

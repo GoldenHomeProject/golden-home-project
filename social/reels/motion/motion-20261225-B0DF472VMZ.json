@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Coffee Leaking Everywhere?",
+ "items": [
+  {
+   "asin": "B0DF472VMZ",
+   "name": "Insulated Leakproof Stainless Steel Travel Cup",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "be_chillin.mp3"
+ },
+ "voiceover": "Coffee leaking everywhere? Not with this insulated stainless steel travel cup. The leakproof slider lid keeps every drop where it belongs. It's under $25 and an Amazon best-seller. Link in our profile.",
+ "chart": {
+  "category": "Top Home",
+  "rank": 2,
+  "source": "top",
+  "listing": "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holde"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}
