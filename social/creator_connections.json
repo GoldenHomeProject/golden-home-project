@@ -276,7 +276,12 @@
       "price": "$28.99",
       "category": "Gifts",
       "name": "JIDI Whiskey Smoker Kit with Torch & Wood Chips, Old Fashioned Cocktail Smoker Kit, Bourbon Cocktail Smoker Kit, Ideal Gift for Men, Dad & Whiskey Lovers (No Butane)",
-      "content_links_uploaded": [],
+      "content_links_uploaded": [
+        {
+          "url": "https://www.youtube.com/shorts/qdp1-v_uJxk",
+          "uploaded": "2026-12-22"
+        }
+      ],
       "img": "https://m.media-amazon.com/images/I/51kiJ3z4vhL._AC_SL600_.jpg",
       "active_ad_id": "2NBCLDXVA09XW",
       "short_link": "https://link.amazon/B04etqSeC",
