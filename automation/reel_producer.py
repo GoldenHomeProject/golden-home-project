@@ -290,6 +290,22 @@ def _cf_spent_today() -> int:
     return total
 
 
+def cf_left() -> int:
+    """Neurons left of the free 10,000. The allowance rolls over 24 hours, it does not reset at
+    midnight UTC: used up 12/22 13:24Z, still 429 at 12/23 11:29Z, open at 12:05Z once the
+    previous morning's use had aged out."""
+    cut = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat(timespec="seconds")
+    used = 0
+    try:
+        for line in CF_LEDGER.read_text().splitlines():
+            p = line.split("\t")
+            if len(p) >= 5 and p[0] >= cut and p[4] == "ok":
+                used += int(p[3])
+    except (OSError, ValueError):
+        pass
+    return 10000 - used
+
+
 def _cf_log(model: str, cost: int, result: str) -> None:
     try:
         CF_LEDGER.parent.mkdir(parents=True, exist_ok=True)

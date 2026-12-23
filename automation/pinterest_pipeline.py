@@ -1530,6 +1530,10 @@ def main() -> int:
         # copy took a minute or more each. The product or nothing: the stock-photo and AI-room
         # fallbacks put a tea tray under "Light Up Backyard Game Night".
         bg_path = PINS_DIR / f"bg-{date_str}-{asin}{'-gift' if gift else ''}.jpg"
+        from reel_producer import cf_left
+        if cf_left() < 2500:     # the grid and tomorrow's two video photos need the rest
+            print(f"  [pin] free image allowance low ({cf_left()} left), stopping")
+            break
         ok_photo, _note = product_pin_ai(str(entry.get("product_name") or ""), board, bg_path,
                                          asin=asin, allow_dev=False)
         print(f"  [ai-product] {asin}: {'OK' if ok_photo else 'reject'} — {_note}")

@@ -132,6 +132,10 @@ def has_text_card(e: dict) -> bool:
 def is_current(e: dict, today: date | None = None) -> tuple[bool, str]:
     """(ok, reason). reason is for the log line."""
     today = today or datetime.now(timezone.utc).date()
+    # Stock-photo slides under a generic tip. Entries carried no status, so the 12/22 clean-up
+    # missed them and one posted that night (2026-12-23).
+    if e.get("source") == "carousel_generator" or "/social/carousels/" in str(e.get("image_urls") or ""):
+        return False, "retired stock-photo carousel"
     if has_text_card(e):
         return False, "reel has a text-only card scene"
     made = entry_date(e)

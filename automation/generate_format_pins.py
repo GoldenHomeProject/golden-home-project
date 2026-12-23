@@ -515,10 +515,11 @@ def main() -> int:
         if fmt in ("collage", "howto"):
             if args.dry:
                 continue
-            script = "generate_collage_pins.py" if fmt == "collage" else "generate_howto_pins.py"
+            # top_finds (2026-12-23): any category; generate_collage_pins built nothing for 2 days
+            script = "top_finds.py" if fmt == "collage" else "generate_howto_pins.py"
             r = subprocess.run([sys.executable, str(ROOT / "automation" / script), "--max", "1"],
                                capture_output=True, text=True, timeout=1500)
-            print(r.stdout[-400:])
+            print(r.stdout[-900:], r.stderr[-400:])
             if "built 1" in r.stdout:
                 made += 1
             continue
