@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-22 (Strategy & Outreach 9am)
+# Last updated: 2026-12-24 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -8108,3 +8108,16 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
 - Gmail in:inbox newer_than:2d: Pinterest 2026 recap (37.1K Pin impressions) and Amazon last-minute gift guide newsletter. No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. Brands joined: none.
 - NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (7 days): one AliExpress CJ link in a script. (2) Rewarx (Awin 129153, 50%) and Promeed (Awin 100833, 12% silk pillowcase) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic, tag goldenhomep0a-20. Cold outreach remains PAUSED.
 - High-AOV scan unchanged: air purifiers, robot vacuums, linen bedding, desk accessories, kitchen appliances.
+
+### 2026-12-24 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): 1 thread (Pinterest "Your 2026 on Pinterest" recap, already logged). No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (web, standard; no verified Dec 2026 view counts or competitor uploads; sources are general listicles): lasting formats are drawer dividers, over-door storage, turntables, adhesive hooks; pro-organizer pushback on matching-bin "RestockTok" over-decanting. Angle: practical, low-effort resets over aesthetic restocks. Post-holiday reset window Dec 26 - Jan.
+- **Content ideas (transformation, second person, no numbers in hook, price bands):**
+  1. "The utensil drawer that swallows every tool you reach for" -> drawer divider reveal, under $25.
+  2. "The bathroom cabinet where everything lives in one heap" -> turntable + stackable organizer reveal, under $30.
+  3. "The bedroom door that only ever holds a towel" -> over-the-door storage reveal, under $25.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Expandable kitchen drawer dividers/organizer, under $25.
+  2. Bathroom cabinet turntable / stackable under-sink organizer, under $30.
+  3. Over-the-door organizer (pantry/closet/towel), under $25.
+- Note: Trend Scout hooks still use prices/first-person; Content Engine must rewrite. Associates 0/3 sales, closure ~2027-03-18.
