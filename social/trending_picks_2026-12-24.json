@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-24",
+  "category": "Home",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-home-organization-products.html",
+  "picks": [
+    {
+      "asin": "B00FXNAAW2",
+      "name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers",
+      "price": "$19.78",
+      "rating": 4.8,
+      "reviews": 241586,
+      "rank": 4
+    },
+    {
+      "asin": "B079M8FPTW",
+      "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free",
+      "price": "$34.98",
+      "rating": 4.7,
+      "reviews": 19175,
+      "rank": 14
+    },
+    {
+      "asin": "B0753NHZVQ",
+      "name": "Command Large White Hooks",
+      "price": "$10.19",
+      "rating": 4.6,
+      "reviews": 39827,
+      "rank": 20
+    },
+    {
+      "asin": "B0DFHR9JBR",
+      "name": "Frost Buddy Universal Buddy Insulated Can Cooler",
+      "price": "$33.99",
+      "rating": 4.7,
+      "reviews": 12442,
+      "rank": 26
+    },
+    {
+      "asin": "B09RPKGVDW",
+      "name": "COLLECTIVE HOME Ceramic Jewelry Tray",
+      "price": "$16.99",
+      "rating": 4.9,
+      "reviews": 3890,
+      "rank": 27
+    },
+    {
+      "asin": "B0H4VKQ6ZN",
+      "name": "5 Pack Adhesive Bathroom Holders & Dispensers for Kids & Adults",
+      "price": "$9.98",
+      "rating": 4.5,
+      "reviews": 2791,
+      "rank": 28
+    }
+  ]
+}
