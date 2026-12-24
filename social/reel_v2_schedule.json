@@ -586,5 +586,41 @@
   "source": "social/reels/motion/motion-20261224-B07PCQKTCN.json",
   "variant": "motion_voice",
   "slot": "noon"
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "title": "Why Do Dumbbells Keep Slipping From Your Hands?",
+  "video_file": "motion/motion-20261224-B01LR5S6HK.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Neoprene Dumbbell Hand Weights",
+    "price": "under $30",
+    "asin": "B01LR5S6HK"
+   }
+  ],
+  "caption_override": "Tired of weights slipping right out of your hands 😓\n\nNeoprene Dumbbell Hand Weights is on Amazon's Sports best-seller list right now, under $30.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261224-B01LR5S6HK.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-24 evening": {
+  "date": "2026-12-24",
+  "title": "Why does your cold drink sweat all over the table?",
+  "video_file": "motion/motion-20261224-B0G67239QQ.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "20 oz Insulated Steel Tumbler",
+    "price": "under $30",
+    "asin": "B0G67239QQ"
+   }
+  ],
+  "caption_override": "Your cold drink keeps leaving sweat rings everywhere 💧\n\n20 oz Insulated Steel Tumbler is on Amazon's Kitchen best-seller list right now, under $30.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261224-B0G67239QQ.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Weights Slipping From Your Grip?",
+ "items": [
+  {
+   "asin": "B01LR5S6HK",
+   "name": "Neoprene Dumbbell Hand Weights",
+   "band": "Under $30"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-BrianNeural",
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "music": "funshine.mp3"
+ },
+ "voiceover": "Weights slipping mid-rep gets old fast. These neoprene dumbbell hand weights fix that with a neoprene coated grip that stays steady in your hand. They're under $30 and an Amazon best-seller. Link in our profile.",
+ "chart": {
+  "category": "Top Sports",
+  "rank": 12,
+  "source": "top",
+  "listing": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

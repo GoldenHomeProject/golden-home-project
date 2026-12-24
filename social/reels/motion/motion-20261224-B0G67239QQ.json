@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Drink Sweating Everywhere?",
+ "items": [
+  {
+   "asin": "B0G67239QQ",
+   "name": "20 oz Insulated Steel Tumbler",
+   "band": "Under $30"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "lovely_piano_song.mp3"
+ },
+ "voiceover": "Drink sweating everywhere? This Twenty Ounce Vacuum Insulated Steel Tumbler keeps that mess off your table, built with vacuum insulated steel, priced under thirty dollars, and an Amazon best-seller. Link in our profile.",
+ "chart": {
+  "category": "Top Kitchen",
+  "rank": 27,
+  "source": "top",
+  "listing": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}
