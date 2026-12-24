@@ -2820,6 +2820,51 @@
       "source": "chart",
       "keyword": "INNQOO",
       "promoted_at": "2026-12-23T13:23:00Z"
+    },
+    {
+      "asin": "B07BPZNM9G",
+      "product_name": "LeapFrog Scout and Violet 100 Words Book",
+      "categories": [
+        "home",
+        "Top Toys"
+      ],
+      "status": "live",
+      "verified_price": "$20.97",
+      "verified_stars": "4.8",
+      "verified_reviews": 97233,
+      "source": "chart",
+      "keyword": "LEAPFROG",
+      "promoted_at": "2026-12-24T13:20:34Z"
+    },
+    {
+      "asin": "B077Z1R28P",
+      "product_name": "Taco Cat Goat Cheese Pizza Card Game, Age 7+, 2-8 Players | Great stocking stuffer, 10 min rounds, Slap pile when word m",
+      "categories": [
+        "home",
+        "Top Toys"
+      ],
+      "status": "live",
+      "verified_price": "$9.97",
+      "verified_stars": "4.8",
+      "verified_reviews": 55259,
+      "source": "chart",
+      "keyword": "TACO",
+      "promoted_at": "2026-12-24T13:21:16Z"
+    },
+    {
+      "asin": "B0B52D7BBD",
+      "product_name": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Pur\u00e9e Cat Treat with Green Tea Extract & Taurine, 0.5 Ounces Each Tu",
+      "categories": [
+        "home",
+        "Top Pet Supplies"
+      ],
+      "status": "live",
+      "verified_price": "$14.79",
+      "verified_stars": "4.8",
+      "verified_reviews": 14304,
+      "source": "chart",
+      "keyword": "CHURU",
+      "promoted_at": "2026-12-24T13:21:48Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",

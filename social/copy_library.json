@@ -9433,6 +9433,157 @@
         ],
         "reel_format": "problem_fix"
       }
+    ],
+    "LEAPFROG": [
+      {
+        "hook_category": "question",
+        "hook": "Why does your toddler point at everything but say nothing?",
+        "beat1": "Toddlers build words through repeated exposure, hearing a word paired with the same picture and sound again and again. When that pairing is missing, kids often recognize and point at things long before they can name them. Pointing without naming is common, but it usually means the words around them need more repetition, not less.",
+        "turn": "The LeapFrog Scout and Violet 100 Words Book pairs 100 words with pictures and sound through the Scout and Violet characters, built for exactly that kind of repeated exposure. It holds a 4.8 star rating from about 97,000 reviews.",
+        "result": "For toddlers who point more than they talk, it gives word and picture and sound a reason to connect, for under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A toddler sitting on a living room rug, pointing at a picture in a board book but staying quiet, parent nearby.",
+            "on_screen_text": "Points at pictures, says nothing",
+            "voiceover": "Why does your toddler point at everything but never say the word?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a toddler's mouth and hands as they repeat one word while a parent holds up a picture book page.",
+            "on_screen_text": "Same few words, every time",
+            "voiceover": "One sign: they keep reaching for the same five or six words, no matter what's in front of them."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A toddler quickly flipping through pages of a picture book on the floor, not pausing to look at any page.",
+            "on_screen_text": "Flips pages, never stops to look",
+            "voiceover": "Another sign: books get flipped through fast, with no pause to connect a word to its picture."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A toddler's hand pressing down on a page of an interactive children's book while sitting at a low table.",
+            "on_screen_text": "Words need a picture and a sound",
+            "voiceover": "The third sign is the fix: words tend to stick better paired with a picture and a sound, which is exactly what the Scout and Violet 100 Words Book is built around."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A toddler pressing a page on the book while sitting in a parent's lap on a couch, both looking at the page together.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "For a book built around exactly that, under $25, comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "TACO": [
+      {
+        "hook_category": "satisfying_fix",
+        "hook": "Watch every hand slap the pile at once.",
+        "beat1": "Family game night often starts with pulling out a board, sorting pieces, and reading through rules before anyone actually plays. Younger kids lose interest fast, and by the time everyone understands how to play, the moment's gone.",
+        "turn": "This card game skips setup entirely \u2014 players just listen for a word and slap the pile, with rounds built to run about ten minutes for two to eight players. It holds a 4.8-star rating across roughly 55,000 reviews.",
+        "result": "For a group that wants something fast and easy to pick up across ages seven and up, it fills the gap between dinner and dessert, and it stays under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of several hands from different family members reaching toward a small pile of scattered illustrated cards on a wooden coffee table.",
+            "on_screen_text": "Every hand hits the pile",
+            "voiceover": "Watch what happens when everyone's hand hits the pile at once.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A rulebook and small board game pieces spread across a dining table while someone flips through the instruction pages.",
+            "on_screen_text": "Setup before anyone even plays",
+            "voiceover": "Most game nights start with a board, pieces, and a rulebook nobody actually wants to read.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A child resting their chin on their hand, looking bored, while an adult across the table reads game instructions aloud.",
+            "on_screen_text": "Attention's gone before round one",
+            "voiceover": "By the time the rules are explained, the youngest player has already wandered off.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A deck of small illustrated cards fanned out on a table, each showing a simple word icon, ready for a group to start playing.",
+            "on_screen_text": "Match the word, slap the pile",
+            "voiceover": "This one skips the rulebook \u2014 call the word, spot the match, slap the pile, and the next round starts.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A small card game box tucked into a stocking next to a wrapped gift under a Christmas tree.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If you want a stocking stuffer that works for a wide age range and wraps up in about ten minutes, this fits the bill. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "CHURU": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop squeezing the whole tube onto a plate.",
+        "beat1": "Once treat pur\u00e9e is out of the tube and sitting in the open, it starts to dry out fast. Most cats take a few licks, lose interest, and walk off, so the rest sits there going to waste on the floor or the plate.",
+        "turn": "These are squeezable, lickable pur\u00e9e treats that come in individual half-ounce tubes with green tea extract and taurine, so you can hand-feed a little at a time instead of plating the whole thing. The line is rated 4.8 stars across roughly fourteen thousand reviews.",
+        "result": "Less waste, less mess on the floor, and a treat that's gone in one sitting instead of drying out, all for under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A small puddle of creamy cat treat pur\u00e9e sitting on a plate on a kitchen floor, a cat sniffing it once before turning away",
+            "on_screen_text": "The plate trick never works",
+            "voiceover": "Stop squeezing the whole tube onto a plate.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a cat walking away from a plate of treat pur\u00e9e left on a kitchen floor, the edges of the pur\u00e9e starting to dry and crust",
+            "on_screen_text": "Air dries it out fast",
+            "voiceover": "Once it's out in the open it starts to dry, and most cats only take a few licks before walking off, so the rest just goes to waste.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A hand tilting a soft squeeze tube toward a cat's mouth, offering a small amount directly as the cat licks",
+            "on_screen_text": "Hand-feed it, a little at a time",
+            "voiceover": "Give it straight from the tube instead, a little at a time, so the cat keeps licking and none of it sits around going bad.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a single lickable cat treat tube held in hand, a cat's tongue reaching toward the tip, soft-focus kitchen counter behind",
+            "on_screen_text": "Single-serve tubes, nothing wasted",
+            "voiceover": "These are squeezable, lickable pur\u00e9e treats in half-ounce tubes with green tea extract and taurine, rated 4.8 stars across over fourteen thousand reviews.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Overhead shot of a hand holding a couple of treat tubes while a cat looks up expectantly on a kitchen floor",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your cat ignores a plated treat, this fixes that, and it's under twenty dollars. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
     ]
   },
   "hashtag_pools": {
