@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-12-24T1400Z",
+    "last_session": "outreach-2026-12-24T1811Z",
     "blocked_at": null,
-    "last_updated": "2026-12-24T14:00:28Z",
-    "total_actions": 922,
-    "lifetime_dms": 45,
+    "last_updated": "2026-12-24T18:12:37Z",
+    "total_actions": 923,
+    "lifetime_dms": 46,
     "lifetime_comments_outbound": 128
   },
   "actions": [
@@ -52253,6 +52253,15 @@
       "target": "simplyspaced",
       "session": "comments-2026-12-24T1400Z",
       "reason": "no_posts_on_profile"
+    },
+    {
+      "timestamp": "2026-12-24T18:12:37Z",
+      "action": "dm_sent",
+      "target": "iheartorganizing",
+      "session": "outreach-2026-12-24T1811Z",
+      "body_chars": 870,
+      "thread_url": "https://www.instagram.com/iheartorganizing/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
