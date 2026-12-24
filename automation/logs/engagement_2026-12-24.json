@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24",
+  "agent": "engagement-monitor",
+  "metrics": {
+    "subscribers": 6660,
+    "total_views": 34841,
+    "total_videos": 330
+  },
+  "top_videos": [
+    {
+      "title": "Why Is Stripping Corn Kernels Off The Cob So Messy? #shorts ",
+      "views": 95,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "Stop blaming your hair for the frizz every morning #shorts #",
+      "views": 85,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "Stop buying a controller that drops connection mid-fight #sh",
+      "views": 75,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Does Your Duvet Insert Keep Sliding Out? #shorts #amazon",
+      "views": 41,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Still Drinking Plain Old Fashioneds? Try Smoking Them #short",
+      "views": 29,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Does Your Bath Mat Keep Sliding? #shorts #amazonfinds #h",
+      "views": 16,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Still worried you left a candle burning too long? #shorts #a",
+      "views": 4,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Wash Your Board Mid-Prep? Just Flip It #shorts #amazonfi",
+      "views": 3,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Dumbbells Keep Slipping From Your Hands? #shorts #ama",
+      "views": 2,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "8 Amazon Finds People Are Buying This Week (Dec 20)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    }
+  ],
+  "comments_responded": 0,
+  "actions_taken": [
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 Neopr",
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 Candl",
+    "Updated BUSINESS_BRAIN.md metrics"
+  ]
+}
