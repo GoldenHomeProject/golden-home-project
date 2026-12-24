@@ -12,7 +12,12 @@
       "price": "$9.99",
       "category": "Bath",
       "name": "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rug, Non-Slip, Machine Washable",
-      "content_links_uploaded": [],
+      "content_links_uploaded": [
+        {
+          "url": "https://www.youtube.com/shorts/hCtUoEAWqbU",
+          "uploaded": "2026-12-23"
+        }
+      ],
       "active_ad_id": "15ZK8YD7KORNQ",
       "short_link": "https://link.amazon/B0cuPiE6m",
       "short_link_made": "2026-12-18",
