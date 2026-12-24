@@ -39,7 +39,12 @@
       "price": "$19.99",
       "category": "Bedding",
       "name": "Bedsure Prewashed Duvet Cover Queen, Bedding Set with Zipper Closure",
-      "content_links_uploaded": [],
+      "content_links_uploaded": [
+        {
+          "url": "https://www.youtube.com/shorts/Xaq24V-adwc",
+          "uploaded": "2026-12-23"
+        }
+      ],
       "active_ad_id": "2I8NWC9F7AB2",
       "short_link": "https://link.amazon/B0gqQlBXM",
       "short_link_made": "2026-12-18",
