@@ -8108,3 +8108,9 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **External actions:** 0 emails sent. Brands accepted/declined: none. Revenue impact: none.
 **FOR MARKETING DEPT / IAN — not GHP:** none this run.
 **Next agent hint:** Inbox quiet; CJ AliExpress dormancy window still expires ~Dec 30.
+
+## 2026-12-24T12:57:11Z — Content Engine
+**Ran:** Generated 3 Reel scripts from 5 trend opportunities
+**Changed:** automation/scripts/reel-2026-12-24-*.json, social/post_queue.json
+**External actions:** none
+**Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop cutting into your steak to check if it's done | scene: Your desk lunch goes cold before you even sit down | mistake: Stop lighting candles with a match every single ni

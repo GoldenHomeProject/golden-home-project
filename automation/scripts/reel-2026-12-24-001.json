@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-24T12:57:11.608574Z",
+  "date": "2026-12-24",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop cutting into your steak to check if it's done.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands slicing into a grilled steak on a wooden cutting board, juices pooling out onto the board",
+      "on_screen_text": "Stop cutting to check doneness",
+      "voiceover": "Stop cutting into your steak to see if it's done.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a cutting board with sliced meat and a visible puddle of juice spreading across the wood",
+      "on_screen_text": "Cut meat loses its juices",
+      "voiceover": "Every slice lets juice escape, and guessing by time or color just means overcooked edges or a raw center.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand holding a thermometer probe near thick-cut meat on a backyard grill, flames visible in the background",
+      "on_screen_text": "Check temp, not time",
+      "voiceover": "The only way to really know is checking the internal temperature, not the clock and not the color.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a digital thermometer probe inserted into a steak on the grill, lit display showing a readout in someone's hand",
+      "on_screen_text": "Reads in one to two seconds",
+      "voiceover": "This digital meat thermometer gives a reading in one to two seconds on a bright display, rated 4.8 stars by around ninety-four thousand reviewers.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Family gathered around an outdoor table passing a plate of grilled meat, evening backyard setting",
+      "on_screen_text": "Comment ALPHA for the link",
+      "voiceover": "Comment ALPHA and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop cutting into your steak to check if it's done.\n\nCutting into meat to check doneness lets the juices run out before you even plate it. Guessing by time on the grill or color on the outside leaves you with dry edges or a raw center more often than not.\n\nA digital meat thermometer gives an internal-temperature reading in one to two seconds on a bright display, so there's no more guessing by time or color. It's rated 4.8 stars from about 94,000 reviews.\n\nThat means fewer overcooked edges and raw centers at the table, for a price under $20.\n\nComment ALPHA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "A digital meat thermometer gives an internal-temperature reading in one to two seconds on a bright display, so there's no more guessing by time or color. It's rated 4.8 stars from about 94,000 reviews",
+  "affiliate_strategy": {
+    "primary_product": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright B",
+    "dm_keyword": "ALPHA",
+    "amazon_asin": "B00S93EQUK",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B00S93EQUK?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

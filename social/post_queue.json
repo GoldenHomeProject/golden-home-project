@@ -13739,5 +13739,77 @@
       "affiliate_url": null
     },
     "hook": "Stop buying two bottles for two kinds of thirst."
+  },
+  {
+    "name": "reel_2026-12-24_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-24-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop cutting into your steak to check if it's done.\n\nCutting into meat to check doneness lets the juices run out before you even plate it. Guessing by time on the grill or color on the outside leaves you with dry edges or a raw center more often than not.\n\nA digital meat thermometer gives an internal-temperature reading in one to two seconds on a bright display, so there's no more guessing by time or color. It's rated 4.8 stars from about 94,000 reviews.\n\nThat means fewer overcooked edges and raw centers at the table, for a price under $20.\n\nComment ALPHA and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright B",
+      "dm_keyword": "ALPHA",
+      "amazon_asin": "B00S93EQUK",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B00S93EQUK?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop cutting into your steak to check if it's done."
+  },
+  {
+    "name": "reel_2026-12-24_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-24-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Your desk lunch goes cold before you even sit down.\n\nMornings are rushed, so lunch gets packed and forgotten in a bag for hours. By the time midday hits, it's sitting at room temperature or colder. The office microwave doesn't help much either, since it's usually shared, dirty, or has a line.\n\nThis Crock-Pot Electric Lunch Box plugs in and warms a personal 20-ounce portion right at your desk, with a spill-free lid so it travels without a mess. It's rated 4.6 stars across over 14,000 reviews.\n\nYou get a warm lunch without waiting on a shared microwave, in a soft-touch blush pink case, for under $35.\n\nComment ELECTRIC and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch",
+      "dm_keyword": "ELECTRIC",
+      "amazon_asin": "B09BDGQYW5",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B09BDGQYW5?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Your desk lunch goes cold before you even sit down."
+  },
+  {
+    "name": "reel_2026-12-24_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-24-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop lighting candles with a match every single night.\n\nEvery time a candle is lit with an open flame, the wax near the edges never fully melts, leaving a ring of wasted wax and a blackened rim by the time it's gone. An open flame also means never walking away from the room while it burns.\n\nThis candle warmer lamp sits above the jar and melts the wax with a dimmable bulb and a built-in timer, so there's no flame at all. It sits around 4.6 stars across roughly 8,000 reviews from people using it on nightstands and shelves.\n\nThat means the whole candle melts evenly instead of just the center, and it can run without an open flame nearby, all for under $25.\n\nComment INNQOO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Innqoo Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Heigh",
+      "dm_keyword": "INNQOO",
+      "amazon_asin": "B0DZFGTCLR",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0DZFGTCLR?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop lighting candles with a match every single night."
   }
 ]

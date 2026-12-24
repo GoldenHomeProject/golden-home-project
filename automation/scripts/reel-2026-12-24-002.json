@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-24T12:57:11.622955Z",
+  "date": "2026-12-24",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "Your desk lunch goes cold before you even sit down.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands packing a lunch container into a bag on a kitchen counter in the morning light",
+      "on_screen_text": "POV: lunch goes cold again",
+      "voiceover": "You pack lunch in the morning, and by noon it's cold."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Office break room with a small crowd waiting near a shared microwave, someone checking their watch",
+      "on_screen_text": "The office microwave always has a line",
+      "voiceover": "By the time you reach the microwave, your break's half over."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up on a desk of a blush pink electric lunch box plugged into an outlet, hand lifting the spill-free lid",
+      "on_screen_text": "Plugs in right at your desk",
+      "voiceover": "This one plugs in at your desk and warms a personal twenty-ounce portion with a spill-free lid."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Person at a desk eating warm food straight from the open blush pink soft-touch lunch box",
+      "on_screen_text": "Soft-touch, blush pink, no microwave line",
+      "voiceover": "No waiting, no shared microwave, just a warm lunch wherever your desk is."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person smiling and closing the lid of the blush pink electric lunch box on their desk setup",
+      "on_screen_text": "Comment ELECTRIC for the link",
+      "voiceover": "If your lunch always goes cold, comment ELECTRIC and I'll send the link."
+    }
+  ],
+  "caption": "Your desk lunch goes cold before you even sit down.\n\nMornings are rushed, so lunch gets packed and forgotten in a bag for hours. By the time midday hits, it's sitting at room temperature or colder. The office microwave doesn't help much either, since it's usually shared, dirty, or has a line.\n\nThis Crock-Pot Electric Lunch Box plugs in and warms a personal 20-ounce portion right at your desk, with a spill-free lid so it travels without a mess. It's rated 4.6 stars across over 14,000 reviews.\n\nYou get a warm lunch without waiting on a shared microwave, in a soft-touch blush pink case, for under $35.\n\nComment ELECTRIC and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This Crock-Pot Electric Lunch Box plugs in and warms a personal 20-ounce portion right at your desk, with a spill-free lid so it travels without a mess. It's rated 4.6 stars across over 14,000 reviews",
+  "affiliate_strategy": {
+    "primary_product": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch",
+    "dm_keyword": "ELECTRIC",
+    "amazon_asin": "B09BDGQYW5",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B09BDGQYW5?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

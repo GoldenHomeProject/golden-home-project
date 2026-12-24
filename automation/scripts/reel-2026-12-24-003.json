@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-24T12:57:11.636839Z",
+  "date": "2026-12-24",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop lighting candles with a match every single night.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand holding a lit match near a jar candle on a nightstand, warm evening light, about to light it",
+      "on_screen_text": "Stop lighting it with a match",
+      "voiceover": "Stop lighting candles with a match every single night."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A half-burned jar candle with wax pooled unevenly near the edges and a blackened rim, sitting on a bathroom shelf",
+      "on_screen_text": "Edges never fully melt",
+      "voiceover": "The wax near the edges never fully melts, so you're left with a wasted ring and a blackened rim, plus a flame you can't just walk away from."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a candle warmer lamp with a jar candle underneath, the bulb glowing warm and the wax melting evenly, a dimmer switch visible on the base",
+      "on_screen_text": "No flame, just a warm bulb",
+      "voiceover": "This candle warmer lamp sits above the jar and melts the wax with a dimmable bulb and a timer, so there's no flame at all."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A cozy nightstand scene with the candle warmer lamp glowing softly beside a book and a dimly lit bedroom at dusk",
+      "on_screen_text": "Rated well by thousands of homes",
+      "voiceover": "It's sitting around 4.6 stars from about eight thousand reviews, mostly people using it right on a nightstand or shelf."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand turning the dimmer dial down low on the candle warmer lamp, soft glow filling a quiet room at night",
+      "on_screen_text": "Comment INNQOO for the link",
+      "voiceover": "The whole candle melts evenly instead of just the center, no open flame to watch, and it's under twenty-five dollars. Comment INNQOO and I'll send the link."
+    }
+  ],
+  "caption": "Stop lighting candles with a match every single night.\n\nEvery time a candle is lit with an open flame, the wax near the edges never fully melts, leaving a ring of wasted wax and a blackened rim by the time it's gone. An open flame also means never walking away from the room while it burns.\n\nThis candle warmer lamp sits above the jar and melts the wax with a dimmable bulb and a built-in timer, so there's no flame at all. It sits around 4.6 stars across roughly 8,000 reviews from people using it on nightstands and shelves.\n\nThat means the whole candle melts evenly instead of just the center, and it can run without an open flame nearby, all for under $25.\n\nComment INNQOO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This candle warmer lamp sits above the jar and melts the wax with a dimmable bulb and a built-in timer, so there's no flame at all. It sits around 4.6 stars across roughly 8,000 reviews from people us",
+  "affiliate_strategy": {
+    "primary_product": "Innqoo Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Heigh",
+    "dm_keyword": "INNQOO",
+    "amazon_asin": "B0DZFGTCLR",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DZFGTCLR?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
