@@ -14506,8 +14506,9 @@
     "image_path": "social/pinterest/top-finds-2026-12-24.png",
     "image_url": "https://goldenhomeproject.com/social/pinterest/top-finds-2026-12-24.png",
     "queued_at": "2026-12-24T11:23:19.809118Z",
-    "posted": false,
+    "posted": true,
     "source": "top_finds",
-    "format": "collage"
+    "format": "collage",
+    "posted_at": "2026-12-24T14:40:45Z"
   }
 ]

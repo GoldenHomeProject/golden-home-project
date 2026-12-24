@@ -5312,6 +5312,18 @@
         "Party Games",
         "Outdoor Lighting"
       ]
+    },
+    {
+      "ts": "2026-12-24T14:40:44Z",
+      "action": "pin_published",
+      "pin_id": "top-finds-2026-12-24",
+      "board": "Home Organization Finds",
+      "link": "https://goldenhomeproject.com/r/top-finds-2026-12-24",
+      "ui": "new",
+      "amazon_tag": false,
+      "topics": [
+        "Home Organization Ideas"
+      ]
     }
   ]
 }
