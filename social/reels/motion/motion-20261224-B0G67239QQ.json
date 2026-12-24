@@ -10,13 +10,13 @@
   }
  ],
  "motion": {
-  "voice": "en-US-BrianNeural",
+  "voice": "en-US-AndrewNeural",
   "source": "ltx",
   "shots": [
-   "push_in",
+   "orbit",
    "orbit"
   ],
-  "music": "city_sunshine.mp3"
+  "music": "shining_stars.mp3"
  },
  "voiceover": "Drink sweating everywhere? This Twenty Ounce Vacuum Insulated Steel Tumbler keeps that mess off your table, built with vacuum insulated steel, priced under thirty dollars, and an Amazon best-seller. Link in our profile.",
  "chart": {

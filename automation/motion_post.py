@@ -94,6 +94,8 @@ def ltx_shots(key: str, n: int = 3) -> list[Path]:
     """Up to n different camera moves of this product from the Mac's LTX pool, the
     least-used first, so the same product posted twice gets a different cut."""
     clips = [c for c in sorted((LTX_DIR / "clips" / key).glob("*.mp4")) if c.stat().st_size > 50_000]
+    if n >= 2 and len(clips) == 1:      # the other move was rejected: glide in, then back out
+        return clips * 2
     if len(clips) < min(n, 2):
         return []
     st = _state()

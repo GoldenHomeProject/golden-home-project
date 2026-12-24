@@ -331,6 +331,17 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
         out = MOTION / f"{stem}.mp4"
         MOTION.mkdir(parents=True, exist_ok=True)
         voice = write_vo(e) or vo_script(e)     # every video since 2026-12-22 (was every other one)
+        # The Mac's camera clips were never looked at until 2026-12-24, when one grew a hand and a
+        # second lid with garbled lettering. Checked once each; bad ones move to rejected/.
+        for c in clips:
+            seen = c.with_suffix(".ok")
+            if seen.exists():
+                continue
+            if clip_ok(c, REFS / f"{ref}.jpg"):
+                seen.touch()
+            else:
+                (c.parent / "rejected").mkdir(exist_ok=True)
+                c.rename(c.parent / "rejected" / c.name)
         # the product actually doing something (Ian 2026-12-04: "shouldnt just be photo pans"):
         # one Wan 2.2 action clip from the free HF quota, joined to an LTX camera move
         act = LTX_CLIPS / ref / "action" / "wan.mp4"
