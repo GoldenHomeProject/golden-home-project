@@ -207,6 +207,7 @@ def entry_for(d: date, item: dict, c: dict, slot: str = "evening") -> dict:
 
 
 def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
+    import pinterest_pipeline as pp
     from pinterest_pipeline import product_pin_ai
     made, failed = [], set()      # failed: photo rejected today, do not retry for the next slot
     queued = {(q["date"], q.get("slot", "evening")) for q in queue}
@@ -228,7 +229,16 @@ def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
                 queue.append(e)
                 break
             photo = REFS / f"{item['asin']}v.jpg"
-            if not photo.exists():
+            if photo.exists():                 # older photos passed a looser check: look again
+                listing = pp._fetch_listing_photo(item["asin"])
+                good, note = pp._judge_product(photo, item["name"], listing) if listing else (False, "no listing photo")
+                if listing:
+                    listing.unlink(missing_ok=True)
+                print(f"  [pick] {item['asin']} existing photo {'OK' if good else 'reject'}: {note}")
+                if not good:
+                    failed.add(item["asin"])
+                    continue
+            else:
                 ok, note = product_pin_ai(item["name"], item["category"], photo, size=(768, 1344),
                                           allow_dev=False, asin=item["asin"])
                 print(f"  [pick] {item['asin']} photo: {note}")
@@ -259,7 +269,8 @@ def clip_ok(clip: Path, photo: Path) -> bool:
         f"read {photo}: how the product should look. Reply ONLY JSON: {{\"ok\": true/false, "
         "\"note\": \"<10 words>\"}. ok is false if the product falls, tips, flips, floats, melts, "
         "changes shape or colour, multiplies or leaves the frame, if a new object, person or hand "
-        "appears, or if anything looks broken or unappealing to a shopper.", tools=True)
+        "appears, if sparks, scratches, streaks, droplets or specks show up in the air or on the product, "
+        "or if anything looks broken or unappealing to a shopper.", tools=True)
     strip.unlink(missing_ok=True)
     m = re.search(r"\{.*\}", out, re.S)
     try:

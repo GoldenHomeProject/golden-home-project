@@ -638,7 +638,7 @@
  },
  {
   "date": "2026-12-25",
-  "slot": "evening",
+  "slot": "held",
   "asin": "B09V7Z4TJG",
   "ref": "B09V7Z4TJGv",
   "gain": "Dual-Textured AHA Pad",
@@ -657,7 +657,7 @@
    "source": "top",
    "listing": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid"
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-24"
  },
  {
   "date": "2026-12-26",
@@ -684,7 +684,7 @@
  },
  {
   "date": "2026-12-26",
-  "slot": "evening",
+  "slot": "held",
   "asin": "B077Z1R28P",
   "ref": "B077Z1R28Pv",
   "gain": "10-Minute Rounds",
@@ -703,7 +703,7 @@
    "source": "top",
    "listing": "Taco Cat Goat Cheese Pizza Card Game, Age 7+, 2-8 Players | Great stocking stuffer, 10 min rounds, Slap pile when word m"
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-24"
  },
  {
   "date": "2026-12-27",
@@ -730,7 +730,7 @@
  },
  {
   "date": "2026-12-27",
-  "slot": "evening",
+  "slot": "held",
   "asin": "B0DMSPF13X",
   "ref": "B0DMSPF13Xv",
   "gain": "Transformable Glowing Cube",
@@ -749,6 +749,6 @@
    "source": "top",
    "listing": "TOSY Magnet Pyramid Glow - 1 Billion Shapes, 12-Piece Transformable Cube, Glowing Magnetic Creative Puzzle, UV Flashligh"
   },
-  "status": "queued"
+  "status": "held_photo_mismatch_2026-12-24"
  }
 ]

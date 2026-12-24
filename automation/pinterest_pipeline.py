@@ -1207,23 +1207,36 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
     return bool(ok), note
 
 
+_SKETCH = ("Read the image file {f}. Describe ONLY the main product, as a parts list for a police sketch: outline "
+           "and proportions, every colour and where it is, trim or piping, lid, handle (material, shape), straw or "
+           "spout, panels or frame, printed pictures or patterns, number of pieces. Say 'none' for handle, straw, "
+           "trim when absent. Ignore background, props, words and logos. Max 90 words.")
+
+
 def _same_product(render: Path, ref: Path) -> tuple[bool, str]:
-    """Would a shopper believe both photos show the same model? No description, no scores."""
+    """Would a shopper get what the picture shows? Each photo is described on its own, then only
+    the two descriptions are compared.
+
+    Until 2026-12-24 one call saw both photos and talked itself into a match ("identical coral
+    piping" on a plain white duvet). Tested on ten photos judged by eye: 5 of 5 bad ones caught."""
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(2) as ex:
+        ours, real = ex.map(lambda p: _claude_text(_SKETCH.format(f=p), tools=True).strip(), (render, ref))
+    if not ours or not real:
+        return False, "unchecked"
     out = _claude_text(
-        f"Read these two image files: {render} and {ref}. Ignore background, props, camera angle, logos, "
-        "printed text and packaging. First describe the silhouette and front details of the main "
-        "product in each, separately. Then decide: would a careful shopper believe they are the SAME "
-        "model, or a different design of the same kind of thing? Different body shape (flat vs "
-        "round, tapered vs straight), face-like or animal-like styling in only one, a different lid, or an "
-        "extra or missing handle, spout or straw all mean different. If the second photo shows only the box, "
-        "judge by the product pictured on it. Reply ONLY JSON: {\"first\": \"...\", \"second\": \"...\", "
-        "\"same\": true/false, \"why\": \"<12 words>\"}", tools=True)
+        "Two people described a product from two photos without seeing each other's photo.\nA (our picture): "
+        + ours + "\n\nB (the shop's photo): " + real + "\n\nList every PHYSICAL difference a buyer would notice on "
+        "delivery: a part, trim, colour, pattern, handle, straw, lid or shape that one has and the other lacks. "
+        "Ignore angle, folding, lighting, wording, box/packaging, colour shade names, and things merely not "
+        "mentioned. Reply ONLY JSON: {\"major\": [\"...\"], \"minor\": [\"...\"], \"same\": true/false} - same is "
+        "false if there is any major difference.")
     m = re.search(r"\{.*\}", out, re.S)
     try:
         v = json.loads(m.group()) if m else {}
     except ValueError:
         v = {}
-    return v.get("same") is True, str(v.get("why") or "unchecked")[:90]
+    return v.get("same") is True and not v.get("major"), str((v.get("major") or ["none" if v else "unchecked"])[0])[:110]
 
 
 def _judge_scene(path: Path) -> tuple[bool, str]:
