@@ -8121,3 +8121,7 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
   2. Bathroom cabinet turntable / stackable under-sink organizer, under $30.
   3. Over-the-door organizer (pantry/closet/towel), under $25.
 - Note: Trend Scout hooks still use prices/first-person; Content Engine must rewrite. Associates 0/3 sales, closure ~2027-03-18.
+
+## December 2026 Affiliate Updates — Dec 24 (Affiliate Optimizer 10am ET)
+- Gmail in:inbox newer_than:2d: only the Pinterest 2026 recap (already logged). No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. 0 emails sent; cold outreach PAUSED.
+- NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (6 days): place one AliExpress CJ link. (2) Rewarx (Awin 129153, 50%) and Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic, tag goldenhomep0a-20.
