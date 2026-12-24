@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-24T12:04:45.110147Z",
+  "date": "2026-12-24",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "closet and pantry organizers",
+      "specific_product": "Clear stackable storage bins with labels (set)",
+      "brand": "Amazon generic",
+      "target_price": "$35",
+      "transformation_hook": "$35 turned my avalanche pantry into a shelf I can actually read",
+      "before_state": "Half-open bags, toppling boxes and duplicate groceries hidden behind holiday baking supplies",
+      "after_state": "Labeled clear bins in rows, baking items grouped, every shelf visible at a glance",
+      "buyer_intent_keywords": [
+        "clear pantry organizer bins",
+        "stackable storage bins with lids",
+        "pantry organization set",
+        "how to organize a small pantry"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 35,
+      "why_now": "BHG is pinning signs of failing organization and New Year resets are about a week away; no Amazon Movers data was visible to confirm purchase momentum."
+    },
+    {
+      "rank": 2,
+      "product_category": "holiday decor storage",
+      "specific_product": "Divided ornament storage box plus wreath storage bag",
+      "brand": "Amazon generic",
+      "target_price": "$39",
+      "transformation_hook": "$39 so next December doesn't start with broken ornaments",
+      "before_state": "Ripped cardboard boxes, tangled lights, loose ornaments and a crushed wreath",
+      "after_state": "Ornaments in individual compartments, lights wound, wreath zipped and bins labeled on a shelf",
+      "buyer_intent_keywords": [
+        "ornament storage box with dividers",
+        "wreath storage bag",
+        "christmas light organizer",
+        "holiday decoration storage"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 34,
+      "why_now": "Takedown starts within days; this is a seasonal calendar inference rather than a surge shown in the supplied signals."
+    },
+    {
+      "rank": 3,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch couch cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "$47 saved me from replacing a stained, fur-covered couch",
+      "before_state": "Sofa with pet hair, holiday drink stains and sagging, worn cushions",
+      "after_state": "Fitted, solid-color cover with a clean living room and a pet lounging on top",
+      "buyer_intent_keywords": [
+        "waterproof couch cover for dogs",
+        "stretch sofa cover",
+        "pet proof couch cover",
+        "couch cover for stains"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 33,
+      "why_now": "Post-hosting spills make this timely and the 24-30% commission is attractive, though the supplied signals show no direct couch cover surge."
+    },
+    {
+      "rank": 4,
+      "product_category": "entryway boot trays",
+      "specific_product": "Raised-edge boot tray with absorbent entry mat",
+      "brand": "Amazon generic",
+      "target_price": "$29",
+      "transformation_hook": "$29 ended the slush puddles by my front door",
+      "before_state": "Wet boots piled by the door, salt stains and puddles spreading across the floor",
+      "after_state": "Boots lined up in a tray, dry absorbent mat and a clear, clean entry",
+      "buyer_intent_keywords": [
+        "boot tray for entryway",
+        "absorbent door mat indoor",
+        "winter shoe tray",
+        "entryway mat for snow"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "Snow total and road condition searches for Minnesota and Iowa point to active winter weather, although they are not product searches."
+    },
+    {
+      "rank": 5,
+      "product_category": "stove gap covers",
+      "specific_product": "Silicone stove-to-counter gap covers (2-pack)",
+      "brand": "Amazon generic",
+      "target_price": "$13",
+      "transformation_hook": "$13 stops crumbs and grease falling beside your stove",
+      "before_state": "Greasy crumbs and food drips packed into the gap between stove and countertop",
+      "after_state": "Gap cleaned and sealed with a flush cover that wipes clean in one pass",
+      "buyer_intent_keywords": [
+        "stove gap cover",
+        "silicone counter gap filler",
+        "stove side gap guard",
+        "how to clean between stove and counter"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 31,
+      "why_now": "Real Simple is pinning a cleaner's method for this exact gap just as heavy holiday cooking leaves it dirty."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
