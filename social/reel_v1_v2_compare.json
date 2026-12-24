@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:15",
+ "updated": "2026-12-24T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 26,
+   "reels": 28,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1160,6 +1160,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhRqf8OM2u_/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-23",
+   "variant": "v2",
+   "title": "Why Does Your Duvet Insert Keep Sliding Out?",
+   "ig_media": "18123947032804198",
+   "youtube": "Xaq24V-adwc",
+   "length_s": 10.5,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhToXzgh2JW/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-23",
+   "variant": "v2",
+   "title": "Still worried you left a candle burning too long?",
+   "ig_media": "17882849892633709",
+   "youtube": "5nhY7n_-IB8",
+   "length_s": 11.7,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhUP2ilOCHW/",
    "plays": null,
    "saves": null,
    "shares": null,
