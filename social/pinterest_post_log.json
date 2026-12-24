@@ -5299,6 +5299,19 @@
       "topics": [
         "Potty Training"
       ]
+    },
+    {
+      "ts": "2026-12-24T02:15:58Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-23-B0C3ZTKRGX",
+      "board": "Workout Essentials",
+      "link": "https://www.amazon.com/dp/B0C3ZTKRGX?tag=ghpbrandb-20&ascsubtag=pinterest_brandB",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "Party Games",
+        "Outdoor Lighting"
+      ]
     }
   ]
 }
