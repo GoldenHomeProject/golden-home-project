@@ -1228,8 +1228,8 @@ def _same_product(render: Path, ref: Path) -> tuple[bool, str]:
         "Two people described a product from two photos without seeing each other's photo.\nA (our picture): "
         + ours + "\n\nB (the shop's photo): " + real + "\n\nList every PHYSICAL difference a buyer would notice on "
         "delivery: a part, trim, colour, pattern, handle, straw, lid or shape that one has and the other lacks. "
-        "Ignore angle, folding, lighting, wording, box/packaging, colour shade names, and things merely not "
-        "mentioned. Reply ONLY JSON: {\"major\": [\"...\"], \"minor\": [\"...\"], \"same\": true/false} - same is "
+        "Ignore angle, folding, lighting, wording, box/packaging, and things merely not "
+        "mentioned. A lighter, darker or duller shade of the same basic colour is minor; blue vs green is major. Reply ONLY JSON: {\"major\": [\"...\"], \"minor\": [\"...\"], \"same\": true/false} - same is "
         "false if there is any major difference.")
     m = re.search(r"\{.*\}", out, re.S)
     try:
