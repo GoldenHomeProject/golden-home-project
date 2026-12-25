@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Clothes Always Slipping Off?",
+ "items": [
+  {
+   "asin": "B00FXNAAW2",
+   "name": "Slim Velvet Non-Slip Suit Hangers",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-BrianNeural",
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "ukulele_song.mp3"
+ },
+ "voiceover": "Clothes Always Slipping Off? Try slim velvet non slip suit hangers, with velvet non-slip grip. It's an Amazon best-seller, under $20. Link in our profile.",
+ "chart": {
+  "category": "Top Home",
+  "rank": 11,
+  "source": "top",
+  "listing": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Organizer, Black, 50-Pack"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

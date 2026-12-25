@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Cold Couch Nights?",
+ "items": [
+  {
+   "asin": "B073H8STZ7",
+   "name": "Grey Queen Size Fleece Blanket",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AndrewNeural",
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "funshine.mp3"
+ },
+ "voiceover": "Cold couch nights? This queen blanket's soft warm fleece keeps things cozy, priced under $20, and it's an Amazon best-seller right now. Link in our profile.",
+ "chart": {
+  "category": "Bedding",
+  "rank": 11,
+  "source": "bestsellers",
+  "listing": "Utopia Bedding Soft Warm Fleece Bed Blanket Queen Size Grey (90x90 Inches) | Christmas Blanket Holiday Gifts for Women a"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

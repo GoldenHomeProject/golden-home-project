@@ -622,5 +622,77 @@
   "source": "social/reels/motion/motion-20261224-B0G67239QQ.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "title": "Stressed After A Long Day? Try Aromatherapy Shower Steamers",
+  "video_file": "motion/motion-20261225-B08BC88KG1.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Body Restore Shower Steamers 15 Pack",
+    "price": "under $25",
+    "asin": "B08BC88KG1"
+   }
+  ],
+  "caption_override": "Long day leaving you tense and drained? 😮‍💨\n\nBody Restore Shower Steamers 15 Pack is on Amazon's Beauty best-seller list right now, under $25.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261225-B08BC88KG1.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-26": {
+  "date": "2026-12-26",
+  "title": "Why Do Restless Hands Need This Puzzle Cube?",
+  "video_file": "motion/motion-20261226-B08FL61CKL.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Shashibo Dodeca Magnetic Puzzle Cube",
+    "price": "under $20",
+    "asin": "B08FL61CKL"
+   }
+  ],
+  "caption_override": "Fidgety Hands Looking For Something To Do? 🤔\n\nShashibo Dodeca Magnetic Puzzle Cube is on Amazon's Toys best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261226-B08FL61CKL.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-26 evening": {
+  "date": "2026-12-26",
+  "title": "Why Do Clothes Keep Sliding Off Hangers?",
+  "video_file": "motion/motion-20261226-B00FXNAAW2.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Slim Velvet Non-Slip Suit Hangers",
+    "price": "under $20",
+    "asin": "B00FXNAAW2"
+   }
+  ],
+  "caption_override": "Shirts sliding off hangers onto the closet floor 🫠\n\nSlim Velvet Non-Slip Suit Hangers is on Amazon's Home & Kitchen best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261226-B00FXNAAW2.json",
+  "variant": "motion_voice",
+  "slot": "evening"
+ },
+ "2026-12-27": {
+  "date": "2026-12-27",
+  "title": "Why Does the Couch Always Feel So Cold at Night?",
+  "video_file": "motion/motion-20261227-B073H8STZ7.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Grey Queen Size Fleece Blanket",
+    "price": "under $20",
+    "asin": "B073H8STZ7"
+   }
+  ],
+  "caption_override": "That Chilly Couch Feeling Again Tonight? ❄️\n\nGrey Queen Size Fleece Blanket is on Amazon's Bedding best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261227-B073H8STZ7.json",
+  "variant": "motion_voice",
+  "slot": "noon"
  }
 }

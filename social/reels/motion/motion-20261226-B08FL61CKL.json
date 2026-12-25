@@ -1,0 +1,25 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Restless Hands Again?",
+ "items": [
+  {
+   "asin": "B08FL61CKL",
+   "name": "Shashibo Dodeca Magnetic Puzzle Cube",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "action",
+  "music": "be_chillin.mp3"
+ },
+ "voiceover": "Restless hands again? The Shashibo Dodeca magnetic puzzle cube turns fidgety moments into play, twisting and folding into over 100 possible shapes. It's an Amazon best-seller, priced under $20. Link in our profile.",
+ "chart": {
+  "category": "Top Toys",
+  "rank": 8,
+  "source": "top",
+  "listing": "Shashibo DODECA Magnetic Puzzle Cube, Stress Relief Fidget Toy | 100+ Possible Shapes, Sensory Fidget Toy for Adults & K"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

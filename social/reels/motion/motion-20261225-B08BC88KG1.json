@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Stressed After A Long Day?",
+ "items": [
+  {
+   "asin": "B08BC88KG1",
+   "name": "Body Restore Shower Steamers 15 Pack",
+   "band": "Under $25"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx",
+  "shots": [
+   "orbit",
+   "dolly"
+  ],
+  "music": "inspiration.mp3"
+ },
+ "voiceover": "Stressed after a long day? These aromatherapy shower steamers bring real aromatherapy relief, cost under $25, and rank as an Amazon best-seller. Link in our profile.",
+ "chart": {
+  "category": "Top Beauty",
+  "rank": 6,
+  "source": "top",
+  "listing": "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack | Stocking Stuffers & Birthday Gifts for Wome"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}
