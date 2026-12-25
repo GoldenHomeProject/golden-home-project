@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-24 (Strategy & Outreach 9am)
+# Last updated: 2026-12-25 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -8125,3 +8125,16 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
 ## December 2026 Affiliate Updates — Dec 24 (Affiliate Optimizer 10am ET)
 - Gmail in:inbox newer_than:2d: only the Pinterest 2026 recap (already logged). No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. 0 emails sent; cold outreach PAUSED.
 - NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (6 days): place one AliExpress CJ link. (2) Rewarx (Awin 129153, 50%) and Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic, tag goldenhomep0a-20.
+
+### 2026-12-25 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): WalletConnect/Reown/Privy security notices + AI Lounge promo; all non-GHP, logged for Marketing/Ian, no reply. No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research: no verified view counts/competitor uploads available from this environment (general sources only). Post-holiday reset window (Dec 26 - mid Jan) favors "put the holidays away" and January closet/linen/pantry resets.
+- **Content ideas (transformation format, scene-first, second person, price bands):**
+  1. "The hall closet where every coat lands in one pile" -> hanger/shelf divider reveal, under $30.
+  2. "The linen shelf that avalanches every time you open it" -> bin/divider fold reveal, under $25.
+  3. "The cabinet of mismatched lids no pot ever fits" -> lid/pan rack reveal, under $25.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Closet shelf dividers / slim non-slip hangers set, under $30.
+  2. Linen closet / bedding storage bins with dividers, under $25.
+  3. Cabinet pot-lid and pan organizer rack, under $25.
+- Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
