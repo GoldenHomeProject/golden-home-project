@@ -1,126 +1,126 @@
 {
-  "generated_at": "2026-12-24T12:04:45.110147Z",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T11:55:54.291359Z",
+  "date": "2026-12-25",
   "opportunities": [
     {
       "rank": 1,
-      "product_category": "closet and pantry organizers",
-      "specific_product": "Clear stackable storage bins with labels (set)",
+      "product_category": "pantry and closet organizers",
+      "specific_product": "Clear stackable storage bins with labels (multi-pack)",
       "brand": "Amazon generic",
       "target_price": "$35",
-      "transformation_hook": "$35 turned my avalanche pantry into a shelf I can actually read",
-      "before_state": "Half-open bags, toppling boxes and duplicate groceries hidden behind holiday baking supplies",
-      "after_state": "Labeled clear bins in rows, baking items grouped, every shelf visible at a glance",
+      "transformation_hook": "$35 turned my chaotic pantry into a 2027 reset",
+      "before_state": "Half-open snack bags, stacked cans and lost ingredients crowding pantry shelves after holiday cooking",
+      "after_state": "Labeled clear bins in zones, with every item visible and easy to grab",
       "buyer_intent_keywords": [
-        "clear pantry organizer bins",
-        "stackable storage bins with lids",
-        "pantry organization set",
-        "how to organize a small pantry"
+        "clear pantry storage bins",
+        "pantry organization containers",
+        "stackable bins with labels",
+        "small pantry organizer"
       ],
       "scores": {
         "trend": 8,
         "transformation": 9,
         "affiliate": 10,
-        "intent": 8
+        "intent": 9
       },
-      "composite_score": 35,
-      "why_now": "BHG is pinning signs of failing organization and New Year resets are about a week away; no Amazon Movers data was visible to confirm purchase momentum."
+      "composite_score": 36,
+      "why_now": "BHG is pinning signs of a disorganized space just ahead of New Year reset season, though the input had no Amazon sales data to confirm purchase momentum."
     },
     {
       "rank": 2,
       "product_category": "holiday decor storage",
-      "specific_product": "Divided ornament storage box plus wreath storage bag",
+      "specific_product": "Ornament storage box with dividers plus under-bed tree storage bag",
       "brand": "Amazon generic",
-      "target_price": "$39",
-      "transformation_hook": "$39 so next December doesn't start with broken ornaments",
-      "before_state": "Ripped cardboard boxes, tangled lights, loose ornaments and a crushed wreath",
-      "after_state": "Ornaments in individual compartments, lights wound, wreath zipped and bins labeled on a shelf",
+      "target_price": "$40",
+      "transformation_hook": "$40 so you never untangle this Christmas mess again",
+      "before_state": "Loose ornaments, knotted lights and torn cardboard boxes piled across the living room",
+      "after_state": "Ornaments in divided boxes, tree bagged and everything labeled and stacked in one closet",
       "buyer_intent_keywords": [
         "ornament storage box with dividers",
-        "wreath storage bag",
-        "christmas light organizer",
-        "holiday decoration storage"
+        "christmas tree storage bag",
+        "christmas light storage",
+        "holiday decoration storage containers"
       ],
       "scores": {
-        "trend": 7,
-        "transformation": 9,
+        "trend": 8,
+        "transformation": 8,
         "affiliate": 10,
         "intent": 8
       },
       "composite_score": 34,
-      "why_now": "Takedown starts within days; this is a seasonal calendar inference rather than a surge shown in the supplied signals."
+      "why_now": "Takedown starts after December 25, making this a seasonal timing call rather than a trend shown directly in the supplied signals."
     },
     {
       "rank": 3,
       "product_category": "couch covers",
-      "specific_product": "Mamma Mia waterproof stretch couch cover",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
       "brand": "Mamma Mia Covers",
       "target_price": "$47",
-      "transformation_hook": "$47 saved me from replacing a stained, fur-covered couch",
-      "before_state": "Sofa with pet hair, holiday drink stains and sagging, worn cushions",
-      "after_state": "Fitted, solid-color cover with a clean living room and a pet lounging on top",
+      "transformation_hook": "$47 hid the holiday spills and pet hair on my old couch",
+      "before_state": "Stained, saggy-looking sofa covered in pet hair and crumbs after holiday guests",
+      "after_state": "Smooth, fitted, clean-looking sofa with a styled throw and pillows",
       "buyer_intent_keywords": [
         "waterproof couch cover for dogs",
         "stretch sofa cover",
-        "pet proof couch cover",
-        "couch cover for stains"
+        "couch cover for pet hair",
+        "washable sofa slipcover"
       ],
       "scores": {
         "trend": 6,
         "transformation": 10,
-        "affiliate": 9,
+        "affiliate": 8,
         "intent": 8
       },
-      "composite_score": 33,
-      "why_now": "Post-hosting spills make this timely and the 24-30% commission is attractive, though the supplied signals show no direct couch cover surge."
+      "composite_score": 32,
+      "why_now": "Post-hosting messes and Apartment Therapy's cozy living room pins support a sofa refresh, with the 24-30% commission making it especially worth testing (confirm the Amazon listing and rate first)."
     },
     {
       "rank": 4,
-      "product_category": "entryway boot trays",
-      "specific_product": "Raised-edge boot tray with absorbent entry mat",
+      "product_category": "bathroom wall decor",
+      "specific_product": "Dark green peel-and-stick wallpaper",
       "brand": "Amazon generic",
-      "target_price": "$29",
-      "transformation_hook": "$29 ended the slush puddles by my front door",
-      "before_state": "Wet boots piled by the door, salt stains and puddles spreading across the floor",
-      "after_state": "Boots lined up in a tray, dry absorbent mat and a clear, clean entry",
+      "target_price": "$30",
+      "transformation_hook": "$30 made my boring bathroom grand and moody",
+      "before_state": "Small, flat white bathroom with bare walls and no personality",
+      "after_state": "Deep green accent wall with warm lighting and a rich, boutique-hotel feel",
       "buyer_intent_keywords": [
-        "boot tray for entryway",
-        "absorbent door mat indoor",
-        "winter shoe tray",
-        "entryway mat for snow"
+        "peel and stick wallpaper bathroom",
+        "dark green removable wallpaper",
+        "renter friendly bathroom makeover",
+        "moody bathroom decor"
       ],
       "scores": {
         "trend": 7,
-        "transformation": 8,
-        "affiliate": 10,
-        "intent": 7
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 6
       },
       "composite_score": 32,
-      "why_now": "Snow total and road condition searches for Minnesota and Iowa point to active winter weather, although they are not product searches."
+      "why_now": "Apartment Therapy is pinning both a moody small-bathroom makeover and green paint as having a moment."
     },
     {
       "rank": 5,
-      "product_category": "stove gap covers",
-      "specific_product": "Silicone stove-to-counter gap covers (2-pack)",
+      "product_category": "humidifiers",
+      "specific_product": "Large-room cool mist humidifier with humidity display",
       "brand": "Amazon generic",
-      "target_price": "$13",
-      "transformation_hook": "$13 stops crumbs and grease falling beside your stove",
-      "before_state": "Greasy crumbs and food drips packed into the gap between stove and countertop",
-      "after_state": "Gap cleaned and sealed with a flush cover that wipes clean in one pass",
+      "target_price": "$45",
+      "transformation_hook": "$45 fixed my bone-dry winter bedroom air",
+      "before_state": "Heated bedroom with a low humidity reading on a meter and a restless, uncomfortable sleeper",
+      "after_state": "Cozy bedroom with the humidifier running and the display showing a comfortable humidity level",
       "buyer_intent_keywords": [
-        "stove gap cover",
-        "silicone counter gap filler",
-        "stove side gap guard",
-        "how to clean between stove and counter"
+        "humidifier for bedroom",
+        "cool mist humidifier large room",
+        "humidifier for dry air",
+        "quiet humidifier with humidistat"
       ],
       "scores": {
-        "trend": 6,
-        "transformation": 8,
+        "trend": 7,
+        "transformation": 5,
         "affiliate": 10,
-        "intent": 7
+        "intent": 8
       },
-      "composite_score": 31,
-      "why_now": "Real Simple is pinning a cleaner's method for this exact gap just as heavy holiday cooking leaves it dirty."
+      "composite_score": 30,
+      "why_now": "Real Simple is pinning advice on dry heated-room air during the winter heating season."
     }
   ],
   "raw_signal_count": 85,
