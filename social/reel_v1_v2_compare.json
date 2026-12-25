@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:15",
+ "updated": "2026-12-25T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 28,
+   "reels": 30,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1196,6 +1196,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhUP2ilOCHW/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-24",
+   "variant": "v2",
+   "title": "Why Do Dumbbells Keep Slipping From Your Hands?",
+   "ig_media": "18114920501628999",
+   "youtube": "CriPFmr48mw",
+   "length_s": 13.8,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhWNRCespv4/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-24",
+   "variant": "v2",
+   "title": "Why does your cold drink sweat all over the table?",
+   "ig_media": "17981962521158809",
+   "youtube": "ezRmaiJQcwQ",
+   "length_s": 13.8,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhWyuYvpjsJ/",
    "plays": null,
    "saves": null,
    "shares": null,
