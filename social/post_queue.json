@@ -149,11 +149,12 @@
     "media_type": "REELS",
     "image_url": "https://goldenhomeproject.com/social/instagram/ig-motion-2026-12-10-B08JHCVHTY.mp4",
     "caption": "One Plan Covers Every Camera\n\nThe Blink Plus Plan extends cloud video history and person detection to every Blink camera and doorbell at one address, not just a single device. At under $15 a month with auto-renewal, it stores clips for 60 days and backs up motion events instead of relying on local storage alone. Useful for households running more than one Blink camera who want full coverage without a per-device plan. Amazon affiliate \u2014 small commission at no extra cost to you.\n\nSave this for later.\n\n\ud83d\udd17 This product: tap the link in our bio \u2192 'From our videos' at the top.\n\nAs an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #homefinds #amazonhome #trendingnow #homeinspo",
-    "status": "held_not_trending",
+    "status": "superseded_2026-12-25_stale",
     "source": "editorial",
     "format": "motion",
     "asin": "B08JHCVHTY",
-    "queued_at": "2026-12-10T11:15:39.369495+00:00"
+    "queued_at": "2026-12-10T11:15:39.369495+00:00",
+    "retired_reason": "15d old; made 15d ago (limit 14)"
   },
   {
     "id": "ig-gift_guide-2026-12-10",
