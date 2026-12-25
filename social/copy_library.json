@@ -9584,6 +9584,147 @@
         ],
         "reel_format": "mistake"
       }
+    ],
+    "BUFFALO": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop assuming your dog is just picky.",
+        "beat1": "Dogs walk away from a full bowl for reasons owners often chalk up to fussiness, when the real issue is usually what's listed first on the bag. A formula built around a filler instead of real meat can leave a bowl untouched meal after meal.",
+        "turn": "This formula lists real chicken as the first ingredient and is built to support immune health, and it holds roughly a 4.7-star rating across more than 30,000 reviews. That kind of feedback tends to come from dogs that actually finish what's in the bowl.",
+        "result": "Expect a full bowl at dinner instead of a skipped one, with a 30 lb bag landing in the under $75 range.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand setting a dog bowl down on a kitchen floor while a dog sniffs it and hesitates to eat",
+            "on_screen_text": "Stop calling it pickiness",
+            "voiceover": "POV: your dog walks away from the bowl again."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand turning a dog food bag around in a pantry to read the ingredient list",
+            "on_screen_text": "Check the first ingredient",
+            "voiceover": "The first ingredient on the label is usually why."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Kibble pouring into a metal dog bowl with a chicken dog food bag visible on the counter nearby",
+            "on_screen_text": "Real chicken listed first",
+            "voiceover": "This bag lists real chicken as the first ingredient, made to support immunity."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A dog eating eagerly from a full bowl on a kitchen floor, tail visible mid-wag",
+            "on_screen_text": "Highly rated by thousands of owners",
+            "voiceover": "It's rated 4.7 stars across more than thirty thousand reviews."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A hand setting a large 30 lb dog food bag against a pantry shelf with a dog waiting nearby",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "If your dog's bowl keeps getting skipped, this one's worth a look. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
+    ],
+    "TREE": [
+      {
+        "hook_category": "mistake",
+        "hook": "Lotion won't fix rough skin if you skip this step.",
+        "beat1": "Dry, rough patches build up because dead skin collects on the surface and blocks moisture from soaking in. Lotion ends up sitting on top of that layer instead of absorbing into skin.",
+        "turn": "This vanilla sugar scrub buffs that top layer away first, leaving shea butter behind so skin isn't left tight or dry. It's vegan, and sits at 4.8 stars across roughly 8,375 reviews.",
+        "result": "Smoother skin that actually takes in lotion afterward, for well under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand running under warm shower water, droplets on skin, steam in the background of a home bathroom",
+            "on_screen_text": "Lotion isn't working? Start here",
+            "voiceover": "Lotion won't fix rough skin if you skip this step."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a forearm with slightly dry, flaky patches under soft bathroom lighting, natural skin texture visible",
+            "on_screen_text": "Dead skin blocks moisture",
+            "voiceover": "Dry patches build up because dead skin sits on top of your skin and blocks lotion from soaking in."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand scooping a sugar-textured scrub from an open jar in a shower, scrub granules visible on fingertips",
+            "on_screen_text": "Sugar scrub buffs it off",
+            "voiceover": "This vanilla sugar scrub buffs that layer away first, leaving shea butter behind so skin isn't left stripped."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand rinsing scrub residue off a forearm under running shower water, skin looking smooth and clean",
+            "on_screen_text": "4.8 stars, thousands of reviews",
+            "voiceover": "It's vegan, and at four point eight stars from thousands of reviews it's become a go-to before shaving or moisturizing."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand smoothing lotion over a now-smooth forearm in a bright bathroom, skin looking soft and even",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Smoother skin that actually soaks in moisturizer after, for well under fifteen dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "TRIPLE": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop packing a bottle that soaks your bag every day.",
+        "beat1": "Thin-walled bottles sweat condensation that soaks straight through a bag, and a lid that isn't built to seal pops open under the weight of books or gym gear. Ice also melts fast without real insulation, so the drink turns warm long before lunch.",
+        "turn": "A 40 oz stainless steel bottle with triple wall insulation and a leak-resistant lid keeps the outside dry and the inside cold, with a circular flip straw for easy sipping. It's rated 4.6 stars from about 7,900 reviews.",
+        "result": "One bottle for the gym bag, car, or desk without a damp bag or a warm drink by afternoon. It comes in under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Hands unzipping a backpack's side pocket, revealing a damp patch on the fabric where a water bottle sits",
+            "on_screen_text": "The bag-soaking bottle problem",
+            "voiceover": "Stop packing a bottle that soaks your bag every day."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand pulling a bottle out of a gym bag, a wet ring left behind on the fabric",
+            "on_screen_text": "Bag feels damp by lunch",
+            "voiceover": "If the bottom of your bag is always a little wet, that's the first sign."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a water bottle on a desk, ice visibly melted and the outside beaded with condensation",
+            "on_screen_text": "Ice is gone before noon",
+            "voiceover": "Second sign: the ice disappears way before you've finished the water."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand reaching into an open backpack to find papers slightly damp near a loosely closed bottle lid",
+            "on_screen_text": "Lid leaks the second it tips",
+            "voiceover": "And if the lid leaks the moment the bottle tips, that's the real issue - it's not built to seal."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand holding a sage green insulated water bottle with a flip straw lid in the main pocket of a dry, open backpack",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "This one's triple wall insulated with a leak-resistant lid and a flip straw, so it stays dry outside and cold inside, under $25. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
     ]
   },
   "hashtag_pools": {
