@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-25T12:49:39.530041Z",
+  "date": "2026-12-25",
+  "seq": 1,
+  "hook_category": "question",
+  "hook": "Why does your toddler point at everything but say nothing?",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A toddler sitting on a living room rug, pointing at a picture in a board book but staying quiet, parent nearby.",
+      "on_screen_text": "Points at pictures, says nothing",
+      "voiceover": "Why does your toddler point at everything but never say the word?"
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a toddler's mouth and hands as they repeat one word while a parent holds up a picture book page.",
+      "on_screen_text": "Same few words, every time",
+      "voiceover": "One sign: they keep reaching for the same five or six words, no matter what's in front of them."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A toddler quickly flipping through pages of a picture book on the floor, not pausing to look at any page.",
+      "on_screen_text": "Flips pages, never stops to look",
+      "voiceover": "Another sign: books get flipped through fast, with no pause to connect a word to its picture."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A toddler's hand pressing down on a page of an interactive children's book while sitting at a low table.",
+      "on_screen_text": "Words need a picture and a sound",
+      "voiceover": "The third sign is the fix: words tend to stick better paired with a picture and a sound, which is exactly what the Scout and Violet 100 Words Book is built around."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A toddler pressing a page on the book while sitting in a parent's lap on a couch, both looking at the page together.",
+      "on_screen_text": "Comment LEAPFROG for the link",
+      "voiceover": "For a book built around exactly that, under $25, comment LEAPFROG and I'll send the link."
+    }
+  ],
+  "caption": "Why does your toddler point at everything but say nothing?\n\nToddlers build words through repeated exposure, hearing a word paired with the same picture and sound again and again. When that pairing is missing, kids often recognize and point at things long before they can name them. Pointing without naming is common, but it usually means the words around them need more repetition, not less.\n\nThe LeapFrog Scout and Violet 100 Words Book pairs 100 words with pictures and sound through the Scout and Violet characters, built for exactly that kind of repeated exposure. It holds a 4.8 star rating from about 97,000 reviews.\n\nFor toddlers who point more than they talk, it gives word and picture and sound a reason to connect, for under $25.\n\nComment LEAPFROG and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The LeapFrog Scout and Violet 100 Words Book pairs 100 words with pictures and sound through the Scout and Violet characters, built for exactly that kind of repeated exposure. It holds a 4.8 star rati",
+  "affiliate_strategy": {
+    "primary_product": "LeapFrog Scout and Violet 100 Words Book",
+    "dm_keyword": "LEAPFROG",
+    "amazon_asin": "B07BPZNM9G",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B07BPZNM9G?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

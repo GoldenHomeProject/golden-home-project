@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-25T12:49:39.550847Z",
+  "date": "2026-12-25",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop wrestling with a can opener that slips.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand pulling open a cluttered kitchen utensil drawer, several mismatched can openers tangled together",
+      "on_screen_text": "That drawer full of openers",
+      "voiceover": "Stop wrestling with a can opener that slips."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of hands holding an open can with a jagged, torn metal lid edge on a kitchen counter",
+      "on_screen_text": "Jagged lid edges every time",
+      "voiceover": "Third sign: the lid comes off jagged instead of clean."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand mid-motion cranking a can opener, wrist angled and tense, on a kitchen counter",
+      "on_screen_text": "Wrist tired halfway through",
+      "voiceover": "Second sign: your wrist is sore before you're even done."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a stainless steel can opener wheel catching and skipping on a can groove, hand repositioning it",
+      "on_screen_text": "It skips, you start over",
+      "voiceover": "First sign: it skips a groove and you have to start the cut over. A sharp stainless steel wheel that cuts in one pass, and opens bottles too, fixes all three."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand setting a single can and bottle opener tool into a now-tidy kitchen drawer, closing it",
+      "on_screen_text": "Comment CLASSIC for the link",
+      "voiceover": "One tool, under twenty dollars. Comment CLASSIC and I'll send the link."
+    }
+  ],
+  "caption": "Stop wrestling with a can opener that slips.\n\nMost drawer can openers use a dull wheel that catches halfway through the lid, so you end up forcing it, restarting the cut, or finishing the job with a knife. The same drawer usually has a separate bottle opener too, because the can opener was never built to double up.\n\nThe KitchenAid Classic Multifunction Can Opener and Bottle Opener uses a razor sharp stainless steel cutting wheel for a single smooth pass, and the same tool opens bottles. It's rated 4.6 stars from over ninety-three thousand reviews.\n\nOne tool in the drawer instead of two, with cleaner lid edges and less twisting to get through a can, for under $20.\n\nComment CLASSIC and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The KitchenAid Classic Multifunction Can Opener and Bottle Opener uses a razor sharp stainless steel cutting wheel for a single smooth pass, and the same tool opens bottles. It's rated 4.6 stars from ",
+  "affiliate_strategy": {
+    "primary_product": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, So",
+    "dm_keyword": "CLASSIC",
+    "amazon_asin": "B07YP2VH4B",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B07YP2VH4B?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

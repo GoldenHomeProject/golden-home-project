@@ -13812,5 +13812,77 @@
       "affiliate_url": null
     },
     "hook": "Stop lighting candles with a match every single night."
+  },
+  {
+    "name": "reel_2026-12-25_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-25-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does your toddler point at everything but say nothing?\n\nToddlers build words through repeated exposure, hearing a word paired with the same picture and sound again and again. When that pairing is missing, kids often recognize and point at things long before they can name them. Pointing without naming is common, but it usually means the words around them need more repetition, not less.\n\nThe LeapFrog Scout and Violet 100 Words Book pairs 100 words with pictures and sound through the Scout and Violet characters, built for exactly that kind of repeated exposure. It holds a 4.8 star rating from about 97,000 reviews.\n\nFor toddlers who point more than they talk, it gives word and picture and sound a reason to connect, for under $25.\n\nComment LEAPFROG and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "LeapFrog Scout and Violet 100 Words Book",
+      "dm_keyword": "LEAPFROG",
+      "amazon_asin": "B07BPZNM9G",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07BPZNM9G?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does your toddler point at everything but say nothing?"
+  },
+  {
+    "name": "reel_2026-12-25_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-25-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Watch every hand slap the pile at once.\n\nFamily game night often starts with pulling out a board, sorting pieces, and reading through rules before anyone actually plays. Younger kids lose interest fast, and by the time everyone understands how to play, the moment's gone.\n\nThis card game skips setup entirely \u2014 players just listen for a word and slap the pile, with rounds built to run about ten minutes for two to eight players. It holds a 4.8-star rating across roughly 55,000 reviews.\n\nFor a group that wants something fast and easy to pick up across ages seven and up, it fills the gap between dinner and dessert, and it stays under $15.\n\nComment TACO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Taco Cat Goat Cheese Pizza Card Game, Age 7+, 2-8 Players | Great stocking stuffer, 10 min rounds, Slap pile when word m",
+      "dm_keyword": "TACO",
+      "amazon_asin": "B077Z1R28P",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B077Z1R28P?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Watch every hand slap the pile at once."
+  },
+  {
+    "name": "reel_2026-12-25_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-25-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop wrestling with a can opener that slips.\n\nMost drawer can openers use a dull wheel that catches halfway through the lid, so you end up forcing it, restarting the cut, or finishing the job with a knife. The same drawer usually has a separate bottle opener too, because the can opener was never built to double up.\n\nThe KitchenAid Classic Multifunction Can Opener and Bottle Opener uses a razor sharp stainless steel cutting wheel for a single smooth pass, and the same tool opens bottles. It's rated 4.6 stars from over ninety-three thousand reviews.\n\nOne tool in the drawer instead of two, with cleaner lid edges and less twisting to get through a can, for under $20.\n\nComment CLASSIC and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, So",
+      "dm_keyword": "CLASSIC",
+      "amazon_asin": "B07YP2VH4B",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07YP2VH4B?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop wrestling with a can opener that slips."
   }
 ]

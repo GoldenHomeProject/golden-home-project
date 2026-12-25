@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-25T12:49:39.540848Z",
+  "date": "2026-12-25",
+  "seq": 2,
+  "hook_category": "satisfying_fix",
+  "hook": "Watch every hand slap the pile at once.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of several hands from different family members reaching toward a small pile of scattered illustrated cards on a wooden coffee table.",
+      "on_screen_text": "Every hand hits the pile",
+      "voiceover": "Watch what happens when everyone's hand hits the pile at once.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A rulebook and small board game pieces spread across a dining table while someone flips through the instruction pages.",
+      "on_screen_text": "Setup before anyone even plays",
+      "voiceover": "Most game nights start with a board, pieces, and a rulebook nobody actually wants to read.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A child resting their chin on their hand, looking bored, while an adult across the table reads game instructions aloud.",
+      "on_screen_text": "Attention's gone before round one",
+      "voiceover": "By the time the rules are explained, the youngest player has already wandered off.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A deck of small illustrated cards fanned out on a table, each showing a simple word icon, ready for a group to start playing.",
+      "on_screen_text": "Match the word, slap the pile",
+      "voiceover": "This one skips the rulebook \u2014 call the word, spot the match, slap the pile, and the next round starts.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A small card game box tucked into a stocking next to a wrapped gift under a Christmas tree.",
+      "on_screen_text": "Comment TACO for the link",
+      "voiceover": "If you want a stocking stuffer that works for a wide age range and wraps up in about ten minutes, this fits the bill. Comment TACO and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Watch every hand slap the pile at once.\n\nFamily game night often starts with pulling out a board, sorting pieces, and reading through rules before anyone actually plays. Younger kids lose interest fast, and by the time everyone understands how to play, the moment's gone.\n\nThis card game skips setup entirely \u2014 players just listen for a word and slap the pile, with rounds built to run about ten minutes for two to eight players. It holds a 4.8-star rating across roughly 55,000 reviews.\n\nFor a group that wants something fast and easy to pick up across ages seven and up, it fills the gap between dinner and dessert, and it stays under $15.\n\nComment TACO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This card game skips setup entirely \u2014 players just listen for a word and slap the pile, with rounds built to run about ten minutes for two to eight players. It holds a 4.8-star rating across roughly 5",
+  "affiliate_strategy": {
+    "primary_product": "Taco Cat Goat Cheese Pizza Card Game, Age 7+, 2-8 Players | Great stocking stuffer, 10 min rounds, Slap pile when word m",
+    "dm_keyword": "TACO",
+    "amazon_asin": "B077Z1R28P",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B077Z1R28P?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
