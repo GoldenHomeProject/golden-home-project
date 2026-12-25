@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-12-25T1408Z",
+    "last_session": "outreach-2026-12-25T1804Z",
     "blocked_at": null,
-    "last_updated": "2026-12-25T14:10:59Z",
-    "total_actions": 927,
-    "lifetime_dms": 46,
+    "last_updated": "2026-12-25T18:05:19Z",
+    "total_actions": 928,
+    "lifetime_dms": 47,
     "lifetime_comments_outbound": 130
   },
   "actions": [
@@ -52506,6 +52506,15 @@
       "post_url": "https://www.instagram.com/lifeinjeneral/p/DdDP3EWFCz0/",
       "text": "Cute how she leaned the frames instead of hanging everything\u2014way easier to swap seasonally. Does the gallery ladder lean flush against the wall or does it need a wedge at the base to stay put?",
       "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-25T18:05:19Z",
+      "action": "dm_sent",
+      "target": "shiragill",
+      "session": "outreach-2026-12-25T1804Z",
+      "body_chars": 787,
+      "thread_url": "https://www.instagram.com/shiragill/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
