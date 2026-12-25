@@ -9,22 +9,22 @@
       "now": 17.69,
       "pct": 29.8,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 11
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 12
     },
     {
-      "asin": "B0DTQ34TKQ",
-      "title": "60 Positive Pickle Cards Jar, Stocking Stuffers, White Elephant Gifts, Birthday Gifts For Women, Teens, Adults, Christma",
-      "rating": 4.6,
-      "reviews": 2182,
-      "was": 13.99,
-      "now": 9.98,
-      "pct": 28.7,
+      "asin": "B0BFMKYN12",
+      "title": "DDMY Adhesive Wall Hooks Clear 50lb(Max) Heavy Duty Hanging Sticky-10 Pack | Heavy Duty Hooks for Walls Hanging 50 lbs N",
+      "rating": 4.4,
+      "reviews": 41114,
+      "was": 9.99,
+      "now": 7.17,
+      "pct": 28.2,
       "basis": "14-day median",
-      "observed_from": "2026-12-19",
-      "observed_to": "2026-12-24",
-      "days_tracked": 6
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 18
     },
     {
       "asin": "B0FFSSWTB6",
@@ -35,9 +35,9 @@
       "now": 29.99,
       "pct": 25.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 11
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 12
     },
     {
       "asin": "B0DTB2N2D9",
@@ -48,22 +48,35 @@
       "now": 11.29,
       "pct": 24.7,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 11
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 12
     },
     {
       "asin": "B0DHT5XZR1",
       "title": "Callaway Golf Supersoft Golf Balls",
       "rating": 4.8,
-      "reviews": 8743,
+      "reviews": 8790,
       "was": 24.99,
       "now": 19.59,
       "pct": 21.6,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 15
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 16
+    },
+    {
+      "asin": "B0D6RRQCYT",
+      "title": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | seamless toe and cushioned comfort, ideal f",
+      "rating": 4.5,
+      "reviews": 4225,
+      "was": 14.99,
+      "now": 11.99,
+      "pct": 20.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 13
     },
     {
       "asin": "B07GGR1N4Y",
@@ -75,47 +88,47 @@
       "pct": 20.0,
       "basis": "14-day median",
       "observed_from": "2026-12-15",
-      "observed_to": "2026-12-24",
-      "days_tracked": 7
+      "observed_to": "2026-12-25",
+      "days_tracked": 8
     },
     {
       "asin": "B0CFLS7VHR",
       "title": "Candle Warmer Lamp with Timer & Dimmer, Birthday Gifts for Women Home Decor | Stepless Dimmable Candle Warmer, Height Ad",
       "rating": 4.7,
-      "reviews": 3219,
+      "reviews": 3229,
       "was": 19.99,
       "now": 15.99,
       "pct": 20.0,
       "basis": "14-day median",
       "observed_from": "2026-12-18",
-      "observed_to": "2026-12-24",
-      "days_tracked": 5
+      "observed_to": "2026-12-25",
+      "days_tracked": 6
+    },
+    {
+      "asin": "B0H1YJ7D42",
+      "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In Straw & Handle | Cupholder Compatible for ",
+      "rating": 4.7,
+      "reviews": 23462,
+      "was": 29.97,
+      "now": 24.0,
+      "pct": 19.9,
+      "basis": "14-day median",
+      "observed_from": "2026-12-12",
+      "observed_to": "2026-12-25",
+      "days_tracked": 7
     },
     {
       "asin": "B08J8GZXKZ",
       "title": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
       "rating": 4.7,
-      "reviews": 15056,
+      "reviews": 15077,
       "was": 18.99,
       "now": 15.53,
       "pct": 18.2,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
       "days_tracked": 41
-    },
-    {
-      "asin": "B0DFHR9JBR",
-      "title": "Frost Buddy Universal Buddy Insulated Can Cooler",
-      "rating": 4.7,
-      "reviews": 12442,
-      "was": 39.99,
-      "now": 33.99,
-      "pct": 15.0,
-      "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 10
     },
     {
       "asin": "B001CJVTLC",
@@ -126,88 +139,62 @@
       "now": 5.99,
       "pct": 14.4,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 5
-    },
-    {
-      "asin": "B00MRH9NCK",
-      "title": "Ultra Soft 100% Waterproof Twin Mattress Protector, Noiseless Mattress Pad | Deep Pockets Fits 15\" Mattress, Breathable,",
-      "rating": 4.5,
-      "reviews": 108851,
-      "was": 14.99,
-      "now": 12.99,
-      "pct": 13.3,
-      "basis": "last seen",
-      "observed_from": "2026-12-22",
-      "observed_to": "2026-12-24",
-      "days_tracked": 10
-    },
-    {
-      "asin": "B0711RQMNF",
-      "title": "Amazon Basics Collapsible Fabric Storage Cubes Organizer with Handles, Sturdy Storage Bins for Organization, 10.5\" x 10.",
-      "rating": 4.7,
-      "reviews": 121504,
-      "was": 17.84,
-      "now": 15.52,
-      "pct": 13.0,
-      "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 38
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 6
     },
     {
       "asin": "B0CRF6K82X",
       "title": "Dwersty Frosted Glass Window Privacy Film Decorative, 17.5\" x 78.74\" | Bathroom Sliding Door Office Window Tint for Home",
       "rating": 4.3,
-      "reviews": 5786,
+      "reviews": 5791,
       "was": 5.97,
       "now": 5.34,
       "pct": 10.6,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 13
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 14
     },
     {
       "asin": "B0BQR2BQYZ",
       "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wa",
       "rating": 4.4,
-      "reviews": 47174,
+      "reviews": 47225,
       "was": 6.99,
       "now": 6.29,
       "pct": 10.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 29
-    },
-    {
-      "asin": "B07H71SBC4",
-      "title": "PlushDeluxe Bamboo Waterproof Mattress Protector, King Size, Ultra Soft | Breathable, Noiseless, Hypoallergenic, Washabl",
-      "rating": 4.6,
-      "reviews": 44518,
-      "was": 39.99,
-      "now": 35.99,
-      "pct": 10.0,
-      "basis": "last seen",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 13
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 30
     },
     {
       "asin": "B0158EQJSY",
       "title": "Bedsure GentleSoft Sherpa Fleece Throw Blanket for Couch, Non-Heated, Thick & Warm Cozy Comfort Christmas Blanket for Wi",
       "rating": 4.6,
-      "reviews": 27304,
+      "reviews": 27326,
       "was": 21.99,
       "now": 19.99,
       "pct": 9.1,
       "basis": "14-day median",
-      "observed_from": "2026-12-10",
-      "observed_to": "2026-12-24",
-      "days_tracked": 27
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 28
+    },
+    {
+      "asin": "B0711RQMNF",
+      "title": "Amazon Basics Collapsible Fabric Storage Cubes Organizer with Handles, Sturdy Storage Bins for Organization, 10.5\" x 10.",
+      "rating": 4.7,
+      "reviews": 121529,
+      "was": 16.68,
+      "now": 15.52,
+      "pct": 7.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-11",
+      "observed_to": "2026-12-25",
+      "days_tracked": 38
     }
   ],
-  "tracked_asins": 734
+  "tracked_asins": 759
 }
