@@ -9725,6 +9725,157 @@
         ],
         "reel_format": "countdown"
       }
+    ],
+    "BEACH": [
+      {
+        "hook_category": "confrontation",
+        "hook": "Straw sip or open gulp, why carry two bottles?",
+        "beat1": "Most people end up with one bottle for slow sipping at a desk and a totally different one for gulping water fast after a workout. That means two bottles taking up space in a bag or a cabinet, and neither one does both jobs.",
+        "turn": "This 32 oz Owala FreeSip has a 2-in-1 spout built into one lid, so you switch between a sip side and a swig side with a push-button instead of owning two separate bottles. It sits at 4.6 stars across roughly 153,000 reviews.",
+        "result": "One bottle covers both the slow-sip moments and the quick-gulp moments, and it's leakproof when the spout is locked. It lands under $50.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand reaching for a stainless steel water bottle sitting on a home office desk next to a laptop",
+            "on_screen_text": "One bottle, two totally different habits",
+            "voiceover": "Straw sip or open gulp, why carry two bottles?",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A kitchen counter with two different water bottles lined up next to a gym bag, one narrow straw bottle and one wide-mouth bottle",
+            "on_screen_text": "So people just buy both",
+            "voiceover": "The usual move is one bottle for sipping slow and a separate one for gulping fast after a workout.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand tipping a narrow straw water bottle back to drink, water dripping slightly near the mouthpiece",
+            "on_screen_text": "Neither one covers both",
+            "voiceover": "The sip bottle is slow when you're thirsty, and the wide one sloshes if you just want a quiet sip in the car.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A close-up hand pressing a push-button on a stainless steel bottle lid to switch between a sip spout and a swig opening",
+            "on_screen_text": "Push the button, switch sides",
+            "voiceover": "The FreeSip has a sip spout and a swig opening on the same lid, switched with a push-button, and it locks leakproof when you're not drinking.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A person tossing a stainless steel water bottle into a gym bag by the front door on their way out",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Worth it if you're tired of packing two bottles for two different moods. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "STEP": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop lighting candles to cover litter box smell.",
+        "beat1": "A candle only adds a second scent on top of the first one. The ammonia smell from a litter box comes from urine breaking down in the box itself, so anything burning across the room never reaches the source.",
+        "turn": "Fresh Step Advanced Odor Shield is built with Ammonia Block Technology and a Gain scent, so the litter itself is doing the work instead of a candle across the room. It holds a 4.6 star rating from well over a hundred thousand reviews.",
+        "result": "The smell gets addressed at the box, not masked somewhere else in the room, and a two-pack comes in under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand lighting a candle on a shelf near a litter box tucked in the corner of a laundry room",
+            "on_screen_text": "This isn't fixing anything",
+            "voiceover": "Stop lighting candles to cover the litter box smell.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a litter box in a bathroom corner with a plug-in air freshener nearby",
+            "on_screen_text": "The smell starts in the box",
+            "voiceover": "The smell isn't coming from the air in the room, it's coming from ammonia building up right in the box.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands pouring fresh litter into an empty litter box from a bag",
+            "on_screen_text": "Block it where it starts",
+            "voiceover": "You want something that works inside the box, not something sprayed around it.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A person setting a large bag of clumping litter down next to a litter box in a tidy laundry nook",
+            "on_screen_text": "Ammonia Block, right in the litter",
+            "voiceover": "Fresh Step Advanced Odor Shield uses Ammonia Block Technology with a Gain scent, rated 4.6 stars by well over a hundred thousand people.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A clean litter box next to a closed cabinet holding a two-pack of litter, in a calm home setting",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "DUMBBELL": [
+      {
+        "hook_category": "constraint",
+        "hook": "No gym, no space, just a shelf by your couch.",
+        "beat1": "People put off toning exercises because they picture a full gym setup or heavy equipment they don't have room for. A pair of light hand weights sitting on a shelf removes that excuse, since they take up almost no space and need no setup.",
+        "turn": "Amazon Basics Neoprene Dumbbell Hand Weights are made for exactly that kind of quick home session, with a neoprene coating for grip. Nearly 14,000 reviewers have rated the pair 4.8 stars.",
+        "result": "For under $10, you get a simple way to fit a few toning exercises into whatever pocket of time you have at home.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand reaching for a pair of small hand weights resting on a living room shelf next to a couch",
+            "on_screen_text": "Just a shelf, not a gym",
+            "voiceover": "You don't need a gym for this."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of someone doing bicep curls with small hand weights while sitting on a couch, TV glowing softly in the background",
+            "on_screen_text": "Five minutes, no equipment room",
+            "voiceover": "A few minutes between shows is enough to start toning your arms."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand gripping a neoprene-coated dumbbell, showing the textured coating around the metal weight",
+            "on_screen_text": "Soft neoprene grip, easy hold",
+            "voiceover": "These are neoprene dumbbell hand weights, so the grip stays comfortable set after set."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Someone setting a pair of hand weights back onto a console shelf by the front door after finishing a quick workout",
+            "on_screen_text": "Highly rated, budget friendly pick",
+            "voiceover": "Reviewers say it's great for daily toning, and it's under ten dollars."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A hand placing the dumbbells into an open drawer in a living room console, ready for next time",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Keep a set within reach for whenever you have a few minutes. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
     ]
   },
   "hashtag_pools": {

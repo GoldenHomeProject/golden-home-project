@@ -2910,6 +2910,51 @@
       "source": "chart",
       "keyword": "TRIPLE",
       "promoted_at": "2026-12-25T13:26:14Z"
+    },
+    {
+      "asin": "B0F354MWSL",
+      "product_name": "Owala FreeSip Stainless Steel Water Bottle 32 oz Beach House | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-B",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$28.00",
+      "verified_stars": "4.6",
+      "verified_reviews": 152955,
+      "source": "chart",
+      "keyword": "BEACH",
+      "promoted_at": "2026-12-26T13:20:25Z"
+    },
+    {
+      "asin": "B089PM6FRC",
+      "product_name": "Fresh Step Advanced Odor Shield Clumping Cat Litter with Gain, 18.5 lb, 2Pk | Odor Shield with Ammonia Block Technology,",
+      "categories": [
+        "home",
+        "Top Pet Supplies"
+      ],
+      "status": "live",
+      "verified_price": "$27.70",
+      "verified_stars": "4.6",
+      "verified_reviews": 139896,
+      "source": "chart",
+      "keyword": "STEP",
+      "promoted_at": "2026-12-26T13:20:41Z"
+    },
+    {
+      "asin": "B01LR5RG08",
+      "product_name": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$8.50",
+      "verified_stars": "4.8",
+      "verified_reviews": 13721,
+      "source": "chart",
+      "keyword": "DUMBBELL",
+      "promoted_at": "2026-12-26T13:22:00Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
