@@ -13333,7 +13333,9 @@
     "recharted": false,
     "variant": "B",
     "layout": "poster",
-    "ai_image": true
+    "ai_image": true,
+    "blocked": true,
+    "blocked_reason": "stale_2026-12-26: 15d old; made 15d ago (limit 14)"
   },
   {
     "id": "gift_guide-2026-12-11",
