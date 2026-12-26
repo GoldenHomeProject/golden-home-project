@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-25T11:55:54.291359Z",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T11:26:18.767879Z",
+  "date": "2026-12-26",
   "opportunities": [
     {
       "rank": 1,
-      "product_category": "pantry and closet organizers",
-      "specific_product": "Clear stackable storage bins with labels (multi-pack)",
+      "product_category": "holiday decor storage",
+      "specific_product": "Ornament storage box with dividers plus Christmas tree storage bag set",
       "brand": "Amazon generic",
-      "target_price": "$35",
-      "transformation_hook": "$35 turned my chaotic pantry into a 2027 reset",
-      "before_state": "Half-open snack bags, stacked cans and lost ingredients crowding pantry shelves after holiday cooking",
-      "after_state": "Labeled clear bins in zones, with every item visible and easy to grab",
+      "target_price": "$39",
+      "transformation_hook": "$39 took my post-Christmas chaos to packed, labeled and done",
+      "before_state": "Tangled lights, loose ornaments, torn cardboard boxes and a bare tree shedding in the living room",
+      "after_state": "Ornaments in divided boxes, tree zipped into one bag, labeled stack in the closet and a clear living room",
       "buyer_intent_keywords": [
-        "clear pantry storage bins",
-        "pantry organization containers",
-        "stackable bins with labels",
-        "small pantry organizer"
+        "ornament storage box with dividers",
+        "christmas tree storage bag",
+        "holiday decoration storage",
+        "christmas light organizer"
       ],
       "scores": {
-        "trend": 8,
+        "trend": 9,
         "transformation": 9,
         "affiliate": 10,
         "intent": 9
       },
-      "composite_score": 36,
-      "why_now": "BHG is pinning signs of a disorganized space just ahead of New Year reset season, though the input had no Amazon sales data to confirm purchase momentum."
+      "composite_score": 37,
+      "why_now": "December 26 starts the take-down window; this is a seasonal inference, as the signals received contained no Amazon Movers & Shakers or Reddit data to confirm purchase momentum."
     },
     {
       "rank": 2,
-      "product_category": "holiday decor storage",
-      "specific_product": "Ornament storage box with dividers plus under-bed tree storage bag",
+      "product_category": "pantry organization",
+      "specific_product": "Airtight pantry container set with labels",
       "brand": "Amazon generic",
-      "target_price": "$40",
-      "transformation_hook": "$40 so you never untangle this Christmas mess again",
-      "before_state": "Loose ornaments, knotted lights and torn cardboard boxes piled across the living room",
-      "after_state": "Ornaments in divided boxes, tree bagged and everything labeled and stacked in one closet",
+      "target_price": "$36",
+      "transformation_hook": "$36 turned my holiday-wrecked pantry into a New Year reset",
+      "before_state": "Half-open baking bags, crushed boxes, spilled flour and duplicates hidden at the back",
+      "after_state": "Matching labeled containers in neat rows with every staple visible",
       "buyer_intent_keywords": [
-        "ornament storage box with dividers",
-        "christmas tree storage bag",
-        "christmas light storage",
-        "holiday decoration storage containers"
+        "airtight pantry containers",
+        "pantry organization set",
+        "flour and sugar storage containers",
+        "kitchen pantry organizer"
       ],
       "scores": {
         "trend": 8,
-        "transformation": 8,
+        "transformation": 10,
         "affiliate": 10,
         "intent": 8
       },
-      "composite_score": 34,
-      "why_now": "Takedown starts after December 25, making this a seasonal timing call rather than a trend shown directly in the supplied signals."
+      "composite_score": 36,
+      "why_now": "BHG is pinning signs that a space won't stay organized, which fits the New Year reset that follows holiday baking."
     },
     {
       "rank": 3,
@@ -57,70 +57,70 @@
       "brand": "Mamma Mia Covers",
       "target_price": "$47",
       "transformation_hook": "$47 hid the holiday spills and pet hair on my old couch",
-      "before_state": "Stained, saggy-looking sofa covered in pet hair and crumbs after holiday guests",
-      "after_state": "Smooth, fitted, clean-looking sofa with a styled throw and pillows",
+      "before_state": "Sofa with drink stains, cookie crumbs, pet hair and sagging, faded cushions",
+      "after_state": "Smooth, fitted, solid-color sofa with a throw and two pillows that looks newly bought",
       "buyer_intent_keywords": [
         "waterproof couch cover for dogs",
         "stretch sofa cover",
-        "couch cover for pet hair",
-        "washable sofa slipcover"
-      ],
-      "scores": {
-        "trend": 6,
-        "transformation": 10,
-        "affiliate": 8,
-        "intent": 8
-      },
-      "composite_score": 32,
-      "why_now": "Post-hosting messes and Apartment Therapy's cozy living room pins support a sofa refresh, with the 24-30% commission making it especially worth testing (confirm the Amazon listing and rate first)."
-    },
-    {
-      "rank": 4,
-      "product_category": "bathroom wall decor",
-      "specific_product": "Dark green peel-and-stick wallpaper",
-      "brand": "Amazon generic",
-      "target_price": "$30",
-      "transformation_hook": "$30 made my boring bathroom grand and moody",
-      "before_state": "Small, flat white bathroom with bare walls and no personality",
-      "after_state": "Deep green accent wall with warm lighting and a rich, boutique-hotel feel",
-      "buyer_intent_keywords": [
-        "peel and stick wallpaper bathroom",
-        "dark green removable wallpaper",
-        "renter friendly bathroom makeover",
-        "moody bathroom decor"
+        "couch cover for pets",
+        "sofa slipcover 3 cushion"
       ],
       "scores": {
         "trend": 7,
         "transformation": 10,
         "affiliate": 9,
-        "intent": 6
+        "intent": 8
       },
-      "composite_score": 32,
-      "why_now": "Apartment Therapy is pinning both a moody small-bathroom makeover and green paint as having a moment."
+      "composite_score": 34,
+      "why_now": "Holiday hosting just ended, so spills and wear are fresh, and Apartment Therapy and Real Simple are pushing cozy living room and furniture looks."
     },
     {
-      "rank": 5,
-      "product_category": "humidifiers",
-      "specific_product": "Large-room cool mist humidifier with humidity display",
+      "rank": 4,
+      "product_category": "hallway lighting",
+      "specific_product": "Rechargeable motion-sensor wall sconces, set of 2",
       "brand": "Amazon generic",
-      "target_price": "$45",
-      "transformation_hook": "$45 fixed my bone-dry winter bedroom air",
-      "before_state": "Heated bedroom with a low humidity reading on a meter and a restless, uncomfortable sleeper",
-      "after_state": "Cozy bedroom with the humidifier running and the display showing a comfortable humidity level",
+      "target_price": "$32",
+      "transformation_hook": "$32 fixed my dark hallway with no wiring and no electrician",
+      "before_state": "Dim, flat hallway with shadowed walls and nothing to look at",
+      "after_state": "Warm pools of light framing art or a mirror, so the hallway looks wider and designed",
       "buyer_intent_keywords": [
-        "humidifier for bedroom",
-        "cool mist humidifier large room",
-        "humidifier for dry air",
-        "quiet humidifier with humidistat"
+        "rechargeable wall sconces",
+        "dark hallway lighting ideas",
+        "motion sensor wall light indoor",
+        "renter friendly sconces"
       ],
       "scores": {
         "trend": 7,
-        "transformation": 5,
+        "transformation": 9,
         "affiliate": 10,
-        "intent": 8
+        "intent": 7
       },
-      "composite_score": 30,
-      "why_now": "Real Simple is pinning advice on dry heated-room air during the winter heating season."
+      "composite_score": 33,
+      "why_now": "Real Simple is currently pinning pro tips for brightening dark hallways, timely during the shortest days of the year."
+    },
+    {
+      "rank": 5,
+      "product_category": "bathroom storage",
+      "specific_product": "Over-the-toilet storage shelf",
+      "brand": "Amazon generic",
+      "target_price": "$49",
+      "transformation_hook": "$49 cleared my whole bathroom counter without losing floor space",
+      "before_state": "Counter crowded with bottles, towels piled on the toilet tank and an empty wall above",
+      "after_state": "Rolled towels, baskets and jars on vertical shelves with a clear counter",
+      "buyer_intent_keywords": [
+        "over the toilet storage",
+        "small bathroom organizer",
+        "bathroom shelf over toilet",
+        "apartment bathroom storage"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "Apartment Therapy's small-bathroom makeover pin and New Year organizing make this a timely, though largely evergreen, opportunity."
     }
   ],
   "raw_signal_count": 85,

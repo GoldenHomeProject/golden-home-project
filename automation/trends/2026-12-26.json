@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-26T11:26:18.767879Z",
+  "date": "2026-12-26",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "holiday decor storage",
+      "specific_product": "Ornament storage box with dividers plus Christmas tree storage bag set",
+      "brand": "Amazon generic",
+      "target_price": "$39",
+      "transformation_hook": "$39 took my post-Christmas chaos to packed, labeled and done",
+      "before_state": "Tangled lights, loose ornaments, torn cardboard boxes and a bare tree shedding in the living room",
+      "after_state": "Ornaments in divided boxes, tree zipped into one bag, labeled stack in the closet and a clear living room",
+      "buyer_intent_keywords": [
+        "ornament storage box with dividers",
+        "christmas tree storage bag",
+        "holiday decoration storage",
+        "christmas light organizer"
+      ],
+      "scores": {
+        "trend": 9,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 37,
+      "why_now": "December 26 starts the take-down window; this is a seasonal inference, as the signals received contained no Amazon Movers & Shakers or Reddit data to confirm purchase momentum."
+    },
+    {
+      "rank": 2,
+      "product_category": "pantry organization",
+      "specific_product": "Airtight pantry container set with labels",
+      "brand": "Amazon generic",
+      "target_price": "$36",
+      "transformation_hook": "$36 turned my holiday-wrecked pantry into a New Year reset",
+      "before_state": "Half-open baking bags, crushed boxes, spilled flour and duplicates hidden at the back",
+      "after_state": "Matching labeled containers in neat rows with every staple visible",
+      "buyer_intent_keywords": [
+        "airtight pantry containers",
+        "pantry organization set",
+        "flour and sugar storage containers",
+        "kitchen pantry organizer"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 36,
+      "why_now": "BHG is pinning signs that a space won't stay organized, which fits the New Year reset that follows holiday baking."
+    },
+    {
+      "rank": 3,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "$47 hid the holiday spills and pet hair on my old couch",
+      "before_state": "Sofa with drink stains, cookie crumbs, pet hair and sagging, faded cushions",
+      "after_state": "Smooth, fitted, solid-color sofa with a throw and two pillows that looks newly bought",
+      "buyer_intent_keywords": [
+        "waterproof couch cover for dogs",
+        "stretch sofa cover",
+        "couch cover for pets",
+        "sofa slipcover 3 cushion"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 34,
+      "why_now": "Holiday hosting just ended, so spills and wear are fresh, and Apartment Therapy and Real Simple are pushing cozy living room and furniture looks."
+    },
+    {
+      "rank": 4,
+      "product_category": "hallway lighting",
+      "specific_product": "Rechargeable motion-sensor wall sconces, set of 2",
+      "brand": "Amazon generic",
+      "target_price": "$32",
+      "transformation_hook": "$32 fixed my dark hallway with no wiring and no electrician",
+      "before_state": "Dim, flat hallway with shadowed walls and nothing to look at",
+      "after_state": "Warm pools of light framing art or a mirror, so the hallway looks wider and designed",
+      "buyer_intent_keywords": [
+        "rechargeable wall sconces",
+        "dark hallway lighting ideas",
+        "motion sensor wall light indoor",
+        "renter friendly sconces"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 33,
+      "why_now": "Real Simple is currently pinning pro tips for brightening dark hallways, timely during the shortest days of the year."
+    },
+    {
+      "rank": 5,
+      "product_category": "bathroom storage",
+      "specific_product": "Over-the-toilet storage shelf",
+      "brand": "Amazon generic",
+      "target_price": "$49",
+      "transformation_hook": "$49 cleared my whole bathroom counter without losing floor space",
+      "before_state": "Counter crowded with bottles, towels piled on the toilet tank and an empty wall above",
+      "after_state": "Rolled towels, baskets and jars on vertical shelves with a clear counter",
+      "buyer_intent_keywords": [
+        "over the toilet storage",
+        "small bathroom organizer",
+        "bathroom shelf over toilet",
+        "apartment bathroom storage"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "Apartment Therapy's small-bathroom makeover pin and New Year organizing make this a timely, though largely evergreen, opportunity."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
