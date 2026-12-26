@@ -4,12 +4,12 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "2026-12-26-1344-pi",
+    "last_session": "comments-2026-12-26T1407Z",
     "blocked_at": null,
-    "last_updated": "2026-12-26T13:45:32Z",
-    "total_actions": 930,
+    "last_updated": "2026-12-26T14:09:15Z",
+    "total_actions": 932,
     "lifetime_dms": 47,
-    "lifetime_comments_outbound": 130
+    "lifetime_comments_outbound": 132
   },
   "actions": [
     {
@@ -52741,6 +52741,24 @@
       ],
       "untapped_warm": [],
       "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-26T14:07:46Z",
+      "action": "comment_posted",
+      "target": "horderly",
+      "session": "comments-2026-12-26T1407Z",
+      "post_url": "https://www.instagram.com/horderly/p/DhYibEMhW82/",
+      "text": "This comment caught my eye before replying, where thrift-flip stories can read either way. A quick note on the caption: if the piece has veneer (not solid wood), test an inconspicuous spot first \u2014 som",
+      "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-26T14:09:15Z",
+      "action": "comment_posted",
+      "target": "cindyology",
+      "session": "comments-2026-12-26T1407Z",
+      "post_url": "https://www.instagram.com/cindyology/p/DXNcpg7DsE5/",
+      "text": "Watch the temperature on hinges if you're using an oil-based rust remover indoors before repainting\u2014cold garages slow the reaction way down and you'll think it failed when it just needs more time.",
+      "caption_seen": ""
     }
   ]
 }
