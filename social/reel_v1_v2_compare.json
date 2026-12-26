@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:15",
+ "updated": "2026-12-26T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 30,
+   "reels": 31,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1232,6 +1232,24 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhWyuYvpjsJ/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-25",
+   "variant": "v2",
+   "title": "Stressed After A Long Day? Try Aromatherapy Shower Steamers",
+   "ig_media": "18136103200793459",
+   "youtube": "3USiVw5wvIY",
+   "length_s": 12.4,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhYyB6aTH4j/",
    "plays": null,
    "saves": null,
    "shares": null,
