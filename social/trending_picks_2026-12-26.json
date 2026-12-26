@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-26",
+  "category": "Cleaning",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-cleaning-supplies.html",
+  "picks": [
+    {
+      "asin": "B00W5D1MDE",
+      "name": "Clorox Toilet Bowl Cleaner Clinging Bleach Gel",
+      "price": "$5.29",
+      "rating": 4.8,
+      "reviews": 65608,
+      "rank": 15
+    },
+    {
+      "asin": "B092VPGJB9",
+      "name": "Amazon Basics Extra Strong & Flex Tall Kitchen Drawstring Trash Bags",
+      "price": "$20.36",
+      "rating": 4.6,
+      "reviews": 55163,
+      "rank": 20
+    },
+    {
+      "asin": "B0FX5LB87M",
+      "name": "Mr. Clean Magic Eraser",
+      "price": "$10.60",
+      "rating": 4.7,
+      "reviews": 5017,
+      "rank": 26
+    },
+    {
+      "asin": "B00MV8MWEQ",
+      "name": "Drano Max Gel Drain Clog Remover and Cleaner for Shower or Sink Drains",
+      "price": "$14.44",
+      "rating": 4.5,
+      "reviews": 78177,
+      "rank": 27
+    },
+    {
+      "asin": "B0CHFRRR7N",
+      "name": "Amazon Basics Extra Strong & Flex Tall Kitchen Drawstring Trash Bags",
+      "price": "$11.91",
+      "rating": 4.4,
+      "reviews": 12336,
+      "rank": 23
+    },
+    {
+      "asin": "B0035G078Q",
+      "name": "Swiffer WetJet Multi-Purpose Floor Cleaner Solution with Febreze Refil",
+      "price": "$12.94",
+      "rating": 4.8,
+      "reviews": 142850,
+      "rank": 30
+    }
+  ]
+}
