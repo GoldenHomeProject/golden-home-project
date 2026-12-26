@@ -59,6 +59,8 @@ def week_items(days: int = 7, max_items: int = 8) -> list[dict]:
             s = json.loads((ROOT / d.get("source", "")).read_text())
         except (OSError, ValueError):
             continue
+        if d.get("deleted"):                          # taken down on purpose: never re-air it
+            continue
         if str(d.get("date", "")) < cut:
             continue
         aff = s.get("affiliate_strategy") or {}
