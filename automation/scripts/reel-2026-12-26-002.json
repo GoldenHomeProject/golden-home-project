@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-26T12:04:57.523330Z",
+  "date": "2026-12-26",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Lotion won't fix rough skin if you skip this step.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand running under warm shower water, droplets on skin, steam in the background of a home bathroom",
+      "on_screen_text": "Lotion isn't working? Start here",
+      "voiceover": "Lotion won't fix rough skin if you skip this step."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a forearm with slightly dry, flaky patches under soft bathroom lighting, natural skin texture visible",
+      "on_screen_text": "Dead skin blocks moisture",
+      "voiceover": "Dry patches build up because dead skin sits on top of your skin and blocks lotion from soaking in."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand scooping a sugar-textured scrub from an open jar in a shower, scrub granules visible on fingertips",
+      "on_screen_text": "Sugar scrub buffs it off",
+      "voiceover": "This vanilla sugar scrub buffs that layer away first, leaving shea butter behind so skin isn't left stripped."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand rinsing scrub residue off a forearm under running shower water, skin looking smooth and clean",
+      "on_screen_text": "4.8 stars, thousands of reviews",
+      "voiceover": "It's vegan, and at four point eight stars from thousands of reviews it's become a go-to before shaving or moisturizing."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand smoothing lotion over a now-smooth forearm in a bright bathroom, skin looking soft and even",
+      "on_screen_text": "Comment TREE for the link",
+      "voiceover": "Smoother skin that actually soaks in moisturizer after, for well under fifteen dollars. Comment TREE and I'll send the link."
+    }
+  ],
+  "caption": "Lotion won't fix rough skin if you skip this step.\n\nDry, rough patches build up because dead skin collects on the surface and blocks moisture from soaking in. Lotion ends up sitting on top of that layer instead of absorbing into skin.\n\nThis vanilla sugar scrub buffs that top layer away first, leaving shea butter behind so skin isn't left tight or dry. It's vegan, and sits at 4.8 stars across roughly 8,375 reviews.\n\nSmoother skin that actually takes in lotion afterward, for well under $15.\n\nComment TREE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This vanilla sugar scrub buffs that top layer away first, leaving shea butter behind so skin isn't left tight or dry. It's vegan, and sits at 4.8 stars across roughly 8,375 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essenti",
+    "dm_keyword": "TREE",
+    "amazon_asin": "B0BX2TZZWG",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0BX2TZZWG?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

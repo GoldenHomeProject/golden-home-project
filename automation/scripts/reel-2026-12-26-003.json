@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-26T12:04:57.537520Z",
+  "date": "2026-12-26",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop assuming your dog is just picky.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand setting a dog bowl down on a kitchen floor while a dog sniffs it and hesitates to eat",
+      "on_screen_text": "Stop calling it pickiness",
+      "voiceover": "POV: your dog walks away from the bowl again."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand turning a dog food bag around in a pantry to read the ingredient list",
+      "on_screen_text": "Check the first ingredient",
+      "voiceover": "The first ingredient on the label is usually why."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Kibble pouring into a metal dog bowl with a chicken dog food bag visible on the counter nearby",
+      "on_screen_text": "Real chicken listed first",
+      "voiceover": "This bag lists real chicken as the first ingredient, made to support immunity."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A dog eating eagerly from a full bowl on a kitchen floor, tail visible mid-wag",
+      "on_screen_text": "Highly rated by thousands of owners",
+      "voiceover": "It's rated 4.7 stars across more than thirty thousand reviews."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A hand setting a large 30 lb dog food bag against a pantry shelf with a dog waiting nearby",
+      "on_screen_text": "Comment BUFFALO for the link",
+      "voiceover": "If your dog's bowl keeps getting skipped, this one's worth a look. Comment BUFFALO and I'll send the link."
+    }
+  ],
+  "caption": "Stop assuming your dog is just picky.\n\nDogs walk away from a full bowl for reasons owners often chalk up to fussiness, when the real issue is usually what's listed first on the bag. A formula built around a filler instead of real meat can leave a bowl untouched meal after meal.\n\nThis formula lists real chicken as the first ingredient and is built to support immune health, and it holds roughly a 4.7-star rating across more than 30,000 reviews. That kind of feedback tends to come from dogs that actually finish what's in the bowl.\n\nExpect a full bowl at dinner instead of a skipped one, with a 30 lb bag landing in the under $75 range.\n\nComment BUFFALO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This formula lists real chicken as the first ingredient and is built to support immune health, and it holds roughly a 4.7-star rating across more than 30,000 reviews. That kind of feedback tends to co",
+  "affiliate_strategy": {
+    "primary_product": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 30 lb | Real Chicken #1 Ingredient, Supports Immunity w",
+    "dm_keyword": "BUFFALO",
+    "amazon_asin": "B0009YWKUA",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0009YWKUA?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

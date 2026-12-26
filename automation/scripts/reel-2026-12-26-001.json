@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-26T12:04:57.508405Z",
+  "date": "2026-12-26",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop blaming your aim. Blame the mouse.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up over-the-shoulder shot of a hand gripping a mouse at a desk, cord tangled near the keyboard, monitor glow reflecting off the desk surface",
+      "on_screen_text": "Signs your mouse is the problem",
+      "voiceover": "Stop blaming your aim. Blame the mouse."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand swiping a corded mouse fast across a desk mat, the cord catching and tugging against a keyboard edge",
+      "on_screen_text": "Cord catches on every swipe",
+      "voiceover": "If the cord catches every time you swipe, that split second costs you."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a finger pressing a mouse button, screen in soft focus behind showing a game paused mid-action",
+      "on_screen_text": "Clicks lag at the worst moment",
+      "voiceover": "A cheap sensor can lag just enough to miss the shot."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand resting on a mouse at a desk, fingers stretching out as if easing tension after a long stretch at the computer",
+      "on_screen_text": "Heavy mouse, tired hand",
+      "voiceover": "A heavy mouse wears your hand down over a long session. This one's built lightweight with a 12,000 DPI sensor and six buttons you set yourself."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand gliding a slim black wireless mouse smoothly across a clean desk, no cord in frame, monitor glow in the background",
+      "on_screen_text": "Comment LOGITECH for the link",
+      "voiceover": "It's a wireless gaming mouse with a fast sensor and buttons you program yourself, rated 4.6 stars from over 41,000 reviews, and it's under $30. Comment LOGITECH and I'll send the link."
+    }
+  ],
+  "caption": "Stop blaming your aim. Blame the mouse.\n\nCords snag and drag right when you need a fast, clean swipe. Budget wireless mice often add a split second of input lag you can feel but can't explain. And a mouse that's too heavy wears down your hand over a long session.\n\nThis is a wireless gaming mouse with a Hero 12K sensor and 12,000 DPI, built lightweight with six buttons you can program yourself. It holds 4.6 stars across over 41,000 reviews.\n\nLess cord drag, less tracking lag, and a grip that doesn't wear out your hand mid-session, all for under $30.\n\nComment LOGITECH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is a wireless gaming mouse with a Hero 12K sensor and 12,000 DPI, built lightweight with six buttons you can program yourself. It holds 4.6 stars across over 41,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black | 12,000 DPI, Lightweight, 6 programmable Button",
+    "dm_keyword": "LOGITECH",
+    "amazon_asin": "B07CMS5Q6P",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B07CMS5Q6P?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

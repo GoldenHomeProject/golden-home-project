@@ -13884,5 +13884,77 @@
       "affiliate_url": null
     },
     "hook": "Stop wrestling with a can opener that slips."
+  },
+  {
+    "name": "reel_2026-12-26_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-26-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop blaming your aim. Blame the mouse.\n\nCords snag and drag right when you need a fast, clean swipe. Budget wireless mice often add a split second of input lag you can feel but can't explain. And a mouse that's too heavy wears down your hand over a long session.\n\nThis is a wireless gaming mouse with a Hero 12K sensor and 12,000 DPI, built lightweight with six buttons you can program yourself. It holds 4.6 stars across over 41,000 reviews.\n\nLess cord drag, less tracking lag, and a grip that doesn't wear out your hand mid-session, all for under $30.\n\nComment LOGITECH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black | 12,000 DPI, Lightweight, 6 programmable Button",
+      "dm_keyword": "LOGITECH",
+      "amazon_asin": "B07CMS5Q6P",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07CMS5Q6P?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop blaming your aim. Blame the mouse."
+  },
+  {
+    "name": "reel_2026-12-26_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-26-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Lotion won't fix rough skin if you skip this step.\n\nDry, rough patches build up because dead skin collects on the surface and blocks moisture from soaking in. Lotion ends up sitting on top of that layer instead of absorbing into skin.\n\nThis vanilla sugar scrub buffs that top layer away first, leaving shea butter behind so skin isn't left tight or dry. It's vegan, and sits at 4.8 stars across roughly 8,375 reviews.\n\nSmoother skin that actually takes in lotion afterward, for well under $15.\n\nComment TREE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essenti",
+      "dm_keyword": "TREE",
+      "amazon_asin": "B0BX2TZZWG",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0BX2TZZWG?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Lotion won't fix rough skin if you skip this step."
+  },
+  {
+    "name": "reel_2026-12-26_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-26-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop assuming your dog is just picky.\n\nDogs walk away from a full bowl for reasons owners often chalk up to fussiness, when the real issue is usually what's listed first on the bag. A formula built around a filler instead of real meat can leave a bowl untouched meal after meal.\n\nThis formula lists real chicken as the first ingredient and is built to support immune health, and it holds roughly a 4.7-star rating across more than 30,000 reviews. That kind of feedback tends to come from dogs that actually finish what's in the bowl.\n\nExpect a full bowl at dinner instead of a skipped one, with a 30 lb bag landing in the under $75 range.\n\nComment BUFFALO and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 30 lb | Real Chicken #1 Ingredient, Supports Immunity w",
+      "dm_keyword": "BUFFALO",
+      "amazon_asin": "B0009YWKUA",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0009YWKUA?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop assuming your dog is just picky."
   }
 ]
