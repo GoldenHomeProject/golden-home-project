@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-12-26T1407Z",
+    "last_session": "outreach-2026-12-26T1813Z",
     "blocked_at": null,
-    "last_updated": "2026-12-26T14:09:15Z",
-    "total_actions": 932,
-    "lifetime_dms": 47,
+    "last_updated": "2026-12-26T18:14:38Z",
+    "total_actions": 933,
+    "lifetime_dms": 48,
     "lifetime_comments_outbound": 132
   },
   "actions": [
@@ -52759,6 +52759,15 @@
       "post_url": "https://www.instagram.com/cindyology/p/DXNcpg7DsE5/",
       "text": "Watch the temperature on hinges if you're using an oil-based rust remover indoors before repainting\u2014cold garages slow the reaction way down and you'll think it failed when it just needs more time.",
       "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-26T18:14:38Z",
+      "action": "dm_sent",
+      "target": "lifeinjeneral",
+      "session": "outreach-2026-12-26T1813Z",
+      "body_chars": 749,
+      "thread_url": "https://www.instagram.com/lifeinjeneral/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
