@@ -8142,3 +8142,16 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
 ## December 2026 Affiliate Updates — Dec 25 (Affiliate Optimizer 10am ET)
 - Gmail in:inbox newer_than:2d: WalletConnect/Reown/Privy security notices + AI Lounge promo only (all non-GHP, logged for Marketing/Ian, no reply). No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. 0 emails sent; cold outreach PAUSED.
 - NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (5 days): place one AliExpress CJ link. (2) Rewarx (Awin 129153, 50%) and Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic, tag goldenhomep0a-20.
+
+### 2026-12-26 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): Google critical security alert, WalletConnect/Reown/Privy incident notices, AI Lounge promo; all non-GHP and already logged by Email Monitor, no reply. No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (web, standard; no verified view counts or competitor uploads): post-Christmas "reset" window is live. Patterns: one-area-focus resets, timer-based "Sunday reset", holiday-storage hacks (ornaments, lights), multi-day declutter plans through ~Jan 5, pantry expiry clear-outs.
+- **Content ideas (transformation format, scene-first, second person, price bands):**
+  1. "The ornament boxes that crush everything you loved" -> lidded ornament/decor storage reveal, under $30.
+  2. "The pantry shelf where last month's snacks bury everything" -> clear bins + turntable pantry reset, under $30.
+  3. "The entryway where every holiday bag lands" -> shoe/bag organizer or hook rack reveal, under $25.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Lidded holiday ornament / decor storage box with dividers, under $30.
+  2. Clear stackable pantry bins + lazy-susan turntable set, under $30.
+  3. Entryway wall hook rack / over-door organizer, under $25.
+- Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
