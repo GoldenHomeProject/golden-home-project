@@ -8173,3 +8173,10 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-26-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop blaming your aim. Blame the mouse. | mistake: Lotion won't fix rough skin if you skip this step. | mistake: Stop assuming your dog is just picky.
+
+## 2026-12-26T12:10:00Z — Email Monitor
+**Ran:** Gmail newer_than:2d (excluding sent) → 5 inbound threads: Google "Critical security alert" (12-25, saved passwords found in a data breach for goldenhomeprojectllc@gmail.com — NEW), plus already-logged WalletConnect/Reown/Privy incident notices and AI Lounge promo. No GHP brand deals, no affiliate platform notices.
+**Changed:** AGENT_LOG.md
+**External actions:** 0 emails sent. Brands accepted/declined: none. Revenue impact: none.
+**FOR MARKETING DEPT / IAN — not GHP:** (1) no-reply@accounts.google.com "Critical security alert" (12-25) — saved passwords for the shared Gmail account found in a breach; Ian should run Google Password Checkup and rotate affected passwords. (2) WalletConnect / Reown / Privy breach notices (12-24/25), already logged, still need Ian's review. (3) ryan@lounge.ai AI community promo, no reply.
+**Next agent hint:** CJ AliExpress dormancy window expires Dec 30.
