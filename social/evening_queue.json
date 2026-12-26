@@ -773,5 +773,51 @@
    "listing": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Organizer, Black, 50-Pack"
   },
   "status": "rendered"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "evening",
+  "asin": "B08SBYPF14",
+  "ref": "B08SBYPF14v",
+  "gain": "Room Darkening Blackout",
+  "head": "Too Much Morning Light?",
+  "sub": "Amazon Best-Seller · Under $30",
+  "name": "100% Blackout Linen Bedroom Curtains",
+  "say": "blackout linen curtains for your bedroom",
+  "band": "under $30",
+  "title": "Why Does Sunlight Always Wake You Up Too Early?",
+  "cap": "Sunlight sneaking through your curtains at dawn? ☀️\n\n100% Blackout Linen Bedroom Curtains is on Amazon's Window Treatments best-seller list right now, under $30.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": true,
+  "action": "Soft morning light glows faintly at the edges while the beige linen curtain hangs still and full across the window, its fabric gently rippling in a light breeze without moving from place.",
+  "chart": {
+   "category": "Window Treatments",
+   "rank": 5,
+   "source": "bestsellers",
+   "listing": "MIULEE 100% Blackout Linen Curtains for Bedroom 52x84 Inches Natural Beige | Room Darkening, Light Blocking, Thermal Ins"
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "evening",
+  "asin": "B01LR5RG08",
+  "ref": "B01LR5RG08v",
+  "gain": "Neoprene Dumbbells",
+  "head": "Skipping Workouts Again?",
+  "sub": "Amazon Best-Seller · Under $10",
+  "name": "Neoprene Dumbbell Hand Weights",
+  "say": "neoprene dumbbell hand weights",
+  "band": "under $10",
+  "title": "Still Skipping Workouts Because The Gym's Too Far?",
+  "cap": "Skipping workouts because the gym feels out of reach? 😓\n\nNeoprene Dumbbell Hand Weights is on Amazon's Sports best-seller list right now, under $10.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#homeworkout #dumbbells #muscletoning #amazonfinds #amazonhome",
+  "best": true,
+  "action": "A pair of neoprene-coated dumbbells rests still side by side on a mat while soft natural light gently ripples across their smooth coated surface.",
+  "chart": {
+   "category": "Top Sports",
+   "rank": 5,
+   "source": "top",
+   "listing": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning"
+  },
+  "status": "queued"
  }
 ]
