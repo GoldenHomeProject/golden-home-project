@@ -8155,3 +8155,7 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
   2. Clear stackable pantry bins + lazy-susan turntable set, under $30.
   3. Entryway wall hook rack / over-door organizer, under $25.
 - Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
+
+## December 2026 Affiliate Updates — Dec 26 (Affiliate Optimizer 10am ET)
+- Gmail in:inbox newer_than:2d: only already-logged non-GHP items (Google security alert, WalletConnect/Reown/Privy notices, AI Lounge promo). No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. 0 emails sent; cold outreach PAUSED.
+- NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (4 days): place one AliExpress CJ link. (2) Rewarx (Awin 129153, 50%) / Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18; tag goldenhomep0a-20.
