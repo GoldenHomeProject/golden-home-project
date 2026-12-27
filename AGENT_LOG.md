@@ -8238,3 +8238,10 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/pinterest_queue.json
 **External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
 **Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+
+## 2026-12-27T15:10:00Z — Affiliate Optimizer
+**Ran:** Daily affiliate audit (10am ET). Gmail in:inbox newer_than:2d -> only the already-logged Google security alert; no commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment.
+**Changed:** BUSINESS_BRAIN.md (Dec 27 affiliate note), AGENT_LOG.md
+**External actions:** 0 emails sent. Cold outreach PAUSED. Platforms checked: Amazon Associates, Impact, CJ, Awin (email only). Brands joined: none. New opportunities: none new.
+**FOR MARKETING DEPT / IAN — not GHP:** Google "Critical security alert" (12-25, shared Gmail saved passwords in breach; rotate via Password Checkup). Already logged; no reply sent.
+**Next agent hint:** CJ AliExpress expires Dec 30 (3 days); Associates 0/3 sales by ~2027-03-18.
