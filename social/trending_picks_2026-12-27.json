@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-27",
+  "category": "Bedding",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-bedding-essentials.html",
+  "picks": [
+    {
+      "asin": "B0C1NNYJGB",
+      "name": "BEDLORE Waterproof Mattress Protector",
+      "price": "$25.49",
+      "rating": 4.6,
+      "reviews": 31688,
+      "rank": 3
+    },
+    {
+      "asin": "B0BPLB81LX",
+      "name": "Bedsure GentleSoft White Throw Blanket for Couch",
+      "price": "$19.99",
+      "rating": 4.6,
+      "reviews": 31025,
+      "rank": 4
+    },
+    {
+      "asin": "B0CWCPZNKQ",
+      "name": "Kitsch Satin Pillowcase with Zipper",
+      "price": "$19.99",
+      "rating": 4.6,
+      "reviews": 32004,
+      "rank": 6
+    },
+    {
+      "asin": "B01NBNDC1T",
+      "name": "Fluffy Throw Pillow Inserts",
+      "price": "$16.89",
+      "rating": 4.6,
+      "reviews": 221024,
+      "rank": 15
+    },
+    {
+      "asin": "B08DTH86Q2",
+      "name": "Premium Hotel Gusset Bed Pillows for Sleeping",
+      "price": "$28.39",
+      "rating": 4.5,
+      "reviews": 81627,
+      "rank": 16
+    },
+    {
+      "asin": "B07JHN77L3",
+      "name": "Catalonia Oversized Wearable Blanket Hoodie Sweatshirt for Adults",
+      "price": "$29.99",
+      "rating": 4.8,
+      "reviews": 29352,
+      "rank": 21
+    }
+  ]
+}
