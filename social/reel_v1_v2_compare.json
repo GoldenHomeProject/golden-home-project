@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:15",
+ "updated": "2026-12-27T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 31,
+   "reels": 33,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1175,9 +1175,7 @@
    "ig_media": "18123947032804198",
    "youtube": "Xaq24V-adwc",
    "length_s": 10.5,
-   "comments_count": 0,
-   "like_count": 0,
-   "permalink": "https://www.instagram.com/reel/DhToXzgh2JW/",
+   "error": "HTTP Error 400: Bad Request",
    "plays": null,
    "saves": null,
    "shares": null,
@@ -1250,6 +1248,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhYyB6aTH4j/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-26",
+   "variant": "v2",
+   "title": "Why Do Restless Hands Need This Puzzle Cube?",
+   "ig_media": "18131585798013724",
+   "youtube": "1CIstf0Gb2U",
+   "length_s": 14.6,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhbOsViMjIz/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-26",
+   "variant": "v2",
+   "title": "Why Do Clothes Keep Sliding Off Hangers?",
+   "ig_media": "18147705148720465",
+   "youtube": "Q_Mx4nsvmNQ",
+   "length_s": 11.4,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dhb4eFmMcd6/",
    "plays": null,
    "saves": null,
    "shares": null,
