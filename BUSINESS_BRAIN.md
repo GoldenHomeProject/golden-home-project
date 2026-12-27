@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-25 (Strategy & Outreach 9am)
+# Last updated: 2026-12-27 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -8159,3 +8159,16 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
 ## December 2026 Affiliate Updates — Dec 26 (Affiliate Optimizer 10am ET)
 - Gmail in:inbox newer_than:2d: only already-logged non-GHP items (Google security alert, WalletConnect/Reown/Privy notices, AI Lounge promo). No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. 0 emails sent; cold outreach PAUSED.
 - NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (4 days): place one AliExpress CJ link. (2) Rewarx (Awin 129153, 50%) / Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18; tag goldenhomep0a-20.
+
+### 2026-12-27 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): only the Google security alert (already logged, non-GHP). No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (no verified view counts or competitor uploads): week-between-holidays "closet/entry reset" and "pre-New-Year pantry" framing; pet-hair couch refresh remains steady in Trend Scout feed.
+- **Content ideas (transformation format, scene-first, second person, price bands):**
+  1. "The closet where everything lands on the floor" -> closet dividers/hangers reveal, under $40.
+  2. "The pantry shelf that swallowed the holiday leftovers" -> clear bins + turntable reset, under $40.
+  3. "The couch that still shows every paw" -> washable pet couch cover reveal, under $50.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Closet organizer set (space-saving hangers / shelf dividers), under $40.
+  2. Clear stackable pantry bins + lazy-susan turntable, under $40.
+  3. Waterproof/washable pet-hair couch cover, under $50.
+- Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
