@@ -13968,5 +13968,77 @@
       "affiliate_url": null
     },
     "hook": "Stop assuming your dog is just picky."
+  },
+  {
+    "name": "reel_2026-12-27_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-27-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Straw sip or open gulp, why carry two bottles?\n\nMost people end up with one bottle for slow sipping at a desk and a totally different one for gulping water fast after a workout. That means two bottles taking up space in a bag or a cabinet, and neither one does both jobs.\n\nThis 32 oz Owala FreeSip has a 2-in-1 spout built into one lid, so you switch between a sip side and a swig side with a push-button instead of owning two separate bottles. It sits at 4.6 stars across roughly 153,000 reviews.\n\nOne bottle covers both the slow-sip moments and the quick-gulp moments, and it's leakproof when the spout is locked. It lands under $50.\n\nComment BEACH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Owala FreeSip Stainless Steel Water Bottle 32 oz Beach House | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-B",
+      "dm_keyword": "BEACH",
+      "amazon_asin": "B0F354MWSL",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0F354MWSL?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Straw sip or open gulp, why carry two bottles?"
+  },
+  {
+    "name": "reel_2026-12-27_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-27-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop lighting candles to cover litter box smell.\n\nA candle only adds a second scent on top of the first one. The ammonia smell from a litter box comes from urine breaking down in the box itself, so anything burning across the room never reaches the source.\n\nFresh Step Advanced Odor Shield is built with Ammonia Block Technology and a Gain scent, so the litter itself is doing the work instead of a candle across the room. It holds a 4.6 star rating from well over a hundred thousand reviews.\n\nThe smell gets addressed at the box, not masked somewhere else in the room, and a two-pack comes in under $30.\n\nComment STEP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Fresh Step Advanced Odor Shield Clumping Cat Litter with Gain, 18.5 lb, 2Pk | Odor Shield with Ammonia Block Technology,",
+      "dm_keyword": "STEP",
+      "amazon_asin": "B089PM6FRC",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B089PM6FRC?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop lighting candles to cover litter box smell."
+  },
+  {
+    "name": "reel_2026-12-27_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-27-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop packing a bottle that soaks your bag every day.\n\nThin-walled bottles sweat condensation that soaks straight through a bag, and a lid that isn't built to seal pops open under the weight of books or gym gear. Ice also melts fast without real insulation, so the drink turns warm long before lunch.\n\nA 40 oz stainless steel bottle with triple wall insulation and a leak-resistant lid keeps the outside dry and the inside cold, with a circular flip straw for easy sipping. It's rated 4.6 stars from about 7,900 reviews.\n\nOne bottle for the gym bag, car, or desk without a damp bag or a warm drink by afternoon. It comes in under $25.\n\nComment TRIPLE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "HydroJug Sport 40 oz Insulated Stainless Steel Water Bottle, Sage | Triple wall insulated, circular flip straw, leak-res",
+      "dm_keyword": "TRIPLE",
+      "amazon_asin": "B0DYC1CMZR",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0DYC1CMZR?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop packing a bottle that soaks your bag every day."
   }
 ]

@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-27T12:20:06.475060Z",
+  "date": "2026-12-27",
+  "seq": 1,
+  "hook_category": "confrontation",
+  "hook": "Straw sip or open gulp, why carry two bottles?",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand reaching for a stainless steel water bottle sitting on a home office desk next to a laptop",
+      "on_screen_text": "One bottle, two totally different habits",
+      "voiceover": "Straw sip or open gulp, why carry two bottles?",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A kitchen counter with two different water bottles lined up next to a gym bag, one narrow straw bottle and one wide-mouth bottle",
+      "on_screen_text": "So people just buy both",
+      "voiceover": "The usual move is one bottle for sipping slow and a separate one for gulping fast after a workout.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand tipping a narrow straw water bottle back to drink, water dripping slightly near the mouthpiece",
+      "on_screen_text": "Neither one covers both",
+      "voiceover": "The sip bottle is slow when you're thirsty, and the wide one sloshes if you just want a quiet sip in the car.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A close-up hand pressing a push-button on a stainless steel bottle lid to switch between a sip spout and a swig opening",
+      "on_screen_text": "Push the button, switch sides",
+      "voiceover": "The FreeSip has a sip spout and a swig opening on the same lid, switched with a push-button, and it locks leakproof when you're not drinking.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A person tossing a stainless steel water bottle into a gym bag by the front door on their way out",
+      "on_screen_text": "Comment BEACH for the link",
+      "voiceover": "Worth it if you're tired of packing two bottles for two different moods. Comment BEACH and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Straw sip or open gulp, why carry two bottles?\n\nMost people end up with one bottle for slow sipping at a desk and a totally different one for gulping water fast after a workout. That means two bottles taking up space in a bag or a cabinet, and neither one does both jobs.\n\nThis 32 oz Owala FreeSip has a 2-in-1 spout built into one lid, so you switch between a sip side and a swig side with a push-button instead of owning two separate bottles. It sits at 4.6 stars across roughly 153,000 reviews.\n\nOne bottle covers both the slow-sip moments and the quick-gulp moments, and it's leakproof when the spout is locked. It lands under $50.\n\nComment BEACH and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This 32 oz Owala FreeSip has a 2-in-1 spout built into one lid, so you switch between a sip side and a swig side with a push-button instead of owning two separate bottles. It sits at 4.6 stars across ",
+  "affiliate_strategy": {
+    "primary_product": "Owala FreeSip Stainless Steel Water Bottle 32 oz Beach House | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-B",
+    "dm_keyword": "BEACH",
+    "amazon_asin": "B0F354MWSL",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0F354MWSL?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

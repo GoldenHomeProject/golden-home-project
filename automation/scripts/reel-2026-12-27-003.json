@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-27T12:20:06.503442Z",
+  "date": "2026-12-27",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop packing a bottle that soaks your bag every day.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Hands unzipping a backpack's side pocket, revealing a damp patch on the fabric where a water bottle sits",
+      "on_screen_text": "The bag-soaking bottle problem",
+      "voiceover": "Stop packing a bottle that soaks your bag every day."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand pulling a bottle out of a gym bag, a wet ring left behind on the fabric",
+      "on_screen_text": "Bag feels damp by lunch",
+      "voiceover": "If the bottom of your bag is always a little wet, that's the first sign."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a water bottle on a desk, ice visibly melted and the outside beaded with condensation",
+      "on_screen_text": "Ice is gone before noon",
+      "voiceover": "Second sign: the ice disappears way before you've finished the water."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand reaching into an open backpack to find papers slightly damp near a loosely closed bottle lid",
+      "on_screen_text": "Lid leaks the second it tips",
+      "voiceover": "And if the lid leaks the moment the bottle tips, that's the real issue - it's not built to seal."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand holding a sage green insulated water bottle with a flip straw lid in the main pocket of a dry, open backpack",
+      "on_screen_text": "Comment TRIPLE for the link",
+      "voiceover": "This one's triple wall insulated with a leak-resistant lid and a flip straw, so it stays dry outside and cold inside, under $25. Comment TRIPLE and I'll send the link."
+    }
+  ],
+  "caption": "Stop packing a bottle that soaks your bag every day.\n\nThin-walled bottles sweat condensation that soaks straight through a bag, and a lid that isn't built to seal pops open under the weight of books or gym gear. Ice also melts fast without real insulation, so the drink turns warm long before lunch.\n\nA 40 oz stainless steel bottle with triple wall insulation and a leak-resistant lid keeps the outside dry and the inside cold, with a circular flip straw for easy sipping. It's rated 4.6 stars from about 7,900 reviews.\n\nOne bottle for the gym bag, car, or desk without a damp bag or a warm drink by afternoon. It comes in under $25.\n\nComment TRIPLE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "A 40 oz stainless steel bottle with triple wall insulation and a leak-resistant lid keeps the outside dry and the inside cold, with a circular flip straw for easy sipping. It's rated 4.6 stars from ab",
+  "affiliate_strategy": {
+    "primary_product": "HydroJug Sport 40 oz Insulated Stainless Steel Water Bottle, Sage | Triple wall insulated, circular flip straw, leak-res",
+    "dm_keyword": "TRIPLE",
+    "amazon_asin": "B0DYC1CMZR",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DYC1CMZR?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

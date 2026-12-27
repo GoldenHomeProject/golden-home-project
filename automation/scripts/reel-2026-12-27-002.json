@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-27T12:20:06.489462Z",
+  "date": "2026-12-27",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop lighting candles to cover litter box smell.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand lighting a candle on a shelf near a litter box tucked in the corner of a laundry room",
+      "on_screen_text": "This isn't fixing anything",
+      "voiceover": "Stop lighting candles to cover the litter box smell.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a litter box in a bathroom corner with a plug-in air freshener nearby",
+      "on_screen_text": "The smell starts in the box",
+      "voiceover": "The smell isn't coming from the air in the room, it's coming from ammonia building up right in the box.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands pouring fresh litter into an empty litter box from a bag",
+      "on_screen_text": "Block it where it starts",
+      "voiceover": "You want something that works inside the box, not something sprayed around it.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A person setting a large bag of clumping litter down next to a litter box in a tidy laundry nook",
+      "on_screen_text": "Ammonia Block, right in the litter",
+      "voiceover": "Fresh Step Advanced Odor Shield uses Ammonia Block Technology with a Gain scent, rated 4.6 stars by well over a hundred thousand people.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A clean litter box next to a closed cabinet holding a two-pack of litter, in a calm home setting",
+      "on_screen_text": "Comment STEP for the link",
+      "voiceover": "Comment STEP and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop lighting candles to cover litter box smell.\n\nA candle only adds a second scent on top of the first one. The ammonia smell from a litter box comes from urine breaking down in the box itself, so anything burning across the room never reaches the source.\n\nFresh Step Advanced Odor Shield is built with Ammonia Block Technology and a Gain scent, so the litter itself is doing the work instead of a candle across the room. It holds a 4.6 star rating from well over a hundred thousand reviews.\n\nThe smell gets addressed at the box, not masked somewhere else in the room, and a two-pack comes in under $30.\n\nComment STEP and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Fresh Step Advanced Odor Shield is built with Ammonia Block Technology and a Gain scent, so the litter itself is doing the work instead of a candle across the room. It holds a 4.6 star rating from wel",
+  "affiliate_strategy": {
+    "primary_product": "Fresh Step Advanced Odor Shield Clumping Cat Litter with Gain, 18.5 lb, 2Pk | Odor Shield with Ammonia Block Technology,",
+    "dm_keyword": "STEP",
+    "amazon_asin": "B089PM6FRC",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B089PM6FRC?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
