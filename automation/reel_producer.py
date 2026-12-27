@@ -290,20 +290,34 @@ def _cf_spent_today() -> int:
     return total
 
 
+# Each morning job gets its own share (2026-12-26). The video picker (07:05) had no limit and spent
+# ~8,600 on 12/26, so the next morning's pins (06:10) found nothing left: no pin was made for days.
+# The shares add up to 8,000 on purpose: yesterday's use is still ageing out when each job starts.
+# Hand-run scripts are not listed, so they only see the overall limit.
+CF_SHARE = {"evening_auto.py": 3800, "pinterest_pipeline.py": 2800, "top_finds.py": 1400}
+
+
 def cf_left() -> int:
     """Neurons left of the free 10,000. The allowance rolls over 24 hours, it does not reset at
     midnight UTC: used up 12/22 13:24Z, still 429 at 12/23 11:29Z, open at 12:05Z once the
-    previous morning's use had aged out."""
-    cut = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat(timespec="seconds")
-    used = 0
+    previous morning's use had aged out. A job in CF_SHARE never sees more than its share."""
+    now = datetime.now(timezone.utc)
+    cut = (now - timedelta(hours=24)).isoformat(timespec="seconds")
+    # 20 h, not 24: the jobs start at the same time daily, so yesterday's run must not count.
+    mine_cut = (now - timedelta(hours=20)).isoformat(timespec="seconds")
+    me = Path(sys.argv[0]).name
+    used = mine = 0
     try:
         for line in CF_LEDGER.read_text().splitlines():
             p = line.split("\t")
             if len(p) >= 5 and p[0] >= cut and p[4] == "ok":
                 used += int(p[3])
+                if p[1] == me and p[0] >= mine_cut:
+                    mine += int(p[3])
     except (OSError, ValueError):
         pass
-    return 10000 - used
+    left = 10000 - used
+    return min(left, CF_SHARE[me] - mine) if me in CF_SHARE else left
 
 
 def _cf_log(model: str, cost: int, result: str) -> None:

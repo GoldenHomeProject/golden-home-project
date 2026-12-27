@@ -216,7 +216,8 @@ def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
             continue
         # 8 tries (was 4): the photo judge rejects renders that do not match the listing, and
         # the shapes it rejects most (gadgets, lids, handles) are common at the top of the list.
-        for item in [i for i in candidates(today, sched, queue) if i["asin"] not in failed][:8]:
+        for item in [i for i in candidates(today, sched, queue)
+                     if i["asin"] not in failed and not pp.photo_blocked(i["asin"])][:8]:
             c = write_copy(item)
             if not c:
                 print(f"  [pick] {item['asin']}: copy failed validation, next")
@@ -239,6 +240,10 @@ def pick(today: date, sched: dict, queue: list, dry: bool) -> list:
                     failed.add(item["asin"])
                     continue
             else:
+                from reel_producer import cf_left
+                if cf_left() < 320:            # two tries; leaves tomorrow's pins their share
+                    print(f"  [pick] video image share used up ({cf_left()} left), stopping")
+                    return made
                 ok, note = product_pin_ai(item["name"], item["category"], photo, size=(768, 1344),
                                           allow_dev=False, asin=item["asin"])
                 print(f"  [pick] {item['asin']} photo: {note}")

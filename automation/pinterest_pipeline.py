@@ -30,6 +30,7 @@ import json
 import re
 import os
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib import parse, request
@@ -1065,18 +1066,56 @@ def _fetch_listing_photo(asin: str) -> Path | None:
         return None
 
 
-def product_pin_ai(name: str, board: str, out_path: Path,
-                   size: tuple[int, int] = (1280, 1280),
-                   allow_dev: bool = True, asin: str = "") -> tuple[bool, str]:
-    # Seen by eye to come out as the wrong object, and able to fool the judge (2026-12-23).
+# A product whose photo failed the listing check is left alone for two weeks (2026-12-26). The same
+# dozen best-sellers were redrawn and rejected every morning, which used up the image allowance.
+PHOTO_REJECTS = Path.home() / ".ghp-engagement" / "photo_rejects.json"
+REJECT_DAYS = 14
+
+
+def photo_blocked(asin: str) -> str:
+    """Why no AI photo should be tried for this product right now, or ''."""
+    # ai_photo_block: seen by eye to come out as the wrong object, and able to fool the judge.
     if asin and asin in (load_json(SOCIAL / "ai_photo_block.json", {}) or {}).get("asins", {}):
-        return False, "on ai_photo_block.json (the model draws it wrong)"
-    ref = _fetch_listing_photo(asin)
+        return "on ai_photo_block.json (the model draws it wrong)"
+    at = str(((load_json(PHOTO_REJECTS, {}) or {}).get(asin or "") or {}).get("at", ""))
+    cut = (datetime.now(timezone.utc) - timedelta(days=REJECT_DAYS)).strftime("%Y-%m-%d")
+    return f"photo rejected {at}, resting {REJECT_DAYS} days" if at and at >= cut else ""
+
+
+def _remember_reject(asin: str, note: str) -> None:
+    # Only a judged mismatch counts, never an outage.
+    if not asin or "match " not in note or "render failed" in note or "unchecked" in note:
+        return
     try:
-        return _product_pin_ai(name, board, out_path, size, allow_dev, ref)
+        d = load_json(PHOTO_REJECTS, {}) or {}
+        d[asin] = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "why": note[:300]}
+        tmp = PHOTO_REJECTS.with_suffix(".tmp")
+        tmp.write_text(json.dumps(d, indent=1))
+        tmp.replace(PHOTO_REJECTS)
+    except OSError as e:
+        print(f"  [ai-product] could not save the reject list ({e})")
+
+
+def product_pin_ai(name: str, board: str, out_path: Path,
+                   size: tuple[int, int] = (1024, 1280),   # 1280x1280 until 12/26: a third dearer, no sharper
+                   allow_dev: bool = True, asin: str = "") -> tuple[bool, str]:
+    why = photo_blocked(asin)
+    if why:
+        return False, why
+    ref = _fetch_listing_photo(asin)
+    if asin and not ref:
+        time.sleep(3)                 # usually a timeout
+        ref = _fetch_listing_photo(asin)
+        if not ref:                   # callers throw an unmatched photo away, so do not pay for one
+            return False, "no listing photo to compare with, not rendered"
+    try:
+        ok, note = _product_pin_ai(name, board, out_path, size, allow_dev, ref)
     finally:
         if ref:
             ref.unlink(missing_ok=True)
+    if not ok:
+        _remember_reject(asin, note)
+    return ok, note
 
 
 def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int],
@@ -1577,8 +1616,10 @@ def main() -> int:
         # fallbacks put a tea tray under "Light Up Backyard Game Night".
         bg_path = PINS_DIR / f"bg-{date_str}-{asin}{'-gift' if gift else ''}.jpg"
         from reel_producer import cf_left
-        if cf_left() < 2500:     # the grid and tomorrow's two video photos need the rest
-            print(f"  [pin] free image allowance low ({cf_left()} left), stopping")
+        if photo_blocked(asin):  # known to come out wrong: skip without counting it as a try
+            continue
+        if cf_left() < 320:      # two tries at 1024x1280; the share itself is CF_SHARE
+            print(f"  [pin] this job's image share is used up ({cf_left()} left), stopping")
             break
         ok_photo, _note = product_pin_ai(str(entry.get("product_name") or ""), board, bg_path,
                                          asin=asin, allow_dev=False)

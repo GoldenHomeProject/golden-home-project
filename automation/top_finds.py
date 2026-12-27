@@ -32,7 +32,7 @@ REFS = SOCIAL / "video_refs"
 SITE = "https://goldenhomeproject.com"
 MAX_PRICE = 35
 REPEAT_DAYS = 7
-MIN_LEFT = 1000        # neurons kept back for the evening video photos
+MIN_LEFT = 210         # one product's two tries; this job's share is reel_producer.CF_SHARE
 
 RETAG = ('<script>(function(){var s=new URLSearchParams(location.search).get("src");'
          'var t={yt:"ghpyoutube-20",ig:"ghpig-20",fb:"ghpig-20"}[s];if(!t)return;'
@@ -42,14 +42,13 @@ RETAG = ('<script>(function(){var s=new URLSearchParams(location.search).get("sr
 
 def candidates(queue: list[dict]) -> list[dict]:
     import product_value as pv
-    from pinterest_pipeline import _blocked_product
-    block = json.loads((SOCIAL / "ai_photo_block.json").read_text())["asins"]
+    from pinterest_pipeline import _blocked_product, photo_blocked
     cut = (datetime.now(timezone.utc) - timedelta(days=REPEAT_DAYS)).isoformat()
     used = {a for p in queue if p.get("format") == "collage" and str(p.get("queued_at", "")) >= cut
             for a in p.get("asins", [])}
     items = json.loads((SOCIAL / "chart_now.json").read_text())["items"]
     ok = [i for i in items if i["asin"] not in used and 0 < pv._num(i.get("price")) <= MAX_PRICE
-          and not pv.RESTOCK.search(i["name"]) and not _blocked_product(i["name"]) and i["asin"] not in block]
+          and not pv.RESTOCK.search(i["name"]) and not _blocked_product(i["name"]) and not photo_blocked(i["asin"])]
     return pv.ranked(ok)
 
 
