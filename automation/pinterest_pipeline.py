@@ -1101,8 +1101,6 @@ def product_pin_ai(name: str, board: str, out_path: Path,
                    size: tuple[int, int] = (1024, 1280),   # 1280x1280 until 12/26: a third dearer, no sharper
                    allow_dev: bool = True, asin: str = "") -> tuple[bool, str]:
     why = photo_blocked(asin)
-    if not why and re.search(r"\bhangers?\b", name, re.I):
-        why = "hangers always come out fused together (five of five by 12/27)"
     if why:
         return False, why
     ref = _fetch_listing_photo(asin)
