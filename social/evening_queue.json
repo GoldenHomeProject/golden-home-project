@@ -819,5 +819,28 @@
    "listing": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning"
   },
   "status": "rendered"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "noon",
+  "asin": "B06X9PS779",
+  "ref": "B06X9PS779v",
+  "gain": "Wrinkle Resistant Fabric",
+  "head": "Sheets Always Wrinkled?",
+  "sub": "Amazon Best-Seller · Under $20",
+  "name": "Microfiber 4-Piece Sheet Set",
+  "say": "a soft four piece microfiber sheet set",
+  "band": "under $20",
+  "title": "Why Do Bed Sheets Always Wrinkle By Morning?",
+  "cap": "Tired of a bed that looks wrinkled by morning? 😩\n\nMicrofiber 4-Piece Sheet Set is on Amazon's Home & Kitchen best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": true,
+  "action": "A fitted microfiber sheet lies smooth across a mattress corner, with only a soft gentle ripple of fabric settling into place, the sheet staying flat and in position the whole time.",
+  "chart": {
+   "category": "Top Home",
+   "rank": 4,
+   "source": "top",
+   "listing": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Cozy Comfortable Bed Sheet Set, Wrinkle Res"
+  },
+  "status": "queued"
  }
 ]
