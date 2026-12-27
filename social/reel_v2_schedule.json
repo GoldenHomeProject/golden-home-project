@@ -694,5 +694,41 @@
   "source": "social/reels/motion/motion-20261227-B073H8STZ7.json",
   "variant": "motion_voice",
   "slot": "noon"
+ },
+ "2026-12-28 evening": {
+  "date": "2026-12-28",
+  "title": "Why Does Sunlight Always Wake You Up Too Early?",
+  "video_file": "motion/motion-20261228-B08SBYPF14.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "100% Blackout Linen Bedroom Curtains",
+    "price": "under $30",
+    "asin": "B08SBYPF14"
+   }
+  ],
+  "caption_override": "Sunlight sneaking through your curtains at dawn? ☀️\n\n100% Blackout Linen Bedroom Curtains is on Amazon's Window Treatments best-seller list right now, under $30.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261228-B08SBYPF14.json",
+  "variant": "motion_voice",
+  "slot": "evening"
+ },
+ "2026-12-29 evening": {
+  "date": "2026-12-29",
+  "title": "Still Skipping Workouts Because The Gym's Too Far?",
+  "video_file": "motion/motion-20261229-B01LR5RG08.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Neoprene Dumbbell Hand Weights",
+    "price": "under $10",
+    "asin": "B01LR5RG08"
+   }
+  ],
+  "caption_override": "Skipping workouts because the gym feels out of reach? 😓\n\nNeoprene Dumbbell Hand Weights is on Amazon's Sports best-seller list right now, under $10.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#homeworkout #dumbbells #muscletoning #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261229-B01LR5RG08.json",
+  "variant": "motion_voice",
+  "slot": "evening"
  }
 }

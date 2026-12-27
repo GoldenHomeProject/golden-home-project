@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Skipping Workouts Again?",
+ "items": [
+  {
+   "asin": "B01LR5RG08",
+   "name": "Neoprene Dumbbell Hand Weights",
+   "band": "Under $10"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "dolly",
+   "wan"
+  ],
+  "music": "city_sunshine.mp3"
+ },
+ "voiceover": "Skipping workouts again? These neoprene dumbbell hand weights make it easy to start. Grippy, comfortable, under ten dollars, and an Amazon best-seller. Link in our profile.",
+ "chart": {
+  "category": "Top Sports",
+  "rank": 5,
+  "source": "top",
+  "listing": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

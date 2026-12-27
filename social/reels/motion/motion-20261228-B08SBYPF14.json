@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Too Much Morning Light?",
+ "items": [
+  {
+   "asin": "B08SBYPF14",
+   "name": "100% Blackout Linen Bedroom Curtains",
+   "band": "Under $30"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "music": "happy_whistling_ukulele.mp3"
+ },
+ "voiceover": "Too Much Morning Light? These blackout linen curtains fix that fast. Room darkening, true blackout style, for under 30 dollars. An Amazon best-seller bedrooms already love. Link in our profile.",
+ "chart": {
+  "category": "Window Treatments",
+  "rank": 5,
+  "source": "bestsellers",
+  "listing": "MIULEE 100% Blackout Linen Curtains for Bedroom 52x84 Inches Natural Beige | Room Darkening, Light Blocking, Thermal Ins"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

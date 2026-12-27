@@ -795,7 +795,7 @@
    "source": "bestsellers",
    "listing": "MIULEE 100% Blackout Linen Curtains for Bedroom 52x84 Inches Natural Beige | Room Darkening, Light Blocking, Thermal Ins"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-29",
@@ -818,6 +818,6 @@
    "source": "top",
    "listing": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning"
   },
-  "status": "queued"
+  "status": "rendered"
  }
 ]
