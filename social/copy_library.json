@@ -9876,6 +9876,152 @@
         ],
         "reel_format": "pov"
       }
+    ],
+    "EASY": [
+      {
+        "hook_category": "scene",
+        "hook": "Your sheets feel rough after just a few washes",
+        "beat1": "Cheap blends pill fast once the dryer's heat and regular washing start breaking down the fibers. Within a few weeks the smooth feel is gone and sheets start wrinkling no matter how you fold them.",
+        "turn": "This Amazon Basics 4-piece microfiber sheet set is built to stay lightweight, breathable, and wrinkle resistant wash after wash. Nearly 20,000 reviews average 4.6 stars, which says most people are still happy with the feel long after the first week.",
+        "result": "A bed that stays soft and smooth without ironing, for well under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand pressing down on a bed sheet, slight texture visible in morning light through a bedroom window",
+            "on_screen_text": "Sheets feel rough after a few washes?",
+            "voiceover": "Your sheets feel rough after just a few washes."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands pulling a wrinkled sheet out of a dryer, laundry basket in the background",
+            "on_screen_text": "Cheap fibers break down fast",
+            "voiceover": "Cheap blends pill fast once the dryer's heat and regular washing start breaking them down. Within a few weeks the smooth feel is gone and everything wrinkles no matter how you fold it."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hands smoothing a fitted sheet corner onto a mattress, folded flat sheet and pillowcases stacked nearby",
+            "on_screen_text": "Lightweight, breathable, wrinkle resistant",
+            "voiceover": "This four piece microfiber sheet set is made to stay lightweight, breathable, and wrinkle resistant wash after wash."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a made bed with smooth sheets and folded pillowcases beside it",
+            "on_screen_text": "Nearly 20,000 reviews, 4.6 stars",
+            "voiceover": "Nearly twenty thousand reviews averaging four point six stars says most people are still happy with the feel long after the first week."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand fluffing a pillow on a neatly made bed with soft morning light",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "A bed that stays soft and smooth without ironing, for well under twenty dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "WIRELESS": [
+      {
+        "hook_category": "question",
+        "hook": "Why does every spare controller feel different in your hands?",
+        "beat1": "Triggers and bumpers go smooth with use, so your thumb slides instead of grips during a close match. Shared or spare controllers are usually the oldest ones in the house, so the d-pad feels mushy and inputs lag half a second behind your thumb.",
+        "turn": "This one has textured triggers and bumpers plus a hybrid D-pad, and it connects over Xbox Wireless or Bluetooth so it's not tied to one console. It holds 4.5 stars across over 2,000 reviews.",
+        "result": "A second controller that actually feels as good as your main one, for under $50.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand picking up a white game controller off a couch cushion in a living room",
+            "on_screen_text": "Your spare controller feels off?",
+            "voiceover": "Why does every spare controller feel different in your hands?"
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a thumb pressing a worn, shiny trigger on an older game controller",
+            "on_screen_text": "Triggers go slick with use",
+            "voiceover": "Triggers and bumpers wear smooth over time, so your thumb slides instead of gripping."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a finger pressing down on a worn, mushy d-pad on a controller",
+            "on_screen_text": "D-pad presses feel mushy",
+            "voiceover": "The d-pad feels mushy, and every input lags half a second behind your thumb."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands holding a white game controller near a TV, with a phone's Bluetooth settings screen visible nearby",
+            "on_screen_text": "Still needs a cord to connect",
+            "voiceover": "And it's stuck plugged into one console instead of moving with you."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hands holding a white game controller up toward the camera in a living room, TV softly lit in the background",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "This one's got textured triggers, a hybrid d-pad, and Xbox Wireless or Bluetooth so it goes anywhere. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "CLEAN": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop wiping your face with the same washcloth nightly.",
+        "beat1": "A washcloth hangs on the rod and gets reused night after night, picking up bacteria, old product, and whatever was on your hands. Sensitive or eczema-prone skin tends to react first, usually around the cheeks or jaw. Most people don't connect a flare-up back to the cloth itself.",
+        "turn": "Clean Skin Club Clean Towels XL are a disposable, 100% USDA biobased face towelette made for single use, and they're Eczema Association accepted. Shoppers have left over 42,000 reviews averaging 4.8 stars.",
+        "result": "A fresh towel every time means nothing gets passed back onto your skin from the night before, and the pack runs under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand reaching for a slightly damp washcloth hanging on a bathroom towel bar, morning light through a frosted window",
+            "on_screen_text": "Same washcloth, every single night",
+            "voiceover": "Stop wiping your face with the same washcloth nightly.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a bathroom sink with one folded washcloth sitting damp next to a soap dispenser, water droplets on the counter",
+            "on_screen_text": "The usual way: one cloth, reused",
+            "voiceover": "Most of us use the same cloth over and over, rinsing it out and hanging it back up.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a person gently touching a red patch near their jawline in a bathroom mirror reflection",
+            "on_screen_text": "A damp cloth holds onto everything",
+            "voiceover": "A damp cloth holds onto bacteria and old product, and sensitive skin is usually the first to show it.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand pulling a single disposable face towel from a flat pack on a bathroom counter, towel unfolding slightly",
+            "on_screen_text": "A new towel, every time",
+            "voiceover": "Clean Skin Club Clean Towels XL are disposable and biobased, and they're accepted by the Eczema Association, over 42,000 reviews in at 4.8 stars.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Person patting their face dry with a disposable towel over a bathroom sink, soft natural light, calm expression",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Worth it if your skin reacts easily or you just want a fresh towel every night, and it's under twenty dollars. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
     ]
   },
   "hashtag_pools": {
