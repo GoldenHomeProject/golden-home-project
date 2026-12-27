@@ -1,43 +1,56 @@
 {
   "drops": [
     {
-      "asin": "B0BFMKYN12",
-      "title": "DDMY Adhesive Wall Hooks Clear 50lb(Max) Heavy Duty Hanging Sticky-10 Pack | Heavy Duty Hooks for Walls Hanging 50 lbs N",
-      "rating": 4.4,
-      "reviews": 41128,
-      "was": 9.99,
-      "now": 7.17,
-      "pct": 28.2,
+      "asin": "B0DQJRSZL1",
+      "title": "Valentines Day Gifts for Him Her, Gifts for Men Dad | Christmas Anniversary Birthday Gifts for Men Women, White Elephant",
+      "rating": 4.7,
+      "reviews": 2753,
+      "was": 12.99,
+      "now": 5.99,
+      "pct": 53.9,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 19
+      "observed_from": "2026-12-24",
+      "observed_to": "2026-12-27",
+      "days_tracked": 4
     },
     {
       "asin": "B0FFSSWTB6",
       "title": "1000X Handheld Digital Microscope for Kids: Pocket Microscope with 2.0\" IPS Screen - STEM Toys Birthday Gifts for Girls ",
       "rating": 4.6,
-      "reviews": 1804,
+      "reviews": 1857,
       "was": 39.99,
       "now": 29.99,
       "pct": 25.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 13
+      "observed_from": "2026-12-15",
+      "observed_to": "2026-12-27",
+      "days_tracked": 14
     },
     {
       "asin": "B0DTB2N2D9",
       "title": "Crayola Marker Airbrush Spray Art Kit, Arts & Crafts Toys, Holiday Gift | With 8 Washable Markers & 5 Stencils, Arts & C",
       "rating": 4.8,
-      "reviews": 1793,
+      "reviews": 1804,
       "was": 14.99,
       "now": 11.29,
       "pct": 24.7,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 13
+      "observed_from": "2026-12-15",
+      "observed_to": "2026-12-27",
+      "days_tracked": 14
+    },
+    {
+      "asin": "B0B21ZM7LJ",
+      "title": "Infinno Wrist Rattles and Foot Finder Socks Set, Baby Toys for 0-12 Months | Soft crinkle textures, encourages reaching ",
+      "rating": 4.8,
+      "reviews": 10934,
+      "was": 12.99,
+      "now": 9.99,
+      "pct": 23.1,
+      "basis": "14-day median",
+      "observed_from": "2026-12-24",
+      "observed_to": "2026-12-27",
+      "days_tracked": 4
     },
     {
       "asin": "B0D6RRQCYT",
@@ -48,61 +61,22 @@
       "now": 11.99,
       "pct": 20.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 14
-    },
-    {
-      "asin": "B07GGR1N4Y",
-      "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Men",
-      "rating": 4.5,
-      "reviews": 31093,
-      "was": 9.99,
-      "now": 7.99,
-      "pct": 20.0,
-      "basis": "14-day median",
-      "observed_from": "2026-12-15",
-      "observed_to": "2026-12-26",
-      "days_tracked": 9
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 15
     },
     {
       "asin": "B0H1YJ7D42",
       "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In Straw & Handle | Cupholder Compatible for ",
       "rating": 4.7,
-      "reviews": 23486,
+      "reviews": 23520,
       "was": 29.97,
       "now": 24.0,
       "pct": 19.9,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 8
-    },
-    {
-      "asin": "B0028JURDQ",
-      "title": "FoodSaver Custom Length Vacuum Sealer Bags Multipack, 5 Count Rolls for Airtight Food Storage and Sous Vide - Compatible",
-      "rating": 4.8,
-      "reviews": 59601,
-      "was": 29.99,
-      "now": 24.07,
-      "pct": 19.7,
-      "basis": "14-day median",
-      "observed_from": "2026-12-15",
-      "observed_to": "2026-12-26",
-      "days_tracked": 21
-    },
-    {
-      "asin": "B08J8GZXKZ",
-      "title": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
-      "rating": 4.7,
-      "reviews": 15106,
-      "was": 18.99,
-      "now": 15.53,
-      "pct": 18.2,
-      "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 41
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 9
     },
     {
       "asin": "B0824XNJSW",
@@ -113,35 +87,22 @@
       "now": 16.98,
       "pct": 15.1,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 10
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 11
     },
     {
-      "asin": "B00MV8MWEQ",
-      "title": "Drano Max Gel Drain Clog Remover and Cleaner for Shower or Sink Drains",
-      "rating": 4.5,
-      "reviews": 78177,
-      "was": 16.97,
-      "now": 14.44,
-      "pct": 14.9,
-      "basis": "last seen",
-      "observed_from": "2026-12-17",
-      "observed_to": "2026-12-26",
-      "days_tracked": 2
-    },
-    {
-      "asin": "B0DHT5XZR1",
-      "title": "Callaway Golf Supersoft Golf Balls",
-      "rating": 4.8,
-      "reviews": 8790,
-      "was": 22.29,
-      "now": 19.59,
-      "pct": 12.1,
+      "asin": "B0F6SZF9XM",
+      "title": "Bedsure Cloud Bubble Throw Blanket, Pink Valentines Gifts Decor, 50\"\u00d760\" | Lightweight Decorative, Valentines Birthday G",
+      "rating": 4.4,
+      "reviews": 2864,
+      "was": 22.99,
+      "now": 19.99,
+      "pct": 13.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 17
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 19
     },
     {
       "asin": "B0CPPLFQKB",
@@ -152,48 +113,61 @@
       "now": 32.98,
       "pct": 10.8,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 7
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 8
     },
     {
       "asin": "B0CRF6K82X",
       "title": "Dwersty Frosted Glass Window Privacy Film Decorative, 17.5\" x 78.74\" | Bathroom Sliding Door Office Window Tint for Home",
       "rating": 4.3,
-      "reviews": 5801,
+      "reviews": 5808,
       "was": 5.97,
       "now": 5.34,
       "pct": 10.6,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 15
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 16
     },
     {
       "asin": "B0BQR2BQYZ",
       "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wa",
       "rating": 4.4,
-      "reviews": 47266,
+      "reviews": 47318,
       "was": 6.99,
       "now": 6.29,
       "pct": 10.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 31
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 32
+    },
+    {
+      "asin": "B082XKFYLJ",
+      "title": "Kolbs Bed Wedge Pillow for Sleep Apnea, FSA Eligible Acid Reflux, and Back Pain Relief, with Chic Jacquard Cover - Headb",
+      "rating": 4.4,
+      "reviews": 20308,
+      "was": 42.49,
+      "now": 38.24,
+      "pct": 10.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-24",
+      "observed_to": "2026-12-27",
+      "days_tracked": 4
     },
     {
       "asin": "B0158EQJSY",
       "title": "Bedsure GentleSoft Sherpa Fleece Throw Blanket for Couch, Non-Heated, Thick & Warm Cozy Comfort Christmas Blanket for Wi",
       "rating": 4.6,
-      "reviews": 27331,
+      "reviews": 27349,
       "was": 21.99,
       "now": 19.99,
       "pct": 9.1,
       "basis": "14-day median",
-      "observed_from": "2026-12-12",
-      "observed_to": "2026-12-26",
-      "days_tracked": 29
+      "observed_from": "2026-12-13",
+      "observed_to": "2026-12-27",
+      "days_tracked": 30
     },
     {
       "asin": "B0C4F9JGTJ",
@@ -205,9 +179,22 @@
       "pct": 5.2,
       "basis": "14-day median",
       "observed_from": "2026-12-17",
-      "observed_to": "2026-12-26",
-      "days_tracked": 7
+      "observed_to": "2026-12-27",
+      "days_tracked": 8
+    },
+    {
+      "asin": "B07BPZNM9G",
+      "title": "LeapFrog Scout and Violet 100 Words Book",
+      "rating": 4.8,
+      "reviews": 97338,
+      "was": 20.97,
+      "now": 19.99,
+      "pct": 4.7,
+      "basis": "14-day median",
+      "observed_from": "2026-12-24",
+      "observed_to": "2026-12-27",
+      "days_tracked": 4
     }
   ],
-  "tracked_asins": 780
+  "tracked_asins": 791
 }
