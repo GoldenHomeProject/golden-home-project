@@ -14512,5 +14512,27 @@
     "source": "top_finds",
     "format": "collage",
     "posted_at": "2026-12-24T14:40:45Z"
+  },
+  {
+    "id": "pin-2026-12-27-B06X421WJ6",
+    "asin": "B06X421WJ6",
+    "board": "Closet Organization Ideas",
+    "title": "Closet Organization Ideas: 50-Pack Slim White Hangers for Space-Saving Storage",
+    "description": "A 50-pack of slim plastic hangers in white, built for closets that need more hanging space without more hanger bulk. Each hanger is rated for everyday clothes and priced at under $30 for the full set, about 54 cents per hanger. Useful for small closets, shared rooms, or a full wardrobe reset. Tap through for sizing details and current price. Amazon affiliate \u2014 small commission at no extra cost to you.",
+    "link": "https://www.amazon.com/dp/B06X421WJ6?tag=ghpbranda-20&ascsubtag=pinterest_brandA",
+    "image_path": "social/pinterest/pin-2026-12-27-B06X421WJ6.png",
+    "media": "image",
+    "fallback_image_path": null,
+    "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-27-B06X421WJ6.png",
+    "queued_at": "2026-12-27T03:00:41.063007Z",
+    "posted": false,
+    "source": "pinterest_pipeline",
+    "drop_observed_to": null,
+    "gift_key": null,
+    "overlay_hook": "50 Slim Hangers, More Space",
+    "recharted": true,
+    "variant": "A",
+    "layout": "poster",
+    "ai_image": true
   }
 ]
