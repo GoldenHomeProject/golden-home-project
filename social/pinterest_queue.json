@@ -14557,7 +14557,9 @@
   "recharted": true,
   "variant": "B",
   "layout": "editorial",
-  "ai_image": true
+  "ai_image": true,
+  "blocked": true,
+  "blocked_reason": "photo mismatch, seen by eye 2026-12-27: hangers fused into one mass"
  },
  {
   "id": "pin-2026-12-27-B01M16WBW1",
@@ -14579,7 +14581,9 @@
   "recharted": true,
   "variant": "A",
   "layout": "magazine",
-  "ai_image": true
+  "ai_image": true,
+  "blocked": true,
+  "blocked_reason": "photo mismatch, seen by eye 2026-12-27: wrong pillowcases, reads as a duvet cover"
  },
  {
   "id": "top-finds-2026-12-27",
@@ -14599,6 +14603,8 @@
   "queued_at": "2026-12-27T13:29:37.269093Z",
   "posted": false,
   "source": "top_finds",
-  "format": "collage"
+  "format": "collage",
+  "blocked": true,
+  "blocked_reason": "photo mismatch, seen by eye 2026-12-27: hangers misdrawn; tumbler wrong colour, no steel rim"
  }
 ]
