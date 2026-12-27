@@ -12294,6 +12294,23 @@
       "verified_stars": "4.7",
       "verified_reviews": 4531,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0FL6VPRRK",
+      "product_name": "4 Pack Furniture Risers 6 Inch, Bed Risers Heavy Duty for Table Desk Couch Chair Sofa Cabinet Bed Frame Dorm, Square Table Leg Risers Lift H",
+      "categories": [
+        "dorm",
+        "college",
+        "organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FL6VPRRK?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-27",
+      "verified_method": "source_dorm/search+dp",
+      "verified_price": "$21.69",
+      "verified_stars": "4.5",
+      "verified_reviews": 586,
+      "discovery_source": "back_to_college_2026"
     }
   ]
 }
