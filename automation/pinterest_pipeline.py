@@ -1220,7 +1220,9 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
         f"Read the image file {out_path}. It should be a product photo of: {desc}\n{cmp}"
         "Reply with ONLY JSON: {\"product\": true/false - that product is clearly the main "
         "subject and fully visible; \"people\": true/false - any person, face, hand or body "
-        "part; \"misuse\": true/false - shown used wrongly or doing something it cannot do (a "
+        "part; \"broken\": true/false - any part of the product looks fused, melted, tangled, "
+        "impossible or could not work if it were real (hangers growing out of each other, a handle "
+        "joined to nothing); look closely where parts meet or repeat; \"misuse\": true/false - shown used wrongly or doing something it cannot do (a "
         "burning wick under a candle warmer, an item that would fall or spill); \"text\": true/false - any letters, logos, labels or numbers, "
         "including garbled digits on a screen; \"score\": 1-10 "
         "how real, appealing and click-worthy it looks; "
@@ -1233,8 +1235,9 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
     if not v:
         return False, "unchecked"
     ok = (v.get("product") and not v.get("people") and not v.get("text") and not v.get("misuse")
+          and not v.get("broken")               # fused hangers scored 9/10, 2026-12-26
           and int(v.get("score") or 0) >= 8)     # 7 until 2026-12-22: let a garbled display through
-    note = f"{v.get('score')}/10 {str(v.get('note'))[:60]}"
+    note = f"{'BROKEN ' if v.get('broken') else ''}{v.get('score')}/10 {str(v.get('note'))[:60]}"
     if ref:
         ok = ok and int(v.get("match") or 0) >= 8
         note = f"match {v.get('match')}/10, differs {str(v.get('differs') or 'none')[:110]}, " + note
@@ -1616,8 +1619,12 @@ def main() -> int:
         # fallbacks put a tea tray under "Light Up Backyard Game Night".
         bg_path = PINS_DIR / f"bg-{date_str}-{asin}{'-gift' if gift else ''}.jpg"
         from reel_producer import cf_left
-        if photo_blocked(asin):  # known to come out wrong: skip without counting it as a try
+        # Known to come out wrong, or nothing to compare with: skip without counting it as a try.
+        if photo_blocked(asin) or not _listing_photo_url(asin):
             continue
+        # Today's chart price beats the registry's old one (hangers: "under $30", really $21.59).
+        if _ch.get(asin, {}).get("price"):
+            entry = dict(entry, verified_price=_ch[asin]["price"])
         if cf_left() < 320:      # two tries at 1024x1280; the share itself is CF_SHARE
             print(f"  [pin] this job's image share is used up ({cf_left()} left), stopping")
             break

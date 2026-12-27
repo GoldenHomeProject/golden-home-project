@@ -14533,26 +14533,8 @@
   "recharted": true,
   "variant": "A",
   "layout": "poster",
-  "ai_image": true
- },
- {
-  "id": "top-finds-2026-12-26",
-  "asin": "B01M16WBW1",
-  "asins": [
-   "B01M16WBW1",
-   "B08CRPWQHB",
-   "B0157T2ENY",
-   "B08FL61CKL"
-  ],
-  "board": "Home Organization Finds",
-  "title": "4 Amazon Bestsellers Under $25: Sheet set, Shower curtain, Fleece blanket, Magnetic puzzle cube",
-  "description": "Sheet set, Shower curtain, Fleece blanket, Magnetic puzzle cube. Every pick is rated 4.5 stars or higher and on Amazon's best-seller charts. Shown as styled renders; check the listing for details. Tap through for all four. Amazon affiliate \u2014 small commission at no extra cost to you.",
-  "link": "https://goldenhomeproject.com/r/top-finds-2026-12-26",
-  "image_path": "social/pinterest/top-finds-2026-12-26.png",
-  "image_url": "https://goldenhomeproject.com/social/pinterest/top-finds-2026-12-26.png",
-  "queued_at": "2026-12-27T03:02:59.912167Z",
-  "posted": false,
-  "source": "top_finds",
-  "format": "collage"
+  "ai_image": true,
+  "blocked": true,
+  "blocked_reason": "fused hangers, stale price - 2026-12-26"
  }
 ]

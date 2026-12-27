@@ -164,7 +164,7 @@ def main() -> int:
         return 0
     folder = Path("/tmp/topfinds") if dry else PINS
     folder.mkdir(parents=True, exist_ok=True)
-    cands = candidates(queue)[:14]
+    cands = candidates(queue)[:40]     # 14 until 12/26: reused photos are free, new ones stop at the share
     picks = pick(cands, gc.tile_types([c["name"] for c in cands]), folder)
     if len(picks) < 4:
         print(f"[top] built 0: only {len(picks)} products have a good photo")
