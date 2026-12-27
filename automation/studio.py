@@ -105,16 +105,19 @@ def cutout(photo: Path, out: Path) -> bool:
             "o=remove(im,session=new_session('isnet-general-use'),post_process_mask=True);"
             "a=o.getchannel('A');fr=sum(1 for p in a.getdata() if p>128)/(a.width*a.height);"
             "bb=a.point(lambda p:255 if p>128 else 0).getbbox();"
-            "o.crop(bb).save(sys.argv[2]) if bb else None;print(round(fr,3))")
+            "m=max(2,a.width//100);"
+            "edge=bool(bb) and (bb[0]<=m or bb[1]<=m or bb[2]>=a.width-m or bb[3]>=a.height-m);"
+            "o.crop(bb).save(sys.argv[2]) if bb else None;print(int(edge),round(fr,3))")
     try:
         r = subprocess.run([str(STUDIO_PY), "-c", code, str(photo), str(out)],
                            capture_output=True, text=True, timeout=240)
-        frac = float((r.stdout.strip().splitlines() or ["0"])[-1])
+        edge, frac = (float(x) for x in (r.stdout.strip().splitlines() or ["0 0"])[-1].split())
     except Exception as e:  # noqa: BLE001
         print(f"  [studio] cutout failed: {str(e)[:120]}")
         return False
-    ok = 0.06 <= frac <= 0.6 and out.exists()
-    print(f"  [studio] cutout kept {frac:.0%} of the frame -> {'ok' if ok else 'rejected'}")
+    # Runs off the photo's edge: the cut-out ends in a straight chop (a bed, 12/27).
+    ok = 0.06 <= frac <= 0.6 and not edge and out.exists()
+    print(f"  [studio] cutout kept {frac:.0%} of the frame{', runs off the edge' if edge else ''} -> {'ok' if ok else 'rejected'}")
     return ok
 
 

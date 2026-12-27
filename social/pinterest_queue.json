@@ -14611,8 +14611,8 @@
     "id": "pin-2026-12-27-B06X9PS779",
     "asin": "B06X9PS779",
     "board": "Amazon Home Finds",
-    "title": "Bed Sheet Sets: Amazon Basics Lightweight Super Soft Easy Care\u2026 \u2014 under $20",
-    "description": "Amazon Basics Lightweight Super Soft Easy Care\u2026 for bed sheet sets. Rated 4.6\u2605 across 19,869 reviews \u00b7 under $20. Prices were accurate when this was published and change often. Tap through for the current listing. Amazon affiliate link \u2014 we may earn a commission at no extra cost to you.",
+    "title": "Black Bed Sheet Set: Soft, Breathable Microfiber, 4 Pieces Under $20",
+    "description": "A simple black microfiber sheet set for a quick bedroom refresh. Rated 4.6\u2605 across more than 19,000 Amazon reviews and under $20 for the 4-piece set. Tap through for sizes, colors and the current price. Amazon affiliate \u2014 small commission at no extra cost to you.",
     "link": "https://www.amazon.com/dp/B06X9PS779?tag=ghpbrandb-20&ascsubtag=pinterest_brandB",
     "image_path": "social/pinterest/pin-2026-12-27-B06X9PS779.png",
     "media": "image",
@@ -14623,10 +14623,10 @@
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
-    "overlay_hook": "Bed Sheet Sets: Microfiber Sheet",
+    "overlay_hook": "Soft, breathable microfiber sheet set",
     "recharted": false,
     "variant": "B",
-    "layout": "spotlight",
+    "layout": "editorial",
     "ai_image": true
   }
 ]
