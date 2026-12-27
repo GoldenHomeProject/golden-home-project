@@ -28,6 +28,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import os
 import sys
 import time
@@ -1100,6 +1101,8 @@ def product_pin_ai(name: str, board: str, out_path: Path,
                    size: tuple[int, int] = (1024, 1280),   # 1280x1280 until 12/26: a third dearer, no sharper
                    allow_dev: bool = True, asin: str = "") -> tuple[bool, str]:
     why = photo_blocked(asin)
+    if not why and re.search(r"\bhangers?\b", name, re.I):
+        why = "hangers always come out fused together (five of five by 12/27)"
     if why:
         return False, why
     ref = _fetch_listing_photo(asin)
@@ -1157,7 +1160,7 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
         return False, f"flux-2 unavailable ({e})"
     # klein-4b costs ~104 neurons a render vs ~3,750 for flux-2-dev (free tier: 10,000/day),
     # so it gets two tries; dev is the last resort. Every render is judged before use.
-    notes = []
+    notes, fix = [], ""
     # allow_dev=False for reels: they render at 03:30, before the 06:10 pins, and one dev
     # render is over a third of the day's free quota.
     for model in ("flux-2-klein-4b", "flux-2-klein-4b") + (("flux-2-dev",) if allow_dev else ()):
@@ -1183,7 +1186,7 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
                  "uncluttered, softly blurred background filling the whole top 45% of the frame"
                  if size[1] > size[0] * 1.4 else "in the centre of the frame, fully visible")
         prompt = (f"{shot}: {desc} The product is the sharp hero subject {place}. "
-                  "It is set up the way it is really used. Photorealistic, high detail. "
+                  f"It is set up the way it is really used. {fix}Photorealistic, high detail. "
                   "No text, no logos, no lettering, no labels, no people, no hands, no faces.")
         # Render larger than the pin's photo area (1000x1030) so it is downscaled, never
         # stretched (Ian: "make sure they are good high resolution"). klein at 1280x1280
@@ -1196,7 +1199,20 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
         notes.append(f"{model}: {note}")
         if ok:
             return True, notes[-1]
+        if ref and "unchecked" not in note:    # tell the next try what was wrong with this one
+            m = re.search(r"(?:inspector REJECT|second look DIFFERENT): (.*)", note, re.S)
+            fix = _fix_line(desc, m.group(1) if m else note)
     return False, " | ".join(notes)
+
+
+def _fix_line(desc: str, why: str) -> str:
+    """The last render's faults, turned into what the product must look like (the image model
+    draws whatever it is told NOT to draw, so only positives go in the prompt)."""
+    out = _claude_text(f"A computer-made photo of this product was rejected.\nProduct: {desc}\nFaults: {why}\n"
+                       "Write ONE sentence (max 30 words) saying what the product MUST look like so the next picture "
+                       "is right. Only positive physical description of the real product: never name the fault, never "
+                       "use no/not/without, no brands. Reply with the sentence only.").strip()
+    return out.splitlines()[-1].strip().rstrip(".") + ". " if out and len(out) < 400 else ""
 
 
 def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[bool, str]:
@@ -1246,7 +1262,43 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
     if ok and ref:      # second, blind look: the first pass knows the description and is lenient
         ok, why = _same_product(out_path, ref)
         note += f"; second look {'same' if ok else 'DIFFERENT'}: {why}"
+    if ok and ref:      # last: a slow part-by-part inspection (both looks passed fused hangers 12/27)
+        ok, why = _inspect_product(out_path, ref)
+        note += f"; inspector {'publish' if ok else 'REJECT'}: {why}"
     return bool(ok), note
+
+
+def _inspect_product(render: Path, ref: Path) -> tuple[bool, str]:
+    """Part-by-part inspection of our picture against the shop's photo, on the strongest model.
+
+    12/27: the two checks above passed all three of that day's posts (hangers melted together
+    with no bottom bar, sheets with the wrong pillowcases, a dark olive tumbler for a pale sage
+    one). This one caught every one of them and passed the clean curtain photo."""
+    q = (f"Image 1: {render.resolve()}\nImage 2: {ref}\nRead both files. Image 1 is OUR computer-made "
+         "picture, image 2 is the shop's photo of the real product. You are the last quality inspector and "
+         "we lose the customer if a bad picture gets through. Look at image 1 slowly, part by part.\n"
+         "Physical mistakes: count and trace repeated parts (hangers, slats, legs, folds). Is each one separate "
+         "and complete, with every part the real one has (a hanger's bottom bar)? Does anything melt into its "
+         "neighbour, bend or float?\n"
+         "Mismatch: missing or added parts (bands, rims, hems, piping, bars), a different kind of item (a duvet "
+         "instead of a sheet, a fuzzy blanket instead of a smooth one), or a colour a shopper would call by another "
+         "name (dark olive instead of pale mint). A slightly lighter, darker, warmer or cooler version of the same "
+         "colour, or a slightly coarser or finer weave, is always \"small\": photos of the real thing vary that much.\n"
+         "Ignore background, props, angle, lighting, logos, packaging, colour swatches and number of units shown.\n"
+         "Grade each one: \"serious\" = an ordinary shopper would see it on a phone, or would feel misled when the "
+         "box arrives; \"small\" = only an inspector zooming in would notice. Reply ONLY JSON, short phrases: "
+         "{\"verdict\":\"publish\"|\"reject\",\"serious\":[\"...\"],\"small\":[\"...\"]}. verdict is reject if "
+         "serious is not empty, otherwise publish.")
+    for _ in range(2):
+        try:
+            out = subprocess.run(["claude", "-p", "--model", "opus", "--max-turns", "12", "--allowedTools", "Read"],
+                                 input=q, capture_output=True, text=True, timeout=180).stdout
+            v = json.loads(re.search(r"\{.*\}", out, re.S).group())
+        except Exception:  # noqa: BLE001  timeout, no JSON
+            continue
+        bad = [str(x) for x in v.get("serious") or []]
+        return v.get("verdict") == "publish" and not bad, "; ".join(bad)[:300] or "none"
+    return False, "unchecked"
 
 
 _SKETCH = ("Read the image file {f}. Describe ONLY the main product, as a parts list for a police sketch: outline "
