@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-12-28T19:40:13.378604Z",
+  "date": "2026-12-28",
+  "seq": 905,
+  "source": "repurpose",
+  "hook": "Tiny closet? This $12.99 organizer goes up, not out.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Very narrow closet with one deep pile on the shelf and empty air above it",
+      "on_screen_text": "Tiny closet?",
+      "voiceover": "Tiny closet? Look above the pile."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Highlighted empty vertical space between folded clothes and the floor and shelf",
+      "on_screen_text": "That empty air is storage",
+      "voiceover": "That unused height is storage you already have."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Narrow five-tier fabric organizer hanging from a closet rod",
+      "on_screen_text": "Lifewit 5-tier: $12.99",
+      "voiceover": "Lifewit's five-tier hanging organizer is $12.99 and hangs from the rod."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Five tiers filled with tees, shorts and accessories, neat and compact",
+      "on_screen_text": "5 layers instead of 1 pile",
+      "voiceover": "Five shallow layers beat one deep pile."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "Text card with rating and review count",
+      "on_screen_text": "4.5 stars. 1,717 ratings.",
+      "voiceover": "I expected little at this price. It sits at 4.5 stars across 1,717 ratings."
+    },
+    {
+      "n": 6,
+      "duration_sec": 4,
+      "visual_prompt": "Small closet looking open and sorted, soft light",
+      "on_screen_text": "Comment TIER (affiliate link)",
+      "voiceover": "Comment TIER for the affiliate link."
+    }
+  ],
+  "caption": "Everyone says a small closet needs less stuff. Sometimes it needs more layers.\n\nOne deep pile buries everything under the top two items, while the space above it sits empty.\n\nThe Lifewit 5-Tier Hanging Organizer hangs from your rod with no drilling. $12.99 at time of writing, 4.5 stars across 1,717 ratings, and narrower than a full 6-shelf unit.\n\nComment TIER and I'll DM you the product link. [affiliate \u2014 I earn if you buy via my link]",
+  "hashtags": [
+    "#smallcloset",
+    "#closetorganization",
+    "#renterfriendly",
+    "#apartmentliving",
+    "#closetreset"
+  ]
+}

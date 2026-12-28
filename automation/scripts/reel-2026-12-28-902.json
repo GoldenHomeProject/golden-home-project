@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-12-28T19:40:13.378169Z",
+  "date": "2026-12-28",
+  "seq": 902,
+  "source": "repurpose",
+  "hook": "Two closet fixes, $37.47 total. No velvet, no drill.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Overstuffed closet with leaning sweater piles and mixed hangers, vertical frame",
+      "on_screen_text": "$37.47. No drill.",
+      "voiceover": "Two closet fixes, $37.47 together, and no drill."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A set of matching black plastic hangers laid out flat on a wood floor",
+      "on_screen_text": "Utopia Home 50-pack, black: $18.49",
+      "voiceover": "First, Utopia Home's black plastic hangers: 50 for $18.49."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Fabric hanging shelf organizer with six compartments on a closet rod, folded sweaters inside",
+      "on_screen_text": "YOUDENOVA 6-shelf: $18.98",
+      "voiceover": "Second, YOUDENOVA's six-shelf hanging organizer, $18.98."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Text card showing two ratings stacked, neutral background",
+      "on_screen_text": "4.7 stars / 49,171 ratings\n4.5 stars / 17,274 ratings",
+      "voiceover": "They're rated 4.7 across 49,171 ratings and 4.5 across 17,274."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "Silk camisole with thin straps slipping off one side of a smooth plastic hanger",
+      "on_screen_text": "The catch: plastic has less grip",
+      "voiceover": "The catch: silk and thin straps can slide off plastic."
+    },
+    {
+      "n": 6,
+      "duration_sec": 4,
+      "visual_prompt": "Tidy closet with uniform black hangers and filled hanging shelves",
+      "on_screen_text": "Comment KIT (affiliate links)",
+      "voiceover": "Comment KIT and I'll DM you both affiliate links."
+    }
+  ],
+  "caption": "I assumed a closet reset meant spending real money, so I priced one out.\n\nThe usual mess: mixed hangers, a leaning sweater stack and nowhere to put the new holiday clothes.\n\nThe lean version: Utopia Home's black hanger 50-pack ($18.49, 4.7 stars, 49,171 ratings) plus the YOUDENOVA 6-shelf hanging organizer ($18.98, 4.5 stars, 17,274 ratings). That's $37.47 at time of writing. Skip it for silky straps, which can slide on plastic.\n\nComment KIT and I'll DM you the product links. [affiliate \u2014 I earn if you buy via my link]",
+  "hashtags": [
+    "#closetonabudget",
+    "#closetorganization",
+    "#renterfriendly",
+    "#smallcloset",
+    "#amazonhomefinds"
+  ]
+}

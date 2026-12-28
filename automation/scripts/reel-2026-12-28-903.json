@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-12-28T19:40:13.378321Z",
+  "date": "2026-12-28",
+  "seq": 903,
+  "source": "repurpose",
+  "hook": "Your sweater stack keeps sliding. An $18.98 shelf gives it walls.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Tall stack of folded sweaters leaning and starting to topple on a closet shelf",
+      "on_screen_text": "Your stack keeps sliding",
+      "voiceover": "Your sweater stack keeps sliding for a simple reason."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Side view of the leaning stack with nothing supporting either end",
+      "on_screen_text": "Nothing holds the sides",
+      "voiceover": "Nothing is holding it up. It's books without a bookend."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Six-shelf fabric organizer hanging from a closet rod, one sweater or two per compartment",
+      "on_screen_text": "6 shelves on your rod: $18.98",
+      "voiceover": "YOUDENOVA's six-shelf organizer hangs from the rod and costs $18.98."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead-style labeled compartments: sweaters, jeans, workout clothes",
+      "on_screen_text": "One category per shelf",
+      "voiceover": "Give each category its own shelf: sweaters, jeans, gym clothes."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "Text card with star rating on soft knit texture background",
+      "on_screen_text": "4.5 stars. 17,274 ratings.",
+      "voiceover": "I was wary of fabric shelves, but 4.5 stars across 17,274 ratings earned a serious look."
+    },
+    {
+      "n": 6,
+      "duration_sec": 4,
+      "visual_prompt": "Calm closet with the organizer filled and the shelf above clear",
+      "on_screen_text": "Comment SHELF (affiliate link)",
+      "voiceover": "Comment SHELF for the affiliate link in your DMs."
+    }
+  ],
+  "caption": "Why does a folded sweater stack never stay folded?\n\nNothing holds its sides. Pull one from the middle and the whole pile leans.\n\nA compartment fixes what refolding can't. The YOUDENOVA 6-Shelf Hanging Organizer mounts on your closet rod, no drilling, $18.98 at time of writing, 4.5 stars across 17,274 ratings. It does take up rod width, so measure first.\n\nComment SHELF and I'll DM you the product link. [affiliate \u2014 I earn if you buy via my link]",
+  "hashtags": [
+    "#sweaterstorage",
+    "#closetorganization",
+    "#hangingorganizer",
+    "#renterfriendly",
+    "#closetreset"
+  ]
+}

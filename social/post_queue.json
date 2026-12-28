@@ -14136,5 +14136,85 @@
       "affiliate_url": null
     },
     "hook": "Feet hit the cold floor before your brain wakes up"
+  },
+  {
+    "name": "reel_repurpose_2026-12-28_901",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-901.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Skeptical that a hanger could matter? I was too.\n\nWire, chunky plastic and wood all fight for the same rod, and shirts end up bunched or on the floor.\n\nThe numbers that changed my mind: Amazon Basics slim velvet hangers, 4.8 stars across 231,174 ratings, $39.99 for 50 at time of writing. They're for shirts, dresses and light sweaters, not heavy coats.\n\nComment RAIL and I'll DM you the product link. [affiliate \u2014 I earn if you buy via my link]",
+    "hashtags": [
+      "#velvethangers",
+      "#closetorganization",
+      "#closetreset",
+      "#smallcloset",
+      "#amazonhomefinds"
+    ],
+    "hook": "I doubted hangers mattered. Then I saw the $39.99 pack's numbers."
+  },
+  {
+    "name": "reel_repurpose_2026-12-28_902",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-902.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "I assumed a closet reset meant spending real money, so I priced one out.\n\nThe usual mess: mixed hangers, a leaning sweater stack and nowhere to put the new holiday clothes.\n\nThe lean version: Utopia Home's black hanger 50-pack ($18.49, 4.7 stars, 49,171 ratings) plus the YOUDENOVA 6-shelf hanging organizer ($18.98, 4.5 stars, 17,274 ratings). That's $37.47 at time of writing. Skip it for silky straps, which can slide on plastic.\n\nComment KIT and I'll DM you the product links. [affiliate \u2014 I earn if you buy via my link]",
+    "hashtags": [
+      "#closetonabudget",
+      "#closetorganization",
+      "#renterfriendly",
+      "#smallcloset",
+      "#amazonhomefinds"
+    ],
+    "hook": "Two closet fixes, $37.47 total. No velvet, no drill."
+  },
+  {
+    "name": "reel_repurpose_2026-12-28_903",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-903.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does a folded sweater stack never stay folded?\n\nNothing holds its sides. Pull one from the middle and the whole pile leans.\n\nA compartment fixes what refolding can't. The YOUDENOVA 6-Shelf Hanging Organizer mounts on your closet rod, no drilling, $18.98 at time of writing, 4.5 stars across 17,274 ratings. It does take up rod width, so measure first.\n\nComment SHELF and I'll DM you the product link. [affiliate \u2014 I earn if you buy via my link]",
+    "hashtags": [
+      "#sweaterstorage",
+      "#closetorganization",
+      "#hangingorganizer",
+      "#renterfriendly",
+      "#closetreset"
+    ],
+    "hook": "Your sweater stack keeps sliding. An $18.98 shelf gives it walls."
+  },
+  {
+    "name": "reel_repurpose_2026-12-28_904",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-904.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "The chair isn't a discipline problem. I used to read it that way, and now I think it's a slot problem.\n\nAfter the holidays, new clothes show up and the old system has no room for them, so they sit in the open with tags on.\n\nThe SpaceAid 12-Pack Drawer Organizer splits a drawer or shelf into real categories. 4.6 stars across 1,601 ratings, and it's built for small folded items, not bulky knits.\n\nComment CHAIR and I'll DM you the product link. [affiliate \u2014 I earn if you buy via my link]",
+    "hashtags": [
+      "#drawerorganization",
+      "#closetorganization",
+      "#clothingchair",
+      "#smallspaceliving",
+      "#closetreset"
+    ],
+    "hook": "That clothes chair has a fix, and it isn't a $39.99 one."
+  },
+  {
+    "name": "reel_repurpose_2026-12-28_905",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-905.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Everyone says a small closet needs less stuff. Sometimes it needs more layers.\n\nOne deep pile buries everything under the top two items, while the space above it sits empty.\n\nThe Lifewit 5-Tier Hanging Organizer hangs from your rod with no drilling. $12.99 at time of writing, 4.5 stars across 1,717 ratings, and narrower than a full 6-shelf unit.\n\nComment TIER and I'll DM you the product link. [affiliate \u2014 I earn if you buy via my link]",
+    "hashtags": [
+      "#smallcloset",
+      "#closetorganization",
+      "#renterfriendly",
+      "#apartmentliving",
+      "#closetreset"
+    ],
+    "hook": "Tiny closet? This $12.99 organizer goes up, not out."
   }
 ]

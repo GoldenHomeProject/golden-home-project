@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-12-28T19:40:13.377896Z",
+  "date": "2026-12-28",
+  "seq": 901,
+  "source": "repurpose",
+  "hook": "I doubted hangers mattered. Then I saw the $39.99 pack's numbers.",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Vertical close-up of a crowded closet rod with wire, plastic and wood hangers tangled at different heights, soft daylight, no people",
+      "on_screen_text": "I doubted hangers mattered",
+      "voiceover": "I doubted a hanger could matter much."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Slow pan along the mismatched hanger hooks, shoulders of garments jutting out unevenly",
+      "on_screen_text": "Mixed hangers waste rod space",
+      "voiceover": "But your rod is a fixed length, and bulky hangers eat more of it than they need to."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Matching slim velvet hangers in a neat row on a closet rod, shirts hanging evenly",
+      "on_screen_text": "Amazon Basics slim velvet, 50-pack: $39.99",
+      "voiceover": "The pick I checked is Amazon Basics slim velvet, $39.99 for 50."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Clean text card on a linen background with a large star rating and review count",
+      "on_screen_text": "4.8 stars. 231,174 ratings.",
+      "voiceover": "4.8 stars across 231,174 ratings. That is what turned me from skeptic to convinced."
+    },
+    {
+      "n": 5,
+      "duration_sec": 4,
+      "visual_prompt": "Heavy wool coat on a sturdy wide hanger beside a row of light shirts on slim hangers",
+      "on_screen_text": "Not for heavy coats",
+      "voiceover": "One limit: keep heavy wool coats on sturdier hangers."
+    },
+    {
+      "n": 6,
+      "duration_sec": 4,
+      "visual_prompt": "Orderly closet rod with visible empty space at one end, warm light",
+      "on_screen_text": "Comment RAIL for the link (affiliate)",
+      "voiceover": "Comment RAIL and I'll DM you the link. It's an affiliate link."
+    }
+  ],
+  "caption": "Skeptical that a hanger could matter? I was too.\n\nWire, chunky plastic and wood all fight for the same rod, and shirts end up bunched or on the floor.\n\nThe numbers that changed my mind: Amazon Basics slim velvet hangers, 4.8 stars across 231,174 ratings, $39.99 for 50 at time of writing. They're for shirts, dresses and light sweaters, not heavy coats.\n\nComment RAIL and I'll DM you the product link. [affiliate \u2014 I earn if you buy via my link]",
+  "hashtags": [
+    "#velvethangers",
+    "#closetorganization",
+    "#closetreset",
+    "#smallcloset",
+    "#amazonhomefinds"
+  ]
+}
