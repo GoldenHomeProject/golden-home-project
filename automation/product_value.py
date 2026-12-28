@@ -108,21 +108,26 @@ def value(item: dict, today: date | None = None) -> float:
     return buy_chance(item, today) * math.sqrt(max(pay, .05))
 
 
-# How often our free image tool gets the product right, from the picker's log to 2026-12-28
-# (71 products tried, 28 usable). Bedding, rugs, curtains and plain bins mostly pass; drinkware,
-# licensed prints, packaging and many-part gadgets fail 2-4 times each and burn the day's
-# allowance. This is about drawing, NOT a niche filter: nothing is excluded, hard ones go later.
-HARD = re.compile(r"tumbler|water bottle|travel (coffee )?(cup|mug)|quencher|freesip|flip ?straw|canister|echo|tablet|book\b|trading card|"
-                  r"golf ball|treats?\b|lotion|patches|chopper|blender|opener|thermometer|humidifier|heater|"
-                  r"skillet|underwear|flying disc|launcher|cat (food|treat)|\btoys?\b|game\b|caddy|"
-                  r"drawer organizer|wire (storage|shel)|marvel|disney|spider|bluey|pok[eé]mon", re.I)
+# How often our free image tool gets the product right, from the picker's log. One plain piece of
+# fabric (a blanket, a curtain, a rug, a sheet set on a bed) mostly passes. Drinkware, licensed
+# prints and many-part gadgets fail 2-4 times each, and so does anything sold as a COUNT: on
+# 2026-12-28 bins, boxes and multi-packs went 0 for 9 (3 bins drawn instead of 6, wrong lids).
+# This is about drawing, NOT a niche filter: nothing is excluded, hard ones go later.
+HARD = re.compile(r"curtain (rod|light)|tumbler|water bottle|travel (coffee )?(cup|mug)|quencher|freesip|flip ?straw|canister|echo|"
+                  r"tablet|book\b|trading card|golf ball|treats?\b|lotion|patches|chopper|blender|opener|"
+                  r"thermometer|humidifier|heater|skillet|underwear|flying disc|launcher|cat (food|treat)|"
+                  r"\btoys?\b|game\b|caddy|organizer|wire (storage|shel)|marvel|disney|spider|bluey|pok[eé]mon|"
+                  r"\bbins?\b|\bbox(es)?\b|\btotes?\b|cubes?\b|containers?\b|beanie|\bcap\b|"
+                  r"\b([3-9]|\d\d+)[- ]?(pack|pk|count|ct|pcs|pieces?)\b(?!.{0,12}sheet)|pack of|set of", re.I)
 EASY = re.compile(r"sheet set|bed sheets?|blanket|\bthrow\b|comforter|duvet|quilt|curtain|\brugs?\b|bath mat|"
-                  r"towels?\b|pillow inserts?|shower curtain|storage (box|bin)|clip box|robe\b", re.I)
+                  r"bedspread|coverlet|\brobe\b|mattress (pad|topper)", re.I)
 
 
 def draws_well(item: dict) -> float:
     name = str(item.get("name") or item.get("product_name") or "")
-    return .4 if HARD.search(name) else 1.5 if EASY.search(name) else 1.0
+    if re.search(r"sheet set|bed sheets?", name, re.I):     # "4 piece sheet set" is one made bed
+        return 1.6
+    return .35 if HARD.search(name) else 1.6 if EASY.search(name) else 1.0
 
 
 def ranked(items: list[dict], today: date | None = None) -> list[dict]:

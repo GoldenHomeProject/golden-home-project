@@ -115,7 +115,10 @@ def candidates(today: date, sched: dict, queue: list) -> list[dict]:
     # same KIND of item (last word of the plain name) as one of the last six videos waits.
     kinds = {q["name"].lower().split()[-1] for q in sorted(queue, key=lambda q: q["date"])[-6:]}
     words = lambda i: set(re.findall(r"[a-z]+", i["name"].lower()[:70]))
-    return sorted(ok, key=lambda i: (bool(kinds & words(i)), -product_value.value(i, today) * product_value.draws_well(i)))
+    # A repeated kind is marked down, not sent to the back: the absolute rule left only things we
+    # cannot draw (2026-12-28: 12 tries, 0 usable).
+    return sorted(ok, key=lambda i: -product_value.value(i, today) * product_value.draws_well(i)
+                  * (.6 if kinds & words(i) else 1))
 
 
 def write_copy(item: dict) -> dict | None:
