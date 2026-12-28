@@ -1119,6 +1119,10 @@ def product_pin_ai(name: str, board: str, out_path: Path,
     return ok, note
 
 
+_IN_PLACE = re.compile(r"(?<!baking )(?<!cookie )\b(?:sheets?|comforters?|duvets?|quilts?|coverlets?|bedspreads?|mattress(?:es)?|"
+                       r"bed skirts?|curtains?|drapes?|shower liners?|bedding)\b(?!\s+(?:clips?|rods?|rings?|hooks?|holders?))", re.I)
+
+
 def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int],
                     allow_dev: bool, ref: Path | None) -> tuple[bool, str]:
     """AI lifestyle photo WITH the product as the hero (Ian, 2026-11-30).
@@ -1179,6 +1183,12 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
             "background), warm evening light, shallow depth of field",
         ], weights=[4, 3, 2, 2 if (datetime.now().month, datetime.now().day) <= (12, 24)
                     and datetime.now().month >= 11 else 0])[0]
+        # Bedding, curtains and liners only make sense in place: 12/28 gave a comforter floating
+        # on a studio backdrop and a doll-sized shower liner laid flat on linen.
+        if _IN_PLACE.search(name):
+            shot = (f"Professional lifestyle photograph for a home magazine. Setting: {setting or 'a real, lived-in home'}. "
+                    f"{light}. The product is full size and in place: bedding made up on a complete bed, curtains and "
+                    "liners hanging full length from their rod")
         # Tall photos carry the reel headline up top (full_reel.py): keep that part empty.
         place = ("in the LOWER HALF of the tall vertical frame, fully visible, with a plain, "
                  "uncluttered, softly blurred background filling the whole top 45% of the frame"
