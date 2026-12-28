@@ -317,7 +317,9 @@ def cf_left() -> int:
     except (OSError, ValueError):
         pass
     left = 10000 - used
-    return min(left, CF_SHARE[me] - mine) if me in CF_SHARE else left
+    # CF_EXTRA: a one-off top-up for a catch-up run, still inside the 10,000 (2026-12-28).
+    extra = int(os.environ.get("CF_EXTRA", "0") or 0)
+    return min(left, CF_SHARE[me] + extra - mine) if me in CF_SHARE else left
 
 
 def _cf_log(model: str, cost: int, result: str) -> None:
