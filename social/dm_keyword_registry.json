@@ -3000,6 +3000,51 @@
       "source": "chart",
       "keyword": "CLEAN",
       "promoted_at": "2026-12-27T13:21:09Z"
+    },
+    {
+      "asin": "B002G9UDYG",
+      "product_name": "Carhartt Men's Iconic A18 Watch Cap Beanie",
+      "categories": [
+        "home",
+        "Top Fashion"
+      ],
+      "status": "live",
+      "verified_price": "$19.99",
+      "verified_stars": "4.8",
+      "verified_reviews": 177447,
+      "source": "chart",
+      "keyword": "CARHARTT",
+      "promoted_at": "2026-12-28T13:20:32Z"
+    },
+    {
+      "asin": "B00FXNABPI",
+      "product_name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet Organization, Black/Silver, 30-Pack",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$14.23",
+      "verified_stars": "4.8",
+      "verified_reviews": 241885,
+      "source": "chart",
+      "keyword": "CLOSET",
+      "promoted_at": "2026-12-28T13:21:05Z"
+    },
+    {
+      "asin": "B09JP2TRK4",
+      "product_name": "EverFoams Women\u2019s Soft Curly Slippers Memory Foam Lightweight House Shoes | Gift-ready, Wool-like, Warm Polar Fleece Lin",
+      "categories": [
+        "home",
+        "Top Fashion"
+      ],
+      "status": "live",
+      "verified_price": "$13.99",
+      "verified_stars": "4.5",
+      "verified_reviews": 28708,
+      "source": "chart",
+      "keyword": "EVERFOAMS",
+      "promoted_at": "2026-12-28T13:21:41Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
@@ -3690,16 +3735,6 @@
       "verified_price": "$23.17",
       "verified_stars": "4.6",
       "verified_reviews": 13937,
-      "source": "trending"
-    },
-    {
-      "asin": "B00FXNABPI",
-      "product_name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers f",
-      "categories": [],
-      "status": "live",
-      "verified_price": "$16.19",
-      "verified_stars": "4.8",
-      "verified_reviews": 234978,
       "source": "trending"
     },
     {
