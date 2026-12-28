@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-28T15:03:36.782615Z",
+  "date": "2026-12-28",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop buying beanies that slide up your forehead.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a man's hands pulling a dark knit beanie down over his ears outside on a cold morning, breath visible in the air.",
+      "on_screen_text": "Stop buying beanies that slip",
+      "voiceover": "Stop buying beanies that leave your ears cold by noon.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a stretched-out knit beanie lying on a dresser, the ribbing loose and the brim curling, next to a laundry basket.",
+      "on_screen_text": "Thin knit hats stretch out fast",
+      "voiceover": "Thin knit hats stretch out fast, especially with wear and washing, and once the ribbing loosens the cap rides up right when the wind picks up.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands comparing two beanies side by side on a bed, one loose and floppy, one tightly ribbed and holding its shape.",
+      "on_screen_text": "Look for a tight rib knit",
+      "voiceover": "Instead, look for a cap with a tight rib knit built to hold its shape instead of stretching out.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A man pulling on a dark ribbed watch cap beanie inside a truck cab, frost visible on the windshield behind him.",
+      "on_screen_text": "Carhartt's ribbed watch cap",
+      "voiceover": "Carhartt's A18 watch cap is built with that tight rib knit, and it's sitting at nearly 180,000 reviews and 4.8 stars.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Close-up of a beanie folded neatly on a shelf by the front door next to gloves and keys.",
+      "on_screen_text": "Comment CARHARTT for the link",
+      "voiceover": "A cap you can reach for all winter, under $25. Comment CARHARTT and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop buying beanies that slide up your forehead.\n\nThin knit hats stretch out fast, especially with repeated wear and washing. Once the ribbing loosens, the cap rides up and stops covering your ears exactly when the wind picks up.\n\nA snug, tightly ribbed watch cap is built to hold its shape through cold mornings instead of loosening over time. Carhartt's A18 carries nearly 180,000 reviews at 4.8 stars.\n\nFor a cap you can grab all winter without it going shapeless, this one sits under $25.\n\nComment CARHARTT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "A snug, tightly ribbed watch cap is built to hold its shape through cold mornings instead of loosening over time. Carhartt's A18 carries nearly 180,000 reviews at 4.8 stars.",
+  "affiliate_strategy": {
+    "primary_product": "Carhartt Men's Iconic A18 Watch Cap Beanie",
+    "dm_keyword": "CARHARTT",
+    "amazon_asin": "B002G9UDYG",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B002G9UDYG?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

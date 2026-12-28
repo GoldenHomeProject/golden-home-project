@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-28T15:03:36.810113Z",
+  "date": "2026-12-28",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop buying wide hangers for a narrow closet rod.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up real photo of a closet rod jammed with suit jackets shoulder to shoulder, a hand trying to push one aside",
+      "on_screen_text": "POV: your closet rod is packed",
+      "voiceover": "Your closet rod is packed and every suit is fighting for space."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hand pulling a bulky plastic hanger along a crowded rod while a jacket slides off the shoulder and droops",
+      "on_screen_text": "No room left for jackets",
+      "voiceover": "Thick hangers eat up the whole rod, and jackets keep sliding right off the shoulders."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand hanging a thin black velvet hanger with a silver hook onto a suit jacket in a closet with more open rod space",
+      "on_screen_text": "More suits, same size closet",
+      "voiceover": "These are slim velvet, non-slip, space-saving hangers made just for suits, so they hang flat without crowding each other."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Wide shot of a closet rod now lined with evenly spaced suits on matching slim black and silver hangers",
+      "on_screen_text": "Works for closets this packed",
+      "voiceover": "A 30-pack covers a whole closet in the same slim setup, with over 240,000 reviews at a 4.8-star average."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand smoothing a jacket sleeve as a closet door closes on a neat, evenly spaced row of suits",
+      "on_screen_text": "Comment CLOSET for the link",
+      "voiceover": "A tidy rod like this runs under $20. Comment CLOSET and I'll send the link."
+    }
+  ],
+  "caption": "Stop buying wide hangers for a narrow closet rod.\n\nA crowded closet rod usually isn't a clothes problem, it's a hanger problem. Thick plastic or wood hangers take up so much width that suits get jammed shoulder to shoulder, and once they're packed in tight, jackets slip right off the curve of the hanger.\n\nThese Amazon Basics hangers are slim velvet with a non-slip surface, built specifically to save space for suits in a closet. They've picked up over 240,000 reviews landing at a 4.8-star average.\n\nA rod that was packed can hold the same suits with room to spare, and a 30-pack like this runs under $20.\n\nComment CLOSET and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "These Amazon Basics hangers are slim velvet with a non-slip surface, built specifically to save space for suits in a closet. They've picked up over 240,000 reviews landing at a 4.8-star average.",
+  "affiliate_strategy": {
+    "primary_product": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet Organization, Black/Silver, 30-Pack",
+    "dm_keyword": "CLOSET",
+    "amazon_asin": "B00FXNABPI",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B00FXNABPI?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

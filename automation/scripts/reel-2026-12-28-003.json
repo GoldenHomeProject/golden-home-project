@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-28T15:03:36.920293Z",
+  "date": "2026-12-28",
+  "seq": 3,
+  "hook_category": "scene",
+  "hook": "Feet hit the cold floor before your brain wakes up",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A bare foot stepping out from under a blanket onto a bedroom floor in soft morning light, toes curling slightly against the cold.",
+      "on_screen_text": "The first cold shock of the day",
+      "voiceover": "Feet hit the cold floor before your brain even wakes up."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of bare feet on bathroom tile or hardwood, a pair of socks half-fallen near the ankle, early morning window light.",
+      "on_screen_text": "Socks slide, floors stay cold",
+      "voiceover": "Bedroom and bathroom floors are usually the coldest part of the house, and socks just slide around and bunch up underfoot."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands guiding a bare foot into a fuzzy curly slipper beside the bed, fleece lining visible inside the slipper.",
+      "on_screen_text": "Memory foam, warm fleece lining",
+      "voiceover": "These curly slippers have a memory foam footbed under a warm polar fleece lining, so you just slip them on like house shoes."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Feet in curly slippers walking across a living room rug, a cup of coffee on a side table, cozy home setting.",
+      "on_screen_text": "Thousands of shoppers rate them high",
+      "voiceover": "Almost twenty-nine thousand people have rated them four and a half stars, and they're simple enough to work as a gift too."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Feet in curly slippers propped up on a couch cushion, a blanket draped over the legs, relaxed living room scene.",
+      "on_screen_text": "Comment EVERFOAMS for the link",
+      "voiceover": "Warm feet the second they hit the floor, for well under twenty dollars. Comment EVERFOAMS and I'll send the link."
+    }
+  ],
+  "caption": "Feet hit the cold floor before your brain wakes up\n\nBedroom and bathroom floors are usually the coldest spots in the house once it's cold out, especially tile or bare wood. Socks don't help much either since they slide around and bunch up under your heel the second you start walking.\n\nThese curly slippers pair a memory foam footbed with a warm polar fleece lining, so you just slip them on like house shoes instead of hunting for socks. They've picked up nearly 29,000 reviews and sit at a 4.5 star rating.\n\nThat's warmer feet the second they leave the bed, and an easy gift pick for well under twenty dollars.\n\nComment EVERFOAMS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "These curly slippers pair a memory foam footbed with a warm polar fleece lining, so you just slip them on like house shoes instead of hunting for socks. They've picked up nearly 29,000 reviews and sit",
+  "affiliate_strategy": {
+    "primary_product": "EverFoams Women\u2019s Soft Curly Slippers Memory Foam Lightweight House Shoes | Gift-ready, Wool-like, Warm Polar Fleece Lin",
+    "dm_keyword": "EVERFOAMS",
+    "amazon_asin": "B09JP2TRK4",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B09JP2TRK4?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

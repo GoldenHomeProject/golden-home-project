@@ -14064,5 +14064,77 @@
       "affiliate_url": null
     },
     "hook": "Stop packing a bottle that soaks your bag every day."
+  },
+  {
+    "name": "reel_2026-12-28_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying beanies that slide up your forehead.\n\nThin knit hats stretch out fast, especially with repeated wear and washing. Once the ribbing loosens, the cap rides up and stops covering your ears exactly when the wind picks up.\n\nA snug, tightly ribbed watch cap is built to hold its shape through cold mornings instead of loosening over time. Carhartt's A18 carries nearly 180,000 reviews at 4.8 stars.\n\nFor a cap you can grab all winter without it going shapeless, this one sits under $25.\n\nComment CARHARTT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Carhartt Men's Iconic A18 Watch Cap Beanie",
+      "dm_keyword": "CARHARTT",
+      "amazon_asin": "B002G9UDYG",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B002G9UDYG?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying beanies that slide up your forehead."
+  },
+  {
+    "name": "reel_2026-12-28_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying wide hangers for a narrow closet rod.\n\nA crowded closet rod usually isn't a clothes problem, it's a hanger problem. Thick plastic or wood hangers take up so much width that suits get jammed shoulder to shoulder, and once they're packed in tight, jackets slip right off the curve of the hanger.\n\nThese Amazon Basics hangers are slim velvet with a non-slip surface, built specifically to save space for suits in a closet. They've picked up over 240,000 reviews landing at a 4.8-star average.\n\nA rod that was packed can hold the same suits with room to spare, and a 30-pack like this runs under $20.\n\nComment CLOSET and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet Organization, Black/Silver, 30-Pack",
+      "dm_keyword": "CLOSET",
+      "amazon_asin": "B00FXNABPI",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B00FXNABPI?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying wide hangers for a narrow closet rod."
+  },
+  {
+    "name": "reel_2026-12-28_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-28-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Feet hit the cold floor before your brain wakes up\n\nBedroom and bathroom floors are usually the coldest spots in the house once it's cold out, especially tile or bare wood. Socks don't help much either since they slide around and bunch up under your heel the second you start walking.\n\nThese curly slippers pair a memory foam footbed with a warm polar fleece lining, so you just slip them on like house shoes instead of hunting for socks. They've picked up nearly 29,000 reviews and sit at a 4.5 star rating.\n\nThat's warmer feet the second they leave the bed, and an easy gift pick for well under twenty dollars.\n\nComment EVERFOAMS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "EverFoams Women\u2019s Soft Curly Slippers Memory Foam Lightweight House Shoes | Gift-ready, Wool-like, Warm Polar Fleece Lin",
+      "dm_keyword": "EVERFOAMS",
+      "amazon_asin": "B09JP2TRK4",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B09JP2TRK4?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Feet hit the cold floor before your brain wakes up"
   }
 ]
