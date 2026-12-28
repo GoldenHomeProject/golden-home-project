@@ -10,8 +10,8 @@
       "pct": 53.9,
       "basis": "14-day median",
       "observed_from": "2026-12-24",
-      "observed_to": "2026-12-27",
-      "days_tracked": 4
+      "observed_to": "2026-12-28",
+      "days_tracked": 5
     },
     {
       "asin": "B0FFSSWTB6",
@@ -23,8 +23,8 @@
       "pct": 25.0,
       "basis": "14-day median",
       "observed_from": "2026-12-15",
-      "observed_to": "2026-12-27",
-      "days_tracked": 14
+      "observed_to": "2026-12-28",
+      "days_tracked": 15
     },
     {
       "asin": "B0DTB2N2D9",
@@ -36,8 +36,8 @@
       "pct": 24.7,
       "basis": "14-day median",
       "observed_from": "2026-12-15",
-      "observed_to": "2026-12-27",
-      "days_tracked": 14
+      "observed_to": "2026-12-28",
+      "days_tracked": 15
     },
     {
       "asin": "B0B21ZM7LJ",
@@ -49,8 +49,34 @@
       "pct": 23.1,
       "basis": "14-day median",
       "observed_from": "2026-12-24",
-      "observed_to": "2026-12-27",
-      "days_tracked": 4
+      "observed_to": "2026-12-28",
+      "days_tracked": 5
+    },
+    {
+      "asin": "B075LQ4WTF",
+      "title": "PREXTEX Christmas Lights Clear Outdoor and Indoor Lights - Ultra Bright Incandescent Waterproof String Lights, for Chris",
+      "rating": 4.4,
+      "reviews": 35044,
+      "was": 17.99,
+      "now": 13.99,
+      "pct": 22.2,
+      "basis": "last seen",
+      "observed_from": "2026-12-15",
+      "observed_to": "2026-12-28",
+      "days_tracked": 15
+    },
+    {
+      "asin": "B0043P0IAK",
+      "title": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack | Kitchen Sponges for Cleaning Home, Bathroom, Effective + Gentle Dish Sc",
+      "rating": 4.8,
+      "reviews": 67205,
+      "was": 6.79,
+      "now": 5.39,
+      "pct": 20.6,
+      "basis": "last seen",
+      "observed_from": "2026-12-17",
+      "observed_to": "2026-12-28",
+      "days_tracked": 20
     },
     {
       "asin": "B0D6RRQCYT",
@@ -61,22 +87,22 @@
       "now": 11.99,
       "pct": 20.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 15
+      "observed_from": "2026-12-14",
+      "observed_to": "2026-12-28",
+      "days_tracked": 16
     },
     {
       "asin": "B0H1YJ7D42",
       "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In Straw & Handle | Cupholder Compatible for ",
       "rating": 4.7,
-      "reviews": 23520,
+      "reviews": 23547,
       "was": 29.97,
       "now": 24.0,
       "pct": 19.9,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 9
+      "observed_from": "2026-12-21",
+      "observed_to": "2026-12-28",
+      "days_tracked": 10
     },
     {
       "asin": "B0824XNJSW",
@@ -87,22 +113,35 @@
       "now": 16.98,
       "pct": 15.1,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 11
+      "observed_from": "2026-12-17",
+      "observed_to": "2026-12-28",
+      "days_tracked": 12
+    },
+    {
+      "asin": "B0BPLB81LX",
+      "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Valentines Day Birthday Gi",
+      "rating": 4.6,
+      "reviews": 31092,
+      "was": 19.99,
+      "now": 16.99,
+      "pct": 15.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-14",
+      "observed_to": "2026-12-28",
+      "days_tracked": 38
     },
     {
       "asin": "B0F6SZF9XM",
       "title": "Bedsure Cloud Bubble Throw Blanket, Pink Valentines Gifts Decor, 50\"\u00d760\" | Lightweight Decorative, Valentines Birthday G",
       "rating": 4.4,
-      "reviews": 2864,
+      "reviews": 2888,
       "was": 22.99,
       "now": 19.99,
       "pct": 13.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 19
+      "observed_from": "2026-12-15",
+      "observed_to": "2026-12-28",
+      "days_tracked": 20
     },
     {
       "asin": "B0CPPLFQKB",
@@ -113,9 +152,9 @@
       "now": 32.98,
       "pct": 10.8,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 8
+      "observed_from": "2026-12-17",
+      "observed_to": "2026-12-28",
+      "days_tracked": 9
     },
     {
       "asin": "B0CRF6K82X",
@@ -126,22 +165,61 @@
       "now": 5.34,
       "pct": 10.6,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 16
+      "observed_from": "2026-12-15",
+      "observed_to": "2026-12-28",
+      "days_tracked": 17
+    },
+    {
+      "asin": "B0B6PLG6G2",
+      "title": "125Pcs 8 Inch Square Air Fryer Liners Disposable for 5-8QT, Parchment Paper | Non-Stick, Unbleached Food Grade, Waterpro",
+      "rating": 4.6,
+      "reviews": 34791,
+      "was": 9.99,
+      "now": 8.99,
+      "pct": 10.0,
+      "basis": "last seen",
+      "observed_from": "2026-12-27",
+      "observed_to": "2026-12-28",
+      "days_tracked": 22
     },
     {
       "asin": "B0BQR2BQYZ",
       "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wa",
       "rating": 4.4,
-      "reviews": 47318,
+      "reviews": 47372,
       "was": 6.99,
       "now": 6.29,
       "pct": 10.0,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 32
+      "observed_from": "2026-12-14",
+      "observed_to": "2026-12-28",
+      "days_tracked": 33
+    },
+    {
+      "asin": "B01GCLYV5K",
+      "title": "NICETOWN Black out Curtain Blinds for Bedroom 2 Panels 42\" Wide by 63\"",
+      "rating": 4.6,
+      "reviews": 48402,
+      "was": 11.45,
+      "now": 10.3,
+      "pct": 10.0,
+      "basis": "14-day median",
+      "observed_from": "2026-12-24",
+      "observed_to": "2026-12-28",
+      "days_tracked": 17
+    },
+    {
+      "asin": "B0FGP87WT1",
+      "title": "JMvicyroam Small Woven Basket, Empty Gift Basket, White/1 Pack | Small Gift Basket, Cotton Rope, 12 x 8 x 5 in, Handles,",
+      "rating": 4.3,
+      "reviews": 1117,
+      "was": 9.99,
+      "now": 8.99,
+      "pct": 10.0,
+      "basis": "last seen",
+      "observed_from": "2026-12-22",
+      "observed_to": "2026-12-28",
+      "days_tracked": 8
     },
     {
       "asin": "B082XKFYLJ",
@@ -153,8 +231,8 @@
       "pct": 10.0,
       "basis": "14-day median",
       "observed_from": "2026-12-24",
-      "observed_to": "2026-12-27",
-      "days_tracked": 4
+      "observed_to": "2026-12-28",
+      "days_tracked": 5
     },
     {
       "asin": "B0158EQJSY",
@@ -165,9 +243,9 @@
       "now": 19.99,
       "pct": 9.1,
       "basis": "14-day median",
-      "observed_from": "2026-12-13",
-      "observed_to": "2026-12-27",
-      "days_tracked": 30
+      "observed_from": "2026-12-15",
+      "observed_to": "2026-12-28",
+      "days_tracked": 31
     },
     {
       "asin": "B0C4F9JGTJ",
@@ -179,8 +257,8 @@
       "pct": 5.2,
       "basis": "14-day median",
       "observed_from": "2026-12-17",
-      "observed_to": "2026-12-27",
-      "days_tracked": 8
+      "observed_to": "2026-12-28",
+      "days_tracked": 9
     },
     {
       "asin": "B07BPZNM9G",
@@ -192,9 +270,9 @@
       "pct": 4.7,
       "basis": "14-day median",
       "observed_from": "2026-12-24",
-      "observed_to": "2026-12-27",
-      "days_tracked": 4
+      "observed_to": "2026-12-28",
+      "days_tracked": 5
     }
   ],
-  "tracked_asins": 791
+  "tracked_asins": 801
 }
