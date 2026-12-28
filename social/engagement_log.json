@@ -4,11 +4,11 @@
     "lifetime_follows": 28,
     "lifetime_likes": 33,
     "lifetime_comments": 7,
-    "last_session": "comments-2026-12-28T1407Z",
+    "last_session": "outreach-2026-12-28T1814Z",
     "blocked_at": null,
-    "last_updated": "2026-12-28T14:10:40Z",
-    "total_actions": 943,
-    "lifetime_dms": 48,
+    "last_updated": "2026-12-28T18:15:14Z",
+    "total_actions": 944,
+    "lifetime_dms": 49,
     "lifetime_comments_outbound": 136
   },
   "actions": [
@@ -53270,6 +53270,15 @@
       "post_url": "https://www.instagram.com/shiragill/p/DhRO0LrmR9r/",
       "text": "Great match, the drying rack caught towels mid-wash \u2014 if anyone's dealing with a tiny bathroom, a tension rod under the sink shelf works the same trick without taking floor space.",
       "caption_seen": ""
+    },
+    {
+      "timestamp": "2026-12-28T18:15:14Z",
+      "action": "dm_sent",
+      "target": "breathing.room.home",
+      "session": "outreach-2026-12-28T1814Z",
+      "body_chars": 734,
+      "thread_url": "https://www.instagram.com/breathing.room.home/",
+      "template_tag": "path_c_v2_affiliate_split"
     }
   ]
 }
