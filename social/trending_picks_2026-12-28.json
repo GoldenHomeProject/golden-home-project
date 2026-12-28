@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-28",
+  "category": "Window Treatments",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-blackout-curtains.html",
+  "picks": [
+    {
+      "asin": "B0BR3STN87",
+      "name": "Linen Total Blackout Curtains for Bedroom Living Room 84 Inch",
+      "price": "$32.97",
+      "rating": 4.5,
+      "reviews": 9668,
+      "rank": 1
+    },
+    {
+      "asin": "B00RDVE2L2",
+      "name": "rabbitgoo Frosted Glass Window Privacy Film",
+      "price": "$5.97",
+      "rating": 4.3,
+      "reviews": 46810,
+      "rank": 6
+    },
+    {
+      "asin": "B0BF97L4F1",
+      "name": "AOSKY Blackout Cordless Roller Shade for Indoor Windows",
+      "price": "$25.99",
+      "rating": 4.5,
+      "reviews": 6485,
+      "rank": 30
+    },
+    {
+      "asin": "B01GCLYV5K",
+      "name": "NICETOWN Black out Curtain Blinds for Bedroom 2 Panels 42\" Wide by 63\"",
+      "price": "$10.30",
+      "rating": 4.6,
+      "reviews": 48402,
+      "rank": 35
+    },
+    {
+      "asin": "B0F332CCLK",
+      "name": "MIULEE Blackout Curtains for Bedroom 2 Panels 40 x 63 Inch Long Black",
+      "price": "$9.98",
+      "rating": 4.6,
+      "reviews": 8776,
+      "rank": 2
+    },
+    {
+      "asin": "B01CS31R94",
+      "name": "NICETOWN Black Blackout Curtains for Bedroom 42\" Wide x 63\" Long 2 Pan",
+      "price": "$9.98",
+      "rating": 4.7,
+      "reviews": 135679,
+      "rank": 3
+    }
+  ]
+}
