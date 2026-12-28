@@ -730,5 +730,23 @@
   "source": "social/reels/motion/motion-20261229-B01LR5RG08.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-28": {
+  "date": "2026-12-28",
+  "title": "Why Do Bed Sheets Always Wrinkle By Morning?",
+  "video_file": "motion/motion-20261228-B06X9PS779.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Microfiber 4-Piece Sheet Set",
+    "price": "under $20",
+    "asin": "B06X9PS779"
+   }
+  ],
+  "caption_override": "Tired of a bed that looks wrinkled by morning? 😩\n\nMicrofiber 4-Piece Sheet Set is on Amazon's Home & Kitchen best-seller list right now, under $20.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261228-B06X9PS779.json",
+  "variant": "motion_voice",
+  "slot": "noon"
  }
 }
