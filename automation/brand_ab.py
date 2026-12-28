@@ -374,8 +374,15 @@ import hashlib as _hashlib
 import re as _re
 
 
+AB_TEST_ON = False
+
+
 def variant_for(pin_id: str) -> str:
-    """Deterministic 50/50 split by pin id: same day, boards and product mix for both arms."""
+    """Look for a new pin. A/B test closed 2026-12-28 with NO winner: 117 A pins and 97 B pins,
+    82 views per pin in both arms, 2 outbound clicks each, 0 orders. A is the default, not a
+    proven winner. Set AB_TEST_ON = True to go back to the deterministic 50/50 split."""
+    if not AB_TEST_ON:
+        return "A"
     return "A" if int(_hashlib.sha1(pin_id.encode()).hexdigest(), 16) % 2 == 0 else "B"
 
 
