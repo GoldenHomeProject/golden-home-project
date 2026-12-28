@@ -8242,3 +8242,9 @@ YouTube permalinks aren't in the data.
 **Measure:** publish 6 of each, alternating time slots, and compare median YouTube views at 72 hours. Record video IDs so each result can be traced. This sample shows direction only, and says nothing about sales.
 
 I haven't changed any files. I can make the truncation fix in `ceo_review.py` if you like.
+
+## December 2026 Affiliate Updates — Dec 28 (Affiliate Optimizer 10am ET)
+- Gmail in:inbox newer_than:2d: only Supabase $75 credits promo (non-GHP, logged, no reply). No commission changes, invitations, or on-niche inbound brand emails.
+- Portals (Amazon/Impact/CJ/Awin) not accessible from this environment; email-only audit. No brands joined.
+- Cold outreach remains PAUSED; no follow-ups sent.
+- URGENT for Ian: CJ AliExpress (CID 7711902) dormancy window expires Dec 30 (2 days) — log in to CJ and reactivate. Amazon Associates 0/3 sales, deadline ~2027-03-18.
