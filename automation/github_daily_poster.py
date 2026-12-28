@@ -723,9 +723,9 @@ def main():
     # ("throw pillow", "body restore shower steamers"), so the title carries its name too
     # (2026-12-28). 100 characters is YouTube's limit.
     pname = str((products[0] if products else {}).get("name") or "").strip()
-    yt_title = f"{title} {pname} #shorts #amazonfinds"
-    if not pname or pname == "Amazon Find" or pname.lower() in title.lower() or len(yt_title) > 100:
-        yt_title = f"{title} #shorts #amazonfinds"
+    named = pname and pname != "Amazon Find" and pname.lower() not in title.lower()
+    opts = [f"{title} {pname} #shorts #amazonfinds", f"{title} {pname} #shorts"] if named else []
+    yt_title = next((t for t in opts if len(t) <= 100), f"{title} #shorts #amazonfinds")
 
     # Shorts descriptions aren't clickable, so the last ~2 s show the site address
     # (YouTube only; IG/FB fetch the original file by URL and have link-in-bio).
