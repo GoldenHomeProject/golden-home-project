@@ -12438,6 +12438,38 @@
       "verified_stars": "4.5",
       "verified_reviews": 53377,
       "discovery_source": "back_to_college_2026"
+    },
+    {
+      "asin": "B0DF49ML4P",
+      "product_name": "Owala SmoothSip Slider Insulated Travel Coffee Cup 20 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holde",
+      "categories": [
+        "kitchen",
+        "Kitchen"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DF49ML4P?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-28",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$29.98",
+      "verified_stars": "4.6",
+      "verified_reviews": 17890,
+      "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0GN93PVYX",
+      "product_name": "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
+      "categories": [
+        "kitchen",
+        "Kitchen"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GN93PVYX?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-28",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$23.99",
+      "verified_stars": "4.4",
+      "verified_reviews": 1111,
+      "discovery_source": "harvest_catalogue"
     }
   ]
 }
