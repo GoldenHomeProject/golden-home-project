@@ -92,34 +92,97 @@ def deals_box() -> str:
             '<span class="vp-btn">See the deals &rarr;</span></a>\n')
 
 
+THUMBS = ROOT / "images" / "shop"
+
+
+def thumb(v: dict) -> str:
+    """Our own picture of the product (the checked video photo), 4:5, small.
+    2026-12-28: this page is where every "link in our profile" lands and it was text only.
+    Never an Amazon listing photo: their licence does not allow storing them."""
+    out = THUMBS / f"{v['asin']}.webp"
+    rel = f"/images/shop/{out.name}"
+    if out.exists():
+        return rel
+    try:
+        from PIL import Image
+        from pinterest_pipeline import photo_blocked
+        if photo_blocked(v["asin"]):            # drawn wrong: no picture beats a wrong one
+            return ""
+        # Only photos that passed the picker's listing check ("v" files). Frames of old Shorts were
+        # text over stock rooms, and 6 of 6 older gadget photos failed the inspector (2026-12-28).
+        src = ROOT / "social" / "video_refs" / f"{v['asin']}v.jpg"
+        if not src.exists():
+            return ""
+        im = Image.open(src)
+        im = im.convert("RGB")
+        w, h = im.size
+        if w * 5 > h * 4:
+            nw = h * 4 // 5
+            im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        else:
+            nh = w * 5 // 4
+            top = int((h - nh) * .55)
+            im = im.crop((0, top, w, top + nh))
+        THUMBS.mkdir(parents=True, exist_ok=True)
+        im.resize((360, 450), Image.LANCZOS).save(out, "WEBP", quality=78)
+        return rel
+    except Exception as e:  # noqa: BLE001  a missing picture must never stop the page
+        print(f"[video-links] no picture for {v['asin']}: {str(e)[:80]}")
+        return ""
+
+
+def bands() -> dict:
+    """asin -> 'Under $25' from today's chart scan. Bands only, never an exact price."""
+    try:
+        from evening_auto import band
+        items = json.loads((ROOT / "social" / "chart_now.json").read_text())["items"]
+        return {i["asin"]: b[0].upper() + b[1:] for i in items if (b := band(i.get("price", "")))}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def section(videos: list[dict]) -> str:
-    cards = []
+    cards, price = [], bands()
+    # A subscription add-on got on here once; nothing without a name can be recognised either.
+    videos = [v for v in videos if v["name"] and not re.search(r"auto-renew|subscription", v["name"], re.I)]
+    for v in videos:
+        v["img"] = thumb(v)
+    videos = sorted(videos, key=lambda v: not v["img"])      # stable: newest first within each
     for v in videos:
         day = datetime.strptime(v["date"], "%Y-%m-%d").strftime("%b %-d")
         url = (cc_links.campaign_link(v["asin"]) or
                f"https://www.amazon.com/dp/{v['asin']}?tag=ghpig-20&ascsubtag=links_{v['date'].replace('-', '')}")
+        pic = (f'<img src="{v["img"]}" alt="{html.escape(v["name"])}" width="360" height="450" loading="lazy">'
+               if v["img"] else "")
+        b = price.get(v["asin"], "")
         cards.append(
-            f'<a class="vp-card" href="{html.escape(url)}" rel="sponsored nofollow noopener" target="_blank">'
-            f'<span class="vp-date">{day}</span>'
+            f'<a class="vp-card{"" if pic else " vp-text"}" href="{html.escape(url)}" '
+            f'rel="sponsored nofollow noopener" target="_blank">{pic}'
+            f'<span class="vp-body"><span class="vp-name">{html.escape(v["name"])}</span>'
+            + (f'<span class="vp-price">{b}</span>' if b else "") +
             f'<span class="vp-hook">{html.escape(v["hook"])}</span>'
-            f'<span class="vp-name">{html.escape(v["name"])}</span>'
-            f'<span class="vp-btn">View on Amazon &rarr;</span></a>')
+            f'<span class="vp-btn">See it on Amazon</span></span></a>')
     return f"""{START}
 <style>
 .vp-wrap{{margin:8px 0 28px}}.vp-wrap h2{{font-size:1.15rem;margin:0 0 4px;color:var(--gold,#d4a745)}}
 .vp-wrap p.vp-sub{{font-size:.85rem;color:var(--text-secondary,#a8a4a0);margin:0 0 14px}}
-.vp-card{{display:block;text-decoration:none;color:inherit;padding:14px 16px;margin:0 0 10px;
- border:1px solid rgba(212,167,69,.25);border-radius:12px;background:rgba(255,255,255,.03)}}
-.vp-date{{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted,#8a857c)}}
-.vp-hook{{display:block;font-weight:600;margin:2px 0 4px}}
-.vp-name{{display:block;font-size:.85rem;color:var(--text-secondary,#a8a4a0)}}
-.vp-btn{{display:inline-block;margin-top:8px;font-size:.85rem;font-weight:600;color:var(--gold,#d4a745)}}
+.vp-grid{{display:grid;grid-template-columns:1fr 1fr;gap:12px}}
+.vp-card{{display:flex;flex-direction:column;text-decoration:none;color:#1d1a16;background:#faf7f2;
+ border-radius:14px;overflow:hidden}}
+.vp-card img{{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#e9e3d8}}
+.vp-body{{display:flex;flex-direction:column;flex:1;padding:10px 12px 12px;text-align:left}}
+.vp-name{{font-weight:700;font-size:.92rem;line-height:1.25}}
+.vp-price{{font-size:.85rem;font-weight:600;color:#8a5a00;margin-top:3px}}
+.vp-hook{{font-size:.78rem;line-height:1.35;color:#5d564c;margin:5px 0 10px}}
+.vp-btn{{margin-top:auto;display:block;text-align:center;padding:10px 6px;border-radius:9px;
+ background:#d4a745;color:#1d1a16;font-size:.85rem;font-weight:700}}
+.vp-text{{grid-column:1/-1}}.vp-date{{font-size:.75rem;color:#8a5a00}}
 </style>
 {deals_box()}<section class="vp-wrap" id="from-videos">
-<h2>From our videos &amp; posts</h2>
-<p class="vp-sub">Saw something in a Reel or Short? It's here, newest first. Amazon affiliate links:
+<h2>Shop what you saw</h2>
+<p class="vp-sub">Everything from our videos and posts, newest first. Tap to see it on Amazon. Affiliate links:
 we may earn a small commission at no extra cost to you.</p>
-{''.join(cards)}
+<div class="vp-grid">{''.join(cards)}</div>
 </section>
 <script>(function(){{if(new URLSearchParams(location.search).get("src")!=="yt")return;
 document.querySelectorAll('#from-videos a[href*="amazon.com/dp/"]').forEach(function(a){{try{{
@@ -160,7 +223,7 @@ def main() -> int:
 
     def _git(*a):
         return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True)
-    _git("add", str(LINKS), str(INDEX))
+    _git("add", str(LINKS), str(INDEX), *([str(THUMBS)] if THUMBS.exists() else []))
     if _git("diff", "--staged", "--quiet").returncode:
         _git("-c", "user.name=GHP Ops", "-c", "user.email=goldenhomeprojectllc@gmail.com",
              "commit", "-q", "-m", f"links page: {len(vids)} video products")

@@ -719,7 +719,13 @@ def main():
     if credit_needed:
         description = music_credit.add(description)
     pin_comment = build_pin_comment(products, tag, channel="yt")
-    yt_title    = f"{title} #shorts #amazonfinds #homedecor"
+    # 17% of Shorts views come from YouTube search, and those viewers type the product
+    # ("throw pillow", "body restore shower steamers"), so the title carries its name too
+    # (2026-12-28). 100 characters is YouTube's limit.
+    pname = str((products[0] if products else {}).get("name") or "").strip()
+    yt_title = f"{title} {pname} #shorts #amazonfinds"
+    if not pname or pname == "Amazon Find" or pname.lower() in title.lower() or len(yt_title) > 100:
+        yt_title = f"{title} #shorts #amazonfinds"
 
     # Shorts descriptions aren't clickable, so the last ~2 s show the site address
     # (YouTube only; IG/FB fetch the original file by URL and have link-in-bio).
