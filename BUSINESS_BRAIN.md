@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-27 (Strategy & Outreach 9am)
+# Last updated: 2026-12-28 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -8177,6 +8177,19 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
 - Gmail in:inbox newer_than:2d: only the already-logged Google security alert (non-GHP). No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. 0 emails sent; cold outreach PAUSED.
 - NEXT ACTIONS (Ian): (1) 🚨 CJ AliExpress permanent expiry Dec 30 (3 days): place one AliExpress CJ link. (2) Rewarx (Awin 129153, 50%) / Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18; tag goldenhomep0a-20.
 
+
+### 2026-12-28 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): only Supabase credits promo (non-GHP, already logged by Email Monitor). No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (no verified view counts or competitor uploads): post-holiday "reset the house before the New Year" framing — takedown/storage, entryway and bathroom resets, bedding refresh.
+- **Content ideas (transformation format, scene-first, second person, price bands):**
+  1. "The hall closet that swallows every coat and box" -> hanger/shelf divider reveal, under $40.
+  2. "The bathroom cabinet you dread opening" -> under-sink/turntable organizer reveal, under $30.
+  3. "The bed that never feels fresh after guests leave" -> bedding/mattress-topper refresh reveal, under $50.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Closet organizer set (hangers / shelf dividers), under $40.
+  2. Under-sink / bathroom cabinet organizer with turntable, under $30.
+  3. Bedding refresh (breathable sheet set or mattress topper), under $50.
+- Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
 
 ---
 
