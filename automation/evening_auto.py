@@ -115,7 +115,7 @@ def candidates(today: date, sched: dict, queue: list) -> list[dict]:
     # same KIND of item (last word of the plain name) as one of the last six videos waits.
     kinds = {q["name"].lower().split()[-1] for q in sorted(queue, key=lambda q: q["date"])[-6:]}
     words = lambda i: set(re.findall(r"[a-z]+", i["name"].lower()[:70]))
-    return sorted(ok, key=lambda i: (bool(kinds & words(i)), -product_value.value(i, today)))
+    return sorted(ok, key=lambda i: (bool(kinds & words(i)), -product_value.value(i, today) * product_value.draws_well(i)))
 
 
 def write_copy(item: dict) -> dict | None:

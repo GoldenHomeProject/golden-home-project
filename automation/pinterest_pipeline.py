@@ -1586,7 +1586,8 @@ def main() -> int:
     # Most likely to earn first (product_value.py, 2026-12-22; it was chart rank alone).
     import product_value
     _ch = {it["asin"]: it for it in chart_now()}
-    hot.sort(key=lambda e: -product_value.value(dict(e, **_ch.get(e.get("asin"), {}))))
+    _m = lambda e: dict(e, **_ch.get(e.get("asin"), {}))
+    hot.sort(key=lambda e: -product_value.value(_m(e)) * product_value.draws_well(_m(e)))
     entries = hot + [e for e in entries if e.get("asin") not in trend_now]
     print(f"  [trending] {len(hot)} products on this week's charts lead the run")
     if not entries:

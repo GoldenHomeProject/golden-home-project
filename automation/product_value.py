@@ -44,7 +44,7 @@ RESTOCK = re.compile(r"\b(cat food|dog food|wet food|litter|diapers?|training pa
 # What shoppers look for by season (month-day ranges), as a mild push only.
 SEASONS = [("12-20", "12-24", re.compile(r"gift|throw|blanket|candle|tumbler|game|toy|slipper|mug", re.I)),
            ("12-25", "12-31", re.compile(r"storage|organi[sz]|bins?\b|container|label|hanger|shelf|planner|"
-                                         r"dumbbell|yoga|water bottle|meal prep|vacuum storage", re.I)),
+                                         r"sheet|pillow|mattress|blanket|comforter|duvet|dumbbell|yoga|water bottle|meal prep|vacuum storage", re.I)),
            ("01-01", "02-05", re.compile(r"storage|organi[sz]|bins?\b|container|hanger|shelf|dumbbell|yoga|"
                                          r"resistance|walking pad|water bottle|meal prep|food scale|air fryer|"
                                          r"blender|sheet|pillow|mattress|heater|blanket", re.I))]
@@ -94,6 +94,10 @@ def buy_chance(item: dict, today: date | None = None) -> float:
     season = next((1.25 for a, b, rx in SEASONS if a <= md <= b and rx.search(name)), 1.0)
     if RESTOCK.search(name):
         season *= .5
+    # Christmas goods are over on 12/26, except what puts them away.
+    if (md >= "12-26" or md <= "10-15") and re.search(r"ornament|christmas|santa|stocking stuffer", name, re.I) \
+            and not re.search(r"storage|organi[sz]|\bbox\b|container", name, re.I):
+        season *= .3
     return price * (.4 + .6 * rating) * (.4 + .6 * proof) * rank * season
 
 
@@ -102,6 +106,23 @@ def value(item: dict, today: date | None = None) -> float:
     outranks something people actually buy on impulse."""
     pay = rate(item, today) * min(_num(item.get("price") or item.get("verified_price")) or 15, 300)
     return buy_chance(item, today) * math.sqrt(max(pay, .05))
+
+
+# How often our free image tool gets the product right, from the picker's log to 2026-12-28
+# (71 products tried, 28 usable). Bedding, rugs, curtains and plain bins mostly pass; drinkware,
+# licensed prints, packaging and many-part gadgets fail 2-4 times each and burn the day's
+# allowance. This is about drawing, NOT a niche filter: nothing is excluded, hard ones go later.
+HARD = re.compile(r"tumbler|water bottle|travel (coffee )?(cup|mug)|quencher|freesip|flip ?straw|canister|echo|tablet|book\b|trading card|"
+                  r"golf ball|treats?\b|lotion|patches|chopper|blender|opener|thermometer|humidifier|heater|"
+                  r"skillet|underwear|flying disc|launcher|cat (food|treat)|\btoys?\b|game\b|caddy|"
+                  r"drawer organizer|wire (storage|shel)|marvel|disney|spider|bluey|pok[eé]mon", re.I)
+EASY = re.compile(r"sheet set|bed sheets?|blanket|\bthrow\b|comforter|duvet|quilt|curtain|\brugs?\b|bath mat|"
+                  r"towels?\b|pillow inserts?|shower curtain|storage (box|bin)|clip box|robe\b", re.I)
+
+
+def draws_well(item: dict) -> float:
+    name = str(item.get("name") or item.get("product_name") or "")
+    return .4 if HARD.search(name) else 1.5 if EASY.search(name) else 1.0
 
 
 def ranked(items: list[dict], today: date | None = None) -> list[dict]:
