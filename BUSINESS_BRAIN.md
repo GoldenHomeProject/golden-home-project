@@ -8191,6 +8191,19 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
   3. Bedding refresh (breathable sheet set or mattress topper), under $50.
 - Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
 
+### 2026-12-29 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): Amazon Associates program FYI (informational), plus non-GHP items already logged by Email Monitor (Kindall Brown license thread, Transak, Supabase). No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (no verified view counts or competitor uploads): week between Christmas and New Year; "new year reset" framing — post-holiday takedown/storage, kitchen counter and fridge resets, bathroom refresh.
+- **Content ideas (transformation format, scene-first, second person, price bands):**
+  1. "The kitchen counter that disappeared under holiday clutter" -> counter/cabinet organizer reveal, under $40.
+  2. "The fridge shelf where leftovers go to be forgotten" -> clear fridge bins reveal, under $30.
+  3. "The bathroom counter that never stays clear" -> vanity tray/drawer organizer reveal, under $25.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Clear stackable fridge/pantry bins, under $30.
+  2. Bathroom vanity drawer organizer set, under $25.
+  3. Kitchen cabinet shelf riser / countertop organizer, under $40.
+- Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
+
 ---
 
 ## WEEKLY REVIEW — 2026-12-27
