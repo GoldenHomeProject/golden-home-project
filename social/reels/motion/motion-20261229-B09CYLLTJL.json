@@ -1,0 +1,29 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Shower Curtain Clinging To You?",
+ "items": [
+  {
+   "asin": "B09CYLLTJL",
+   "name": "Waffle Weave Shower Curtain",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AndrewNeural",
+  "source": "ltx+action",
+  "shots": [
+   "crane",
+   "wan"
+  ],
+  "music": "inspiration.mp3"
+ },
+ "voiceover": "Shower curtain clinging to you mid-rinse? This heavy duty waffle curtain has a weighted hem that keeps it hanging straight and away from your skin. Under $20, and an Amazon best-seller. Link in our profile.",
+ "chart": {
+  "category": "Bath",
+  "rank": 17,
+  "source": "bestsellers",
+  "listing": "Dynamene Waffle Shower Curtain 256 GSM Heavy Duty Fabric 72\"x72\" White | Thick Textured Cloth, Weighted Hem, Water Repel"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}
