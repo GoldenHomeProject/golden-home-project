@@ -1119,6 +1119,50 @@ def product_pin_ai(name: str, board: str, out_path: Path,
     return ok, note
 
 
+def shopper_words(name: str, stars: str = "", reviews="", band: str = "") -> dict | None:
+    """All of a pin's words written together, about the product itself.
+
+    12/29: the board supplied the topic, so a sheet set went out as "Bedroom storage ideas: Deep
+    Pocket Sheet Set Organizing" and a bath rug as "Small Bathroom Storage Ideas". Returns kicker,
+    headline, title, description, or None (caller keeps the old words)."""
+    facts = "; ".join(x for x in (f"{stars} stars" if stars else "", f"{reviews} reviews" if reviews else "",
+                                  f"price band: {band}" if band else "") if x)
+    ask = (f"Amazon listing title: {name}\nOther facts: {facts or 'none'}\n\nWrite the words for one Pinterest pin a "
+           "shopper would stop for and understand at a glance. Use ONLY the facts above. Never call something storage or "
+           "organizing unless it stores or organizes things. No brand names, no hype, no first-hand claims, no promised "
+           "results, no season or holiday unless the title says so. Reply ONLY JSON:\n"
+           '{"kicker": "2-3 words, the plain product type people search for, e.g. Bath Rugs",\n'
+           ' "headline": "3-7 words, natural English a person would say, names the product and its most useful stated '
+           'feature, e.g. A Soft Bath Rug That Dries Fast. No price.",\n'
+           ' "title": "35-85 chars, opens with the words a shopper would type for this product, then its useful specifics, no price",\n'
+           ' "description": "180-380 chars, 2-3 plain sentences: what it is, who or what it suits, its stated specs and '
+           'rating. Ends exactly: Amazon affiliate link, we may earn a commission at no extra cost to you."}')
+    fact_nums = set(re.findall(r"\d+", re.sub(r"(?<=\d),(?=\d)", "", f"{name} {facts}")))
+    why = ""
+    for _ in range(2):
+        m = re.search(r"\{.*\}", _claude_text(ask + why), re.S)
+        try:
+            w = {k: re.sub(r"\s+", " ", str(json.loads(m.group())[k])).strip()
+                 for k in ("kicker", "headline", "title", "description")} if m else None
+        except (ValueError, KeyError, TypeError):
+            w = None
+        if not w:
+            continue
+        text = " ".join(w.values())
+        extra = set(re.findall(r"\d+", re.sub(r"(?<=\d),(?=\d)", "", text))) - fact_nums
+        store = re.search(r"\b(storage|organi[sz]\w*)\b", text, re.I) and not re.search(
+            r"storage|organi[sz]|\bbins?\b|basket|shel(f|ves)|rack|hanger|holder|caddy|drawer|hook|box|tote", name, re.I)
+        bad = (f"numbers not in the facts: {sorted(extra)}" if extra else "it is not a storage product" if store else
+               "first-hand claim" if fabrication_match(text) else
+               "length" if not (2 < len(w["headline"].split()) <= 8 and len(w["kicker"].split()) <= 4
+                                and 25 <= len(w["title"]) <= 95 and 120 <= len(w["description"]) <= 430) else
+               "price in headline or title" if "$" in w["headline"] + w["title"] else "")
+        if not bad:
+            return w
+        why = f"\n\nYour last try was refused: {bad}."
+    return None
+
+
 _IN_PLACE = re.compile(r"(?<!baking )(?<!cookie )\b(?:sheets?|comforters?|duvets?|quilts?|coverlets?|bedspreads?|mattress(?:es)?|"
                        r"bed skirts?|curtains?|drapes?|shower liners?|bedding)\b(?!\s+(?:clips?|rods?|rings?|hooks?|holders?))", re.I)
 
@@ -1811,6 +1855,13 @@ def main() -> int:
         if 2 < len(fixed.split()) <= 9 and fixed != headline and not fabrication_match(fixed):
             print(f"  [headline] {headline!r} -> {fixed!r}")
             headline = fixed
+        kicker = _search_phrase(board) or "Golden Home picks"
+        words = shopper_words(name, str(entry.get("verified_stars") or ""), entry.get("verified_reviews") or "",
+                              price_band(price)) if ai_product and not gift else None
+        if words:
+            kicker, headline = words["kicker"], words["headline"]
+            copy = {**copy, "title": words["title"], "description": words["description"], "overlay_hook": headline}
+            print(f"  [words] {kicker} | {headline} | {words['title']}")
         if "$" in headline:   # bands live in the chip, never an exact-ish "$8" headline
             headline = re.sub(r"\s*(under|for|just|only)?\s*\$\d[\d.,]*", "", headline, flags=re.I).strip(" -—,:")
         band = price_band(price)
@@ -1836,17 +1887,17 @@ def main() -> int:
             import studio
             editorial_sub = " · ".join(x for x in (status, band) if x)
             used = studio.render_varied("pin", photo, img_path, headline, editorial_sub, fmt="pin",
-                                        kicker=_search_phrase(board) or "Golden Home picks", key=asin)
+                                        kicker=kicker, key=asin)
             if used:
                 layout = used
         if layout != "brand_ab":
             pass
         elif variant == "A":
-            brand_ab.a_product(headline, _search_phrase(board), photo,
+            brand_ab.a_product(headline, kicker, photo,
                                detail or band.lower(), band, img_path)
         else:
             brand_ab.b_product(headline, photo, " · ".join(x for x in (detail, band.lower()) if x),
-                               img_path, kicker=_search_phrase(board))
+                               img_path, kicker=kicker)
 
         # Gift pins go out as VIDEO pins when a clean real-footage clip can be found
         # (automation/video_pin.py: Pexels HD, no faces, subject is the main focus).
