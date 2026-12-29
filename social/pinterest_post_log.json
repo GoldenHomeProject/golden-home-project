@@ -5346,6 +5346,18 @@
       "ui": "new",
       "amazon_tag": true,
       "topics": []
+    },
+    {
+      "ts": "2026-12-29T14:42:15Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-29-B00NX0WXQI",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B00NX0WXQI?tag=ghpbranda-20&ascsubtag=pinterest_brandA",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "Bedroom Set"
+      ]
     }
   ]
 }
