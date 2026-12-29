@@ -8261,3 +8261,8 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
 - Portals (Amazon/Impact/CJ/Awin) not accessible from this environment; email-only audit. No brands joined.
 - Cold outreach remains PAUSED; no follow-ups sent.
 - URGENT for Ian: CJ AliExpress (CID 7711902) dormancy window expires Dec 30 (2 days) — log in to CJ and reactivate. Amazon Associates 0/3 sales, deadline ~2027-03-18.
+
+## December 2026 Affiliate Updates — Dec 29 (Affiliate Optimizer 10am ET)
+- Gmail in:inbox newer_than:2d: Amazon Associates FYI ("recommendations may now appear in search", informational), plus non-GHP items already logged (Kindall Brown license thread, Transak notice, Supabase promo). No commission changes, invitations or on-niche inbound brand emails.
+- Portals (Amazon/Impact/CJ/Awin) not accessible from this environment; email-only audit. No brands joined. Cold outreach PAUSED; nothing sent.
+- URGENT for Ian: CJ AliExpress (CID 7711902) dormancy window expires TOMORROW Dec 30. Amazon Associates 0/3 sales, deadline ~2027-03-18.
