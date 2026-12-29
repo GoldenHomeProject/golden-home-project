@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-05",
-  "hook": "Housewarming Gifts for New Homeowners Under $25",
-  "asin": "B0DZFGTCLR",
-  "name": "",
-  "format": "gift_guide"
- },
- {
   "date": "2026-11-06",
   "hook": "First Apartment Gifts Under $30",
   "asin": "B0DZFGTCLR",
@@ -417,6 +410,13 @@
   "hook": "Soft, breathable microfiber sheet set",
   "asin": "B06X9PS779",
   "name": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber\u2026",
+  "format": "editorial"
+ },
+ {
+  "date": "2026-12-29",
+  "hook": "Soft chenille bath rug, quick-drying",
+  "asin": "B0CFGYFCYL",
+  "name": "Bathroom Rugs 30x20",
   "format": "editorial"
  }
 ]
