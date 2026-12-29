@@ -145,7 +145,9 @@ RATING = re.compile(r"\b[1-5](?:\.\d)?\s*(?:\u2605|\u2b50|/\s*5\b|out of 5|[- ]?
 
 
 def strip_ratings(text: str) -> str:
-    """Drop every sentence or ' · ' part that uses Amazon ratings or reviews."""
+    """Drop every sentence or ' · ' part that uses Amazon ratings or reviews, and any price (brand.SHOW_PRICES)."""
+    from brand import scrub_prices
+    text = scrub_prices(text) if "$" in (text or "") else text
     if not RATING.search(text or ""):
         return text
     lines = []

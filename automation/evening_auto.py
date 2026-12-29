@@ -67,6 +67,9 @@ def _load(p: Path, default):
         return default
 
 
+from brand import SHOW_PRICES  # noqa: E402
+
+
 def band(price: str) -> str:
     try:
         v = float(re.sub(r"[^\d.]", "", price))
@@ -199,6 +202,8 @@ def entry_for(d: date, item: dict, c: dict, slot: str = "evening") -> dict:
     if item.get("source") == "campaign":   # not on a chart: make no chart claim
         sub = f"{'Gift Pick' if d.strftime('%m-%d') <= '12-24' else 'Amazon Find'} · {b.title()}"
         fact = f"{c['short']}, {b} on Amazon."
+    if not SHOW_PRICES:       # no price and no best-seller claim: both can be stale by the day it posts
+        sub, fact, best = c["gain"], f"{c['short']}: {c['gain']}. Today's price is on Amazon.", False
     tags = " ".join((c["tags"] + ["#amazonfinds", "#amazonhome"])[:5])
     return {"date": d.isoformat(), "slot": slot, "asin": item["asin"], "ref": item["asin"] + "v",
             "gain": c["gain"], "head": c["head"], "sub": sub,
@@ -296,13 +301,14 @@ def write_vo(e: dict) -> str:
     prompt = (
         "Write the voiceover for a 7-second product video, 14 to 20 words, the way a friendly person "
         f"talks. Open with this problem in your own words: {e['head']!r}. Then say how this product "
-        f"answers it, using only these facts: product = {e['say']}; feature = {e.get('gain')}; price = "
-        f"{e['band']}{'; it is an Amazon best-seller' if e['best'] else ''}. End with: Link in our "
+        f"answers it, using only these facts: product = {e['say']}; feature = {e.get('gain')}"
+        + (f"; price = {e['band']}{'; it is an Amazon best-seller' if e['best'] else ''}" if SHOW_PRICES else
+           ". Never mention price, cost, value or popularity") + ". End with: Link in our "
         "profile. Name the feature; never say what it does for the viewer or that it solves the problem. No other facts or promises, no 'I' or 'we', no exclamation marks, no brand name. "
         "Reply with the voiceover only.")
     for _try in range(3):
         t = _claude_text(prompt).strip().strip('"')
-        said = re.search(r"under (\$?\d+|[a-z-]+ ?[a-z]* dollars)", t, re.I)
+        said = (not re.search(r"\$|dollar|price|cheap|afford|best.?sell|popular", t, re.I)) if not SHOW_PRICES else re.search(r"under (\$?\d+|[a-z-]+ ?[a-z]* dollars)", t, re.I)
         if (11 <= len(t.split()) <= 26 and said and "profile" in t.lower() and not fabrication_match(t)
                 and not re.search(r"\d+%|stars?\b|reviews?|guarantee|longer|forever|\balways|never", t, re.I)):
             # 12/29: "a weighted hem that keeps it ... away from your skin" (the listing says only "Weighted Hem")
@@ -319,7 +325,16 @@ def vo_script(e: dict) -> str:
     head = e["head"].rstrip(".!") + ("" if e["head"].rstrip().endswith("?") else ".")
     gain = f", with {e['gain'].rstrip('.').lower()}" if e.get("gain") else ""
     best = " It's an Amazon best-seller," if e["best"] else ""
+    if not SHOW_PRICES:
+        return f"{head} Try {e['say']}{gain}. Link in our profile."
     return f"{head} Try {e['say']}{gain}.{best} {e['band']}. Link in our profile."
+
+
+def beats(e: dict) -> tuple:
+    """Second and third on-screen lines: feature, product name, end card."""
+    name = "" if set(e["gain"].lower().split()) >= set(e["name"].lower().split()) else e["name"]
+    return (e["gain"], name, e["band"].title(), "Link in our profile") if SHOW_PRICES else (
+        e["gain"], name, "Like It?", "Tap the link in our profile")
 
 
 def render(today: date, sched: dict, queue: list, dry: bool) -> list:
@@ -375,7 +390,7 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
             used = motion_post.make(REFS / f"{ref}.jpg", out, e["head"], e["sub"], key=ref,
                                     kind="reel_evening", dur=8.0, kicker="Golden Home picks", voice=voice,
                                     action=act if act.exists() else None,
-                                    beats=(e["gain"], e["name"], e["band"].title(), "Link in our profile")
+                                    beats=beats(e)
                                     if e.get("gain") else None)
         info = dict(motion_post.LAST)
         print(f"  [render] {d} {e['asin']} layout={used} {info}")
@@ -389,7 +404,7 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
             "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"}, indent=1))
         sched[slot_key(e["date"], slot)] = {
             "date": e["date"], "title": e["title"], "video_file": f"motion/{stem}.mp4",
-            "video_dir": "reels", "products": [{"name": e["name"], "price": e["band"], "asin": e["asin"]}],
+            "video_dir": "reels", "products": [{"name": e["name"], "price": e["band"] if SHOW_PRICES else "", "asin": e["asin"]}],
             "caption_override": e["cap"], "ig": True, "source": f"social/reels/motion/{stem}.json",
             "variant": variant, "slot": slot}
         e["status"] = "rendered"

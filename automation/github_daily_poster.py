@@ -475,16 +475,21 @@ def deals_line(src):
     return f"🏷️ {event}: home deals we price-tracked ourselves → goldenhomeproject.com/r/deals?src={src}"
 
 
+def price_tag(p):
+    from brand import SHOW_PRICES
+    return f" — {p['price']}" if SHOW_PRICES and p.get("price") else ""
+
+
 def build_description(title, products, tag, channel="yt"):
     lines = [title, ""]
     if deals_line("yt"):
         lines += [deals_line("yt"), ""]
     lines += ["🔥 SHOP THESE PRODUCTS:"]
     for i, p in enumerate(products):
-        lines.append(f"#{i+1} {p['name']} — {p['price']}")
+        lines.append(f"#{i+1} {p['name']}{price_tag(p)}")
         lines.append(f"   ➡️ {amazon(p['asin'], tag, channel=channel)}")
     lines += [
-        "", "Everything is linked above. Ships fast from Amazon.",
+        "", "Everything is linked above.",
         # Links in a Short's description are not tappable in the Shorts player; this page is.
         "🔗 Every product from our videos: goldenhomeproject.com/links.html?src=yt",
         "👉 Follow: @goldenhomeproject",
@@ -498,7 +503,7 @@ def build_pin_comment(products, tag, channel="yt"):
     lines = ["📌 SHOP ALL PRODUCTS — Amazon links:\n"]
     symbols = "①②③④⑤"
     for i, p in enumerate(products[:5]):
-        lines.append(f"{symbols[i]} {p['name']} — {p['price']}")
+        lines.append(f"{symbols[i]} {p['name']}{price_tag(p)}")
         lines.append(f"   🛒 {amazon(p['asin'], tag, channel=channel)}")
     lines += ["", "🏠 goldenhomeproject.com",
               "⚠️ Amazon Associate — qualifying purchases earn commission."]
@@ -753,7 +758,7 @@ def main():
         else:
             ig_caption = (
                 f"{title} 🏠✨\n\n"
-                + "\n".join(f"{i+1}️⃣ {p['name']} — {p['price']}" for i, p in enumerate(products))
+                + "\n".join(f"{i+1}️⃣ {p['name']}{price_tag(p)}" for i, p in enumerate(products))
                 + "\n\nAll links in bio — goldenhomeproject.com 🔗\n\n"
                 + "#amazonfinds #homedecor #homeorganization #roomtransformation"
             )

@@ -41,7 +41,7 @@ def render(headline: str, cells: list[dict], out: Path, fmt: str = "pin") -> boo
     e = html.escape
     card = "".join(
         f'<div class="c"><img src="{Path(c["photo"]).resolve().as_uri()}">'
-        f'<div class="l"><span class="n">{e(c["type"])}</span><span class="p">{e(c["band"])}</span></div></div>'
+        f'<div class="l"><span class="n">{e(c["type"])}</span>{f"<span class=p>{e(c['band'])}</span>" if c["band"] else ""}</div></div>'
         for c in cells[:4])
     doc = f"""<!doctype html><meta charset="utf-8"><style>{studio._font_face()}
 *{{margin:0;padding:0;box-sizing:border-box}}

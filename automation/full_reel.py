@@ -113,12 +113,22 @@ def cut_in(photo: Path, clip: Path, boxes: list, out: Path, dur: float) -> bool:
     with tempfile.TemporaryDirectory() as t, Image.open(photo) as im:
         im = im.convert("RGB")
         cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-        for i, (cx, cy, w) in enumerate(boxes[:2]):
+        from PIL import ImageFilter
+        # local sharpening only: a contrast stretch turned a white curtain charcoal (12/29)
+        crisp = ImageFilter.UnsharpMask(radius=2, percent=70, threshold=1)
+        for i, box in enumerate(boxes[:2]):
+            f = Path(t) / f"d{i}.png"
+            if isinstance(box, Path):          # a ready 9:16 crop of another checked photo of ours
+                crop = Image.open(box).convert("RGB")
+                crop.filter(crisp).resize((W * 2, H * 2), Image.LANCZOS).save(f)
+                cmd += ["-i", str(f)]
+                continue
+            cx, cy, w = box
             cw = im.width * w
             ch = cw * H / W
             x, y = min(max(cx * im.width - cw / 2, 0), im.width - cw), min(max(cy * im.height - ch / 2, 0), im.height - ch)
-            f = Path(t) / f"d{i}.png"
-            im.crop((round(x), round(y), round(x + cw), round(y + ch))).resize((W * 2, H * 2), Image.LANCZOS).save(f)
+            crop = im.crop((round(x), round(y), round(x + cw), round(y + ch)))
+            crop.filter(crisp).resize((W * 2, H * 2), Image.LANCZOS).save(f)
             cmd += ["-i", str(f)]
         cmd += ["-i", str(clip)]
         src = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",

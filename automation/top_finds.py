@@ -130,7 +130,7 @@ def page(picks: list[dict], title: str, slug: str) -> str:
     for p in picks:
         cards.append(f"""  <div class="product-card">
     <div class="product-name">{html.escape(p['type'])}</div>
-    <div class="product-rating">{p['rating']}&#9733; &middot; {int(p['reviews']):,}+ ratings &middot; {html.escape(price_band(p['price']).lower())}</div>
+    <div class="product-rating">{html.escape(price_band(p['price']).lower())}</div>
     <ul class="value-stack"><li>{html.escape(dp._short(p['name'], 90))}</li></ul>
     <a class="cta" href="https://www.amazon.com/dp/{p['asin']}?tag=ghppinterest-20&amp;ascsubtag={slug.replace('-', '_')}" rel="sponsored nofollow noopener" target="_blank">Check today's price &rarr;</a>
   </div>""")
@@ -138,7 +138,7 @@ def page(picks: list[dict], title: str, slug: str) -> str:
 <div class="wrap">
   <h1>{html.escape(title)}</h1>
   <div class="affiliate-disclosure">As an Amazon Associate, Golden Home Project earns from qualifying purchases. The live listing is the real price.</div>
-  <div class="intro"><p>All four were on Amazon's best-seller charts when we made this list. We have not tested them ourselves; the ratings are the evidence.</p></div>
+  <div class="intro"><p>All four were on Amazon's best-seller charts when we made this list. We have not tested them ourselves.</p></div>
 {chr(10).join(cards)}
   <a class="back-link" href="/links.html">&larr; More finds from our videos</a>
 </div>
@@ -170,7 +170,7 @@ def main() -> int:
         print(f"[top] built 0: only {len(picks)} products have a good photo")
         return 0
     band = price_band(str(max(pv._num(p["price"]) for p in picks)))
-    title = f"4 Amazon Bestsellers {band}"
+    title = f"4 Amazon Bestsellers {band}" if band else "4 Popular Amazon Finds"
     cells = [{"photo": p["photo"], "type": p["type"], "band": price_band(p["price"])} for p in picks]
     out = folder / f"{slug}.png"
     photo_grid.render(title, cells, out)
@@ -183,7 +183,7 @@ def main() -> int:
     (ROOT / "r" / f"{slug}.html").write_text(doc)
     names = ", ".join(p["type"] for p in picks)
     low = min(float(p["rating"]) for p in picks)
-    desc = f"{names}. Every pick is rated {low:g} stars or higher and on Amazon's best-seller charts. Shown as styled renders; check the listing for details."
+    desc = f"{names}. All four were on Amazon's best-seller charts when we made this. Shown as styled renders; check the listing for details."
     queue.append({"id": slug, "asin": picks[0]["asin"], "asins": [p["asin"] for p in picks],
                   "board": "Home Organization Finds", "title": f"{title}: {names}"[:100],
                   "description": (desc + " Tap through for all four. " + gf.DISCLOSURE)[:500],

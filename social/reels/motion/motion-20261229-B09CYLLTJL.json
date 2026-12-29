@@ -1,36 +1,28 @@
 {
  "format": "motion_showcase",
  "layout": "full",
- "hook": "Flimsy Shower Curtain?",
+ "hook": "Waffle Weave, Up Close",
  "items": [
   {
    "asin": "B09CYLLTJL",
-   "name": "Waffle Weave Shower Curtain",
-   "band": "Under $20"
+   "name": "Waffle Shower Curtain",
+   "band": ""
   }
  ],
  "motion": {
   "voice": "en-US-EmmaNeural",
   "source": "ltx+action",
   "shots": [
-   "dolly",
+   "crane",
    "wan"
   ],
   "closeups": [
-   [
-    0.52,
-    0.62,
-    0.5
-   ],
-   [
-    0.5,
-    0.3,
-    0.55
-   ]
+   "/tmp/weave_a.png",
+   "(0.55, 0.22, 0.5)"
   ],
-  "music": "lovely_piano_song.mp3"
+  "music": "be_chillin.mp3"
  },
- "voiceover": "Flimsy shower curtain? Try this heavy duty waffle shower curtain with thick waffle texture, under $20, an Amazon best-seller. Link in our profile.",
+ "voiceover": "Here's a waffle weave shower curtain, up close. It's a heavy duty fabric with a weighted hem. Link in our profile.",
  "chart": {
   "category": "Bath",
   "rank": 17,

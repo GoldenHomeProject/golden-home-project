@@ -44,7 +44,7 @@ except ImportError:
 
 sys.path.insert(0, str(Path(__file__).parent))
 from affiliate_links import build_affiliate_url, BRAND_TAGS  # noqa: E402
-from brand import price_band, scrub_prices  # noqa: E402
+from brand import SHOW_PRICES, price_band, scrub_prices  # noqa: E402
 from agent_log import append_log_entry  # noqa: E402
 
 PEXELS_API_KEY = os.environ.get("PEXELS_API_KEY", "").strip()
@@ -554,7 +554,7 @@ def _last_minute_title(title: str, gift: bool) -> str:
 
 def _drop_title(title: str, drop: dict | None) -> str:
     """Front-load a REAL, observed price drop. Never invent or round it up."""
-    if not drop:
+    if not drop or not SHOW_PRICES:      # "price drop" claims are price tracking: policy 2(y)
         return title
     # Exact prices go stale and Associates only allows current ones; say it in a band.
     prefix = f"Price drop, now {price_band(drop['now']).lower()}: "
@@ -566,7 +566,7 @@ def _drop_title(title: str, drop: dict | None) -> str:
 
 
 def _drop_desc(desc: str, drop: dict | None) -> str:
-    if not drop:
+    if not drop or not SHOW_PRICES:
         return desc
     # No exact prices in copy (they go stale; Associates requires current prices).
     if drop.get("basis") == "pre-sale median":
@@ -853,7 +853,7 @@ def template_copy(entry: dict, board: str) -> dict:
     Structure is search phrase first, product specifics second, evidence third.
     """
     name = _short_name(entry.get("product_name", "this organizer"), limit=52)
-    price = str(entry.get("verified_price") or "").strip()
+    price = str(entry.get("verified_price") or "").strip() if SHOW_PRICES else ""
     stars = revs = ""      # never Amazon ratings: Program Policies 2(t), see content_quality_gate.RATING
     phrase = _search_phrase(board, entry.get("product_name") or "")
 
@@ -902,7 +902,7 @@ def claude_copy(entry: dict, board: str) -> dict | None:
         return None
     product = entry.get("product_name", "")
     cats = ", ".join(entry.get("categories") or [])
-    price = entry.get("verified_price", "")
+    price = entry.get("verified_price", "") if SHOW_PRICES else "never mention price"
     prompt = f"""You write Pinterest pin copy for Golden Home Project, a home
 organizing affiliate brand. Pinterest is a SEARCH engine — titles and
 descriptions must be keyword-rich and helpful, never clickbait.
@@ -1882,7 +1882,8 @@ def main() -> int:
             # board never shows the same layout twice in a row. studio.py falls through to
             # the next look if one fails; editorial is in the rotation and is the fallback.
             import studio
-            editorial_sub = " · ".join(x for x in (status, band) if x)
+            editorial_sub = (" · ".join(x for x in (status, band) if x) if SHOW_PRICES else
+                             " · ".join(x for x in (detail, "See today's price on Amazon") if x))
             used = studio.render_varied("pin", photo, img_path, headline, editorial_sub, fmt="pin",
                                         kicker=kicker, key=asin)
             if used:
