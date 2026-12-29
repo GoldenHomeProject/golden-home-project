@@ -14229,5 +14229,77 @@
       "#closetreset"
     ],
     "hook": "Tiny closet? This $12.99 organizer goes up, not out."
+  },
+  {
+    "name": "reel_2026-12-29_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-29-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop wiping your face with the same washcloth nightly.\n\nA washcloth hangs on the rod and gets reused night after night, picking up bacteria, old product, and whatever was on your hands. Sensitive or eczema-prone skin tends to react first, usually around the cheeks or jaw. Most people don't connect a flare-up back to the cloth itself.\n\nClean Skin Club Clean Towels XL are a disposable, 100% USDA biobased face towelette made for single use, and they're Eczema Association accepted. Shoppers have left over 42,000 reviews averaging 4.8 stars.\n\nA fresh towel every time means nothing gets passed back onto your skin from the night before, and the pack runs under $20.\n\nComment CLEAN and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Clean Skin Club Clean Towels XL\u00ae, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted,",
+      "dm_keyword": "CLEAN",
+      "amazon_asin": "B07PBXXNCY",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B07PBXXNCY?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop wiping your face with the same washcloth nightly."
+  },
+  {
+    "name": "reel_2026-12-29_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-29-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop replacing one stretched-out tee at a time.\n\nA guy's everyday rotation usually starts with a full stack of plain crew tees. Washes thin the fabric, one or two go yellow or stretch out, and the stack quietly shrinks down to whatever's left on laundry day.\n\nThis Gildan crew tee comes as a multipack, so you're restocking the whole rotation at once instead of hunting for a single replacement. It holds a 4.6 star rating across roughly 339,000 reviews.\n\nYou end up with a drawer full of matching basics instead of a few worn-out favorites, for under $25.\n\nComment GILDAN and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Gildan Men's Crew T-Shirts, Multipack, Style G1100",
+      "dm_keyword": "GILDAN",
+      "amazon_asin": "B077ZMKWVM",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B077ZMKWVM?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop replacing one stretched-out tee at a time."
+  },
+  {
+    "name": "reel_2026-12-29_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-29-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying board games with too many pieces.\n\nThe usual move for family game night is grabbing the biggest box on the shelf, more pieces, more cards, more rules to walk through before anyone actually plays. By the time everything is sorted out, the energy for playing has already faded.\n\nLCR Left Center Right Dice Game skips all of that, it's just a small blue tin holding three dice, you roll and pass your chips left, center, or right. It holds a 4.8 star rating across more than 57,000 reviews.\n\nFor a table that wants less setup and more actual playing, it fits in a drawer or a bag and stays under $10.\n\nComment LEFT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "LCR\u00ae Left Center Right\u2122 Dice Game - Blue Tin",
+      "dm_keyword": "LEFT",
+      "amazon_asin": "B003I64OT6",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B003I64OT6?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying board games with too many pieces."
   }
 ]

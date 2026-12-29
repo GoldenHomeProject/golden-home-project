@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-29T14:12:22.704409Z",
+  "date": "2026-12-29",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop wiping your face with the same washcloth nightly.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand reaching for a slightly damp washcloth hanging on a bathroom towel bar, morning light through a frosted window",
+      "on_screen_text": "Same washcloth, every single night",
+      "voiceover": "Stop wiping your face with the same washcloth nightly.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a bathroom sink with one folded washcloth sitting damp next to a soap dispenser, water droplets on the counter",
+      "on_screen_text": "The usual way: one cloth, reused",
+      "voiceover": "Most of us use the same cloth over and over, rinsing it out and hanging it back up.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a person gently touching a red patch near their jawline in a bathroom mirror reflection",
+      "on_screen_text": "A damp cloth holds onto everything",
+      "voiceover": "A damp cloth holds onto bacteria and old product, and sensitive skin is usually the first to show it.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand pulling a single disposable face towel from a flat pack on a bathroom counter, towel unfolding slightly",
+      "on_screen_text": "A new towel, every time",
+      "voiceover": "Clean Skin Club Clean Towels XL are disposable and biobased, and they're accepted by the Eczema Association, over 42,000 reviews in at 4.8 stars.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Person patting their face dry with a disposable towel over a bathroom sink, soft natural light, calm expression",
+      "on_screen_text": "Comment CLEAN for the link",
+      "voiceover": "Worth it if your skin reacts easily or you just want a fresh towel every night, and it's under twenty dollars. Comment CLEAN and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Stop wiping your face with the same washcloth nightly.\n\nA washcloth hangs on the rod and gets reused night after night, picking up bacteria, old product, and whatever was on your hands. Sensitive or eczema-prone skin tends to react first, usually around the cheeks or jaw. Most people don't connect a flare-up back to the cloth itself.\n\nClean Skin Club Clean Towels XL are a disposable, 100% USDA biobased face towelette made for single use, and they're Eczema Association accepted. Shoppers have left over 42,000 reviews averaging 4.8 stars.\n\nA fresh towel every time means nothing gets passed back onto your skin from the night before, and the pack runs under $20.\n\nComment CLEAN and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Clean Skin Club Clean Towels XL are a disposable, 100% USDA biobased face towelette made for single use, and they're Eczema Association accepted. Shoppers have left over 42,000 reviews averaging 4.8 s",
+  "affiliate_strategy": {
+    "primary_product": "Clean Skin Club Clean Towels XL\u00ae, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted,",
+    "dm_keyword": "CLEAN",
+    "amazon_asin": "B07PBXXNCY",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B07PBXXNCY?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

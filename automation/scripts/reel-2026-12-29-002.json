@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-29T14:12:22.715140Z",
+  "date": "2026-12-29",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Stop replacing one stretched-out tee at a time.",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A man opens a dresser drawer at home, hand hovering over a thin stack of folded plain t-shirts.",
+      "on_screen_text": "Stop replacing shirts one at a time",
+      "voiceover": "Stop replacing one stretched-out tee at a time."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand pulling out a faded, slightly yellowed white t-shirt from a folded pile on a bed.",
+      "on_screen_text": "The white one yellowed first",
+      "voiceover": "The white one always goes first, usually around the collar."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A closet rod with mostly empty hangers and just two plain t-shirts hanging at the end.",
+      "on_screen_text": "Down to two shirts in rotation",
+      "voiceover": "Then you notice you're down to just two shirts you actually reach for."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A man standing in front of an open closet in the morning, looking at a nearly empty shelf of folded shirts.",
+      "on_screen_text": "Laundry day, nothing clean to grab",
+      "voiceover": "And on laundry day there's nothing clean left to grab, which is exactly what a crew tee multipack is for."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A neatly folded stack of matching plain crew t-shirts on a closet shelf, hand smoothing the top one.",
+      "on_screen_text": "Comment GILDAN for the link",
+      "voiceover": "A full stack of matching basics again, for under twenty-five dollars. Comment GILDAN and I'll send the link."
+    }
+  ],
+  "caption": "Stop replacing one stretched-out tee at a time.\n\nA guy's everyday rotation usually starts with a full stack of plain crew tees. Washes thin the fabric, one or two go yellow or stretch out, and the stack quietly shrinks down to whatever's left on laundry day.\n\nThis Gildan crew tee comes as a multipack, so you're restocking the whole rotation at once instead of hunting for a single replacement. It holds a 4.6 star rating across roughly 339,000 reviews.\n\nYou end up with a drawer full of matching basics instead of a few worn-out favorites, for under $25.\n\nComment GILDAN and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This Gildan crew tee comes as a multipack, so you're restocking the whole rotation at once instead of hunting for a single replacement. It holds a 4.6 star rating across roughly 339,000 reviews.",
+  "affiliate_strategy": {
+    "primary_product": "Gildan Men's Crew T-Shirts, Multipack, Style G1100",
+    "dm_keyword": "GILDAN",
+    "amazon_asin": "B077ZMKWVM",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B077ZMKWVM?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

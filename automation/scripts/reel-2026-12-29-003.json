@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-29T14:12:22.725427Z",
+  "date": "2026-12-29",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop buying board games with too many pieces.",
+  "reel_format": "versus",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a cluttered home closet shelf stacked with big board game boxes, a hand reaching in to pull one out",
+      "on_screen_text": "Game night keeps stalling",
+      "voiceover": "Stop buying board games with too many pieces.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hands unpacking a large board game box on a dining table, cards, tokens, and a thick rulebook spreading out",
+      "on_screen_text": "Big box, bigger setup",
+      "voiceover": "The usual move is grabbing the board game with the biggest box, more pieces, more cards, more rules to explain before anyone rolls or draws.",
+      "label": "The usual way"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Kids sitting restlessly at a table while an adult flips through a rulebook, half-sorted tokens and pieces scattered around",
+      "on_screen_text": "Setup outlasts the game",
+      "voiceover": "By the time the pieces are sorted and the rules explained, the energy for actually playing has already faded.",
+      "label": "The problem"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A small blue tin opened on a wooden table revealing three dice, a hand rolling them while chips sit nearby",
+      "on_screen_text": "Three dice, one small tin",
+      "voiceover": "LCR Left Center Right is just a blue tin with three dice, you roll and pass your chips left, center, or right. It holds a 4.8 star rating across more than 57,000 reviews.",
+      "label": "The swap"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A small group of friends at a table laughing and passing chips to each other during a dice game",
+      "on_screen_text": "Comment LEFT for the link",
+      "voiceover": "Worth it if your game nights need less setup and more playing, and it stays under ten dollars. Comment LEFT and I'll send the link.",
+      "label": "Worth it if"
+    }
+  ],
+  "caption": "Stop buying board games with too many pieces.\n\nThe usual move for family game night is grabbing the biggest box on the shelf, more pieces, more cards, more rules to walk through before anyone actually plays. By the time everything is sorted out, the energy for playing has already faded.\n\nLCR Left Center Right Dice Game skips all of that, it's just a small blue tin holding three dice, you roll and pass your chips left, center, or right. It holds a 4.8 star rating across more than 57,000 reviews.\n\nFor a table that wants less setup and more actual playing, it fits in a drawer or a bag and stays under $10.\n\nComment LEFT and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "LCR Left Center Right Dice Game skips all of that, it's just a small blue tin holding three dice, you roll and pass your chips left, center, or right. It holds a 4.8 star rating across more than 57,00",
+  "affiliate_strategy": {
+    "primary_product": "LCR\u00ae Left Center Right\u2122 Dice Game - Blue Tin",
+    "dm_keyword": "LEFT",
+    "amazon_asin": "B003I64OT6",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B003I64OT6?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
