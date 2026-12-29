@@ -39,6 +39,19 @@ DAYS = 30
 def recent_videos() -> list[dict]:
     cut = (datetime.now() - timedelta(days=DAYS)).strftime("%Y-%m-%d")
     out, seen = [], set()
+    # Today's videos go up first, from the 08:10 run on. The page was built from the post logs only, so a
+    # noon video said "tap the link in our profile" hours before its product was here (2026-12-29).
+    today = datetime.now().strftime("%Y-%m-%d")
+    try:
+        sched = json.loads((ROOT / "social" / "reel_v2_schedule.json").read_text())
+    except (OSError, ValueError):
+        sched = {}
+    for key in (today, f"{today} evening"):
+        for it in (sched.get(key) or {}).get("products", [])[:1]:
+            if re.fullmatch(r"[A-Z0-9]{10}", it.get("asin") or "") and it["asin"] not in seen:
+                seen.add(it["asin"])
+                out.append({"date": today, "hook": (sched[key].get("title") or "").strip(), "asin": it["asin"],
+                            "name": it.get("name") or "", "yt": None})
     for f in sorted(LOGS.glob("gh_post_*.json"), reverse=True):
         try:
             d = json.loads(f.read_text())
