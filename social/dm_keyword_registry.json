@@ -12505,6 +12505,23 @@
       "verified_stars": "4.4",
       "verified_reviews": 1111,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0HSPK74PK",
+      "product_name": "LYNK Professional\u00ae Home\u2122 9 Hook Over the Door Hooks, Door Hanger",
+      "categories": [
+        "dorm",
+        "college",
+        "organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HSPK74PK?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-29",
+      "verified_method": "source_dorm/search+dp",
+      "verified_price": "$27.99",
+      "verified_stars": "4.7",
+      "verified_reviews": 18042,
+      "discovery_source": "back_to_college_2026"
     }
   ]
 }
