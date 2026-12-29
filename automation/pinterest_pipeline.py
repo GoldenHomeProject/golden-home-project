@@ -315,7 +315,7 @@ def _judge_photo(path: Path, subject: str) -> tuple[bool, str]:
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from category_identity import dead_season_hit  # noqa: E402
-from content_quality_gate import fabrication_match  # noqa: E402
+from content_quality_gate import RATING, strip_ratings, fabrication_match  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SOCIAL = ROOT / "social"
@@ -854,8 +854,7 @@ def template_copy(entry: dict, board: str) -> dict:
     """
     name = _short_name(entry.get("product_name", "this organizer"), limit=52)
     price = str(entry.get("verified_price") or "").strip()
-    stars = str(entry.get("verified_stars") or "").strip()
-    revs = entry.get("verified_reviews")
+    stars = revs = ""      # never Amazon ratings: Program Policies 2(t), see content_quality_gate.RATING
     phrase = _search_phrase(board, entry.get("product_name") or "")
 
     # SEARCH PHRASE FIRST, then what makes this pin specific. Pinterest ranks on how
@@ -916,7 +915,7 @@ Price: {price}
 Return STRICT JSON:
 {{
   "title": "<pin title, <=90 chars. START with the long-tail SEARCH PHRASE someone would type into Pinterest (e.g. 'Small Bathroom Storage Ideas', 'Closet Organization Ideas', 'Bedroom Storage Ideas'), then a colon, then what makes THIS product specific. Pinterest ranks on search-intent match and truncates around 100 chars, so the phrase must come first. Do NOT open with the brand name — nobody searches 'NICETOWN' or 'IRIS USA'. Never end mid-word.>",
-  "description": "<200-450 chars, keyword-rich, genuinely useful, one soft CTA to tap through, END with: 'Amazon affiliate — small commission at no extra cost to you.' NEVER claim first-hand experience: no 'I wish I'd found this sooner', no 'I use this daily', no 'changed my life'. We have not handled these products. State the rating, the review count and the measurable specs — that is the evidence we have and the only evidence we claim.>",
+  "description": "<200-450 chars, keyword-rich, genuinely useful, one soft CTA to tap through, END with: 'Amazon affiliate — small commission at no extra cost to you.' NEVER claim first-hand experience: no 'I wish I'd found this sooner', no 'I use this daily', no 'changed my life'. We have not handled these products. State the measurable specs. NEVER mention star ratings, reviews or review counts (Amazon forbids it).>",
   "overlay_hook": "<<=6 words for the image text overlay, punchy benefit>",
   "pexels_query": "<2-4 word concrete photo search matching the product context>"
 }}
@@ -924,14 +923,14 @@ Return STRICT JSON:
 HONESTY RULE — NON-NEGOTIABLE (docs/BRAND_VOICE.md). Nobody here owns or has used this
 product. NEVER write "I tried", "I bought", "my kitchen/closet", or any invented anecdote
 or personal result. Write in second person or plain description, from the verifiable facts
-only: rating, review count, price, stated specs, what reviewers repeatedly report.
+only: stated specs. Never ratings, reviews or what reviewers say.
 The pin photo is a stock photo or a generic room, NOT this exact item: never write
 "this one", "shown", "pictured" or "in the photo". Frame the space or problem, then the
 product type.
 
 VOICE (revised 2026-08-26). GHP is the desk that reads Amazon's best-seller charts daily
 and keeps the prices — not a person telling a story about their home. Lead with something
-only we can say: the review depth, a tracked price move, a real constraint (renting, no
+only we can say: a real constraint (renting, no
 drilling, a shared dorm bathroom), or what the chart actually shows. One falsifiable
 detail beats ten adjectives: "holds 18 lbs per shelf" over "sturdy". No hype words, no
 exclamation marks, no ALL CAPS."""
@@ -1119,14 +1118,13 @@ def product_pin_ai(name: str, board: str, out_path: Path,
     return ok, note
 
 
-def shopper_words(name: str, stars: str = "", reviews="", band: str = "") -> dict | None:
+def shopper_words(name: str, band: str = "") -> dict | None:
     """All of a pin's words written together, about the product itself.
 
     12/29: the board supplied the topic, so a sheet set went out as "Bedroom storage ideas: Deep
     Pocket Sheet Set Organizing" and a bath rug as "Small Bathroom Storage Ideas". Returns kicker,
     headline, title, description, or None (caller keeps the old words)."""
-    facts = "; ".join(x for x in (f"{stars} stars" if stars else "", f"{reviews} reviews" if reviews else "",
-                                  f"price band: {band}" if band else "") if x)
+    facts = f"price band: {band}" if band else ""
     ask = (f"Amazon listing title: {name}\nOther facts: {facts or 'none'}\n\nWrite the words for one Pinterest pin a "
            "shopper would stop for and understand at a glance. Use ONLY the facts above. Never call something storage or "
            "organizing unless it stores or organizes things. No brand names, no hype, no first-hand claims, no promised "
@@ -1135,8 +1133,8 @@ def shopper_words(name: str, stars: str = "", reviews="", band: str = "") -> dic
            ' "headline": "3-7 words, natural English a person would say, names the product and its most useful stated '
            'feature, e.g. A Soft Bath Rug That Dries Fast. No price.",\n'
            ' "title": "35-85 chars, opens with the words a shopper would type for this product, then its useful specifics, no price",\n'
-           ' "description": "180-380 chars, 2-3 plain sentences: what it is, who or what it suits, its stated specs and '
-           'rating. Ends exactly: Amazon affiliate link, we may earn a commission at no extra cost to you."}')
+           ' "description": "180-380 chars, 2-3 plain sentences: what it is, who or what it suits, its stated specs. '
+           'Never mention ratings or reviews. Ends exactly: Amazon affiliate link, we may earn a commission at no extra cost to you."}')
     fact_nums = set(re.findall(r"\d+", re.sub(r"(?<=\d),(?=\d)", "", f"{name} {facts}")))
     why = ""
     for _ in range(2):
@@ -1154,6 +1152,7 @@ def shopper_words(name: str, stars: str = "", reviews="", band: str = "") -> dic
             r"storage|organi[sz]|\bbins?\b|basket|shel(f|ves)|rack|hanger|holder|caddy|drawer|hook|box|tote", name, re.I)
         bad = (f"numbers not in the facts: {sorted(extra)}" if extra else "it is not a storage product" if store else
                "first-hand claim" if fabrication_match(text) else
+               "mentions ratings or reviews" if RATING.search(text) else
                "length" if not (2 < len(w["headline"].split()) <= 8 and len(w["kicker"].split()) <= 4
                                 and 25 <= len(w["title"]) <= 95 and 120 <= len(w["description"]) <= 430) else
                "price in headline or title" if "$" in w["headline"] + w["title"] else "")
@@ -1856,8 +1855,7 @@ def main() -> int:
             print(f"  [headline] {headline!r} -> {fixed!r}")
             headline = fixed
         kicker = _search_phrase(board) or "Golden Home picks"
-        words = shopper_words(name, str(entry.get("verified_stars") or ""), entry.get("verified_reviews") or "",
-                              price_band(price)) if ai_product and not gift else None
+        words = shopper_words(name, price_band(price)) if ai_product and not gift else None
         if words:
             kicker, headline = words["kicker"], words["headline"]
             copy = {**copy, "title": words["title"], "description": words["description"], "overlay_hook": headline}
@@ -1869,8 +1867,7 @@ def main() -> int:
         photo = bg_path if bg_ok else None
         # Both arms carry IDENTICAL words (marketing dept, 2026-10-19): kicker, headline,
         # one detail (size from the title, else the rating) and the price band.
-        stars = str(entry.get("verified_stars") or "").strip()
-        detail = tape or (f"{stars} stars on Amazon" if stars else "")
+        detail = tape     # never the star rating (Amazon Program Policies 2(t))
         layout = "brand_ab"
         if ai_product:
             # Canva-style editorial layout (Ian 2026-11-30: "The canva content is high
@@ -1942,7 +1939,7 @@ def main() -> int:
             "asin": asin,
             "board": board,
             "title": _last_minute_title(scrub_prices(_drop_title(copy["title"], DROPS.get(asin))), gift)[:100],
-            "description": (scrub_prices(_drop_desc(copy["description"], DROPS.get(asin)))[:430]
+            "description": (strip_ratings(scrub_prices(_drop_desc(copy["description"], DROPS.get(asin))))[:430]
                             + (" Order by mid-December for the best chance of Christmas delivery."
                                if datetime.now().month == 12 and datetime.now().day <= 18 else "")),
             "link": link,

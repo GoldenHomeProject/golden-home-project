@@ -61,11 +61,8 @@ def caption(g: dict, slug: str, today: date) -> str:
     picks = g["picks"][:6]
     title = g["title"]
     head = title if "last" in title.lower() else f"Last-Minute {title}"
-    low_r = min(p.get("rating") or 0 for p in picks)
-    low_n = min(p.get("reviews") or 0 for p in picks)
     lines = [f"🎁 {head}", "",
-             f"{len(picks)} picks from what's selling on Amazon right now, each rated "
-             f"{low_r:g}★ or higher across {low_n:,}+ ratings:", ""]
+             f"{len(picks)} picks from what's selling on Amazon right now:", ""]
     for i, p in enumerate(picks, 1):
         band = price_band(str(p.get("price") or "")).lower()
         lines.append(f"{i}. {p['type']} ({band}): {link(p['asin'], today)}")
@@ -77,7 +74,7 @@ def caption(g: dict, slug: str, today: date) -> str:
 
 def card(g: dict, out: Path) -> Path:
     picks = g["picks"][:6]
-    tiles = [{"type": p["type"], "why": brand_ab.tape_text(p["name"]) or f"{p['rating']} stars on Amazon",
+    tiles = [{"type": p["type"], "why": brand_ab.tape_text(p["name"]) or "Amazon best-seller",
               "band": price_band(str(p.get("price") or ""))} for p in picks]
     head = g["title"] if "last" in g["title"].lower() else f"Last-Minute {g['title']}"
     saved = (brand_ab.W, brand_ab.H)

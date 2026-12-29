@@ -161,7 +161,7 @@ def main() -> int:
             "description": (
                 f"Before you buy {article}{typ}, measure the space: width, depth (the part "
                 f"people forget) and height. Save this for when you shop. The pick we link "
-                f"{'lists ' + tape + ' and ' if tape else ''}is rated {p.get('rating')} stars on Amazon, {band.lower()} "
+                f"{'lists ' + tape + ' and ' if tape else ''}is {band.lower()} "
                 f"when we checked; prices change. Amazon affiliate — small commission at no "
                 f"extra cost to you.")[:500],
             "image_path": str(out.relative_to(ROOT)),

@@ -135,7 +135,7 @@ def band_of(it) -> str:
 
 def detail_of(it) -> str:
     t = brand_ab.tape_text(it.get("name", ""))
-    return t or (f"{it['rating']} stars on Amazon" if it.get("rating") else "")
+    return t      # never the star rating (Amazon Program Policies 2(t))
 
 
 # ---------------------------------------------------------------- builders
@@ -426,7 +426,7 @@ def build_gift_guide(items, pin_id, v, out):
     slug = min(guides, key=lambda k: last.get(k, ""))
     gd = guides[slug]
     picks = gd["picks"][:6]
-    tiles = [{"type": p["type"], "why": brand_ab.tape_text(p["name"]) or f"{p['rating']} stars on Amazon",
+    tiles = [{"type": p["type"], "why": brand_ab.tape_text(p["name"]) or "Amazon best-seller",
               "band": price_band(str(p.get("price") or ""))} for p in picks]
     headline = gd["title"]
     if last_minute() and "last" not in headline.lower():

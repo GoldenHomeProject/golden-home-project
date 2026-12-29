@@ -110,7 +110,7 @@ def tile_why(p: dict) -> str:
         return why
     try:
         if int(str(p.get("reviews") or 0).replace(",", "")) >= 1000 and p.get("rating"):
-            return f"{p['rating']} stars on Amazon"
+            return "Amazon best-seller"
     except ValueError:
         pass
     return ""

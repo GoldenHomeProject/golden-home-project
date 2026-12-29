@@ -137,6 +137,24 @@ def fabrication_match(text: str) -> str:
     return m.group(0) if m else ""
 
 
+# Amazon Associates Program Policies 2(t), read 2026-12-29: no customer reviews or star ratings, "in part or in
+# whole", unless they come through Creators API / PA API (which we do not have). Covers social posts too.
+RATING = re.compile(r"\b[1-5](?:\.\d)?\s*(?:\u2605|\u2b50|/\s*5\b|out of 5|[- ]?stars?\b)|\u2605|\u2b50|\bstar[- ]rat|"
+                    r"\b\d[\d,.]*[kK]?\+?\s*(?:amazon |verified |customer |global )*(?:reviews?|ratings?)\b|\breviewers?\b|"
+                    r"\b(?:customer|amazon) reviews?\b|\b(?:highly|top|best)[- ]rated\b", re.I)
+
+
+def strip_ratings(text: str) -> str:
+    """Drop every sentence or ' · ' part that uses Amazon ratings or reviews."""
+    if not RATING.search(text or ""):
+        return text
+    lines = []
+    for line in text.split("\n"):
+        keep = [p for p in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'])", line) if not RATING.search(p)]
+        lines.append(" ".join(keep) if keep else " · ".join(p for p in line.split(" · ") if not RATING.search(p)))
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+
 def generic_opener(text: str) -> str:
     """Return the matched stock-AI opener if `text` starts with one, else ""."""
     for pat in BANNED_OPENERS:

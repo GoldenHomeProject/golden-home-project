@@ -27,6 +27,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+from content_quality_gate import strip_ratings
 import random
 import re
 import sys
@@ -288,11 +289,11 @@ def publish_pin(pin: dict, dry: bool) -> str:
             return False
 
         fill(["textarea[id^='pin-draft-title']", "textarea[placeholder*='title' i]"],
-             pin["title"])
+             strip_ratings(pin["title"]))
         jitter(0.5, 1.2)
         fill(["div[contenteditable='true'][aria-label*='Pin is' i]",
               "div[contenteditable='true'][aria-label*='Tell everyone' i]",
-              "div[contenteditable='true']"], pin["description"])
+              "div[contenteditable='true']"], strip_ratings(pin["description"]))
         jitter(0.5, 1.2)
         fill(["textarea[id^='pin-draft-link']",
               "textarea[placeholder*='destination' i]",
@@ -458,12 +459,12 @@ def publish_pin_new(pin: dict, dry: bool) -> str:
             except Exception:
                 pass
         try:
-            page.locator("#storyboard-selector-title").fill(pin["title"])
+            page.locator("#storyboard-selector-title").fill(strip_ratings(pin["title"]))
             jitter(0.5, 1.2)
             d = page.locator("[data-test-id='storyboard-description-field-container'] "
                              "[contenteditable='true']").first
             d.click()
-            d.fill(pin["description"])
+            d.fill(strip_ratings(pin["description"]))
             jitter(0.5, 1.2)
             page.locator("#WebsiteField").fill(pin["link"])
             jitter(1, 2)

@@ -416,8 +416,7 @@ def _benefits(p: dict) -> list[str]:
         def tape_text(_t):
             return ""
     lines = []
-    if p.get("rating") and p.get("reviews"):
-        lines.append(f"Rated {p['rating']}\u2605 across {int(p['reviews']):,} ratings")
+    # never the rating or review count: Amazon Program Policies 2(t)
     if p.get("rank"):
         lines.append(f"#{p['rank']} on Amazon's best-seller chart for its category")
     fact = tape_text(p.get("title") or "")
