@@ -3045,6 +3045,51 @@
       "source": "chart",
       "keyword": "EVERFOAMS",
       "promoted_at": "2026-12-28T13:21:41Z"
+    },
+    {
+      "asin": "B077ZMKWVM",
+      "product_name": "Gildan Men's Crew T-Shirts, Multipack, Style G1100",
+      "categories": [
+        "home",
+        "Top Fashion"
+      ],
+      "status": "live",
+      "verified_price": "$19.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 339873,
+      "source": "chart",
+      "keyword": "GILDAN",
+      "promoted_at": "2026-12-29T13:21:11Z"
+    },
+    {
+      "asin": "B003I64OT6",
+      "product_name": "LCR\u00ae Left Center Right\u2122 Dice Game - Blue Tin",
+      "categories": [
+        "home",
+        "Top Toys"
+      ],
+      "status": "live",
+      "verified_price": "$8.97",
+      "verified_stars": "4.8",
+      "verified_reviews": 57737,
+      "source": "chart",
+      "keyword": "LEFT",
+      "promoted_at": "2026-12-29T13:21:42Z"
+    },
+    {
+      "asin": "B00K5CN73A",
+      "product_name": "Nike Unisex Adult Everyday Cushioned Training Crew Socks (6-Packs) | Mens and Womens",
+      "categories": [
+        "home",
+        "Top Fashion"
+      ],
+      "status": "live",
+      "verified_price": "$24.00",
+      "verified_stars": "4.6",
+      "verified_reviews": 26738,
+      "source": "chart",
+      "keyword": "NIKE",
+      "promoted_at": "2026-12-29T13:22:39Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",

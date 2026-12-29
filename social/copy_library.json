@@ -10168,6 +10168,157 @@
         ],
         "reel_format": "problem_fix"
       }
+    ],
+    "GILDAN": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop replacing one stretched-out tee at a time.",
+        "beat1": "A guy's everyday rotation usually starts with a full stack of plain crew tees. Washes thin the fabric, one or two go yellow or stretch out, and the stack quietly shrinks down to whatever's left on laundry day.",
+        "turn": "This Gildan crew tee comes as a multipack, so you're restocking the whole rotation at once instead of hunting for a single replacement. It holds a 4.6 star rating across roughly 339,000 reviews.",
+        "result": "You end up with a drawer full of matching basics instead of a few worn-out favorites, for under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A man opens a dresser drawer at home, hand hovering over a thin stack of folded plain t-shirts.",
+            "on_screen_text": "Stop replacing shirts one at a time",
+            "voiceover": "Stop replacing one stretched-out tee at a time."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand pulling out a faded, slightly yellowed white t-shirt from a folded pile on a bed.",
+            "on_screen_text": "The white one yellowed first",
+            "voiceover": "The white one always goes first, usually around the collar."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A closet rod with mostly empty hangers and just two plain t-shirts hanging at the end.",
+            "on_screen_text": "Down to two shirts in rotation",
+            "voiceover": "Then you notice you're down to just two shirts you actually reach for."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A man standing in front of an open closet in the morning, looking at a nearly empty shelf of folded shirts.",
+            "on_screen_text": "Laundry day, nothing clean to grab",
+            "voiceover": "And on laundry day there's nothing clean left to grab, which is exactly what a crew tee multipack is for."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A neatly folded stack of matching plain crew t-shirts on a closet shelf, hand smoothing the top one.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "A full stack of matching basics again, for under twenty-five dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "LEFT": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying board games with too many pieces.",
+        "beat1": "The usual move for family game night is grabbing the biggest box on the shelf, more pieces, more cards, more rules to walk through before anyone actually plays. By the time everything is sorted out, the energy for playing has already faded.",
+        "turn": "LCR Left Center Right Dice Game skips all of that, it's just a small blue tin holding three dice, you roll and pass your chips left, center, or right. It holds a 4.8 star rating across more than 57,000 reviews.",
+        "result": "For a table that wants less setup and more actual playing, it fits in a drawer or a bag and stays under $10.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a cluttered home closet shelf stacked with big board game boxes, a hand reaching in to pull one out",
+            "on_screen_text": "Game night keeps stalling",
+            "voiceover": "Stop buying board games with too many pieces.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands unpacking a large board game box on a dining table, cards, tokens, and a thick rulebook spreading out",
+            "on_screen_text": "Big box, bigger setup",
+            "voiceover": "The usual move is grabbing the board game with the biggest box, more pieces, more cards, more rules to explain before anyone rolls or draws.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Kids sitting restlessly at a table while an adult flips through a rulebook, half-sorted tokens and pieces scattered around",
+            "on_screen_text": "Setup outlasts the game",
+            "voiceover": "By the time the pieces are sorted and the rules explained, the energy for actually playing has already faded.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A small blue tin opened on a wooden table revealing three dice, a hand rolling them while chips sit nearby",
+            "on_screen_text": "Three dice, one small tin",
+            "voiceover": "LCR Left Center Right is just a blue tin with three dice, you roll and pass your chips left, center, or right. It holds a 4.8 star rating across more than 57,000 reviews.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A small group of friends at a table laughing and passing chips to each other during a dice game",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Worth it if your game nights need less setup and more playing, and it stays under ten dollars. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "NIKE": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop replacing socks one worn-out pair at a time.",
+        "beat1": "Buying socks one pair at a time means they wear out and vanish in the wash on different schedules. Within a few months half the drawer is orphaned, odd socks with no match left. You end up stalling on laundry day, digging for anything close enough.",
+        "turn": "This six-pack of Nike everyday cushioned training crew socks puts a full matching set in the drawer in one go, rated 4.6 stars across roughly 26,700 reviews. Instead of hunting for a pair, you grab two that already match.",
+        "result": "A drawer of matching cushioned crew socks, no more odd-sock shuffle, for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Hands pulling open a sock drawer at home, revealing a jumble of mismatched single socks.",
+            "on_screen_text": "The drawer mismatch problem",
+            "voiceover": "Stop replacing socks one worn-out pair at a time.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of hands sorting a small pile of unmatched socks on top of a made bed.",
+            "on_screen_text": "Odd socks pile up fast",
+            "voiceover": "Buy them one pair at a time and they wear out and disappear in the wash on different schedules, until half the drawer doesn't match anymore.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A neatly folded stack of identical white crew socks being placed into an open dresser drawer.",
+            "on_screen_text": "Buy the full set at once",
+            "voiceover": "Get a full set at the same time instead, so every sock starts on the same day and wears down together.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand lifting one folded pair of white cushioned crew socks out of a drawer holding six identical matching pairs.",
+            "on_screen_text": "Six matching pairs, one buy",
+            "voiceover": "This six-pack of Nike everyday cushioned training crew socks does exactly that, and it's rated 4.6 stars from about 26,700 reviews.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hand holding a folded pair of crew socks next to a laundry basket, drawer visible and organized in the background.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "A drawer of socks that actually match, under $30. Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
     ]
   },
   "hashtag_pools": {
