@@ -54,7 +54,7 @@ def main() -> int:
 
     centred(d, "GOLDEN HOME PROJECT", font(46, bold=True), 150, CREAM)
     centred(d, "Home organization finds that actually work", font(34), 250, MUTED)
-    centred(d, "Verified best-sellers · real prices · updated daily", font(28), 320, MUTED)
+    centred(d, "Picked from Amazon best-seller charts · updated daily", font(28), 320, MUTED)
 
     # What the site covers. Never ratings or review counts (Amazon Program Policies 2(t)).
     box_y = 410

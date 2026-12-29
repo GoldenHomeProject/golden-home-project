@@ -1,14 +1,14 @@
-# Swap Cabinet Knobs for $28: A 20-Minute Kitchen Facelift
+# Swap Cabinet Knobs for Pulls: A 20-Minute Kitchen Facelift
 
-> Swap builder-grade cabinet knobs for a $26.99 matte black pull set in under 20 minutes. Here's what to check before you buy.
+> Swap builder-grade cabinet knobs for a matte black pull set in under 20 minutes. Here's what to check before you buy.
 
-One product on Amazon's kitchen hardware chart is a 30-pack of 5-inch matte black stainless pulls that sells for $26.99.
+One product on Amazon's kitchen hardware chart is a 30-pack of 5-inch matte black stainless pulls.
 
 The problem this solves is specific: builder-grade kitchens ship with brass or oil-rubbed bronze knobs on beige or honey-oak cabinet boxes, a combination that reads as 2008 no matter how clean the counters are. Repainting cabinets costs $1,500–$4,000 and isn't an option if you rent. Swapping the hardware is. This page walks through which finish, which pull length, and which install method make sense — sourced from listed specs, not a staged before/after.
 
 ## What the Best-Seller Data Actually Shows
 
-Cabinet hardware is one of the few kitchen upgrades where the unit economics are simple enough to check yourself. A standard kitchen runs 20–30 cabinet doors and drawers. A 30-pack of pulls at $26.99 works out to roughly $0.90 per cabinet — cheaper than a single takeout coffee, and cheaper than the $4–$12 per-knob price at most hardware stores for anything that isn't builder-grade plastic.
+Cabinet hardware is one of the few kitchen upgrades where the math is simple enough to check yourself. A standard kitchen runs 20–30 cabinet doors and drawers, so a 30-pack of pulls covers it.
 
 The Ravinte 30-Pack, 5-inch, matte black stainless steel pull is the relevant pick. The finish is matte, not gloss, so oils don't sit on the surface the way they do on polished chrome or brass, and the screws included in the box fit standard 3-inch (76mm) and 5-inch (128mm) hole spacing without needing a hardware-store trip.
 
@@ -40,19 +40,19 @@ The honest tradeoff: contact paper is a finish change, not a hardware change, so
 
 ## Finishing the Interior: Where the Kitchen Refresh Actually Gets Noticed
 
-Cabinet hardware fixes what's visible from across the kitchen. What gets noticed on close inspection — opening a cabinet during a showing, a guest reaching for a mug — is the interior. Two low-cost additions round out the same $28 hardware swap into a full 'renovated' impression without touching a wall or a cabinet box.
+Cabinet hardware fixes what's visible from across the kitchen. What gets noticed on close inspection — opening a cabinet during a showing, a guest reaching for a mug — is the interior. Two small additions round out the same hardware swap into a full 'renovated' impression without touching a wall or a cabinet box.
 
-Shelf liner solves a common cabinet-interior problem that cheap kitchen fixes target: bare particleboard shelving that shows water rings, dust, and wear at the edges. A non-adhesive liner (no residue, no permanent commitment — relevant again for renters) cut to a 12-inch by 10-foot roll covers a standard set of upper cabinet shelves for well under $10.
+Shelf liner solves a common cabinet-interior problem that cheap kitchen fixes target: bare particleboard shelving that shows water rings, dust, and wear at the edges. A non-adhesive liner (no residue, no permanent commitment — relevant again for renters) cut from a 12-inch by 10-foot roll covers a standard set of upper cabinet shelves.
 
-For lower cabinets and lazy-Susan corner units specifically, a turntable organizer addresses the other recurring problem: deep corner cabinets where items get pushed to the back and forgotten. A set of four 10-inch non-skid turntables costs roughly $25 and covers pantry, spice, and under-sink cabinets in one purchase, functioning as both an organization fix and a visible 'this kitchen was thought through' signal when a cabinet door opens.
+For lower cabinets and lazy-Susan corner units specifically, a turntable organizer addresses the other recurring problem: deep corner cabinets where items get pushed to the back and forgotten. A set of four 10-inch non-skid turntables covers pantry, spice, and under-sink cabinets in one purchase, functioning as both an organization fix and a visible 'this kitchen was thought through' signal when a cabinet door opens.
 
-Total spend across hardware, liner, and organizers stays under $60 — well inside the $28 headline number plus a reasonable buffer — while addressing both what's visible from outside the cabinet and what's visible the moment it opens.
+Together, the hardware, liner, and organizers address both what's visible from outside the cabinet and what's visible the moment it opens.
 
 ## FAQ
 
 **Will new cabinet pulls fit the holes my existing knobs left behind?**
 
-Only if the hole spacing matches. Measure the screw-to-screw distance on an existing knob before buying — most U.S. builder-grade cabinets from after 1995 use either 3-inch (76mm) single-hole spacing or 5-inch (128mm) two-hole spacing, which is what the Ravinte 30-pack ($26.99) is listed for. If your spacing doesn't match either standard, the job requires filling and redrilling.
+Only if the hole spacing matches. Measure the screw-to-screw distance on an existing knob before buying — most U.S. builder-grade cabinets from after 1995 use either 3-inch (76mm) single-hole spacing or 5-inch (128mm) two-hole spacing, which is what the Ravinte 30-pack is listed for. If your spacing doesn't match either standard, the job requires filling and redrilling.
 
 **Do I need a landlord's permission to swap cabinet hardware in a rental?**
 
@@ -74,6 +74,6 @@ Matte black stainless is the pick here. Brushed gold looks warmer in current des
 
 Stainless steel construction, which the Ravinte pulls use, resists rust and water spotting significantly better than plated brass or zinc alloy hardware near sink and dishwasher areas.
 
-The transformation here isn't cosmetic trickery — it's contrast. Builder-grade brass or plain knobs on beige and brown cabinet boxes read as dated because there's no contrast between the hardware and the cabinet face; matte black stainless pulls create that contrast for about $0.90 per cabinet door. Renters get a reversible upgrade that doesn't require repainting or drilling new holes if the existing spacing matches; owners get a $28–$60 fix that addresses both the visible hardware and the cabinet interior in a single afternoon.
+The transformation here isn't cosmetic trickery — it's contrast. Builder-grade brass or plain knobs on beige and brown cabinet boxes read as dated because there's no contrast between the hardware and the cabinet face; matte black stainless pulls create that contrast. Renters get a reversible upgrade that doesn't require repainting or drilling new holes if the existing spacing matches; owners get a fix that addresses both the visible hardware and the cabinet interior in a single afternoon.
 
-Want the next verified cheap-upgrade breakdown before it hits the trend charts? Join the list below.
+Want the next verified upgrade breakdown before it hits the trend charts? Join the list below.

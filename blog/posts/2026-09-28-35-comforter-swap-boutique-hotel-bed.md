@@ -1,56 +1,56 @@
-# The $35 Comforter Swap That Makes Your Bed Look Like a Hotel
+# The Comforter Swap That Makes Your Bed Look Like a Hotel
 
-> A $34.99 duvet insert and $27.99 cover turn flat, mismatched bedding into a layered fall look. Here's what to know about each piece.
+> A duvet insert and cover turn flat, mismatched bedding into a layered fall look. Here's what to know about each piece.
 
-Bedsure's quilted comforter insert runs $34.99 on Amazon right now. It's worth asking what it's doing that a $200 hotel-brand duvet isn't.
+It's worth asking what Bedsure's quilted comforter insert is doing that a hotel-brand duvet isn't.
 
 The actual problem most bedrooms have going into fall isn't the mattress or the room — it's a flat, mismatched comforter that's been through too many wash cycles, paired with pillows that don't match anything. That combination reads "dorm room," not "boutique hotel," no matter how nice the frame or the paint color is. This page breaks down the five items — comforter insert, duvet cover, pillow shams, accent pillows, and a fleece throw — that show up together in bedding-refresh searches this season, what they cost stacked, and what to know about each one before you spend anything.
 
 ## Start With the Insert, Not the Color
 
-The layer that actually determines whether a bed feels "plush" is the comforter insert underneath the cover, and most budget bedding refreshes skip it — they buy a printed comforter-in-a-bag set that's thin under the hand and flattens after a few washes. The Bedsure Comforter Duvet Insert is priced at $34.99 and carries Oeko-TEX certification (meaning the fabric has been tested for harmful substances).
+The layer that actually determines whether a bed feels "plush" is the comforter insert underneath the cover, and most budget bedding refreshes skip it — they buy a printed comforter-in-a-bag set that's thin under the hand and flattens after a few washes. The Bedsure Comforter Duvet Insert carries Oeko-TEX certification (meaning the fabric has been tested for harmful substances).
 
-It works as an insert inside a duvet cover rather than as a standalone bedspread — so if you're going for the hotel-stack look, this is the piece that goes underneath, not on top. It comes in Twin through King. Buying an insert separately from a cover also means you can swap the cover seasonally without replacing the whole comforter — a $27.99 cover swap costs less than a full new comforter every time your palette changes.
+It works as an insert inside a duvet cover rather than as a standalone bedspread — so if you're going for the hotel-stack look, this is the piece that goes underneath, not on top. It comes in Twin through King. Buying an insert separately from a cover also means you can swap the cover seasonally without replacing the whole comforter — a cover swap costs less than a full new comforter every time your palette changes.
 
 ## The Duvet Cover Is What Actually Creates the 'Cohesive' Look
 
-A mismatched bed usually isn't mismatched because of bad individual pieces — it's mismatched because nothing shares a fabric or a finish. The Bedsure Prewashed Duvet Cover in white is $27.99 and made from a cotton-like weave that's prewashed for a softer hand-feel out of the bag (prewashing also reduces the shrinkage you'd otherwise get on the first laundry cycle).
+A mismatched bed usually isn't mismatched because of bad individual pieces — it's mismatched because nothing shares a fabric or a finish. The Bedsure Prewashed Duvet Cover in white is made from a cotton-like weave that's prewashed for a softer hand-feel out of the bag (prewashing also reduces the shrinkage you'd otherwise get on the first laundry cycle).
 
 A clean white cover is doing a specific job in the boutique-hotel formula: it's the neutral base layer that every hotel bed uses so the texture (waffle, matelasse, quilted) does the visual work instead of a print. The corner ties and button closure keep the insert from bunching or sliding to one side overnight. From there, the fall color palette comes from what you layer on top — a throw, a set of shams, a couple of accent pillows — rather than from the comforter itself, which is the same approach hotel linen programs use so they can restyle a room seasonally without replacing the base bedding.
 
-## Shams Are the Cheapest Line Item That Reads as 'Hotel'
+## Shams Are the Small Swap That Reads as 'Hotel'
 
-Stacked pillows — a row of shams behind the sleeping pillows — is the single visual cue most associated with hotel beds, and it's also the cheapest fix on this list. A set of four queen pillow covers runs $11.99, in a plain white hotel-style finish designed to slide over your existing pillow inserts.
+Stacked pillows — a row of shams behind the sleeping pillows — is the single visual cue most associated with hotel beds, and it's an easy one to copy. A set of four queen pillow covers comes in a plain white hotel-style finish designed to slide over your existing pillow inserts.
 
-The math here matters: buying four new shammed pillows outright typically runs $60-$100. Buying covers for pillows you already own is $11.99 for all four, which is why this item shows up so often paired with a comforter refresh rather than bought alone. The covers have a zipper closure. If your current pillows are still supportive but the cases are stained, discolored, or don't match the new duvet cover, this is the $11.99 line that fixes the visual problem without touching the pillows themselves.
+Buying covers for pillows you already own saves you from buying four new shammed pillows outright, which is why this item shows up so often paired with a comforter refresh rather than bought alone. The covers have a zipper closure. If your current pillows are still supportive but the cases are stained, discolored, or don't match the new duvet cover, this set fixes the visual problem without touching the pillows themselves.
 
 ## Add the Fall Palette With Accent Pillows
 
-This is the step that actually delivers on "cohesive fall color palette" — the white base layer (comforter cover, shams) stays neutral, and the seasonal color comes from a set of smaller accent pillows stacked in front. The Utopia Bedding Throw Pillows are 18x18-inch down-alternative inserts, $20.26 for a set of four.
+This is the step that actually delivers on "cohesive fall color palette" — the white base layer (comforter cover, shams) stays neutral, and the seasonal color comes from a set of smaller accent pillows stacked in front. The Utopia Bedding Throw Pillows are 18x18-inch down-alternative inserts, sold as a set of four.
 
 Because these are down-alternative fill rather than a fixed printed cover, you control the fall palette (rust, olive, cream, burnt orange) by choosing covers separately, and you can rotate the covers again for winter or spring without buying new inserts.
 
 ## A Fleece Throw at the Foot of the Bed
 
-The texture layer that signals "toasty" rather than just "made" is a folded throw across the foot of the bed, and this is where the grey fleece blanket comes in. At $19.98 for a queen size (90x90 inches), it's sized to fold in thirds and lay across the width of the bed the way a hotel does with its top blanket.
+The texture layer that signals "toasty" rather than just "made" is a folded throw across the foot of the bed, and this is where the grey fleece blanket comes in. In a queen size (90x90 inches), it's sized to fold in thirds and lay across the width of the bed the way a hotel does with its top blanket.
 
-Pilling is the thing to watch for with budget fleece. Grey works as a neutral against most fall palettes (rust, olive, mustard) without competing with the accent pillows for attention. This is also the layer to add first if the budget only stretches to one item beyond the comforter itself: it's the cheapest way to add visible texture and warmth to a bed that otherwise reads flat.
+Pilling is the thing to watch for with budget fleece. Grey works as a neutral against most fall palettes (rust, olive, mustard) without competing with the accent pillows for attention. This is also the layer to add first if the budget only stretches to one item beyond the comforter itself: it's a simple way to add visible texture and warmth to a bed that otherwise reads flat.
 
 ## Optional Upgrade: The Pillow Itself
 
-Everything above changes how the bed looks. The Eli & Elm Side Sleeper Pillow changes how it sleeps, and it's the one item on this list priced well above the rest at $114.99 — closer to what a hotel actually spends per pillow than what a $52 refresh budget covers. It's a U-shaped latex pillow built specifically for side sleepers, a sleep position roughly 60% of adults report favoring according to sleep-position surveys, which is also the position most associated with neck and shoulder strain on a standard flat pillow.
+Everything above changes how the bed looks. The Eli & Elm Side Sleeper Pillow changes how it sleeps, and it's the specialty item on this list, at $114.99. It's a U-shaped latex pillow built specifically for side sleepers, a sleep position roughly 60% of adults report favoring according to sleep-position surveys, which is also the position most associated with neck and shoulder strain on a standard flat pillow.
 
-This is a specialty pillow at a specialty price, which is the tradeoff worth stating plainly: you're paying for latex construction and a side-sleeper-specific shape instead of a mass-market down-alternative fill. For a reader whose actual complaint is waking up with a stiff neck rather than a bed that looks dated, this is the line item that addresses that problem directly, and it's reasonable to treat it as a separate purchase decision from the $115 in styling items above rather than bundling it into the same cart.
+This is a specialty pillow at a specialty price, which is the tradeoff worth stating plainly: you're paying for latex construction and a side-sleeper-specific shape instead of a mass-market down-alternative fill. For a reader whose actual complaint is waking up with a stiff neck rather than a bed that looks dated, this is the line item that addresses that problem directly, and it's reasonable to treat it as a separate purchase decision from the styling items above rather than bundling it into the same cart.
 
 ## FAQ
 
-**How much does a full boutique-hotel bedding refresh cost with these items?**
+**What goes into a full boutique-hotel bedding refresh with these items?**
 
-The comforter insert ($34.99), duvet cover ($27.99), pillow shams ($11.99), accent pillow set ($20.26), and fleece throw ($19.98) total $115.21. Skipping the accent pillows and throw brings the core comforter-and-cover swap down to $62.98.
+The comforter insert, duvet cover, pillow shams, accent pillow set, and fleece throw. The core comforter-and-cover swap is just the first two.
 
 **Do I need to buy a new comforter and a new duvet cover, or just one?**
 
-If your current comforter is still lofty and just looks dated under a mismatched cover, buy only the $27.99 cover. If the comforter itself has gone flat or lumpy after repeated washing, replace the insert first with something like the $34.99 Bedsure insert.
+If your current comforter is still lofty and just looks dated under a mismatched cover, buy only the cover. If the comforter itself has gone flat or lumpy after repeated washing, replace the insert first with something like the Bedsure insert.
 
 **What size should I buy for a queen bed?**
 
@@ -62,10 +62,10 @@ Use it as an added layer over a comforter rather than a replacement for one — 
 
 **Why is the side sleeper pillow so much more expensive than everything else?**
 
-It's a specialty latex pillow built around one sleep position rather than a mass-market down-alternative pillow, which is a different manufacturing cost than the styling items on this list. It's listed as an optional upgrade, not part of the core $63-$115 styling refresh.
+It's a specialty latex pillow built around one sleep position rather than a mass-market down-alternative pillow, which is a different manufacturing cost than the styling items on this list. It's listed as an optional upgrade, not part of the core styling refresh.
 
 **Can I mix brands, or should everything come from Bedsure?**
 
-Four of the five core styling items are Bedsure; the accent pillow inserts are Utopia. Both show up repeatedly in the same buyer searches and are priced independently, so there's no compatibility issue mixing them — the duvet cover and comforter insert are the two pieces that need to match each other in size.
+Four of the five core styling items are Bedsure; the accent pillow inserts are Utopia. Both show up repeatedly in the same buyer searches and are sold independently, so there's no compatibility issue mixing them — the duvet cover and comforter insert are the two pieces that need to match each other in size.
 
-None of this requires replacing the bed frame, the mattress, or the room's paint color — it requires a $34.99 insert, a $27.99 cover that gives the bed a single clean base color, and a layer or two of texture on top. Stacked, the core refresh runs $62.98 to $115.21 depending on how many layers you add, which is well under what a single boutique-brand duvet set costs on its own. If you want the next price drop or restock alert on any of these before you buy, that's what the email list is for — no spam, just the numbers when they move.
+None of this requires replacing the bed frame, the mattress, or the room's paint color — it requires an insert, a cover that gives the bed a single clean base color, and a layer or two of texture on top. If you want the next restock alert on any of these before you buy, that's what the email list is for — no spam.

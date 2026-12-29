@@ -28,7 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
-from brand import price_band  # noqa: E402
+from brand import SHOW_PRICES, price_band  # noqa: E402
 
 SOCIAL = ROOT / "social"
 OUT = ROOT / "r" / "deals.html"
@@ -137,6 +137,9 @@ def main() -> int:
     ap.add_argument("--min-pct", type=float, default=8.0)
     ap.add_argument("--max", type=int, default=30)
     args = ap.parse_args()
+    if not SHOW_PRICES:        # the whole page is a price-drop claim: Associates Program Policies 2(a)
+        print("[deals] prices are off (brand.SHOW_PRICES): r/deals.html left as is")
+        return 0
     rows, day = load()
     rows = sorted((r for r in rows if r["pct"] >= args.min_pct), key=lambda r: -r["pct"])[:args.max]
     if len(rows) < 3:

@@ -1,12 +1,12 @@
-# The $36 Pantry Fix That Beats a Full Kitchen Remodel
+# The Clear-Bin Pantry Fix That Beats a Full Kitchen Remodel
 
-> Turn a chaos pantry into a grocery-store aisle for $36-$130. I compared clear bins, airtight canisters, and stackable drawers on Amazon.
+> Turn a chaos pantry into a grocery-store aisle. I compared clear bins, airtight canisters, and stackable drawers on Amazon.
 
 Open your pantry door right now and tell me what you see. If it's anything like the average American pantry, it's a half-crushed cereal box leaning on an open bag of rice, three containers of flour because you couldn't find the first two, and something in the back corner that expired during a presidential administration you'd rather forget. You're not disorganized because you lack willpower — you're disorganized because cardboard boxes, plastic bags, and mismatched Tupperware were never designed to work as a system. They're just what food happens to arrive in.
 
-Here's the part that surprised me when I started digging into this: you don't need a $3,000 custom pantry remodel to fix it. I compared pantry-organization products on Amazon, and the pattern is obvious — uniform, clear, stackable containers are what turn a junk closet into something that looks like a small grocery aisle. You can start for about $36 and build out a full system for under $130. Below is exactly what to buy, in what order, and why each piece earns its spot on your shelf.
+Here's the part that surprised me when I started digging into this: you don't need a $3,000 custom pantry remodel to fix it. I compared pantry-organization products on Amazon, and the pattern is obvious — uniform, clear, stackable containers are what turn a junk closet into something that looks like a small grocery aisle. You can start small and build out a full system. Below is exactly what to buy, in what order, and why each piece earns its spot on your shelf.
 
-## Why Clear and Uniform Beats 'Whatever Container Was On Sale'
+## Why Clear and Uniform Beats 'Whatever Container Was Handy'
 
 The single biggest visual fix in any pantry isn't more storage — it's *uniformity*. A shelf with six different container shapes, colors, and heights reads as clutter even when it's technically organized. A shelf where every container is the same clear plastic, at the same height, reads as a system, even if you haven't labeled a single thing yet.
 
@@ -52,13 +52,13 @@ Not everything in a pantry needs an airtight seal. Bagged chips, paper towel rol
 
 Collapsible fabric bins solve this last category. They're soft-sided, so they flex around oddly shaped bags of chips instead of forcing you to Tetris everything into a rigid shape. They also collapse flat when not in use, which matters if your pantry organization needs change with the seasons — more baking bins around the holidays, more snack baskets during the school year.
 
-This is also the cheapest category per bin in the whole system, which makes it the easiest place to buy a few extra if your pantry has more loose, non-food-safe-critical items than staples. A shelf of three or four matching fabric bins finishes the grocery-store-aisle look without adding to your budget the way rigid containers do.
+This is an easy category to buy a few extra in if your pantry has more loose, non-food-safe-critical items than staples. A shelf of three or four matching fabric bins finishes the grocery-store-aisle look without needing more rigid containers.
 
 ## FAQ
 
-**How much does it actually cost to organize a full pantry with clear bins?**
+**What does it take to organize a full pantry with clear bins?**
 
-A starter setup — one airtight canister set — runs about $30-$36. A full system covering staples, snacks, leftovers, bulk overflow, and loose items across all six categories above totals roughly $128, based on current listed prices ($29.98 + $25.99 + $24.99 + $29.99 + $17.72).
+A starter setup is one airtight canister set. A full system covers staples, snacks, leftovers, bulk overflow, and loose items across all six categories above.
 
 **Are stackable bins actually airtight enough to keep flour and sugar fresh?**
 
@@ -80,6 +80,6 @@ Pantry bins are designed to sit still and be viewed from the front on a shelf, s
 
 No — standard airtight canisters top out around 2-3 liters, which isn't enough for warehouse-club bulk sizes. That's what the large clear overflow bins with reinforced handles are for; they're sized for whole bulk bags and boxes rather than decanted portions.
 
-A chaos pantry isn't a willpower problem — it's a container problem. Swap the mismatched bags, boxes, and Tupperware for a uniform, clear, stackable system, and the visual clutter disappears before you've even added a single label. You can start small with one $30 canister set and build out from there, or go all-in on the full six-category system for around $128, covering everyday staples, narrow-shelf snacks, leftovers, bulk overflow, and loose items. Either way, the shift from "grab whatever's in front" to "see everything at a glance" tends to pay for itself in reduced food waste within the first couple of months.
+A chaos pantry isn't a willpower problem — it's a container problem. Swap the mismatched bags, boxes, and Tupperware for a uniform, clear, stackable system, and the visual clutter disappears before you've even added a single label. You can start small with one canister set and build out from there, or go all-in on the full six-category system, covering everyday staples, narrow-shelf snacks, leftovers, bulk overflow, and loose items. Either way, the shift from "grab whatever's in front" to "see everything at a glance" tends to pay for itself in reduced food waste within the first couple of months.
 
 If you want the next budget-friendly room reset delivered straight to your inbox — kitchen, closet, garage, or otherwise — join the list below and I'll send the next comparison as soon as it's live.

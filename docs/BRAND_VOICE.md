@@ -14,11 +14,13 @@ GHP is the desk that watches this category every single day and tells you what i
 
 **We do not pretend to have used these products.** Nobody here unboxed the drawer organiser. Writing "I avoided opening that cabinet for two years" would be a lie, it is what the FTC treats as a false endorsement, and it is exactly the invented-anecdote pattern Google's helpful-content system demotes. It is also, bluntly, what every AI-written affiliate page does — so it makes us sound *more* generic, not less.
 
-What we have instead is rarer: **observed data nobody else is keeping.** "This was $13.99 on the 2nd and $10.99 today" is something a competitor cannot invent with a prompt, and it is more persuasive than a fictional story about a cabinet.
+What we have instead is rarer: **observed data nobody else is keeping.** "This entered the kitchen chart on Tuesday at #4" is something a competitor cannot invent with a prompt, and it is more persuasive than a fictional story about a cabinet.
 
 **Tone pillars:**
 
 **No Amazon ratings or reviews, anywhere** (2026-12-29, Associates Program Policies 2(t)): never write star ratings, rating or review counts, or what customers, buyers or reviewers say. They may be used to pick products, never in copy.
+
+**No Amazon prices, anywhere** (2026-12-29, Associates Program Policies 2(a)): no exact prices, "under $X" bands, totals, percent off, price drops or price history for Amazon products while `brand.SHOW_PRICES` is False. Prices may be used to pick products, never in copy. Say "check today's price" on the button instead.
 
 1. **Honest first.** Say what we actually know and how we know it. Name the limits ("we haven't handled this one; here's what the listing states and what it leaves out"). Readers respect that more than enthusiasm — and more than a story they half-suspect is fake.
 2. **Specific over superlative.** "Tomatoes actually slice clean" beats "amazing knife set." Sensory detail > adjectives.
@@ -55,11 +57,10 @@ Rotate the opener. The same repo should not ship two consecutive posts using the
 |---|---|---|
 | **Confrontation** | calls out received wisdom | "Everyone says buy more bins. That is why your cabinet is still a mess." |
 | **Second-person scene** | puts the READER in the room, no fake narrator | "You already know which cabinet you don't open in front of guests." |
-| **Price movement** | our own tracked data — nobody else has it | "This scale was $13.99 on the 2nd. It's $10.99 today." |
 | **Question** | Socratic | "Why does nobody talk about what the inside of your bathroom cabinet looks like?" |
 | **Micro-insight** | one sharp observation | "The reason your counters never stay clean is that nothing on them has a home." |
 | **Constraint** | speaks to a real limitation | "If you rent and can't drill, most 'shelf' advice is useless to you." |
-| **Category correction** | what the charts actually show | "The best-selling dorm item this week isn't storage. It's a $6 pack of hooks." |
+| **Category correction** | what the charts actually show | "The best-selling dorm item this week isn't storage. It's a pack of hooks." |
 
 **Retired 2026-08-26 — Confession, Before-after, Story fragment, Wrong-until-proven-right.**
 All four require a narrator who personally used the product. We don't have one, so they can
@@ -168,6 +169,6 @@ This is how the voice gets sharper over time instead of drifting.
 
 If a post could have been written by any affiliate marketer with an Amazon link, we did it wrong.
 
-The test still holds — but the thing that makes us un-copyable is not a fictional person. It is that we can say **what we watched happen**: this price moved, this product entered the chart this week, this listing gives a weight limit and that one does not. Any competitor can prompt an AI for a story about a messy drawer. None of them can tell you what the chart did on Tuesday unless they were also watching.
+The test still holds — but the thing that makes us un-copyable is not a fictional person. It is that we can say **what we watched happen**: this product entered the chart this week, that one dropped off it, this listing gives a weight limit and that one does not. Any competitor can prompt an AI for a story about a messy drawer. None of them can tell you what the chart did on Tuesday unless they were also watching.
 
 Read the draft out loud. If it sounds like a product description, rewrite. If it sounds like someone who genuinely follows this category telling you one useful thing, ship it. **If it claims an experience nobody here had, delete it** — that is the one rewrite that is not optional.

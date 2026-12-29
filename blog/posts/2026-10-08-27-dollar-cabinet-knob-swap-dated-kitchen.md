@@ -1,10 +1,10 @@
-# The $27 Knob Swap That Makes Dated Cabinets Look Renovated
+# The Knob Swap That Makes Dated Cabinets Look Renovated
 
-> A $26.99 pack of 30 matte black cabinet pulls versus a $3,000 refacing job: here's how they compare.
+> A 30-pack of matte black cabinet pulls versus a $3,000 refacing job: here's how they compare.
 
-A $26.99 bag of matte black cabinet pulls is on Amazon's kitchen hardware chart this week. Meanwhile Better Homes & Gardens is running a resale-value cabinet feature and Apartment Therapy just republished its cabinet-painting tutorial, both pointing at the same dated-kitchen problem — brass or builder-grade white doors with scuffed plastic pulls that read as 'never updated' to a buyer walking through an open house.
+A bag of matte black cabinet pulls is on Amazon's kitchen hardware chart this week. Meanwhile Better Homes & Gardens is running a resale-value cabinet feature and Apartment Therapy just republished its cabinet-painting tutorial, both pointing at the same dated-kitchen problem — brass or builder-grade white doors with scuffed plastic pulls that read as 'never updated' to a buyer walking through an open house.
 
-Painting a kitchen takes a weekend, a sprayer or a lot of patience with a brush, and a tolerance for mistakes that are hard to undo. Swapping hardware takes a drill, a tape measure, and however long it takes to turn 30 screws. This page isn't a story about redoing a kitchen — it's a comparison of what a specific $26.99, 30-pack cabinet pull actually ships with, what to check before installing it, and where it fits versus the fuller BHG/Apartment Therapy cabinet-refresh approach.
+Painting a kitchen takes a weekend, a sprayer or a lot of patience with a brush, and a tolerance for mistakes that are hard to undo. Swapping hardware takes a drill, a tape measure, and however long it takes to turn 30 screws. This page isn't a story about redoing a kitchen — it's a comparison of what a specific 30-pack cabinet pull actually ships with, what to check before installing it, and where it fits versus the fuller BHG/Apartment Therapy cabinet-refresh approach.
 
 ## Why Hardware Moves Resale Perception Faster Than Paint Does
 
@@ -24,7 +24,7 @@ On quantity: a kitchen with 10 upper doors, 8 lower doors, and 6 drawers needs r
 
 ## What's Actually in the Ravinte 30-Pack
 
-The specific product that fits this swap is the **Ravinte 30 Pack 5-Inch Cabinet Pulls in Matte Black Stainless Steel**, priced at $26.99.
+The specific product that fits this swap is the **Ravinte 30 Pack 5-Inch Cabinet Pulls in Matte Black Stainless Steel**.
 
 The dream outcome here is specific: cabinet fronts that read as a finished, intentional kitchen rather than a rental stopgap, without removing a single door or touching a paint can.
 
@@ -44,9 +44,9 @@ Trustworthiness means showing the downside too. With large matte black pull pack
 
 The second thing to check is the hole-spacing issue covered earlier — ordering without measuring can mean drilling new holes or returning the order. That's a buyer-side mistake more than a product flaw, but it's avoidable with one measurement.
 
-The third: stainless steel construction (as used here) holds up better long-term than the painted zinc-alloy hardware found on some lower-priced competing packs, where the coating can chip at the screw point after repeated tightening. Check the material spec, not just the price, when two listings look similar on the surface.
+The third: stainless steel construction (as used here) holds up better long-term than the painted zinc-alloy hardware found on some competing packs, where the coating can chip at the screw point after repeated tightening. Check the material spec when two listings look similar on the surface.
 
-None of these are reasons to skip the swap — a kitchen-wide hardware update at $26.99 is still a low-risk purchase relative to a refacing or repaint job that runs into the thousands. They're reasons to measure first and confirm stainless construction before checkout.
+None of these are reasons to skip the swap — a kitchen-wide hardware update is still a low-risk purchase relative to a refacing or repaint job that runs into the thousands. They're reasons to measure first and confirm stainless construction before checkout.
 
 ## FAQ
 
@@ -74,4 +74,4 @@ With a cordless drill and existing holes that already match the new hole spacing
 
 Check for slight finish differences between individual pulls within the same pack, and measure your hole spacing before ordering.
 
-The comparison here isn't close on cost: a $26.99, 30-pack of matte black stainless pulls versus a cabinet repaint project that eats a weekend or a refacing job that runs into the thousands. Hardware won't fix damaged doors or chipped laminate, but for cabinets that are structurally sound and just reading as dated because of brass or scuffed plastic knobs, it's the lowest-effort lever available — one measurement, one drill, one afternoon. Measure your existing hole spacing first and confirm stainless construction over painted zinc before checkout. If you want the next price drop or best-seller shift in this category flagged directly, the email list tracks exactly that — no extra browsing required.
+The comparison here isn't close on cost: a 30-pack of matte black stainless pulls versus a cabinet repaint project that eats a weekend or a refacing job that runs into the thousands. Hardware won't fix damaged doors or chipped laminate, but for cabinets that are structurally sound and just reading as dated because of brass or scuffed plastic knobs, it's the lowest-effort lever available — one measurement, one drill, one afternoon. Measure your existing hole spacing first and confirm stainless construction over painted zinc before checkout. If you want the next best-seller shift in this category flagged directly, the email list tracks exactly that — no extra browsing required.

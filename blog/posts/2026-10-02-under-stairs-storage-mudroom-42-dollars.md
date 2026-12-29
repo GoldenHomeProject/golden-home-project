@@ -1,16 +1,16 @@
-# Turn a Dead Under-Stairs Triangle Into a Mudroom for $42
+# Turn a Dead Under-Stairs Triangle Into a Mini Mudroom
 
-> Stackable cubes and clear bins turn a dusty under-stairs triangle into a mini mudroom. Core fix runs about $42 — see what fits.
+> Stackable cubes and clear bins turn a dusty under-stairs triangle into a mini mudroom. See what fits.
 
 Every house with a staircase has one of these: a triangle of wasted air under the steps, ceiling sloping from about 6 feet down to a few inches, currently holding a vacuum, a box of Christmas lights, and a single shoe nobody claims. It's not a design flaw — it's just unclaimed volume, and most people leave it that way because the slanted ceiling makes it look harder to organize than it is.
 
-The actual constraint is simple: the back of the triangle is too short for anything but flat bins, and the front is tall enough for a full shelf. That's it. Once you split the space that way, the fix is a stacking problem, not a renovation. This page walks through what actually fits that shape, what it costs to do the core version for around $42, and where the budget goes up if you want it to double as a mudroom bench or a dog-gear station instead of a junk shelf.
+The actual constraint is simple: the back of the triangle is too short for anything but flat bins, and the front is tall enough for a full shelf. That's it. Once you split the space that way, the fix is a stacking problem, not a renovation. This page walks through what actually fits that shape, what goes into the core version, and what to add if you want it to double as a mudroom bench or a dog-gear station instead of a junk shelf.
 
 ## Measure the Triangle Before You Buy Anything
 
 The number that matters isn't the floor footprint — it's the height at three points: the tall end (usually 40-78 inches depending on stair run), the midpoint, and the low end where the ceiling meets the floor. Most under-stairs nooks taper to under 12 inches at the shallow end, which rules out anything with rigid shelf feet that can't be trimmed back.
 
-This is where a stepped shelf unit earns its price instead of a flat bookcase. The Tangkula 4-Tier Stepped Bookshelf is built with six cube openings arranged in a descending ladder — each tier shorter than the last — which is the same geometry as a stair stringer. The anti-tip hardware holds it to the wall, which matters more here than in open-room use since the unit sits under a load-bearing structure. At 17.72 by 28.5 inches at the base tapering up, it's sized for exactly this kind of nook rather than a generic living room corner.
+This is where a stepped shelf unit earns its place instead of a flat bookcase. The Tangkula 4-Tier Stepped Bookshelf is built with six cube openings arranged in a descending ladder — each tier shorter than the last — which is the same geometry as a stair stringer. The anti-tip hardware holds it to the wall, which matters more here than in open-room use since the unit sits under a load-bearing structure. At 17.72 by 28.5 inches at the base tapering up, it's sized for exactly this kind of nook rather than a generic living room corner.
 
 Buy this one first and measure your actual slope against its tier heights before buying anything else — it determines how much vertical space is left for cubes and bins on top.
 
@@ -18,7 +18,7 @@ Buy this one first and measure your actual slope against its tier heights before
 
 Once there's a frame, the tall end of the triangle (roughly waist-height and above) is the spot for soft-sided cubes rather than rigid bins, because fabric cubes compress to fit odd widths and have cutout handles for one-hand grabs — useful in a nook where you can't always stand up straight.
 
-The Amazon Basics Collapsible Fabric Storage Cubes have a reinforced bottom panel, and the 10.5 x 10.5 x 11 inch size is the standard cube module most stepped shelving (including the Tangkula unit above) is built around. At $17.72 for a set, this is the cheapest line item in the whole project and the one doing the most daily work — it's where mail, gloves, and leashes actually land.
+The Amazon Basics Collapsible Fabric Storage Cubes have a reinforced bottom panel, and the 10.5 x 10.5 x 11 inch size is the standard cube module most stepped shelving (including the Tangkula unit above) is built around. This set is the piece doing the most daily work — it's where mail, gloves, and leashes actually land.
 
 For a nook under 3 feet wide, two or three cubes side by side on the tallest shelf tier covers shoe storage for a family of four without anything spilling onto the floor.
 
@@ -26,23 +26,23 @@ For a nook under 3 feet wide, two or three cubes side by side on the tallest she
 
 The shallow end of the triangle — under 18 inches of clearance — is where most people give up and leave it empty, but it's actually the easiest part to use well because nothing in it needs to be visible from standing height. This is where small, flat, see-through drawers beat cubes or baskets.
 
-The Vtopmart 4 Pack Small Clear Stackable Storage Drawers are built narrow enough (roughly 10.2 inches wide, under 6 inches tall per drawer) to slide into the exact low-clearance strip a cube shelf can't reach, and the stacking tabs let you run two or three high without a frame. At $25.99 for four, they suit things like batteries, chargers, pet meds, and other small items that get lost in a deep bin — items that make sense in a crawl space exactly because you're not digging for them daily.
+The Vtopmart 4 Pack Small Clear Stackable Storage Drawers are built narrow enough (roughly 10.2 inches wide, under 6 inches tall per drawer) to slide into the exact low-clearance strip a cube shelf can't reach, and the stacking tabs let you run two or three high without a frame. The set of four suits things like batteries, chargers, pet meds, and other small items that get lost in a deep bin — items that make sense in a crawl space exactly because you're not digging for them daily.
 
-Combined with the fabric cubes above, this is the $42-ish core of the project: $17.72 in cubes plus $25.99 in drawers covers the full vertical range of the triangle for $43.71 before any shelf frame or furniture.
+Combined with the fabric cubes above, this is the core of the project: cubes plus drawers cover the full vertical range of the triangle before any shelf frame or furniture.
 
 ## Add a Bench So the Nook Doubles as a Mudroom Seat
 
 If the opening of the under-stairs space faces an entryway rather than a hallway, the cube-and-bin setup above can sit behind a bench instead of a bare frame, which is the difference between "storage closet" and "mudroom." This only works if the opening is wide enough for a bench footprint — typically 30+ inches — so measure before adding this step.
 
-The VASAGLE Shoe Storage Bench with Cushion is a 3-tier design with a padded top, doors, and adjustable shelves, at $89.99. The enclosed cabinet sections hide clutter better than open shelving, which matters if the nook is visible from a front door or living area. The padded seat also solves a problem pure cube shelving doesn't: somewhere to sit while putting on shoes, which is the detail that actually makes a space read as a mudroom rather than a closet with the door removed.
+The VASAGLE Shoe Storage Bench with Cushion is a 3-tier design with a padded top, doors, and adjustable shelves. The enclosed cabinet sections hide clutter better than open shelving, which matters if the nook is visible from a front door or living area. The padded seat also solves a problem pure cube shelving doesn't: somewhere to sit while putting on shoes, which is the detail that actually makes a space read as a mudroom rather than a closet with the door removed.
 
-This is the one upgrade in the list that pushes the project past the $42 core budget, but it's also the step that changes the room's function rather than just its storage capacity.
+This is the one upgrade in the list that goes well beyond the core fix, but it's also the step that changes the room's function rather than just its storage capacity.
 
 ## Finish With a Key and Mail Station by the Opening
 
 The last 20 square inches of this project aren't inside the triangle at all — they're on the wall next to it. A mudroom nook without somewhere to hang keys just relocates the kitchen-counter pile to a different counter.
 
-The FifthQuarter Key Holder Wall Mount combines six hooks with a small shelf and mail slot in one mounted unit, at $19.99. The mail slot stops loose paper from piling on top of the cubes below it, which otherwise becomes the new catch-all the whole project was meant to eliminate.
+The FifthQuarter Key Holder Wall Mount combines six hooks with a small shelf and mail slot in one mounted unit. The mail slot stops loose paper from piling on top of the cubes below it, which otherwise becomes the new catch-all the whole project was meant to eliminate.
 
 Mounted at the opening of the nook rather than inside it, this is the one piece that makes the space self-sustaining: keys and mail get caught before they ever reach the bins.
 
@@ -50,15 +50,15 @@ Mounted at the opening of the nook rather than inside it, this is the one piece 
 
 The same cube frame works as a pet station with one substitution: swap the fabric cubes for rigid bins meant for food and gear rather than soft goods, since kibble and leashes need a firmer container than folded clothing does.
 
-The Closet Organizers and Storage 6-Pack is priced at $13.99, and the set suits exactly this kind of mixed small-item sorting — food scoops, treat bags, leashes, and grooming tools each getting their own bin instead of one shared tub. Bin rigidity under heavier loads is the thing to watch, so it's a better fit for lightweight pet supplies than for anything you'd stack books or shoes into.
+The Closet Organizers and Storage 6-Pack suits exactly this kind of mixed small-item sorting — food scoops, treat bags, leashes, and grooming tools each getting their own bin instead of one shared tub. Bin rigidity under heavier loads is the thing to watch, so it's a better fit for lightweight pet supplies than for anything you'd stack books or shoes into.
 
 For the pet version, skip the bench section above — a floor mat and a water bowl nook at the base of the stepped shelf does more work than a cushioned seat.
 
 ## FAQ
 
-**How much does it cost to organize an under-stairs nook with cubes and bins?**
+**What do you need to organize an under-stairs nook with cubes and bins?**
 
-The core fix — Amazon Basics fabric cubes ($17.72) plus Vtopmart clear stackable drawers ($25.99) — totals $43.71. Adding a stepped shelf frame ($119.99) or a mudroom bench ($89.99) pushes the total higher depending on how finished you want the space to look.
+The core fix is Amazon Basics fabric cubes plus Vtopmart clear stackable drawers. Add a stepped shelf frame or a mudroom bench depending on how finished you want the space to look.
 
 **What size storage cubes fit under a staircase?**
 
@@ -74,6 +74,6 @@ Flat-topped cube shelving won't follow a sloped ceiling, which is why a stepped 
 
 **What's the difference between a mudroom bench and just adding shelving under the stairs?**
 
-Shelving and cubes solve storage capacity; a bench with a cushioned top (like the VASAGLE 3-tier design at $89.99) adds a seat for putting on shoes, which is what shifts the space from 'closet' to 'mudroom' functionally, not just visually.
+Shelving and cubes solve storage capacity; a bench with a cushioned top (like the VASAGLE 3-tier design) adds a seat for putting on shoes, which is what shifts the space from 'closet' to 'mudroom' functionally, not just visually.
 
-The under-stairs triangle isn't a hard space to fix — it's a tapering shelf problem that most people never measure before giving up on it. Split by height (tall end for cubes, shallow end for flat drawers, opening for hooks and mail) and the $42 core version covers shoes, bags, and small gear without touching a drill. Add a stepped shelf frame or a cushioned bench only if the space is visible from an entryway and needs to double as seating. If you're tracking small-space organizers by listed specs and price rather than marketing copy, that's what this site logs daily — sign up for the email list and the next price breakdown lands before the nook project does.
+The under-stairs triangle isn't a hard space to fix — it's a tapering shelf problem that most people never measure before giving up on it. Split by height (tall end for cubes, shallow end for flat drawers, opening for hooks and mail) and the core version covers shoes, bags, and small gear without touching a drill. Add a stepped shelf frame or a cushioned bench only if the space is visible from an entryway and needs to double as seating. If you're tracking small-space organizers by listed specs rather than marketing copy, that's what this site logs daily — sign up for the email list and the next breakdown lands before the nook project does.

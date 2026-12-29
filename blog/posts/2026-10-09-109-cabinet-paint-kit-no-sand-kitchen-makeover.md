@@ -1,14 +1,14 @@
-# The $109 Cabinet Paint Kit That Replaces a Full Reno
+# The No-Sand Cabinet Paint Kit That Replaces a Full Reno
 
-> No-sand cabinet paint kits run about $109 and promise a weekend kitchen makeover. Here's what the specs and real costs show.
+> No-sand cabinet paint kits promise a weekend kitchen makeover. Here's what the specs and real costs show.
 
-HomeAdvisor and Houzz both put the average cost of replacing kitchen cabinets somewhere between $5,000 and $20,000 once labor is included. A no-sand refinishing kit runs about $109. That 50-to-1 spread is the entire reason 'just paint them' keeps resurfacing on home blogs every time a new cycle of renters and first-time buyers looks at their builder-grade oak boxes and does the math. Apartment Therapy's current push on dramatic cabinet before-and-afters isn't a fluke — it's what happens when a five-figure problem has a three-figure workaround that's been quietly improving its formula for over a decade.
+HomeAdvisor and Houzz both put the average cost of replacing kitchen cabinets somewhere between $5,000 and $20,000 once labor is included. A no-sand refinishing kit costs a small fraction of that. That spread is the entire reason 'just paint them' keeps resurfacing on home blogs every time a new cycle of renters and first-time buyers looks at their builder-grade oak boxes and does the math. Apartment Therapy's current push on dramatic cabinet before-and-afters isn't a fluke — it's what happens when a five-figure problem has a much smaller workaround that's been quietly improving its formula for over a decade.
 
-This page isn't a diary of someone's weekend project. It's a breakdown of what's actually in these kits, what the spec sheets say about durability and prep time, where the no-sand promise holds up and where it doesn't, and which $10–$50 add-ons reliably show up in the same shopping carts once the doors come off the hinges.
+This page isn't a diary of someone's weekend project. It's a breakdown of what's actually in these kits, what the spec sheets say about durability and prep time, where the no-sand promise holds up and where it doesn't, and which add-ons reliably show up in the same shopping carts once the doors come off the hinges.
 
 ## Why Dated Cabinets Became 2026's Most-Searched Budget Reno
 
-Search interest in 'paint kitchen cabinets without sanding' has stayed elevated through 2026 for a specific reason: the two biggest line items in a kitchen remodel are cabinetry and labor, and a refinishing kit removes both. A full reface typically runs $4,000–$9,000; full replacement climbs past $12,000 once you add installation. A no-sand paint kit sits at $100–$130 for a standard 30–40 square foot cabinet run.
+Search interest in 'paint kitchen cabinets without sanding' has stayed elevated through 2026 for a specific reason: the two biggest line items in a kitchen remodel are cabinetry and labor, and a refinishing kit removes both. A full reface typically runs $4,000–$9,000; full replacement climbs past $12,000 once you add installation. A standard no-sand paint kit covers a 30–40 square foot cabinet run.
 
 The 'dated' complaint is almost always one of three things: orange-toned oak from the 1990s–2000s builder-grade boom, scuffed and yellowing white melamine, or laminate doors with a visibly worn sheen at the handles. None of those are structural problems — the boxes and hinges underneath are usually fine. That's the gap these kits are built to close: a cosmetic fix for a cosmetic problem, at roughly 1–2% of the cost of a structural one. It's also why renters searching 'kitchen makeover on a budget' and owners planning a resale refresh land on the same product category.
 
@@ -46,9 +46,9 @@ Once the cabinet exteriors are repainted, mismatched bags and boxes inside the p
 
 For most laminate, melamine, thermofoil, and previously painted surfaces, no — the bonding deglosser step chemically etches the surface so the primer grips without mechanical sanding. Raw or heavily grained wood still benefits from a light pass with a sanding sponge for even coverage, but that's a few minutes, not a full strip-and-sand job.
 
-**How much does a cabinet paint kit actually cost compared to full replacement?**
+**How does a cabinet paint kit compare to full replacement?**
 
-A standard kit covering 20–40 doors runs $100–$130, versus $5,000–$20,000+ for cabinet replacement with installation per HomeAdvisor's cost data. For a typical kitchen, that's roughly 1–2% of the replacement cost.
+A standard kit covers 20–40 doors and refinishes the cabinets you already have, while cabinet replacement with installation runs $5,000–$20,000+ per HomeAdvisor's cost data.
 
 **How long before I can use the cabinets normally after painting?**
 
@@ -66,4 +66,4 @@ It's not strictly required, but removing doors and drawer fronts to paint them f
 
 Both Giani and Rust-Oleum Cabinet Transformations sell multiple base colors and finish options (including white, gray, and espresso tones), so this is a full color change, not just a glaze-over of the existing shade.
 
-The math behind this category hasn't changed in years: a $109 kit closes most of the gap between 'dated kitchen' and 'renovated kitchen' at roughly 1–2% of what a cabinet replacement costs. What has changed is how much of the rest of the project gets bundled into the same weekend — new hardware instead of scratched pulls, a turntable fix for the corner cabinet nobody could reach, an organizer for the under-sink cabinet the paint never touches, and matching containers for a pantry that's now visible behind glass doors. None of that requires a contractor or a permit. It requires an afternoon of deglosser, a few coats, and a short list of $25–$50 add-ons. If you want the next budget-reno breakdown before it hits the best-seller charts, that's what the email list is for — one list, the prices and the products that are actually worth the cart.
+The math behind this category hasn't changed in years: a paint kit closes most of the gap between 'dated kitchen' and 'renovated kitchen' at a small fraction of what a cabinet replacement costs. What has changed is how much of the rest of the project gets bundled into the same weekend — new hardware instead of scratched pulls, a turntable fix for the corner cabinet nobody could reach, an organizer for the under-sink cabinet the paint never touches, and matching containers for a pantry that's now visible behind glass doors. None of that requires a contractor or a permit. It requires an afternoon of deglosser, a few coats, and a short list of add-ons. If you want the next budget-reno breakdown before it hits the best-seller charts, that's what the email list is for — one list, the products that are actually worth the cart.

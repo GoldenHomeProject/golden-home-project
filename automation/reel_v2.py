@@ -121,6 +121,10 @@ def candidates(fmt: str) -> list[dict]:
         return [dict(p, category="Gift") for p in g["picks"]]
     items = pp.chart_now()
     if fmt == "deals":
+        from brand import SHOW_PRICES
+        if not SHOW_PRICES:          # a price-drop claim: Associates Program Policies 2(a)
+            print("  [v2] deals format is off while brand.SHOW_PRICES is False")
+            return []
         drops = pp.price_drops_map()
         items = [dict(i, pct=round(drops[i["asin"]]["pct"])) for i in items
                  if i["asin"] in drops and drops[i["asin"]]["pct"] >= DEAL_MIN_PCT
@@ -296,6 +300,8 @@ def _promise(fmt: str, items: list) -> str:
     prices = [float(re.sub(r"[^\d.]", "", str(i.get("price") or "0")) or 0) for i in items]
     band = price_band(f"${max(prices):.2f}") if prices else ""
     amt = (re.search(r"\$\d+", band) or [""])[0] if band else ""
+    if not amt:                      # prices off (brand.SHOW_PRICES): "3 fixes under {band}" -> "3 fixes"
+        return re.sub(r",? under \{band\}", "", spec["promise"]).format(n=len(items))
     return spec["promise"].format(n=len(items), band=amt).replace("under  ", "").strip()
 
 
@@ -355,6 +361,10 @@ def publish_links(s: dict, reel: str) -> str:
     head = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url, head)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + html.escape(title), head)
     head = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, head)
+    # The template is the bathroom hub; without this every shop page carried its description and JSON-LD.
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", head, flags=re.S)
+    head = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*',
+                  r"\g<1>Every product in our video, in order, with links to each Amazon listing.", head)
     head = head.replace("<head>", '<head>\n  <meta name="robots" content="noindex">', 1)
     sub = f"reel_{slug}_{datetime.now():%Y%m%d}"
     cards = []

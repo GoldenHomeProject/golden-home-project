@@ -1,10 +1,10 @@
-# Declutter a Holiday Baking Counter for Under $35
+# Declutter a Holiday Baking Counter Before You Start
 
-> Kitchen tool and storage picks under $35 each that clear counter clutter before holiday baking. Based on listed specs and prices, not guesswork.
+> Kitchen tool and storage picks that clear counter clutter before holiday baking. Based on listed specs, not guesswork.
 
 Amazon's kitchen storage and organization chart doesn't hold still in December. Every year between Thanksgiving and New Year's, utensil crocks, pantry bins, and under-sink racks climb the best-seller list together, and it's not a coincidence — it tracks almost exactly with search spikes for royal icing, gingerbread, and cookie decorating. The counter gets asked to do more work than it was built for: mixing bowls, cooling racks, sprinkle tubs, three kinds of spatula, and whatever gadget got pulled out last week and never put back.
 
-This page isn't a story about one kitchen. It's a comparison of what's actually selling in this category right now, with listed specs and prices. Four products below are currently verified live and commissionable on Amazon, each addressing a different piece of the counter-clutter problem — utensils, dry goods, cabinet overflow, and bin storage — for a combined cost close to the $35 target, depending on which combination you build.
+This page isn't a story about one kitchen. It's a comparison of what's actually selling in this category right now, with listed specs. Four products below are currently verified live and commissionable on Amazon, each addressing a different piece of the counter-clutter problem — utensils, dry goods, cabinet overflow, and bin storage.
 
 ## The Real Source of Counter Clutter: Loose Utensils
 
@@ -34,28 +34,28 @@ Before ordering an under-sink organizer, check how it will fit with your cabinet
 
 Not every under-sink cabinet has room for a two-drawer pull-out system — older homes and apartment kitchens often have shallower cabinets where a sliding basket works better than a boxed drawer. A 2-tier chrome sliding basket organizer takes up less depth and uses open-wire baskets instead of solid drawers, which matters if the cabinet already has limited clearance around a disposal unit or drain trap.
 
-The chrome wire construction means it's lighter to install than a boxed unit and easier to wipe down if anything spills, which matters directly under a sink. At $34.97, it lands closest to the $35 target in this roundup as a standalone purchase, and it's the better fit specifically for narrow cabinets rather than wide ones.
+The chrome wire construction means it's lighter to install than a boxed unit and easier to wipe down if anything spills, which matters directly under a sink. It's the better fit specifically for narrow cabinets rather than wide ones.
 
 This is the pick to choose over the PXRACK organizer above if a cabinet is under about 15 inches wide — measuring the cabinet opening first avoids an ill-fitting return.
 
-## Building the $35 Setup
+## Building the Setup
 
-No single product above hits exactly $35 and covers every clutter source — that's a signal the category is better solved as a small bundle than a single purchase. Two combinations stay close to the target price:
+No single product above covers every clutter source — that's a signal the category is better solved as a small bundle than a single purchase. Two combinations to consider:
 
-- **Utensil-first approach ($49.97):** Umite Chef 33-piece utensil set ($19.99) + Vtopmart 24-piece airtight containers ($29.98). This addresses the two sources of *visible counter clutter* directly — loose gadgets and loose dry goods — without touching cabinet storage.
-- **Single-item approach ($34.97):** Simple Houseware 2-Tier Sliding Basket Organizer alone, for anyone whose clutter is mostly bulky items that belong under the sink rather than loose utensils or ingredients.
+- **Utensil-first approach:** Umite Chef 33-piece utensil set + Vtopmart 24-piece airtight containers. This addresses the two sources of *visible counter clutter* directly — loose gadgets and loose dry goods — without touching cabinet storage.
+- **Single-item approach:** Simple Houseware 2-Tier Sliding Basket Organizer alone, for anyone whose clutter is mostly bulky items that belong under the sink rather than loose utensils or ingredients.
 
 Which combination makes sense depends on where the clutter actually originates. If the counter is covered in gadgets and ingredient bags, start with the utensil set and containers. If the counter is covered in things that belong in a cabinet but won't fit around the plumbing, the under-sink organizer solves that specific bottleneck instead.
 
 ## FAQ
 
-**What's the cheapest way to declutter a kitchen counter before holiday baking?**
+**Where should you start to declutter a kitchen counter before holiday baking?**
 
-Based on current pricing, the Umite Chef 33-piece utensil set at $19.99 is the lowest-cost single item in this roundup and addresses the most commonly cited clutter source — loose, mismatched gadgets.
+The Umite Chef 33-piece utensil set addresses the most commonly cited clutter source — loose, mismatched gadgets.
 
 **Is an under-sink organizer worth it if the counter is the main problem?**
 
-Only indirectly. Under-sink organizers (PXRACK at $46.99, Simple Houseware at $34.97) free up cabinet space so bulky items currently living on the counter have somewhere to go — they don't organize the counter itself.
+Only indirectly. Under-sink organizers (PXRACK, Simple Houseware) free up cabinet space so bulky items currently living on the counter have somewhere to go — they don't organize the counter itself.
 
 **Will a 24-piece container set actually fit a standard kitchen cabinet?**
 
@@ -65,4 +65,4 @@ Vtopmart's 24-piece set is designed with stackable, uniform shapes specifically 
 
 Measure the cabinet's interior width and the clearance around the drain trap or disposal unit. Cabinets under roughly 15 inches wide fit the Simple Houseware 2-tier sliding basket better; wider cabinets have room for the PXRACK two-drawer pull-out.
 
-Clearing a counter for holiday baking isn't a single purchase — it's matching the right product to the specific clutter source: loose utensils, loose dry goods, or cabinet overflow that never got a home. The four products compared here are all currently verified and commissionable. Whether the right move is a $19.99 utensil set, a $29.98 container set, or a $34.97 under-sink organizer depends on which part of the counter is actually full. For more comparisons like this one — tracked against what's actually moving on Amazon's charts week to week — subscribe to the newsletter below.
+Clearing a counter for holiday baking isn't a single purchase — it's matching the right product to the specific clutter source: loose utensils, loose dry goods, or cabinet overflow that never got a home. The four products compared here are all currently verified and commissionable. Whether the right move is a utensil set, a container set, or an under-sink organizer depends on which part of the counter is actually full. For more comparisons like this one — tracked against what's actually moving on Amazon's charts week to week — subscribe to the newsletter below.

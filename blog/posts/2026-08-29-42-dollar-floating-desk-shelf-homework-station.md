@@ -1,10 +1,10 @@
-# The $42 Floating Shelf Setup That Gets Homework Off the Table
+# The Floating Shelf Setup That Gets Homework Off the Table
 
-> A stick-on floating shelf plus a 4-tier desktop organizer clears the kitchen table for about $42. See the prices, features, and tradeoffs.
+> A stick-on floating shelf plus a 4-tier desktop organizer clears the kitchen table for homework. See the features and tradeoffs.
 
 The kitchen table becomes the default homework spot in most houses for one reason: it's the only flat surface not already covered in something else. That's not a design choice, it's a default, and it means backpacks, worksheets, colored pencils, and half-finished projects end up stacked next to dinner plates every weeknight. Renters and anyone in a shared kid's room have an added constraint on top of that — no drilling into the wall for a real desk, no budget for a built-in nook, and often no floor space for a standalone desk at all.
 
-This page isn't a story about redoing a room. It's a look at what's actually buyable right now for around $42: a stick-on floating shelf and a compartmented desktop organizer. Where a lamp or a storage bin genuinely solves a related problem — poor lighting, loose craft supplies — those get their own section with the same treatment: price and the tradeoff, not just the upside.
+This page isn't a story about redoing a room. It's a look at what's actually buyable right now: a stick-on floating shelf and a compartmented desktop organizer. Where a lamp or a storage bin genuinely solves a related problem — poor lighting, loose craft supplies — those get their own section with the same treatment: the tradeoff, not just the upside.
 
 ## The floating shelf that turns a blank corner into a desk
 
@@ -28,7 +28,7 @@ A floating shelf in a corner often means the desk lamp is doing more work than t
 
 The iZELL clamp lamp addresses the two variables that actually matter for a kid's desk: color temperature and brightness. It ships with 3 color modes and 10 brightness levels, so it can run warmer for reading or cooler and brighter for detail work like math worksheets, adjusted without buying a second lamp.
 
-The clamp mount is the other relevant detail for this setup: it attaches directly to the shelf edge instead of taking up surface space with a base, which matters when the desktop is only as deep as a single floating shelf. The flexible silicone neck lets it aim light at the work surface rather than the wall behind it. This is the one add-on in this roundup that isn't strictly necessary for the transformation, but it's the cheapest fix available for the specific complaint — bad task lighting — that a corner nook setup is most likely to introduce.
+The clamp mount is the other relevant detail for this setup: it attaches directly to the shelf edge instead of taking up surface space with a base, which matters when the desktop is only as deep as a single floating shelf. The flexible silicone neck lets it aim light at the work surface rather than the wall behind it. This is the one add-on in this roundup that isn't strictly necessary for the transformation, but it's a simple fix for the specific complaint — bad task lighting — that a corner nook setup is most likely to introduce.
 
 ## Where the craft supplies and extra school stuff go
 
@@ -44,13 +44,13 @@ Even with a tiered organizer on the shelf, small loose items — flashcards, a c
 
 The six-pack of multifunctional organizers in this pool is a fit for light school supplies — flashcards, small electronics, hair ties, spare pencils. Check bin depth and rigidity before using it for heavier items.
 
-At under $14 for six units, the cost of being wrong about fit is low, and they stack easily under the floating shelf or on a closet shelf nearby, keeping the true desktop clear for the WALI organizer and whatever's actively in use that day.
+With six units in the pack, there's room to be wrong about fit, and they stack easily under the floating shelf or on a closet shelf nearby, keeping the true desktop clear for the WALI organizer and whatever's actively in use that day.
 
 ## FAQ
 
-**How much does the full homework nook setup actually cost?**
+**What goes into the full homework nook setup?**
 
-The core combo — the stick-on floating shelf at $22.49 and the WALI 4-tier desktop organizer at $17.99 — comes to $40.48, close to the $42 target. Adding the iZELL lamp ($14.39) and a set of storage cubes ($17.72) brings a fully outfitted nook to roughly $72.59.
+The core combo is the stick-on floating shelf and the WALI 4-tier desktop organizer. Adding the iZELL lamp and a set of storage cubes makes a fully outfitted nook.
 
 **Do I need to drill into the wall to mount the floating shelf?**
 
@@ -70,6 +70,6 @@ A separate storage cube or bin set, placed on the floor or a closet shelf below 
 
 **Is the lamp necessary, or just a nice-to-have?**
 
-It's not required for the transformation, but a clamp-mount lamp with adjustable brightness addresses a problem this specific setup is likely to introduce — a corner shelf often sits outside the room's main overhead lighting. At $14.39, it's a cheap fix for that gap.
+It's not required for the transformation, but a clamp-mount lamp with adjustable brightness addresses a problem this specific setup is likely to introduce — a corner shelf often sits outside the room's main overhead lighting.
 
-None of these five products individually turns a kitchen table into a homework station. Together — a no-drill floating shelf, a desktop organizer, and the storage that catches what doesn't fit on either — they add up to a dedicated corner that costs about $42 for the core setup and is built for the daily grind of worksheets, pencils, and half-finished projects. The honest version of this transformation isn't instant or magic: it's an adhesive shelf rated for light loads, an organizer that needs one initial sort to work, and bins that only stay useful if the overflow actually gets put back in them. For a family working around rental restrictions or a shared kids' room, that's still a meaningfully different outcome than what the kitchen table offers. For more back-to-school setups broken down the same way — price and the tradeoff — sign up for the email list below.
+None of these five products individually turns a kitchen table into a homework station. Together — a no-drill floating shelf, a desktop organizer, and the storage that catches what doesn't fit on either — they add up to a dedicated corner that is built for the daily grind of worksheets, pencils, and half-finished projects. The honest version of this transformation isn't instant or magic: it's an adhesive shelf rated for light loads, an organizer that needs one initial sort to work, and bins that only stay useful if the overflow actually gets put back in them. For a family working around rental restrictions or a shared kids' room, that's still a meaningfully different outcome than what the kitchen table offers. For more back-to-school setups broken down the same way, tradeoffs included, sign up for the email list below.

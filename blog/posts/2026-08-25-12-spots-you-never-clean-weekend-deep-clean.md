@@ -1,10 +1,10 @@
-# 12 Spots You Never Clean — Fixed in a Weekend for $20
+# 12 Spots You Never Clean — Fixed in a Weekend
 
-> Grout, vents, baseboards, and 9 other spots dust and grime hide in. See the $6-$35 tools that help fix them, no scrubbing on your knees.
+> Grout, vents, baseboards, and 9 other spots dust and grime hide in. See the tools that help fix them, no scrubbing on your knees.
 
 I walked through my own place with a flashlight last week — not because I'm bored, but because a viral HGTV pin about "spots you don't clean enough" got stuck in my head and I wanted to check the claim. The flashlight found a gray fuzz ring around every air vent, grout lines that had gone from white to a color I can only describe as "regret," and a baseboard-to-floor gap that had clearly never met a vacuum attachment. None of it was visible standing up. All of it was visible at ankle height with side lighting.
 
-Quick disclosure before I go further: the product links below are affiliate links, which means I earn a small commission if you buy through them, at no extra cost to you. Here's the room-by-room breakdown of what's hiding, and the specific $7-to-$35 tools to get it out, without turning a Saturday into a full renovation.
+Quick disclosure before I go further: the product links below are affiliate links, which means I earn a small commission if you buy through them, at no extra cost to you. Here's the room-by-room breakdown of what's hiding, and the specific tools to get it out, without turning a Saturday into a full renovation.
 
 ## The Grout Lines and Tile Seams Nobody Scrubs
 
@@ -20,7 +20,7 @@ Dust doesn't fall evenly — it settles low, along baseboards, and gets pulled t
 
 A microfiber cloth is the tool for this job, and a basic 12-pack covers it. The split-fiber weave has more surface area than cotton, so it picks up fine dust dry instead of smearing it, and you can go damp for the second pass on baseboards that have actual grime, not just dust.
 
-The 12-pack matters more than it sounds like it should: dedicating separate cloths to vents versus baseboards versus glass keeps you from cross-contaminating a lint-free glass cloth with vent grime. I'd treat this as the cheapest, highest-repeat-use item on this whole list — it's the one you'll reach for in rooms that have nothing to do with the bathroom.
+The 12-pack matters more than it sounds like it should: dedicating separate cloths to vents versus baseboards versus glass keeps you from cross-contaminating a lint-free glass cloth with vent grime. I'd treat this as the highest-repeat-use item on this whole list — it's the one you'll reach for in rooms that have nothing to do with the bathroom.
 
 ## The Shower Glass Door Track Everyone Forgets
 
@@ -44,7 +44,7 @@ A standard flat mop covers open floor fine, but it can't get into the tight gap 
 
 A spin mop with a microfiber head handles this differently because the head itself is soft and flexible enough to press into corners and slide under low clearances that a rigid flat-mop frame can't reach. The spin-dry bucket lets you control exactly how damp the head is before it goes under furniture, which matters for anything with a wood frame you don't want soaked.
 
-At $34.96 it's the priciest single item here, but it's also doing double duty as your everyday floor mop, not just a detail tool, so I'd weigh it against buying a mop you already need anyway rather than against the $7-$15 detail tools on this list.
+The spin mop is doing double duty as your everyday floor mop, not just a detail tool, so I'd weigh it against buying a mop you already need anyway rather than against the detail tools on this list.
 
 ## Faucet Handles and Bathroom Fixtures
 
@@ -52,7 +52,7 @@ Faucet handles get touched with wet, soapy hands multiple times a day, which mea
 
 The fix is just keeping a dedicated, fast-drying cloth specifically for fixtures — faucet handles, soap dish, cabinet pulls — separate from the rest of the bathroom rotation. Fast-drying matters more than it sounds like it should, because a cloth that stays damp between uses picks up a mildew smell within a day or two, and then you're wiping fixtures with a cloth that smells worse than the film it's removing. This set is machine washable, so the rotation is genuinely low-maintenance.
 
-It's a small line item at $18.39 for a set, but it's the one most people skip entirely, which is exactly why fixtures end up with visible water spots and film buildup even in bathrooms that otherwise look clean.
+It's a small line item, but it's the one most people skip entirely, which is exactly why fixtures end up with visible water spots and film buildup even in bathrooms that otherwise look clean.
 
 ## FAQ
 
@@ -78,8 +78,8 @@ Yes — the stainless steel squeegee listed here is designed for flat glass with
 
 **Is a spin mop worth it just for baseboard edges?**
 
-Not on its own at $34.96 — it's worth it if you also need a regular floor mop, since the flexible microfiber head reaches edges and under furniture that a flat mop frame can't, doing double duty as your everyday mop.
+Not on its own — it's worth it if you also need a regular floor mop, since the flexible microfiber head reaches edges and under furniture that a flat mop frame can't, doing double duty as your everyday mop.
 
-None of these 12 spots require a special weekend or a cabinet full of new cleaning chemicals — they require the right shape of tool for a gap, seam, or track that a flat sponge and an all-purpose spray were never built to reach. Grout gets a textured sponge instead of a flat one, baseboards and vents get a dedicated microfiber pass, the shower track gets a squeegee mounted where you'll actually use it, and the toilet's under-rim ring gets a disposable head instead of a brush you have to store wet. Individually these are $7-to-$35 items; together they're the difference between a bathroom that looks clean from the doorway and one that's actually clean at ankle height with a flashlight on it.
+None of these 12 spots require a special weekend or a cabinet full of new cleaning chemicals — they require the right shape of tool for a gap, seam, or track that a flat sponge and an all-purpose spray were never built to reach. Grout gets a textured sponge instead of a flat one, baseboards and vents get a dedicated microfiber pass, the shower track gets a squeegee mounted where you'll actually use it, and the toilet's under-rim ring gets a disposable head instead of a brush you have to store wet. Individually these are small items; together they're the difference between a bathroom that looks clean from the doorway and one that's actually clean at ankle height with a flashlight on it.
 
-If you want more of these overlooked-spot breakdowns as I dig into them — the price comparisons, the tradeoffs — I send a short one out by email when I find something worth sharing. No spam, just the spots you're probably still missing.
+If you want more of these overlooked-spot breakdowns as I dig into them — the comparisons, the tradeoffs — I send a short one out by email when I find something worth sharing. No spam, just the spots you're probably still missing.

@@ -1,14 +1,14 @@
-# Seal Drafty Doors & Windows for $19 Before Winter Hits
+# Seal Drafty Doors & Windows With a Door Sweep and Sealant
 
-> A $19 door sweep + silicone sealant kit vs. the gaps actually losing heat (and letting bugs in). What the specs show before you buy.
+> A door sweep + silicone sealant kit vs. the gaps actually losing heat (and letting bugs in). What the specs show before you buy.
 
 A standard exterior door with a 3/8-inch gap underneath isn't a minor annoyance — the U.S. Department of Energy lists door and window air leaks among the top three sources of residential heat loss, right behind attic and duct leaks. If you can see daylight under your door or feel cold air near a window frame in October, that same gap is wide enough for ants, spiders, and the occasional mouse looking for warmth before the first freeze. For renters, the problem compounds: you can't caulk a gap shut permanently or drill a new threshold into a door you don't own without risking your deposit.
 
-This page isn't a story about me fixing my own door. It's a comparison of what a roughly $19 self-adhesive door sweep and silicone sealant kit actually includes, what the spec sheets say and what to watch for with kits like this (commonly sold under Frost King and M-D Building Products branding), and where one genuinely useful add-on product fits for glass doors that a foam strip alone won't fix.
+This page isn't a story about me fixing my own door. It's a comparison of what a self-adhesive door sweep and silicone sealant kit actually includes, what the spec sheets say and what to watch for with kits like this (commonly sold under Frost King and M-D Building Products branding), and where one genuinely useful add-on product fits for glass doors that a foam strip alone won't fix.
 
 ## Where the Heat (and the Bugs) Are Actually Getting In
 
-Before buying anything, it's worth knowing which gap you're actually sealing, because a $19 kit solves two different problems with two different parts. The **bottom of the door** is a horizontal gap, usually 1/4 to 1/2 inch on older doors as the frame settles — this is where a door sweep goes. The **sides and top of the door frame, plus window sashes**, are vertical or uneven gaps where foam tape or silicone sealant goes.
+Before buying anything, it's worth knowing which gap you're actually sealing, because a kit like this solves two different problems with two different parts. The **bottom of the door** is a horizontal gap, usually 1/4 to 1/2 inch on older doors as the frame settles — this is where a door sweep goes. The **sides and top of the door frame, plus window sashes**, are vertical or uneven gaps where foam tape or silicone sealant goes.
 
 A basic kit in this category typically bundles: a trim-to-fit adhesive-backed door sweep (usually sized for a 36-inch door, trimmable down to 32 inches with scissors or a utility knife), a roll of closed-cell foam weatherstrip tape (commonly 10 to 17 feet, 3/8 inch wide), and a squeeze tube or cartridge of silicone or acrylic latex sealant for frame gaps and window perimeters.
 
@@ -18,9 +18,9 @@ The tradeoff worth stating up front: foam tape and adhesive sweeps are a 1-2 win
 
 ## Under-Door Drafts: Why a Sweep Beats a Draft Snake Long-Term
 
-The fabric "draft snake" you lay against the bottom of a door is the cheapest fix at $5-$10, but it does nothing when the door opens — it has to be kicked aside and repositioned every time. An adhesive-backed door sweep is mounted to the door itself, so it seals every time the door closes without you touching it.
+The fabric "draft snake" you lay against the bottom of a door is the simplest fix, but it does nothing when the door opens — it has to be kicked aside and repositioned every time. An adhesive-backed door sweep is mounted to the door itself, so it seals every time the door closes without you touching it.
 
-Most self-adhesive sweeps in this price range use a vinyl or silicone flap bonded to an aluminum or rigid plastic strip, with the adhesive running the length of the back. They're sold pre-cut to 36 inches (standard exterior door width) and designed to be trimmed down with household scissors for 30, 32, or 34-inch doors — interior doors and some older exterior doors.
+Most self-adhesive sweeps of this kind use a vinyl or silicone flap bonded to an aluminum or rigid plastic strip, with the adhesive running the length of the back. They're sold pre-cut to 36 inches (standard exterior door width) and designed to be trimmed down with household scissors for 30, 32, or 34-inch doors — interior doors and some older exterior doors.
 
 A few specific points are worth knowing before installing a sweep like this: the surface has to be bone dry and wiped with rubbing alcohol first, or the adhesive fails within weeks; sweeps installed on textured or painted doors with peeling paint have a shorter hold time than smooth, sealed surfaces; and uneven thresholds (common in older homes where the floor has settled) sometimes need the flap trimmed at an angle rather than straight across to get full contact along the whole width.
 
@@ -30,7 +30,7 @@ For pest exclusion specifically, the flap material matters — a stiff vinyl fla
 
 Foam tape handles flat, even gaps along a window sash or door jamb, but it can't fill an irregular crack where a frame has pulled away from drywall or where caulk has cracked and peeled after a few seasons. That's the job of the silicone or acrylic latex sealant included in most kits.
 
-Squeeze-tube sealants (as opposed to caulking-gun cartridges) are the version usually bundled into a $19 all-in-one kit, because they don't require buying a separate caulking gun. The tradeoff: squeeze tubes dispense less precisely and are harder to control for a clean bead on long runs. For a whole window perimeter, a full cartridge and gun give a neater result, leaving the squeeze tube for small gaps and touch-ups.
+Squeeze-tube sealants (as opposed to caulking-gun cartridges) are the version usually bundled into an all-in-one kit, because they don't require buying a separate caulking gun. The tradeoff: squeeze tubes dispense less precisely and are harder to control for a clean bead on long runs. For a whole window perimeter, a full cartridge and gun give a neater result, leaving the squeeze tube for small gaps and touch-ups.
 
 A few falsifiable points worth checking on the label before buying: paintable sealants let you color-match trim after curing, while 100% silicone sealants generally can't be painted but hold up better to temperature swings and don't shrink or crack as fast. Working temperature range matters too — most general-purpose window and door sealants are rated for application between roughly 40°F and 100°F, so sealing an exterior window frame in a hard freeze can mean waiting for a milder day or working from the inside.
 
@@ -42,7 +42,7 @@ A foam sweep and a bead of silicone fix the gap around a door, but they don't fi
 
 The RYB HOME Blackout French Door Curtain is relevant here specifically because it's designed for this door type: a 26-inch by 69-inch panel made for mounting without drilling, using an adhesive/no-drill hanging system that matters for the same renters who can't modify a door frame permanently.
 
-This panel mounts on French door glass and trim with no-drill hardware, and it has a blackout lining, primarily marketed for light-blocking. At $12.85, it's cheaper than the sealant kit itself, and it's the one product on this page addressing the glass rather than the frame.
+This panel mounts on French door glass and trim with no-drill hardware, and it has a blackout lining, primarily marketed for light-blocking. It's the one product on this page addressing the glass rather than the frame.
 
 ## Pest Exclusion: Sealing the Same Gap Twice
 
@@ -50,11 +50,11 @@ Everything in a door and window sealing kit does double duty for pest control, b
 
 For a door sweep or sealant kit to function as pest exclusion rather than just draft-proofing, two things matter beyond sealing the obvious gap: covering the keyhole and mail-slot area (often skipped because it's not a draft source but is an entry point), and checking the corners where the door sweep meets the frame — a flat sweep across the bottom still leaves the corners open unless it's cut and fitted tightly to the jamb.
 
-If pests (rather than just drafts) are the problem, do a follow-up check after the first hard rain, when sealant shrinkage or sweep misalignment becomes obvious. None of this requires buying anything beyond the base $19 kit — it's a matter of where you apply it, not an upsell. The honest caveat: a door sweep and sealant kit addresses entry points at doors and windows specifically. It does nothing for gaps at the foundation, around utility lines, or in the attic, which a full pest-exclusion job still needs to cover separately.
+If pests (rather than just drafts) are the problem, do a follow-up check after the first hard rain, when sealant shrinkage or sweep misalignment becomes obvious. None of this requires buying anything beyond the base kit — it's a matter of where you apply it, not an upsell. The honest caveat: a door sweep and sealant kit addresses entry points at doors and windows specifically. It does nothing for gaps at the foundation, around utility lines, or in the attic, which a full pest-exclusion job still needs to cover separately.
 
 ## FAQ
 
-**Will a $19 door sweep and sealant kit actually lower my heating bill?**
+**Will a door sweep and sealant kit actually lower my heating bill?**
 
 It addresses one of the Department of Energy's top three residential air-leak sources (door and window gaps), but the dollar impact depends on how large the gap was and your local heating cost per degree-day. It's a low-cost fix relative to weatherstripping a whole house professionally, which typically runs $150-$300+ for a single-story home.
 
@@ -64,7 +64,7 @@ Clean the surface with rubbing alcohol and let it dry completely before applicat
 
 **Does silicone sealant work in freezing temperatures?**
 
-Most general-purpose sealants in this price range are rated for application between roughly 40°F and 100°F. Applying below that range risks poor adhesion, so exterior work is best done on a milder day or from the interior side of the frame.
+Most general-purpose sealants of this kind are rated for application between roughly 40°F and 100°F. Applying below that range risks poor adhesion, so exterior work is best done on a milder day or from the interior side of the frame.
 
 **Is a door sweep enough to keep bugs out, or do I need something else?**
 
@@ -78,6 +78,6 @@ Yes — self-adhesive sweeps and squeeze-tube sealants don't require drilling. S
 
 Foam tape fills flat, even gaps along window sashes and door jambs (sides and top). A door sweep is a separate mounted strip specifically for the horizontal gap at the bottom of the door, where foam tape alone won't withstand foot traffic.
 
-The transformation here isn't dramatic — it's a $19 kit closing a 1/4 to 1/2-inch gap that was quietly doing two jobs at once: losing heat and letting in anything small enough to squeeze through. The door sweep handles the bottom gap, the sealant handles the frame and window perimeter, and for French or sliding glass doors specifically, a blackout curtain panel like the RYB HOME covers what the kit physically can't touch — heat loss through the glass itself. None of these fixes require a drill, a landlord's permission, or more than an afternoon.
+The transformation here isn't dramatic — it's a kit closing a 1/4 to 1/2-inch gap that was quietly doing two jobs at once: losing heat and letting in anything small enough to squeeze through. The door sweep handles the bottom gap, the sealant handles the frame and window perimeter, and for French or sliding glass doors specifically, a blackout curtain panel like the RYB HOME covers what the kit physically can't touch — heat loss through the glass itself. None of these fixes require a drill, a landlord's permission, or more than an afternoon.
 
-The honest limitation stands: this addresses doors and windows, not foundations or utility-line gaps, so if pests persist after sealing these spots, the next place to look is lower on the house. If you want the specific products and current prices tracked as they shift — including when kits like this go on sale ahead of the first freeze — that's what the email list is for.
+The honest limitation stands: this addresses doors and windows, not foundations or utility-line gaps, so if pests persist after sealing these spots, the next place to look is lower on the house. If you want these products tracked ahead of the first freeze, that's what the email list is for.

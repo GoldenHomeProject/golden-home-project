@@ -16,8 +16,8 @@ products and writing it up — and a human posts it. If Reddit ever approves API
 this same draft becomes the payload and only a posting step needs adding.
 
 Rules every draft obeys:
-  * Value lives IN the post: the picks and their prices. Never ratings or review
-    counts (Amazon Associates Program Policies 2(t)).
+  * Value lives IN the post: the picks. Never ratings or review counts, and
+    prices only while brand.SHOW_PRICES is on (Amazon Associates Program Policies 2(a), 2(t)).
     Someone who never clicks still got something.
   * NO raw affiliate links in the body. One link to our hub page at the end, with an
     explicit disclosure line.
@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 from category_identity import in_category, off_niche_hit, dead_season_hit  # noqa: E402
 from content_quality_gate import fabrication_match  # noqa: E402
+from brand import SHOW_PRICES  # noqa: E402
 from trending_daily import EVERGREEN  # noqa: E402
 
 SITE = "https://goldenhomeproject.com"
@@ -126,7 +127,7 @@ def _pick_set(today: date, skip_hubs: set):
 def build(cat: str, slug: str, query: str, picks: list) -> dict:
     prices = [float(str(p.get("price", "")).replace("$", "") or 0) for p in picks
               if str(p.get("price", "")).startswith("$")]
-    ceiling = f"${int(max(prices)) + 1}" if prices else ""
+    ceiling = f"${int(max(prices)) + 1}" if prices and SHOW_PRICES else ""
     title = (f"{query.capitalize()}: the {len(picks)} Amazon best-sellers "
              f"on the chart right now{' (all under ' + ceiling + ')' if ceiling else ''}")
 
@@ -138,7 +139,7 @@ def build(cat: str, slug: str, query: str, picks: list) -> dict:
     for i, p in enumerate(picks, 1):
         bits = [f"**{_clean(str(p.get('name') or p.get('title')))}**"]
         facts = []
-        if p.get("price"):
+        if p.get("price") and SHOW_PRICES:
             facts.append(f"~{p['price']}")
         lines.append(f"{i}. {bits[0]}" + (f" — {', '.join(facts)}" if facts else ""))
     lines += [

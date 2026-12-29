@@ -161,17 +161,40 @@ def uses_reviews(text: str) -> str:
     return m.group(0) if m else ""
 
 
+# Associates Program Policies 2(a): product prices only through Amazon's own links or its API. Any money amount, percent
+# off, or price-movement claim counts here; a writer cannot be trusted to tell a product price from a contractor's quote.
+PRICE = re.compile(r"\$\s?\d|\b\d[\d,.]*[ -]?(?:dollars?|bucks|cents?)\b|"
+                   r"\b(?:five|ten|fifteen|twenty|thirty|forty|fifty|sixty|hundred)[- ]dollars?\b|"
+                   r"\b\d+\s?% (?:off|below|cheaper|less than its)|"
+                   r"\bprice (?:drops?|cuts?|history|tracking)\b|\bpriced (?:at|under|below)\b|\bon sale\b", re.I)
+
+
+def uses_price(text: str) -> str:
+    """The offending phrase if `text` states a price while brand.SHOW_PRICES is off, else ""."""
+    try:
+        from brand import SHOW_PRICES
+    except ImportError:           # brand needs PIL, which not every venv has
+        SHOW_PRICES = False
+    m = None if SHOW_PRICES else PRICE.search(text or "")
+    return m.group(0) if m else ""
+
+
 def drop_review_sentences(text: str) -> str:
     """Site copy (blog posts, page descriptions): drop each sentence that uses ratings or reviews, keep the
     paragraphs, list items and prices. strip_ratings() below is the social version, which also scrubs prices."""
-    if not uses_reviews(text):
+    return drop_sentences(text, uses_reviews)
+
+
+def drop_sentences(text: str, bad) -> str:
+    """Drop each sentence for which bad(sentence) is truthy; keep paragraphs and list items."""
+    if not bad(text):
         return text
     lines = []
     for line in (text or "").split("\n"):
-        if not uses_reviews(line):
+        if not bad(line):
             lines.append(line)
             continue
-        keep = [p for p in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'*$])", line) if not uses_reviews(p)]
+        keep = [p for p in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'*$])", line) if not bad(p)]
         if keep:
             lines.append(" ".join(keep))
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()

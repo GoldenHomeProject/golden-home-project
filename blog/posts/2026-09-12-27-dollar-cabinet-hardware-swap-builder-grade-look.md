@@ -1,10 +1,10 @@
-# The $27 Cabinet Swap That Kills the Builder-Grade Look
+# The Cabinet Pull Swap That Kills the Builder-Grade Look
 
-> 30 matte black pulls for $26.99. Here's the actual cost breakdown behind the mixed-metal cabinet trend HGTV is pinning right now.
+> How to copy the mixed-metal cabinet trend HGTV is pinning right now with a 30-pack of matte black pulls.
 
-The catch with a $27 hardware swap is often how many doors and drawers a kitchen actually has. Count them before you order so you know whether you need a second pack.
+The catch with a hardware swap is often how many doors and drawers a kitchen actually has. Count them before you order so you know whether you need a second pack.
 
-This page isn't a story about redoing a kitchen. It's a breakdown of what the current mixed-metal cabinet trend costs to copy, what the listed specs say about fit, and where a $27 hardware pack actually lands next to a $3,000 cabinet refacing quote. If you've got a drill, a tape measure, and dated brass or contractor-grade knobs, here's the actual math.
+This page isn't a story about redoing a kitchen. It's a breakdown of what it takes to copy the current mixed-metal cabinet trend, what the listed specs say about fit, and how a hardware pack compares with a $3,000 cabinet refacing quote. If you've got a drill, a tape measure, and dated brass or contractor-grade knobs, here's the breakdown.
 
 ## What "Builder-Grade" Actually Means on Your Cabinets
 
@@ -20,11 +20,11 @@ Mixing matte black with brushed brass, warm gold, or nickel on the same wall of 
 
 The practical version of this on a budget doesn't require buying two hardware lines. It means putting a uniform matte black pull on the majority of doors and drawers, then letting whatever brass or gold is already in the room — a light fixture, a faucet, cabinet legs — do the warm-metal half of the mix. That's a one-purchase upgrade instead of two.
 
-## The Actual Cost Comparison: $27 vs. Refacing
+## Matte Black Pulls vs. Cabinet Refacing
 
 Cabinet refacing — keeping the boxes and replacing doors, drawer fronts, and hardware — runs an average of $150 to $300 per linear foot according to most licensed contractor estimates, which puts a mid-size kitchen refacing job at $3,000 to $8,000 before you've picked a single knob. A full cabinet reface with new hardware is one of the more common ways homeowners chase the "custom kitchen" look, and it's also one of the most expensive line items in a kitchen remodel that isn't touching layout or appliances.
 
-A 30-pack of matte black pulls at $26.99 covers a full kitchen's worth of doors and drawers for most 10x10 to 12x12 layouts. Run the math on a 25-pull kitchen: at $26.99 for 30 pulls, that's about $22.50 in hardware for the pulls actually used, plus whatever time it takes to remove 25 old pulls and attach 25 new ones. Compare that to the low end of a refacing quote — $3,000 — and the hardware swap is capturing a visible fraction of that transformation for under 1% of the cost. It won't replace a dated door style or a bad layout, but for a kitchen with sound cabinet boxes and just tired hardware, it's the same lever a stager pulls before listing a house.
+A 30-pack of matte black pulls covers a full kitchen's worth of doors and drawers for most 10x10 to 12x12 layouts. On a 25-pull kitchen, that leaves five spares, and the job is whatever time it takes to remove 25 old pulls and attach 25 new ones. Next to even the low end of a refacing quote — $3,000 — the hardware swap is a small spend that captures a visible fraction of that transformation. It won't replace a dated door style or a bad layout, but for a kitchen with sound cabinet boxes and just tired hardware, it's the same lever a stager pulls before listing a house.
 
 ## What to Check on This Pull Before You Order
 
@@ -34,7 +34,7 @@ Finish wear at high-contact points is standard for any painted or coated matte f
 
 ## How to Run This in a Single Weekend
 
-The sequence that avoids a return trip: measure your existing hole spacing on three or four cabinets first, since builder-grade kitchens sometimes mix spacing between doors and drawers. Count total doors and drawers next, and round up — a 30-pack covering a 25-pull kitchen leaves a few spares for the inevitable stripped screw or dropped part. Order one pack rather than guessing at two; at under $30, reordering a second pack costs less than the shipping delay of returning an oversized one.
+The sequence that avoids a return trip: measure your existing hole spacing on three or four cabinets first, since builder-grade kitchens sometimes mix spacing between doors and drawers. Count total doors and drawers next, and round up — a 30-pack covering a 25-pull kitchen leaves a few spares for the inevitable stripped screw or dropped part. Order one pack rather than guessing at two; reordering a second pack is easier than returning an oversized order.
 
 Install order matters less than consistency: pick one drawer to start, confirm the new pull sits flush and the screws included are the right length for your door thickness (most cabinet doors run 3/4 inch), then repeat. A cordless screwdriver turns this into a sub-two-hour job across a full kitchen; a manual screwdriver roughly doubles that.
 
@@ -54,10 +54,10 @@ Install a uniform matte black finish across the majority of doors and drawers, t
 
 **How does this compare in cost to a full cabinet refacing?**
 
-Professional cabinet refacing runs $150 to $300 per linear foot, putting a mid-size kitchen at $3,000 to $8,000. A 30-pack of hardware at $26.99 delivers a visible fraction of that visual change for under 1% of the refacing cost, though it won't change door style or layout.
+Professional cabinet refacing runs $150 to $300 per linear foot, putting a mid-size kitchen at $3,000 to $8,000. A 30-pack of hardware delivers a visible fraction of that visual change for far less than refacing, though it won't change door style or layout.
 
 **What should you watch for with hardware packs like this?**
 
 Finish wear at high-contact points after extended use, and hole-spacing mismatches. Measure your existing cabinets before ordering.
 
-The gap between a dated kitchen and a custom-reading one isn't always the cabinets themselves — it's often just the hardware still installed from whenever the house was built. A $26.99 pack of matte black pulls replaces the hardware on a full kitchen for a fraction of what a professional refacing job costs, and it does it in a single weekend if your existing hole spacing lines up. Measure first, count your doors and drawers, and the rest is a screwdriver job. If you want the next best-seller breakdown like this one before it shows up everywhere else, that's what the email list is for.
+The gap between a dated kitchen and a custom-reading one isn't always the cabinets themselves — it's often just the hardware still installed from whenever the house was built. A pack of matte black pulls replaces the hardware on a full kitchen for a fraction of what a professional refacing job costs, and it does it in a single weekend if your existing hole spacing lines up. Measure first, count your doors and drawers, and the rest is a screwdriver job. If you want the next best-seller breakdown like this one before it shows up everywhere else, that's what the email list is for.

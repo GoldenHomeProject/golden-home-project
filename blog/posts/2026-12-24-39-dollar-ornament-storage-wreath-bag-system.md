@@ -1,10 +1,10 @@
-# $39 So Next December Doesn't Start With Broken Ornaments
+# Ornament and Wreath Storage So Nothing Breaks Next December
 
 > Stop replacing cracked ornaments every January. I compared ornament bins, wreath bags, and light organizers.
 
 Every January, the same search spikes on Amazon: 'ornament storage box with dividers.' Look at why, and it's not curiosity — it's a cardboard box from three Decembers ago that split down one side when it got pulled off a garage shelf, dumping a dozen glass ornaments onto concrete.
 
-This page doesn't pretend anyone here tested these products in a living room. What it does is compare what's verifiable — listed specs and capacity across each product category: divided ornament bins, wreath bags, light organizers, and the shelving that makes the whole system usable instead of a pile in the corner of a closet. The generic $39 ornament-box-plus-wreath-bag bundle is a fine budget target. What follows is the breakdown of what that $39 actually needs to cover, and which specific products currently on Amazon match each piece.
+This page doesn't pretend anyone here tested these products in a living room. What it does is compare what's verifiable — listed specs and capacity across each product category: divided ornament bins, wreath bags, light organizers, and the shelving that makes the whole system usable instead of a pile in the corner of a closet. The generic ornament-box-plus-wreath-bag bundle is a fine starting point. What follows is the breakdown of what that bundle actually needs to cover, and which specific products currently on Amazon match each piece.
 
 ## The Box That's Already Cracked Isn't Worth Patching
 
@@ -20,7 +20,7 @@ The tradeoff is real and worth stating plainly: pockets sized for shoes won't fi
 
 ## Wreaths Don't Survive a Trash Bag
 
-A wreath stored flat in a garbage bag loses its shape within one season — the branches on the bottom compress under the ones above, and by the time it comes out next November, one side is permanently flattened. That flattening is the exact failure the generic $39 bundle is trying to prevent with its wreath bag.
+A wreath stored flat in a garbage bag loses its shape within one season — the branches on the bottom compress under the ones above, and by the time it comes out next November, one side is permanently flattened. That flattening is the exact failure the generic bundle is trying to prevent with its wreath bag.
 
 A rigid-sided clear bin with a lid solves the actual mechanical problem — it holds its shape regardless of what's stacked on top, and a clear wall means you can confirm what's inside without pulling it off a shelf. The 8-pack of extra-large clear storage bins with lids isn't marketed as wreath storage specifically, but the combination that matters — rigid walls, a sealed lid, and size — is exactly what prevents that crushing. One bin per wreath, lid on, stacked with the heaviest bins on the bottom row.
 
@@ -28,13 +28,13 @@ A rigid-sided clear bin with a lid solves the actual mechanical problem — it h
 
 Nobody's light strands get tangled in the bin. They get tangled during takedown, when a strand gets wound loosely and tossed in on top of last year's mess. The fix for light organization isn't a special reel — it's securing each strand at multiple points before it ever goes in a box, so it comes out already wound instead of already a knot.
 
-Adhesive cord clips are built for mounting outdoor light strings to gutters and siding, which is their primary listed use — but the same clips work for bundling a wound strand at three or four points along its length before storage, holding the loops in place the way a twist tie would, just faster and reusable. At $9.99 for 60 clips, that's enough to secure 15-20 individual strands at four points each, which covers most households' full light inventory in one purchase.
+Adhesive cord clips are built for mounting outdoor light strings to gutters and siding, which is their primary listed use — but the same clips work for bundling a wound strand at three or four points along its length before storage, holding the loops in place the way a twist tie would, just faster and reusable. A pack of 60 clips is enough to secure 15-20 individual strands at four points each, which covers most households' full light inventory in one purchase.
 
 ## Loose Ornaments Break Because They're Not Secured to Anything
 
 Inside a divided bin, ornaments that are simply dropped in still roll around during transport and shift every time the bin is moved off a shelf. The detail that matters is securing each ornament by its hook to a fixed point inside the bin — a strip of cardboard, a length of ribbon strung across the compartment, or the bin's internal lip — so nothing is loose enough to roll into its neighbor.
 
-At $6.99 for 300 hooks, cost isn't the barrier to doing this; the barrier is that most households' ornaments come with whatever thin wire loop the manufacturer included, which bends and lets go. Swapping to a uniform metal hook set means every ornament hangs the same way, whether on the tree or anchored inside a storage compartment, and a bent or lost hook from this batch costs essentially nothing to replace from the leftover 280-plus hooks still in the pack.
+The barrier to doing this is that most households' ornaments come with whatever thin wire loop the manufacturer included, which bends and lets go. Swapping to a uniform metal hook set means every ornament hangs the same way, whether on the tree or anchored inside a storage compartment, and a bent or lost hook from this batch is easy to replace from the leftover 280-plus hooks still in the pack.
 
 ## The Shelf Is What Makes the System Hold Up Next Year
 
@@ -52,9 +52,9 @@ Collapsible fabric cubes sold in 6-packs, like the GRANNY SAYS set, function as 
 
 Use a rigid-sided container with a lid rather than a soft bag or trash bag. A clear bin like the 8-pack Extra Large Heavy Duty Moving Bags holds its shape under stacking weight, which a flexible bag does not.
 
-**How much does a full ornament, wreath, and light storage system cost beyond the basic $39 box-and-bag bundle?**
+**What does a full ornament, wreath, and light storage system include beyond the basic box-and-bag bundle?**
 
-Pricing out dividers, a wreath bin, light clips, ornament hooks, and a shelving unit from current Amazon listings runs roughly $105-115 total across five separate purchases — more than the $39 bundle, but each piece solves a specific failure point the basic bundle doesn't cover.
+Dividers, a wreath bin, light clips, ornament hooks, and a shelving unit — five separate purchases, each solving a specific failure point the basic bundle doesn't cover.
 
 **Will fabric storage cubes protect glass ornaments as well as a padded box?**
 
@@ -68,6 +68,6 @@ Wind each strand into loops and secure it at three or four points with cord clip
 
 A dedicated garage or basement shelving unit, like a 3-shelf adjustable steel wire rack, keeps bins off the floor and out of everyday closet space while still being easy to access once a year.
 
-The $39 ornament-box-and-wreath-bag bundle is a reasonable floor, not a ceiling. What actually prevents next December from starting with a dustpan full of glass is the combination this page breaks down: ornaments split across separated compartments instead of one shared box, a rigid container for the wreath instead of a bag that lets it flatten, light strands secured before they're boxed instead of after they're tangled, and a shelf that keeps the whole system off the garage floor where humidity and rolling bins undo a season of sorting. None of these are exotic products — they're ordinary bins, clips, hooks, and shelving, repurposed slightly for this specific problem.
+The ornament-box-and-wreath-bag bundle is a reasonable floor, not a ceiling. What actually prevents next December from starting with a dustpan full of glass is the combination this page breaks down: ornaments split across separated compartments instead of one shared box, a rigid container for the wreath instead of a bag that lets it flatten, light strands secured before they're boxed instead of after they're tangled, and a shelf that keeps the whole system off the garage floor where humidity and rolling bins undo a season of sorting. None of these are exotic products — they're ordinary bins, clips, hooks, and shelving, repurposed slightly for this specific problem.
 
-If a full breakdown of what's currently worth buying before each takedown season is useful, that's exactly what goes out to the email list before the next seasonal shift — specific products and current prices, not marketing language.
+If a full breakdown of what's currently worth buying before each takedown season is useful, that's exactly what goes out to the email list before the next seasonal shift — specific products, not marketing language.

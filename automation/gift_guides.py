@@ -26,8 +26,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 import pinterest_pipeline as pp  # noqa: E402
-from brand import price_band  # noqa: E402
-from content_quality_gate import fabrication_match, uses_reviews  # noqa: E402
+from brand import SHOW_PRICES, price_band  # noqa: E402
+from content_quality_gate import fabrication_match, uses_price, uses_reviews  # noqa: E402
 
 POSTS = ROOT / "blog" / "posts"
 STATE = ROOT / "social" / "gift_guides.json"
@@ -55,6 +55,12 @@ GUIDES = [
          title="White Elephant Gifts Under $25 People Actually Want",
          who="a white elephant or gift-swap exchange", search="white elephant gift ideas"),
 ]
+
+
+def shown_title(g: dict) -> str:
+    """The guide's name as printed. The budget still picks the products, but "Under $25" is a price
+    (Associates Program Policies 2(a)), so it only shows when brand.SHOW_PRICES is on."""
+    return g["title"] if SHOW_PRICES else re.sub(r" Under \$\d+", "", g["title"])
 
 
 def _price(p) -> float | None:
@@ -102,14 +108,14 @@ def choose(g: dict, cands: list[dict]) -> list[dict]:
         _load_token_file()
     except Exception:
         pass
-    prompt = (f"Gift guide: {g['title']} - for {g['who']}.\nBest-selling products under the budget:\n"
+    prompt = (f"Gift guide: {shown_title(g)} - for {g['who']}.\nBest-selling products under the budget:\n"
               f"{lst}\nPick the 6 that make the best gifts for that person (fewer if fewer fit; "
               "no two of the same type). For each give a short reason it suits them, using ONLY "
               "facts in its title (no claims about quality, durability or results, no first "
               "person, no star ratings or reviews, no prices or numbers unless in the title, under 16 words). Reply ONLY JSON: "
               '{"picks": [{"i": <index>, "type": "<generic item, 2-4 words, Title Case>", '
               '"why": "<reason>"}], "intro": "<2 sentences on what makes a good gift for this '
-              'person, general advice, no product claims>"}')
+              'person, general advice, no product claims, no prices or budgets>"}')
     d = None
     for _attempt in range(2):          # the CLI occasionally answers without JSON
         try:
@@ -129,14 +135,14 @@ def choose(g: dict, cands: list[dict]) -> list[dict]:
             continue
         text = f"{p.get('type', '')} {p.get('why', '')}"
         allowed = set(re.findall(r"\d+", c["name"]))
-        if ("$" in text or fabrication_match(text) or uses_reviews(text)
+        if ("$" in text or fabrication_match(text) or uses_reviews(text) or uses_price(text)
                 or any(n not in allowed for n in re.findall(r"\d+", text))):
             continue
         picks.append({**c, "type": p.get("type", ""), "why": p.get("why", "")})
     if len(picks) < 4:
         return []
     g["intro"] = d.get("intro", "") if not fabrication_match(d.get("intro", "")) else ""
-    if uses_reviews(g["intro"]):
+    if uses_reviews(g["intro"]) or uses_price(g["intro"]):
         g["intro"] = ""
     return picks
 
@@ -145,8 +151,8 @@ def render(g: dict, picks: list[dict]) -> str:
     head = TEMPLATE.read_text().split("<body>")[0]
     now = datetime.now()
     month = now.strftime("%B %Y")
-    title = f"{g['title']} ({month})"
-    desc = (f"{len(picks)} {g['title'].lower()}. "
+    title = f"{shown_title(g)} ({month})"
+    desc = (f"{len(picks)} {shown_title(g).lower()}. "
             f"Updated {now:%B %-d, %Y}.")
     url = f"{SITE}/blog/posts/{g['slug']}.html"
     head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title)} | Golden Home Project</title>", head, flags=re.S)
@@ -166,6 +172,12 @@ def render(g: dict, picks: list[dict]) -> str:
       <ul class="value-stack"><li>{html.escape(p['why'])}</li></ul>
       <a class="cta" href="https://www.amazon.com/dp/{p['asin']}?tag=goldenhomep0a-20&amp;ascsubtag={sub}" rel="sponsored nofollow noopener" target="_blank">See it on Amazon &rarr;</a>
     </div>""")
+    intro = f"    <p>{html.escape(g['intro'])}</p>\n" if g.get("intro") else ""
+    charting = "Every pick is on Amazon's best-seller charts this week" if all(p.get("chart") for p in picks) else ""
+    if SHOW_PRICES:
+        lead = f"{charting} and under ${g['cap']}. " if charting else f"Every pick is under ${g['cap']}. "
+    else:
+        lead = f"{charting}. " if charting else ""
     ship = ("<p><strong>Shipping:</strong> order by mid-December to have a good chance of "
             "Christmas delivery, and check the delivery date on each listing.</p>"
             if (now.month == 12 and now.day <= 14) or (now.month == 11 and now.day >= 20) else
@@ -186,8 +198,7 @@ def render(g: dict, picks: list[dict]) -> str:
   <div class="meta">Updated {now:%B %-d, %Y} &middot; Golden Home Project</div>
   <div class="affiliate-disclosure">As an Amazon Associate, Golden Home Project earns from qualifying purchases. Prices and availability change often; check the live listing.</div>
   <div class="intro">
-    <p>{html.escape(g.get('intro') or '')}</p>
-    <p>{"Every pick is on Amazon's best-seller charts this week and " if all(p.get("chart") for p in picks) else "Every pick is "}under ${g['cap']}. We have not tested these ourselves, so check the listing details before you buy.</p>
+{intro}    <p>{lead}We have not tested these ourselves, so check the listing details before you buy.</p>
     {ship}
   </div>
   <section class="post-section">
@@ -210,7 +221,7 @@ def main() -> int:
             print(f"  [gift] {g['slug']}: not enough giftable chart products under ${g['cap']} today - keeping the old page")
             continue
         (POSTS / f"{g['slug']}.html").write_text(render(g, picks))
-        state[g["slug"]] = {"title": g["title"], "search": g["search"], "cap": g["cap"],
+        state[g["slug"]] = {"title": shown_title(g), "search": g["search"], "cap": g["cap"],
                             "updated": datetime.now().strftime("%Y-%m-%d"),
                             "picks": [{k: p.get(k) for k in ("asin", "name", "type", "why", "price", "rating", "reviews")}
                                       for p in picks]}

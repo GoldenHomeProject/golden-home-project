@@ -1,6 +1,6 @@
-# Dingy Grout? Try These $13 Fixes Before New Tile
+# Dingy Grout? Try These Fixes Before New Tile
 
-> See how a $12.98 bleach-free scrub tool tackles grout, and what actually whitens grout lines before you price out new tile.
+> See how a bleach-free scrub tool tackles grout, and what actually whitens grout lines before you price out new tile.
 
 Renters can't rip out a tile floor over a landlord's objection, and plenty of homeowners who could still won't once a contractor quotes what retiling a bathroom actually costs. What's wrong with gray, blotchy grout lines is almost always soap scum, body oil, and mildew sitting inside porous cement — not failed tile underneath it. That distinction matters because it means the fix is a cleaning problem, not a renovation problem, and cleaning problems have a much cheaper ceiling.
 
@@ -12,7 +12,7 @@ Grout is unglazed, porous cement. Tile is glazed and sealed. That difference is 
 
 This is also why searches for a bleach-free grout cleaner have grown alongside the bleach-based ones: repeated bleach use on grout breaks it down over time and can discolor colored or epoxy grout outright, while mechanical abrasion — physically scrubbing the buildup out — doesn't carry that risk and tends to last longer between cleanings.
 
-The cheapest version of mechanical abrasion here is Mr. Clean's Magic Eraser. It's $12.98 for a multi-pack, and it works by melamine foam breaking down grime through friction with water — no chemical bleaching agent in the pad itself. It's a general-purpose pad for sneakers, walls, and kitchen counters as well as bathroom grout and tile grime. For anyone trying how to whiten grout without introducing bleach into a small, poorly ventilated bathroom, this is the lowest-cost thing to try before buying a dedicated grout cleaner and stiff brush combo.
+A simple version of mechanical abrasion here is Mr. Clean's Magic Eraser. It comes in a multi-pack, and it works by melamine foam breaking down grime through friction with water — no chemical bleaching agent in the pad itself. It's a general-purpose pad for sneakers, walls, and kitchen counters as well as bathroom grout and tile grime. For anyone trying how to whiten grout without introducing bleach into a small, poorly ventilated bathroom, this is an easy thing to try before buying a dedicated grout cleaner and stiff brush combo.
 
 ## Stop Re-Staining Grout Right After You Clean It
 
@@ -20,13 +20,13 @@ Often the problem with shower grout isn't that the cleaner failed to clean — i
 
 The fix is a squeegee used after every shower, not just during the weekly clean. Running it down the walls and floor in under 30 seconds removes most of the standing water before it can evaporate and redeposit.
 
-The dancemoon JustHang Shower Squeegee is built specifically around this habit — it's $19.79, and the built-in hook is the detail that matters most: it lets the squeegee hang dry inside the shower instead of sitting in a puddle on a shelf, which is where a lot of separate squeegees grow their own mildew. For anyone who just spent time scrubbing grout bleach-free with a Magic Eraser, this is the cheapest way to protect that result instead of redoing the same work in two weeks.
+The dancemoon JustHang Shower Squeegee is built specifically around this habit, and the built-in hook is the detail that matters most: it lets the squeegee hang dry inside the shower instead of sitting in a puddle on a shelf, which is where a lot of separate squeegees grow their own mildew. For anyone who just spent time scrubbing grout bleach-free with a Magic Eraser, this is a simple way to protect that result instead of redoing the same work in two weeks.
 
 ## Keep the Brush and Cleaner Where the Grout Actually Is
 
 A bleach-free grout cleaner and a stiff grout brush stored in a cabinet under the sink rarely get used on a weekly basis — the extra steps of walking to get them, then putting them back wet, are usually the difference between a product that gets used and one that gets forgotten. Moving the cleaning tool to where the mess happens is what makes a weekly habit stick.
 
-A mesh shower caddy hung directly on the shower head or a hook solves that by keeping the grout brush and bottle at the point of use instead of in a separate room. The EUDELE Mesh Shower Caddy is $8.99, and the mesh construction is the detail worth noting over a solid-bottom caddy: water drains through instead of pooling, which is what causes slimy caddy-bottom buildup.
+A mesh shower caddy hung directly on the shower head or a hook solves that by keeping the grout brush and bottle at the point of use instead of in a separate room. With the EUDELE Mesh Shower Caddy, the mesh construction is the detail worth noting over a solid-bottom caddy: water drains through instead of pooling, which is what causes slimy caddy-bottom buildup.
 
 It's a small purchase relative to the cleaning tools themselves, but it's the piece that determines whether grout gets touched up weekly between the full bleach-free deep cleans, or only when it's gotten bad enough to notice again.
 
@@ -34,15 +34,15 @@ It's a small purchase relative to the cleaning tools themselves, but it's the pi
 
 Grout brushes, spare sponges, and backup bottles of bleach-free grout cleaner have to live somewhere, and for most bathrooms that's the cabinet under the sink — a space that's usually a tangle of pipes with everything pushed to the back where it's invisible until it's needed. A brightened grout floor next to a cluttered, hard-to-reach cabinet undercuts the whole point of the cleanup.
 
-An expandable under-sink organizer with pull-out drawers addresses the actual problem, which is reach, not just storage volume. The PXRACK Expandable Under-Sink Organizer is $46.99 and is built with two pull-out drawers that slide forward past the plumbing instead of requiring someone to dig behind it. The drawers can separate the grout brush and active cleaning bottles from backstock, so the tools used weekly aren't buried under the tools used twice a year.
+An expandable under-sink organizer with pull-out drawers addresses the actual problem, which is reach, not just storage volume. The PXRACK Expandable Under-Sink Organizer is built with two pull-out drawers that slide forward past the plumbing instead of requiring someone to dig behind it. The drawers can separate the grout brush and active cleaning bottles from backstock, so the tools used weekly aren't buried under the tools used twice a year.
 
-It's the highest-priced item on this page, but it's solving a different problem than the grout itself — it's making sure the supplies that keep grout looking clean are actually easy enough to grab that the squeegee-and-caddy habit above doesn't quietly stop happening after a month.
+It's solving a different problem than the grout itself — it's making sure the supplies that keep grout looking clean are actually easy enough to grab that the squeegee-and-caddy habit above doesn't quietly stop happening after a month.
 
 ## Finish the Reset So the Clean Grout Doesn't Stand Out Alone
 
 Once grout lines are visibly brighter — the kind of half-cleaned-floor reveal where one section is obviously lighter than the rest — the next thing the eye catches is usually whatever else in the bathroom has been quietly aging in the background. A stained plastic trash can or a lid that doesn't close is the most common offender, and it's cheap enough to fix in the same pass as the grout.
 
-The Cesun Small Bathroom Trash Can is $34.99, holds 1.6 gallons, and uses a soft-close step pedal rather than a swing lid, which stops the lid from staining and discoloring the way open bins do. The matte black finish also doesn't show water spots the way glossy plastic does, which matters in a room where the whole point of the last four steps was reducing visible grime.
+The Cesun Small Bathroom Trash Can holds 1.6 gallons and uses a soft-close step pedal rather than a swing lid, which stops the lid from staining and discoloring the way open bins do. The matte black finish also doesn't show water spots the way glossy plastic does, which matters in a room where the whole point of the last four steps was reducing visible grime.
 
 This isn't a grout product, and it won't change how the grout itself looks. What it does is keep a freshly cleaned bathroom from having one obviously neglected object sitting next to the result, which is often what makes a cleaning project look unfinished even when the actual hard part — the grout — is done.
 
@@ -66,12 +66,12 @@ Squeegee walls and floors after every shower, which removes standing water befor
 
 **Is cleaning grout actually cheaper than replacing tile?**
 
-The tools covered here total under $50 combined (Magic Eraser $12.98, squeegee $19.79, mesh caddy $8.99), compared to professional tile replacement costs that typically run into the thousands for a single bathroom, which is why cleaning is almost always worth trying first.
+The tools covered here (Magic Eraser, squeegee, mesh caddy) cost far less than professional tile replacement, which typically runs into the thousands for a single bathroom. That's why cleaning is almost always worth trying first.
 
 **How often should grout be deep-cleaned to stay ahead of discoloration?**
 
 Pairing a deep-clean tool with a daily-use squeegee habit cuts down on how often a full grout scrub is needed, since most regraying comes from daily water and soap residue rather than slow soil buildup.
 
-The pattern here points in one direction: grout that looks like it needs new tile usually just needs the buildup physically removed, then protected from redepositing water and soap film. A bleach-free scrub tool handles the first part for under $13. A squeegee with somewhere to hang handles the second for under $20. Neither requires drilling, chemical fumes, or a renovation budget.
+The pattern here points in one direction: grout that looks like it needs new tile usually just needs the buildup physically removed, then protected from redepositing water and soap film. A bleach-free scrub tool handles the first part. A squeegee with somewhere to hang handles the second. Neither requires drilling, chemical fumes, or a renovation budget.
 
-None of this requires guessing — the specs and prices above are the same ones anyone can check before buying. If dingy grout, soap scum, or small bathroom fixes like these are a recurring problem worth tracking, the twice-weekly roundup covers the next batch of cleaning and bathroom tools. Sign up below to get it.
+None of this requires guessing — the specs above are the same ones anyone can check before buying. If dingy grout, soap scum, or small bathroom fixes like these are a recurring problem worth tracking, the twice-weekly roundup covers the next batch of cleaning and bathroom tools. Sign up below to get it.

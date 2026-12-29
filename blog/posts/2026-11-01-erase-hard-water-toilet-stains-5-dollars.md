@@ -1,12 +1,12 @@
-# Erase Hard Water Toilet Stains for $5.24: What Works
+# Erase Hard Water Toilet Stains: What Works
 
-> Hard water stains on your toilet and tub? Compare the $5.24 gel, $8.99 brush, and $20.41 ToiletWand system.
+> Hard water stains on your toilet and tub? Compare the clinging gel, under-rim brush, and ToiletWand system.
 
 For a hard water stain problem, the Clorox Toilet Bowl Cleaner Clinging Bleach Gel is a more useful starting point than a viral pumice-stick clip, because a 15-second video shows one bathroom, once, under good lighting, with no information about what the glaze looked like before or after a year of that treatment.
 
 A toilet ring that won't come out with a standard bowl brush isn't dirt — it's mineral scale, calcium and magnesium that bonds to porcelain once water above roughly 7 grains per gallon of hardness evaporates and leaves its mineral load behind. The same process is building the cloudy band at your tub's waterline and the spots on your shower glass. This page compares what's actually documented to work against that scale — abrasive pumice, clinging bleach gel, scrubbing systems, and prevention tools — using listed product specs rather than before/after photos that could be staged in five minutes.
 
-## Why a $9 Pumice Stick Isn't the Full Answer
+## Why a Pumice Stick Isn't the Full Answer
 
 A pumice scouring stick works by mechanical abrasion — it's slightly softer than porcelain glaze but harder than mineral scale, so it grinds the deposit off without (in theory) scratching the surface underneath. The catch is that it only stays safe when used wet. Run a dry pumice stick over porcelain and you risk fine scratches in the glaze itself, and a scratched glaze holds future stains faster than a smooth one did.
 
@@ -42,7 +42,7 @@ None of the tools above change what's coming out of the tap — they manage what
 
 The Brita Large Water Filter Pitcher doesn't touch existing bathroom scale and isn't being presented here as if it does. What it addresses is the drinking-water symptom of the same hard-water supply — filtering out the taste and chlorine that you may notice once you start paying attention to your water quality in the bathroom. It comes with one standard filter included.
 
-For a household already dealing with visible hard-water staining, it's worth treating the tap water complaint as a related but separate line item — one that a $28.49 pitcher addresses without a plumbing project, even though it won't touch the ring in the toilet bowl.
+For a household already dealing with visible hard-water staining, it's worth treating the tap water complaint as a related but separate line item — one that a filter pitcher addresses without a plumbing project, even though it won't touch the ring in the toilet bowl.
 
 ## FAQ
 
@@ -64,4 +64,4 @@ It won't remove scale that's already bonded to glass or tile, but removing stand
 
 A toilet ring or a cloudy tub line is mineral scale, not dirt, and matching the tool to the job handles it better than a 15-second viral clip does: a clinging bleach gel for existing stains, an under-rim brush for the spot a flat pumice stick can't reach, a disposable-head scrubbing system for the recurring routine, and a squeegee to stop new spots from forming at all. None of it requires a plumbing project, and a pumice stick still has a place for the one-time mechanical job — just wet, never dry.
 
-If tracking which bathroom and cleaning products have had a real price drop this week sounds useful, that's what the email list covers. No bathroom photos, just the numbers.
+If more bathroom and cleaning product breakdowns sound useful, that's what the email list covers. No bathroom photos.

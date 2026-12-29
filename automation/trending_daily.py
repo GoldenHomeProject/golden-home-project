@@ -35,6 +35,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from category_identity import in_category, off_niche_hit  # noqa: E402
+try:
+    from brand import SHOW_PRICES  # noqa: E402
+except ImportError:                # brand needs PIL; without it, stay on the safe side
+    SHOW_PRICES = False
 
 ROOT = Path(__file__).resolve().parent.parent
 BLOG_POSTS = ROOT / "blog" / "posts"
@@ -394,7 +398,7 @@ KEYWORD_COPY = {
     "scale":        ["Grams and ounces with a tare button", "Perfect for baking, coffee, and portions", "A tool you'll reach for every week"],
     "thermometer":  ["Instant, accurate reads", "No more dry, overcooked meat", "Takes the guesswork out of dinner"],
     "can opener":   ["Razor-sharp wheel that cuts cleanly", "Comfortable, grippy handles", "Replaces the frustrating one in your drawer"],
-    "shears":       ["Sharp enough for herbs, packaging, and poultry", "Dishwasher safe with a protective sheath", "The cheapest upgrade on this list"],
+    "shears":       ["Sharp enough for herbs, packaging, and poultry", "Dishwasher safe with a protective sheath", "One tool for herbs, packaging and poultry"],
     "organizer":    ["Turns wasted space into real storage", "No tools — place and go", "Wipes clean in seconds"],
     "storage":      ["Reclaims cluttered, wasted space", "Sturdy and easy to assemble", "Makes everything easy to find"],
     "coffee":       ["Brews a better cup at home", "Simple to use and clean", "A daily-use upgrade for the price"],
@@ -423,12 +427,12 @@ def _benefits(p: dict) -> list[str]:
     fact = tape_text(p.get("title") or "")
     if fact:
         lines.append(f"Per the listing: {fact}")
-    lines.append("Check the live listing for current price and delivery")
+    lines.append("Check the live listing for today's price and delivery")
     return lines[:3]
 
 
 def _badge(pick: dict, i: int, picks: list[dict]) -> str:
-    if pick["price_val"] == min(p["price_val"] for p in picks):
+    if SHOW_PRICES and pick["price_val"] == min(p["price_val"] for p in picks):
         return "Cheapest Pick"
     if i == 0:
         return "Top Seller"
@@ -482,20 +486,26 @@ def build_post(picks: list[dict], today: date, cat_label: str) -> tuple[str, str
     def afurl(a):
         return f"https://www.amazon.com/dp/{a}?tag={AFFIL_TAG}&ascsubtag={subtag}"
 
+    # Amazon Program Policies 2(a): no prices on the page unless brand.SHOW_PRICES is on.
+    def price_line(p):
+        return (f'      <div class="product-rating">~{esc(p["price"])}</div>\n'
+                if SHOW_PRICES and p.get("price") else "")
+
+    def benefit_list(p):
+        return "\n".join(f"        <li><strong>{esc(b)}</strong></li>" if k == 0 else f"        <li>{esc(b)}</li>"
+                         for k, b in enumerate(_benefits(p)))
+
     item_list = [{"@type": "ListItem", "position": i + 1, "name": _clean_title(p["title"])}
                  for i, p in enumerate(picks)]
     rows = "\n".join(
-        f'    <tr><td>{esc(_clean_title(p["title"]))}</td><td>~{esc(p.get("price","")) }</td></tr>'
+        f'    <tr><td>{esc(_clean_title(p["title"]))}</td><td>~{esc(p.get("price") or "")}</td></tr>'
         for p in picks)
     cards = "\n".join(
         f'''    <div class="product-card">
       <span class="pick-badge">{esc(_badge(p, i, picks))}</span>
       <div class="product-name">{esc(_clean_title(p["title"]))}</div>
-      <div class="product-rating">~{esc(p.get("price",""))}</div>
-      <ul class="value-stack">
-        <li><strong>{esc(_benefits(p)[0])}</strong></li>
-        <li>{esc(_benefits(p)[1])}</li>
-        <li>{esc(_benefits(p)[2])}</li>
+{price_line(p)}      <ul class="value-stack">
+{benefit_list(p)}
       </ul>
       <a class="cta" href="{afurl(p["asin"])}" rel="sponsored nofollow noopener" target="_blank">Check current price on Amazon &rarr;</a>
     </div>'''
@@ -533,7 +543,7 @@ def build_post(picks: list[dict], today: date, cat_label: str) -> tuple[str, str
         f"These are the {cat_l} products moving on Amazon's best-seller charts as of "
         f"{today.strftime('%B %-d')} — read off the live charts, not a list we wrote once "
         f"and left up. Today's picks run {f['lo']} to {f['hi']}, and {cheap_note}."
-    ) if f["lo"] else (
+    ) if SHOW_PRICES and f["lo"] else (
         f"These are the {cat_l} products moving on Amazon's best-seller charts as of "
         f"{today.strftime('%B %-d')} — read off the live charts, not a list we wrote once "
         f"and left up."
@@ -562,6 +572,16 @@ def build_post(picks: list[dict], today: date, cat_label: str) -> tuple[str, str
         f"Cheap, high-use items get reached for daily. The expensive "
         f"version of a {cat_l} product usually pays for a brand name, not a better fix."
     )
+
+    # With prices off there is no table (its only other column repeats the cards) and no price FAQ.
+    table = f"""  <table class="cmp">
+    <tr><th>Pick</th><th>Price*</th></tr>
+{rows}
+  </table>
+  <p style="font-size:13px;color:#a8a4a0">*Live prices move — tap any pick for the current price.</p>
+""" if SHOW_PRICES else ""
+    faq_cheap_html = (f"    <details><summary>Why is nothing here expensive?</summary><p>{faq_cheap}</p></details>\n"
+                      if SHOW_PRICES else "")
 
     conclusion = (
         f"The pattern in this week's {cat_l} charts is the same one that shows up most "
@@ -637,24 +657,18 @@ details p{{margin-top:10px;color:#c8c4bc;font-size:15px}}
   <div class="breadcrumbs"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; Trending {esc(cat_label)} Best-Sellers</div>
   <h1>{esc(title)}</h1>
   <div class="meta">Updated {today.strftime('%B %-d, %Y')} &middot; Golden Home Project</div>
-  <div class="affiliate-disclosure">As an Amazon Associate, Golden Home Project earns from qualifying purchases. Prices and availability were accurate at publish time and change often — always check the live listing.</div>
+  <div class="affiliate-disclosure">As an Amazon Associate, Golden Home Project earns from qualifying purchases. Prices and availability change often; check the live listing.</div>
   <div class="intro">
     <p>{intro_1}</p>
     <p>{intro_2}</p>
   </div>
-  <table class="cmp">
-    <tr><th>Pick</th><th>Price*</th></tr>
-{rows}
-  </table>
-  <p style="font-size:13px;color:#a8a4a0">*Live prices move — tap any pick for the current price.</p>
-  <section class="post-section">
+{table}  <section class="post-section">
 {cards}
   </section>
   <h2>Frequently asked</h2>
   <div class="faq-section">
     <details><summary>How do you choose these {esc(cat_label.lower())} picks?</summary><p>{faq_choose}</p></details>
-    <details><summary>Why is nothing here expensive?</summary><p>{faq_cheap}</p></details>
-    <details><summary>Do prices and availability change?</summary><p>Best-sellers move fast and popular options sell out first, so prices shift. That's why we link straight to the live Amazon listing for each pick — always check the current price before buying.</p></details>
+{faq_cheap_html}    <details><summary>Do prices and availability change?</summary><p>Best-sellers move fast and popular options sell out first, so prices shift. That's why we link straight to the live Amazon listing for each pick — always check the current price before buying.</p></details>
   </div>
   <div class="conclusion">{conclusion}
 
@@ -682,7 +696,7 @@ def insert_index_card(slug: str, title: str, desc: str, ymd: str) -> None:
             f'  <div class="post-date">{ymd}</div>\n'
             f'  <h3>{esc(title)}</h3>\n'
             f'  <p>{esc(desc)}</p>\n</a>')
-    anchor = '<p class="tagline">In-depth transformation guides. Honest product reviews. Specific prices.</p>'
+    anchor = '<p class="tagline">In-depth transformation guides. Specific products, and how to choose between them.</p>'
     if anchor in idx and slug not in idx:
         idx = idx.replace(anchor, anchor + "\n" + card, 1)
         BLOG_INDEX.write_text(idx)

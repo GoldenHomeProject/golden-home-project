@@ -22,7 +22,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from _claude_api import call_claude, call_claude_json
 from affiliate_links import build_affiliate_url
-from content_quality_gate import drop_review_sentences, uses_reviews
+from content_quality_gate import drop_sentences, uses_price, uses_reviews
+from brand import SHOW_PRICES
 
 ROOT = Path(__file__).resolve().parent.parent
 BLOG_DIR = ROOT / "blog"
@@ -33,6 +34,8 @@ TREND_FEED = ROOT / "social" / "trend_feed.json"
 AMAZON_TAG = "goldenhomep0a-20"
 SITE_URL = "https://goldenhomeproject.com"
 
+# Associates Program Policies 2(a): prices only through Amazon's own links or its API. While
+# brand.SHOW_PRICES is off the prompts ask for none and remove_policy_claims() drops any that slip in.
 SYSTEM_PROMPT = """You are the SEO Blog Writer for Golden Home Project LLC.
 
 Every post MUST hit ALL these bars:
@@ -44,7 +47,7 @@ Google E-E-A-T (2026 rankings):
 - Trustworthiness: disclose affiliate relationships up front, admit tradeoffs
 
 AIDA copy structure:
-- Attention: H1 with specific $ + outcome + timeframe
+- Attention: H1 with the specific product or fix + outcome
 - Interest: opening 2 paragraphs describe the pain point
 - Desire: product sections stack the value equation
 - Action: single clear CTA per product ("Check current price on Amazon →")
@@ -52,7 +55,7 @@ AIDA copy structure:
 Hormozi Grand Slam Offer value equation (per product):
 value = (Dream × Likelihood) / (Time × Effort)
 - State the dream outcome this product delivers
-- Show why it's believable (specific $ + listed specs, materials, dimensions)
+- Show why it's believable (listed specs, materials, dimensions)
 - Show speed of result
 - Show minimal effort required
 
@@ -60,7 +63,8 @@ Voice:
 - First-person singular ("I") — NEVER "we" or "our team"
 - Conversational, skeptic-to-convert tone
 - NEVER "amazing", "game-changer", "you won't believe"
-- Always specific $ amounts, never "affordable" or "cheap"
+- NEVER state a price in any form: no "$", no "under 30 dollars", no totals, per-unit costs, percent
+  off, sale, deal or price-history claims, and no "cheapest". Our Amazon contract forbids it.
 - NEVER use Amazon ratings or reviews in any form: no stars, no rating or review counts, no
   "reviewers say", "owners report", "top-rated" or "common complaint". Our Amazon contract forbids it.
 - 1,800-2,400 words (Google's sweet spot for commercial-intent content)
@@ -149,6 +153,8 @@ def pick_keyword_topic() -> dict | None:
         if kw.get("used"):
             continue
         query = kw.get("query", "")
+        if uses_price(query):        # "... under $30": the title would have to state a price
+            continue
         tokens = _topic_tokens(query)
         # Same near-duplicate guard the trend path uses: two posts on the same
         # thing split their own ranking signal.
@@ -267,9 +273,8 @@ def _vetted_pool_prompt(opportunity: dict) -> str:
     top = sorted(pool, key=rel)[:14]
     lines = []
     for e in top:
-        price = e.get("verified_price") or "?"
-        # Ratings chose this pool; they are not shown to the writer, so they cannot reach the page.
-        lines.append(f"- {e.get('product_name','')[:90]} — {price}")
+        # Ratings and prices are not shown to the writer, so they cannot reach the page.
+        lines.append(f"- {e.get('product_name','')[:90]}")
     return (
         "PAYABLE PRODUCT POOL (verified live on Amazon; we earn a commission on these).\n"
         "PREFER these for featured_product whenever one genuinely fits the query — a\n"
@@ -292,7 +297,7 @@ That phrase is a real query pulled from Google autocomplete, not a theme.
 - Answer THAT question specifically. A searcher typing "{target}" wants a short list
   of concrete picks with a reason for each, not a general essay about the category.
 - Include a comparison section that contrasts the picks on the dimension the query
-  implies (size, room, price, use case) so the page beats a generic listicle.
+  implies (size, room, material, use case) so the page beats a generic listicle.
 """
     prompt = f"""Write a full long-form SEO blog post based on this product opportunity:
 
@@ -300,9 +305,9 @@ That phrase is a real query pulled from Google autocomplete, not a theme.
 {keyword_rule}
 {_vetted_pool_prompt(opportunity)}
 WHO IS WRITING (docs/BRAND_VOICE.md, rev 2026-08-26): the desk that reads Amazon's
-best-seller charts every day and keeps the prices. Not a person who owns this stuff.
+best-seller charts every day and compares the listings. Not a person who owns this stuff.
 What makes us worth reading is not a story — it is observed data a competitor cannot
-invent with a prompt: this price moved, this product entered the chart this week, this
+invent with a prompt: this product entered the chart this week, this
 one lists a 13 lb limit and that one lists none.
 
 NO AMAZON RATINGS OR REVIEWS - NON-NEGOTIABLE (Associates Program Policies 2(t)):
@@ -311,22 +316,28 @@ reviewers say, report, praise or complain about. Not in the title, meta descript
 body, product fields, FAQ or conclusion. No "top-rated", "highly rated", "best-reviewed", and no
 FAQ question about reviews. If you only know something from reviews, leave it out.
 
+NO PRICES - NON-NEGOTIABLE (Associates Program Policies 2(a)):
+Never write a price or a dollar amount anywhere: title, slug, meta description, headings, body,
+tables, product fields, FAQ, conclusion. That covers exact prices, "under $30", ranges, totals,
+cost per item, percent off, sales, deals and price changes. Compare on size, material, capacity,
+fit and effort instead. The button already says "Check today's price on Amazon".
+
 HONESTY RULE — NON-NEGOTIABLE:
 Nobody at this site physically handled these products. NEVER claim first-hand testing,
 ownership, or personal results. Banned phrasings: "I tested", "I tried", "I bought",
 "I've used this for X months", "in my home", "after 3 weeks of use", "I measured",
 and any invented anecdote about using the product.
 Write from what is genuinely verifiable instead: listed dimensions, materials, capacity and
-features, price, best-seller chart position, and how the mechanism works. Say "I compared",
+features, best-seller chart position, and how the mechanism works. Say "I compared",
 "the listing gives", "measure this before you order". A specific,
 well-researched comparison is more persuasive than a fake story, and fabricated
 experience is both dishonest and penalized by search engines.
 
 Return STRICT JSON matching this exact schema:
 {{
-  "title": "H1 — specific $ + outcome, <=65 chars for SERP",
+  "title": "H1 — specific product or fix + outcome, no price, <=65 chars for SERP",
   "slug": "url-safe-slug",
-  "meta_description": "<=155 chars, specific $, CTR-optimized",
+  "meta_description": "<=155 chars, specific, no price, CTR-optimized",
   "keywords": ["5-8 target keywords"],
   "intro": "2 paragraphs. Open with ONE of: a confrontation with received wisdom, a second-person scene (the READER in the room, no narrator), a real constraint (renting, no drilling, shared bathroom), or what the best-seller charts actually show. Never open with Picture this / Imagine / Let us be honest / Tired of / We have all been there. Name the problem in concrete terms, then say what this page can actually tell you.",
   "sections": [
@@ -335,7 +346,6 @@ Return STRICT JSON matching this exact schema:
       "body_markdown": "200-400 words in markdown. One falsifiable detail beats ten adjectives: holds 18 lbs per shelf, 11 inches wide, powder-coated steel. Second person or plain description — never a story about using it yourself.",
       "featured_product": {{
         "name": "product name",
-        "price_estimate": "$XX",
         "dream_outcome": "sentence",
         "why_believable": "sentence: a listed spec, material or mechanism, never ratings or reviews",
         "how_fast": "sentence",
@@ -346,7 +356,7 @@ Return STRICT JSON matching this exact schema:
     // 4-6 sections total
   ],
   "faq": [
-    {{"q": "specific question buyers ask", "a": "direct answer with numbers"}}
+    {{"q": "specific question buyers ask", "a": "direct answer with measurements, never a price"}}
     // 4-6 FAQs for FAQPage schema
   ],
   "conclusion": "150-200 words, restate transformation + soft CTA to email list",
@@ -357,25 +367,35 @@ Return STRICT JSON matching this exact schema:
     post = {}
     for _attempt in range(2):
         post = call_claude_json(prompt, system=SYSTEM_PROMPT, max_tokens=8000)
-        if not uses_reviews(post.get("title", "")):
-            return remove_review_claims(post)
-        print(f"[blog-writer] title uses ratings or reviews, asking again: {post['title']!r}")
-    raise ValueError("title still uses Amazon ratings or reviews after 2 tries")
+        if not breaks_policy(post.get("title", "")):
+            return remove_policy_claims(post)
+        print(f"[blog-writer] title uses a price, rating or review, asking again: {post['title']!r}")
+    raise ValueError("title still uses a price, rating or review after 2 tries")
 
 
-def remove_review_claims(post: dict) -> dict:
-    """The prompt forbids Amazon ratings and reviews; this makes sure of it (Program Policies 2(t)).
+def breaks_policy(text: str) -> str:
+    """The Amazon rating, review or price in `text`, else ""."""
+    return uses_reviews(text) or uses_price(text)
 
-    Drops the offending sentences, and any FAQ whose question or whole answer is about reviews,
+
+def remove_policy_claims(post: dict) -> dict:
+    """The prompt forbids Amazon ratings, reviews and prices; this makes sure of it (Policies 2(a), 2(t)).
+
+    Drops the offending sentences, and any FAQ whose question or whole answer is about them,
     so the visible page, the JSON-LD and the markdown copy all come out clean."""
-    clean = drop_review_sentences
+    def clean(text: str) -> str:
+        return drop_sentences(text, breaks_policy)
+    if uses_price((post.get("slug") or "").replace("-", " ")):
+        post["slug"] = slugify(post["title"])
     # Text cannot simply vanish here, so fall back to words already in the post.
     post["meta_description"] = clean(post.get("meta_description", "")) or post["title"]
     post["intro"] = clean(post.get("intro", ""))
     post["conclusion"] = clean(post.get("conclusion", ""))
     for sec in post.get("sections", []):
         prod = sec.get("featured_product") or {}
-        if uses_reviews(sec.get("h2", "")):
+        if not SHOW_PRICES:
+            prod.pop("price_estimate", None)
+        if breaks_policy(sec.get("h2", "")):
             sec["h2"] = prod.get("name") or "What to check before you buy"
         sec["body_markdown"] = clean(sec.get("body_markdown", ""))
         for k in ("dream_outcome", "why_believable", "how_fast", "how_little_effort"):
@@ -384,10 +404,10 @@ def remove_review_claims(post: dict) -> dict:
     faq = []
     for f in post.get("faq", []):
         answer = clean(f.get("a", ""))
-        if answer and not uses_reviews(f.get("q", "")):
+        if answer and not breaks_policy(f.get("q", "")):
             faq.append({**f, "a": answer})
     post["faq"] = faq
-    post["keywords"] = [k for k in post.get("keywords", []) if not uses_reviews(k)]
+    post["keywords"] = [k for k in post.get("keywords", []) if not breaks_policy(k)]
     return post
 
 
@@ -475,6 +495,34 @@ def lookup_registry_product(query: str) -> dict | None:
     return best if best_score >= 2 else None
 
 
+def _name_tokens(name: str) -> list[str]:
+    return re.findall(r"[a-z0-9]+", name.lower().replace("’", "'"))
+
+
+def confident_product(name: str) -> dict | None:
+    """The live registry entry that IS the named product, or None. Never a similar one.
+
+    Accepts the same listing title (either may be cut short), or a shortened name that starts
+    with the same brand, whose words all appear in the listing title, and that fits one product."""
+    want = _name_tokens(name)
+    if len(want) < 3:
+        return None
+    pool = [e for e in _load_live_registry() if e.get("status") != "dead" and e.get("product_name")]
+    joined = " ".join(want)
+    same = []
+    for e in pool:
+        have = " ".join(_name_tokens(e["product_name"]))
+        short, full = sorted((joined, have), key=len)
+        # the last word may be cut in half ("Kitchen and Pantry Org")
+        if len(short) >= 24 and full.startswith(short):
+            same.append((len(short), e))
+    if same:                                    # the title that agrees furthest wins
+        return max(same, key=lambda x: x[0])[1]
+    hits = {e["asin"]: e for e in pool if _name_tokens(e["product_name"])[:1] == want[:1]
+            and set(want) <= set(_name_tokens(e["product_name"]))}
+    return next(iter(hits.values())) if len(hits) == 1 else None
+
+
 def amazon_url(query: str) -> str:
     """Deprecated shim — kept only so callers don't crash. Resolves via the
     live registry. Raises if no match (do NOT silently fall back to search)."""
@@ -495,16 +543,16 @@ def render_html(post: dict, date_str: str, slug: str) -> str:
         # Minimal markdown → HTML (paragraphs only, the model is fine with that)
         body_html = "".join(f"<p>{p.strip()}</p>\n" for p in body.split("\n\n") if p.strip())
         prod = sec.get("featured_product") or {}
-        # Affiliate CTA only when the topic maps to a live registry entry.
-        # Search URLs do NOT pay this account — never fall back to one.
-        registry_entry = lookup_registry_product(
-            prod.get("amazon_search") or prod.get("name") or sec.get("h2", "")
-        )
+        # Affiliate CTA only when the NAMED product is a live registry entry. Search URLs do
+        # NOT pay this account — never fall back to one. Until 2026-12-29 this looked up the
+        # writer's search keywords by category, and 400+ buttons led to a different product
+        # (hangers, canisters and paint all linked to an under-sink basket).
+        registry_entry = confident_product(prod.get("name", ""))
         if registry_entry:
             cta_url = _registry_url(registry_entry)
             cta_html = (
                 f'<a class="cta" href="{cta_url}" rel="sponsored nofollow noopener" target="_blank">\n'
-                f'      Check current price &rarr;\n'
+                f'      Check today&rsquo;s price &rarr;\n'
                 f'    </a>'
             )
         else:
@@ -524,18 +572,22 @@ def render_html(post: dict, date_str: str, slug: str) -> str:
             for label, key in (("Outcome", "dream_outcome"), ("Why it works", "why_believable"),
                                ("Speed", "how_fast"), ("Effort", "how_little_effort"))
             if prod.get(key))
+        # No product named: no card, rather than an empty one with a button to somewhere.
+        card = ""
+        if prod.get("name"):
+            price = prod.get("price_estimate") if SHOW_PRICES else ""
+            card = "\n".join(x for x in (
+                '  <div class="product-card">',
+                f'    <div class="product-name">{prod["name"]}</div>',
+                f'    <div class="product-price">{price}</div>' if price else "",
+                f'    <ul class="value-stack">\n{value_html}\n    </ul>' if value_html else "",
+                f"    {cta_html}",
+                "  </div>") if x)
         sections_html.append(f"""
 <section class="post-section">
   <h2>{sec['h2']}</h2>
   {body_html}
-  <div class="product-card">
-    <div class="product-name">{prod.get('name', '')}</div>
-    <div class="product-price">{prod.get('price_estimate', '')}</div>
-    <ul class="value-stack">
-{value_html}
-    </ul>
-    {cta_html}
-  </div>
+{card}
 </section>""")
 
     faq_html = "\n".join(
@@ -682,7 +734,7 @@ def regenerate_index():
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Blog | Golden Home Project</title>
-<meta name="description" content="In-depth home transformation guides. Honest product reviews. Specific prices, specific outcomes.">
+<meta name="description" content="In-depth home transformation guides. Specific products, and how to choose between them.">
 <link rel="canonical" href="{SITE_URL}/blog/">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -703,7 +755,7 @@ h1{{font-family:'Playfair Display',serif;font-size:44px;color:#fff;margin-bottom
 <div class="wrap">
   <a class="back" href="/">&larr; Golden Home Project</a>
   <h1>The Blog</h1>
-  <p class="tagline">In-depth transformation guides. Honest product reviews. Specific prices.</p>
+  <p class="tagline">In-depth transformation guides. Specific products, and how to choose between them.</p>
   {''.join(cards) if cards else '<p>Posts coming soon.</p>'}
 </div>
 </body>

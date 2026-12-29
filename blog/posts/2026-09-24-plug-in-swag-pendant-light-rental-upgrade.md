@@ -1,10 +1,10 @@
-# Replace a Rental Ceiling Light for $35, No Electrician
+# Plug-In Pendant: Replace a Rental Ceiling Light, No Electrician
 
-> A $35 plug-in pendant kit swaps a builder-grade flush mount for a hanging fixture with no wiring, no electrician, and no lease violation.
+> A plug-in pendant kit swaps a builder-grade flush mount for a hanging fixture with no wiring, no electrician, and no lease violation.
 
 Every rental unit seems to ship with the same ceiling fixture: a frosted glass dome, a boob light, or a bare flush-mount disc installed in whatever year the building went up, with a lease that flatly prohibits touching the wiring behind it. That single constraint rules out most of what lighting content assumes you can do — swap the fixture, run new wire, add a dimmer switch at the wall. What's left is a narrower category of product: something that plugs into a standard outlet, hangs from a hook or cup hook in the ceiling, and unplugs just as cleanly the day you move out.
 
-This page breaks down what a plug-in swag pendant kit is, what it costs on Amazon right now (single-socket kits with a 15-foot cord cluster between $28 and $45), what to plan for with the cord, and which other plug-in or no-drill products actually solve the problems a single new pendant leaves behind. None of it depends on taking anyone's word for how a fixture looks over a dining table — it's built from listed specs.
+This page breaks down what a plug-in swag pendant kit is (single-socket kits typically come with a 15-foot cord), what to plan for with the cord, and which other plug-in or no-drill products actually solve the problems a single new pendant leaves behind. None of it depends on taking anyone's word for how a fixture looks over a dining table — it's built from listed specs.
 
 ## What a Builder-Grade Flush Mount Is Actually Telling People
 
@@ -16,9 +16,9 @@ That gap is exactly what plug-in swag pendant kits are built for: a fixture that
 
 ## How a Plug-In Swag Pendant Gets Power to the Ceiling Without an Electrician
 
-The mechanism is simple and hasn't changed much since swag lamps were popular in the 1970s: a pendant fixture with a standard E26 bulb socket, a fabric-covered or braided cord typically 15 feet long, and a plug on the end instead of a hardwired connection. Most listings in the $28-$45 range include an inline on/off switch on the cord itself, so the fixture doesn't need to sit on a switched outlet to be usable.
+The mechanism is simple and hasn't changed much since swag lamps were popular in the 1970s: a pendant fixture with a standard E26 bulb socket, a fabric-covered or braided cord typically 15 feet long, and a plug on the end instead of a hardwired connection. Most listings include an inline on/off switch on the cord itself, so the fixture doesn't need to sit on a switched outlet to be usable.
 
-Installation is two parts. First, a ceiling hook — either a small screw-in cup hook (if the lease allows a single small screw hole, which is a much smaller ask than rewiring a box) or a rated adhesive ceiling hook for a no-hole option — holds the fixture at the height and position you want. Second, the cord runs from that hook to the nearest outlet, usually routed flat against the ceiling and down a wall corner using adhesive cord clips or a paintable cord cover channel, both sold separately for $8-$12.
+Installation is two parts. First, a ceiling hook — either a small screw-in cup hook (if the lease allows a single small screw hole, which is a much smaller ask than rewiring a box) or a rated adhesive ceiling hook for a no-hole option — holds the fixture at the height and position you want. Second, the cord runs from that hook to the nearest outlet, usually routed flat against the ceiling and down a wall corner using adhesive cord clips or a paintable cord cover channel, both sold separately.
 
 The thing to watch with these kits isn't the fixture itself, it's cord management: a cord left to hang loose from the hook to the outlet looks unfinished. To make the fixture look "built-in" rather than "strung up," buy a cord cover or clips at the same time, not as an afterthought. Weight capacity matters too — most single-socket pendant fixtures weigh under 3 lbs including the bulb, well within what a rated adhesive hook (typically rated 5-7 lbs) can hold long-term.
 
@@ -74,6 +74,6 @@ Yes, provided the ceiling hook is rated for the fixture's weight (most single-so
 
 Most leases restrict permanent electrical or structural changes, not adhesive hooks or plug-in fixtures. Check the lease's specific fixture clause, but a kit that leaves the original wiring untouched and removes cleanly at move-out is the standard workaround renters use.
 
-A dated flush mount or bare bulb is one of the few high-visibility problems in a rental that a $35 plug-in kit can actually solve, because the fix doesn't require touching anything the lease protects. The pendant handles the ceiling; a strip light or two fills in the flat spots it leaves behind; a motion-sensor light handles the hallway or closet that never had a fixture worth mentioning; a no-drill shelf gives the eye somewhere else to land so the new light doesn't look dropped into an unstyled room. None of it needs a deposit-risking hole or a call to a landlord, and all of it comes back out clean at move-out.
+A dated flush mount or bare bulb is one of the few high-visibility problems in a rental that a plug-in kit can actually solve, because the fix doesn't require touching anything the lease protects. The pendant handles the ceiling; a strip light or two fills in the flat spots it leaves behind; a motion-sensor light handles the hallway or closet that never had a fixture worth mentioning; a no-drill shelf gives the eye somewhere else to land so the new light doesn't look dropped into an unstyled room. None of it needs a deposit-risking hole or a call to a landlord, and all of it comes back out clean at move-out.
 
 If tracking down the right cord length, hook rating, or complementary fixture for a specific room sounds like more research than it should be, that's exactly the kind of comparison this list gets sent out on — sign up for the email list and get the next rental-friendly upgrade breakdown before it's buried in a search results page.

@@ -1,16 +1,16 @@
-# A $129 Cordless Vacuum That Clears Pet Hair Fast
+# A Cordless Vacuum That Clears Pet Hair Fast
 
-> Cordless stick vacuums with a pet-hair attachment run about $129 on Amazon. Here's what the specs actually say.
+> Cordless stick vacuums with a pet-hair attachment can speed up a pre-guest clean. Here's what the specs actually say.
 
 Apartment Therapy's holiday hosting checklist this year named a specific tool for the 'make it sparkle' step: a vacuum. Not a candle, not a throw blanket — a vacuum. That is worth noticing, because the gap between 'my carpet looks clean' and 'my carpet looks clean to someone who doesn't live here' is almost always pet hair and tracked-in debris sitting in the pile where a quick once-over misses it. A full-size upright gets it eventually, at the cost of dragging a 15-pound machine and a cord around the living room an hour before people arrive.
 
-This page is not a story about someone's living room. It's a breakdown of what's actually documented about budget cordless stick vacuums with pet-hair attachments in the $120–$140 range on Amazon: typical weight, runtime, filtration claims, and what to check on each listing — plus a few other sub-$20 fixes that handle the rest of a pre-guest clean faster than renting a steam cleaner.
+This page is not a story about someone's living room. It's a breakdown of what's actually documented about budget cordless stick vacuums with pet-hair attachments on Amazon: typical weight, runtime, filtration claims, and what to check on each listing — plus a few other small fixes that handle the rest of a pre-guest clean faster than renting a steam cleaner.
 
-## The $129 Cordless Stick Vacuum, Specifically for Pet Hair
+## The Cordless Stick Vacuum, Specifically for Pet Hair
 
-The category this product sits in — Hoover-style cordless stick vacuums with a dedicated pet-hair attachment, priced around $129 — is built around three claims that matter more than marketing copy: weight, runtime, and whether the brush roll actually resists tangling.
+The category this product sits in — Hoover-style cordless stick vacuums with a dedicated pet-hair attachment — is built around three claims that matter more than marketing copy: weight, runtime, and whether the brush roll actually resists tangling.
 
-Most models in this price tier weigh 4 to 5.5 lbs, which is the number that decides whether you vacuum stairs without your arm giving out. Runtime on a full charge typically lands between 20 and 30 minutes in standard mode, less in max-suction mode — enough for a living room and hallway, not enough for a whole house in one charge. The pet-hair attachment is usually a motorized mini brush roll that detaches from the main floor head, sized for upholstery and stair treads where a wide floor head can't get good contact.
+Most models in this class weigh 4 to 5.5 lbs, which is the number that decides whether you vacuum stairs without your arm giving out. Runtime on a full charge typically lands between 20 and 30 minutes in standard mode, less in max-suction mode — enough for a living room and hallway, not enough for a whole house in one charge. The pet-hair attachment is usually a motorized mini brush roll that detaches from the main floor head, sized for upholstery and stair treads where a wide floor head can't get good contact.
 
 With this product category, the specs to watch aren't about suction — they're the dust cup capacity (usually under 0.5L, meaning a full-shed-day clean on a multi-pet household may need two empties) and whether the HEPA filter is washable or a replace-only part. Before buying, check both of those specs on the specific listing, since they vary more between near-identical-looking models than suction power does.
 
@@ -54,21 +54,17 @@ Paired with a pre-you-go toilet spray applied before use (covered above for odor
 
 ## Make the Guest Bed Look Reset, Not Just Made
 
-If anyone is staying over, the bed is the second thing they notice after the floor. A made bed with a visibly worn or mismatched pillowcase still reads as 'not quite ready' — swapping in a fresh, uniform set is the fastest visual upgrade available in this price range.
+If anyone is staying over, the bed is the second thing they notice after the floor. A made bed with a visibly worn or mismatched pillowcase still reads as 'not quite ready' — swapping in a fresh, uniform set is the fastest visual upgrade on this page.
 
-A set of 4 queen-size pillow covers in a plain white hotel-style finish does the specific job of making a bed look reset rather than slept-in: the uniform white against existing sheets reads as fresh linen even when the mattress and frame haven't changed. At $11.99 for a set of 4, it's cheap enough to keep a spare set specifically for guest-room turnover rather than pulling from the household's everyday stock.
+A set of 4 queen-size pillow covers in a plain white hotel-style finish does the specific job of making a bed look reset rather than slept-in: the uniform white against existing sheets reads as fresh linen even when the mattress and frame haven't changed. With 4 in a set, you can keep spares specifically for guest-room turnover rather than pulling from the household's everyday stock.
 
 This doesn't replace a real sheet change if the bed hasn't been slept in since the last guest — it's the fast version for the case where the bed is otherwise clean and just needs to look newly set up. Swap the pillowcases, square the corners, and the bed photographs and reads as 'ready' in under 2 minutes.
 
 ## FAQ
 
-**How much does a cordless stick vacuum with a pet hair attachment actually cost?**
+**How long does the battery last on a cordless stick vacuum?**
 
-Budget Hoover-style cordless stick vacuums with a dedicated pet-hair attachment run around $129 on Amazon, with the category generally priced between $100 and $150 depending on battery capacity and included attachments.
-
-**How long does the battery last on a cordless stick vacuum in this price range?**
-
-Most models in the $120–$140 tier run 20 to 30 minutes on standard suction per charge, dropping to roughly 8–12 minutes in max-power mode. That's typically enough for one full pass of a living room, hallway, and stairs.
+Most models in this class run 20 to 30 minutes on standard suction per charge, dropping to roughly 8–12 minutes in max-power mode. That's typically enough for one full pass of a living room, hallway, and stairs.
 
 **Is a cordless stick vacuum actually good for pet hair, or just for crumbs?**
 
@@ -80,12 +76,12 @@ With a cordless stick vacuum already docked and charged, a single living-room-pl
 
 **Do I need a HEPA filter on a budget cordless vacuum for pet hair?**
 
-Check the specific listing before buying — HEPA filtration is common in this price tier but whether it's washable or a replace-only part varies between near-identical models, and that detail matters more for long-term cost than the headline suction spec.
+Check the specific listing before buying — HEPA filtration is common in this category but whether it's washable or a replace-only part varies between near-identical models, and that detail matters more for long-term cost than the headline suction spec.
 
 **What else should I clean besides vacuuming before guests arrive?**
 
 Three fast wins pair well with vacuuming: odor control in bathrooms and damp rooms, clearing visible floor clutter into storage bins, and a quick shower-glass squeegee pass — each takes under 10 minutes and addresses something a guest notices before they look at the carpet.
 
-The transformation here isn't a miracle product — it's removing setup time from a chore that already works fine once you're doing it. A cordless stick vacuum with a pet-hair attachment in the $129 range gets a carpet from 'covered in hair and tracked-in debris' to 'visibly clean with fresh vacuum lines' in the time it takes to notice the doorbell hasn't rung yet, mainly because there's no cord to find and no bag to check first. Paired with a few sub-$20 fixes for smell, clutter, and bathroom glass, a two-hour pre-guest window covers the things guests actually register: the floor, the air, and the bed.
+The transformation here isn't a miracle product — it's removing setup time from a chore that already works fine once you're doing it. A cordless stick vacuum with a pet-hair attachment gets a carpet from 'covered in hair and tracked-in debris' to 'visibly clean with fresh vacuum lines' in the time it takes to notice the doorbell hasn't rung yet, mainly because there's no cord to find and no bag to check first. Paired with a few small fixes for smell, clutter, and bathroom glass, a two-hour pre-guest window covers the things guests actually register: the floor, the air, and the bed.
 
-None of this requires guessing which $129 listing is worth it or which $12 pillowcase set holds up after a few washes — that's the specific research this page did instead of running a staged photo. If this kind of category breakdown is useful before a purchase, the email list gets the next one — holiday-specific this month, year-round after — before it goes up on the site.
+None of this requires guessing which listing is worth it or which pillowcase set holds up after a few washes — that's the specific research this page did instead of running a staged photo. If this kind of category breakdown is useful before a purchase, the email list gets the next one — holiday-specific this month, year-round after — before it goes up on the site.

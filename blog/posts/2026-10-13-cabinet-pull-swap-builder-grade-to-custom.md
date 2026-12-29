@@ -1,16 +1,16 @@
-# The $27 Swap That Makes Builder-Grade Cabinets Look Custom
+# The Pull Swap That Makes Builder-Grade Cabinets Look Custom
 
-> Here's how a $26.99 cabinet pull multipack can turn dated oak cabinets custom-looking fast.
+> Here's how a cabinet pull multipack can turn dated oak cabinets custom-looking fast.
 
-Here's what's on the Amazon best-seller charts this week: a single cabinet-pull listing priced at $26.99 for 30 pulls. Most kitchens don't need new cabinets. They need the hardware to stop announcing the decade the kitchen was built in — tarnished brass knobs on oak boxes are a 1990s signature, and they're the cheapest, fastest thing in the room to change.
+Here's what's on the Amazon best-seller charts this week: a single cabinet-pull listing with 30 pulls. Most kitchens don't need new cabinets. They need the hardware to stop announcing the decade the kitchen was built in — tarnished brass knobs on oak boxes are a 1990s signature, and they're a small, quick thing to change.
 
 This page isn't a renovation diary. Nobody on this desk pulled a screwdriver out and swapped hardware in a kitchen this week. What I can tell you, and verify, is what the listing data actually says — and where that data runs out and you're on your own with a tape measure.
 
-## The Real Math Behind a $27 Hardware Swap
+## How Many Pulls a Typical Kitchen Needs
 
-Thirty pulls at $26.99 works out to $0.90 per pull before shipping. A standard U.S. kitchen runs somewhere around 20 to 30 cabinet doors and drawers, which is exactly why a 30-pack is the size that shows up on best-seller charts instead of a 10-pack — most kitchens need close to all 30.
+A standard U.S. kitchen runs somewhere around 20 to 30 cabinet doors and drawers, which is exactly why a 30-pack is the size that shows up on best-seller charts instead of a 10-pack — most kitchens need close to all 30.
 
-Compare that to the other end of the spectrum: national remodeling cost guides routinely put a full cabinet refacing job in the low thousands and a full replacement in the five-figure range once labor and materials are counted. Hardware doesn't touch either of those numbers. It's a sub-$30 line item sitting next to a sub-$15,000 one, which is the entire reason this category shows up in best-seller data every time a design outlet runs a cabinet-makeover piece.
+At the other end of the spectrum, national remodeling cost guides routinely put a full cabinet refacing job in the low thousands and a full replacement in the five-figure range once labor and materials are counted. A hardware swap doesn't come near either of those numbers, which is the entire reason this category shows up in best-seller data every time a design outlet runs a cabinet-makeover piece.
 
 ## Matte Black, Brushed Gold, or Brass: What Actually Reads as 'Renovated'
 
@@ -28,13 +28,13 @@ A "5 inch" cabinet pull refers to the overall length of the handle, not the dist
 
 This is the one step that determines whether the project is a 10-minute-per-cabinet swap or a drilling job. Measure the distance between your current screw holes before ordering anything. If the new pulls match that spacing, installation is: remove old hardware, thread new screws through the existing holes, done — no drill required beyond what's already in the door. If the spacing doesn't match, you're filling old holes (wood filler, touch-up paint) and drilling new ones, which adds an hour or more per cabinet and a trip for filler.
 
-Check the product listing's measurements section against your own tape-measure number before buying in bulk. A $26.99 multipack that doesn't match your spacing is still a $26.99 return shipment — better to catch it before 30 pulls arrive than after.
+Check the product listing's measurements section against your own tape-measure number before buying in bulk. A multipack that doesn't match your spacing still means a return shipment — better to catch it before 30 pulls arrive than after.
 
 ## What Else Earns the 'Renovated' Label Without a Full Remodel
 
 The outside of the cabinet getting new hardware doesn't fix what's happening on the inside, and a kitchen that looks custom from the front but has a chaotic under-sink cabinet behind one of those new pulls undercuts the effect the moment a drawer opens.
 
-The pattern in budget-kitchen-update searches tracks this: hardware swap first, then whatever's cheapest to visibly organize next. An expandable under-sink organizer is the next item that shows up in the same shopping sessions as cabinet pulls, according to what sells alongside them — it's a pull-out drawer system that fits under most kitchen sinks around the plumbing.
+The pattern in budget-kitchen-update searches tracks this: hardware swap first, then the next visible thing to organize. An expandable under-sink organizer is the next item that shows up in the same shopping sessions as cabinet pulls, according to what sells alongside them — it's a pull-out drawer system that fits under most kitchen sinks around the plumbing.
 
 What it shares with the hardware swap is the mechanism: no renovation, no contractor, a single piece that slides into an existing cabinet and changes what you see when you open it.
 
@@ -54,7 +54,7 @@ Only if the center-to-center spacing matches. Standard spacings run 3, 3.75, 4, 
 
 **How many pulls does a standard kitchen need?**
 
-Most U.S. kitchens have 20 to 30 cabinet doors and drawers combined, which is why 30-packs priced around $26.99 (roughly $0.90 per pull) outsell smaller multipacks for whole-kitchen swaps.
+Most U.S. kitchens have 20 to 30 cabinet doors and drawers combined, which is why 30-packs outsell smaller multipacks for whole-kitchen swaps.
 
 **Is matte black or brushed gold the better finish choice?**
 
@@ -72,8 +72,8 @@ A screwdriver is sufficient if your new pulls match existing hole spacing. If sp
 
 Handyman services typically quote per-pull installation fees that can add up fast across 20 to 30 cabinets, on top of the hardware cost itself. A DIY swap with matching hole spacing removes that labor line entirely.
 
-The transformation here isn't mysterious: tarnished brass reads as old, high-contrast matte hardware reads as chosen, and the gap between those two states costs under $30 and an afternoon when your existing hole spacing cooperates. That's the entire case — not a story about a specific kitchen, but a $0.90-per-pull price point and a measurement step that determines whether this is a 10-minute swap or a weekend project.
+The transformation here isn't mysterious: tarnished brass reads as old, high-contrast matte hardware reads as chosen, and closing the gap between those two states takes an afternoon when your existing hole spacing cooperates. That's the entire case — not a story about a specific kitchen, but a 30-pack of pulls and a measurement step that determines whether this is a 10-minute swap or a weekend project.
 
 Where the data runs out, it's on you: your spacing, your cabinet color, your finish preference. What this page can tell you is which numbers to check before you order.
 
-If you want these price breakdowns before a product shows up on the best-seller charts instead of after, that's what the email list is for — one weekly note, the numbers that moved, nothing else.
+If you want these breakdowns before a product shows up on the best-seller charts instead of after, that's what the email list is for — one weekly note, what moved, nothing else.
