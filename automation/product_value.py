@@ -113,7 +113,11 @@ def value(item: dict, today: date | None = None) -> float:
 # prints and many-part gadgets fail 2-4 times each, and so does anything sold as a COUNT: on
 # 2026-12-28 bins, boxes and multi-packs went 0 for 9 (3 bins drawn instead of 6, wrong lids).
 # This is about drawing, NOT a niche filter: nothing is excluded, hard ones go later.
-HARD = re.compile(r"curtain (rod|light)|tumbler|water bottle|travel (coffee )?(cup|mug)|quencher|freesip|flip ?straw|canister|echo|"
+# 2026-12-29: clothing, clogs, appliances and skincare went 0 for 14 over two days (missing pockets,
+# trim, vents, logos); mattress toppers 0 for 3 (quilting pattern). Slippers did work.
+HARD = re.compile(r"\bclogs?\b|crocs|sneakers?|\bsocks?\b|sweat ?(pants?|shirts?)|hoodie|leggings|\btees?\b|t-shirt|\bshirts?\b|"
+                  r"slow cooker|crock-?pot|air fryer|vacuum|carpet cleaner|moisturi[sz]er|serum|toothpaste|"
+                  r"mattress topper|curtain (rod|light)|tumbler|water bottle|travel (coffee )?(cup|mug)|quencher|freesip|flip ?straw|canister|echo|"
                   r"tablet|book\b|trading card|golf ball|treats?\b|lotion|patches|chopper|blender|opener|"
                   r"thermometer|humidifier|heater|skillet|underwear|flying disc|launcher|cat (food|treat)|"
                   r"\btoys?\b|game\b|caddy|organizer|wire (storage|shel)|marvel|disney|spider|bluey|pok[eé]mon|"
