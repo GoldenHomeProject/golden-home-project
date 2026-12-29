@@ -158,6 +158,8 @@ def setup_tokens():
 # --- Posting Functions ---
 def post_to_facebook(caption, image_path=None, image_url=None):
     """Post to Facebook Page via Graph API."""
+    from content_quality_gate import strip_ratings
+    caption = strip_ratings(caption)     # Amazon Program Policies 2(t)
     config = load_config()
     tokens = load_tokens()
     page_token = tokens.get("page_access_token")
@@ -204,6 +206,8 @@ def post_to_instagram(caption, image_url):
     NOTE: Instagram API requires image_url (publicly accessible URL).
     Local files must be hosted first (e.g., on goldenhomeproject.com).
     """
+    from content_quality_gate import strip_ratings
+    caption = strip_ratings(caption)     # Amazon Program Policies 2(t)
     tokens = load_tokens()
     page_token = tokens.get("page_access_token")
     ig_id = tokens.get("ig_business_account_id")
