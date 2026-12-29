@@ -5,32 +5,24 @@
  "items": [
   {
    "asin": "B01LR5RG08",
-   "name": "Neoprene Dumbbell Hand Weights",
-   "band": "Under $10"
+   "name": "Dumbbell Hand Weights",
+   "band": ""
   }
  ],
  "motion": {
-  "voice": "en-US-AvaNeural",
+  "voice": "en-US-BrianNeural",
   "source": "ltx+action",
   "shots": [
    "crane",
    "wan"
   ],
   "closeups": [
-   [
-    0.5,
-    0.62,
-    0.5
-   ],
-   [
-    0.32,
-    0.72,
-    0.55
-   ]
+   "(0.52, 0.61, 0.5)",
+   "(0.38, 0.55, 0.55)"
   ],
-  "music": "ukulele_song.mp3"
+  "music": "inspiration.mp3"
  },
- "voiceover": "Skipping workouts again? These neoprene dumbbells are under ten dollars and an Amazon best-seller. Link in our profile.",
+ "voiceover": "Skipping workouts again? Keep these neoprene dumbbell hand weights at home. Link in our profile.",
  "chart": {
   "category": "Top Sports",
   "rank": 5,
