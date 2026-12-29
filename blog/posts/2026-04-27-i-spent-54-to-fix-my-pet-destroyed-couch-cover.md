@@ -35,7 +35,7 @@ The honest tradeoff: up close, you can tell it's a cover rather than original up
 
 ## The Fit Test: Will It Actually Stay on Your Couch?
 
-The number-one complaint I'd seen in reviews of other slipcovers — including the $38 one I returned — was that they slip off the moment a dog jumps on and off repeatedly. So I paid close attention to this with the Mamma Mia cover from day one.
+My biggest worry about slipcovers — after the $38 one I returned — was that they slip off the moment a dog jumps on and off repeatedly. So I paid close attention to this with the Mamma Mia cover from day one.
 
 My sofa is a standard 3-seat, 88-inch wide fabric couch with slightly flared arms. It's not an unusual shape, but it's not a perfect rectangular catalog piece either. I ordered the "Large" size, rated for sofas 72–92 inches wide.
 

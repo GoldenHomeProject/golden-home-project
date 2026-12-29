@@ -105,7 +105,7 @@ def _cooling(entry: dict, used: set) -> bool:
 
 sys.path.insert(0, str(Path(__file__).parent))
 from agent_log import append_log_entry
-from content_quality_gate import fabrication_match, generic_opener
+from content_quality_gate import drop_review_sentences, fabrication_match, generic_opener, uses_reviews
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPT_DIR = ROOT / "automation" / "scripts"
@@ -243,6 +243,54 @@ def _disclosure_for(registry_entry: dict) -> str:
         return "Affiliate link — I earn a small commission at no extra cost to you."
     # default: Amazon Associates
     return "Amazon affiliate — I earn a small commission at no extra cost to you."
+
+
+# ", rated 4.6 stars across 1,200 reviews" / " and it holds 4.7 stars" at the end of a sentence.
+_RATING_TAIL = re.compile(
+    r"(?:,\s*(?:and\s+)?|\s+and\s+|\s+)(?:it\s+|it's\s+|is\s+)*"
+    r"(?:rated|sitting\s+(?:at|near)|sits\s+at|holds|holding|with|at)\s+(?:a\s+|an\s+|about\s+|nearly\s+|near\s+)*"
+    r"[1-5](?:\.\d)?[- ]stars?\b[^.!?;]*(?=[.!?]|$)", re.I)
+
+
+def without_reviews(variant: dict) -> Optional[dict]:
+    """The variant with every use of Amazon ratings or reviews taken out, or None if that breaks it.
+
+    Associates Program Policies 2(t): not in captions, voiceover or on-screen text. 203 of the
+    214 variants in copy_library.json quoted a rating on 2026-12-29, so clean rather than
+    reject: trim a trailing "rated 4.6 stars across N reviews", then drop whole sentences.
+    """
+    def clean(text) -> str:
+        text = str(text or "")
+        if not uses_reviews(text):
+            return text
+        out = []
+        for sentence in re.split(r"(?<=[.!?])\s+", text):
+            trimmed = _RATING_TAIL.sub("", sentence)
+            # "It's rated 4.7 stars." trims to a stub: the sentence was only the rating.
+            out.append(trimmed if len(trimmed.split()) >= 5 else drop_review_sentences(sentence))
+        return drop_review_sentences(" ".join(p for p in out if p))
+
+    v = json.loads(json.dumps(variant))
+    for k in ("hook", "beat1", "turn", "result", "caption"):
+        if v.get(k):
+            v[k] = clean(v[k])
+            if not v[k]:
+                return None
+    scenes = v.get("scenes") or []
+    kept = []
+    for i, sc in enumerate(scenes):
+        new = {**sc, "on_screen_text": clean(sc.get("on_screen_text")), "voiceover": clean(sc.get("voiceover"))}
+        if any(sc.get(k) and not new[k] for k in ("on_screen_text", "voiceover")):
+            # A middle beat of a plain reel can go. The opener, the closing call to action and
+            # the labelled formats (countdown, versus, mistake) need every scene.
+            if i in (0, len(scenes) - 1) or v.get("reel_format") not in (None, "", "problem_fix"):
+                return None
+            continue
+        kept.append(new)
+    if scenes and len(kept) < 3:
+        return None
+    v["scenes"] = kept
+    return v
 
 
 def _build_caption(variant: dict, keyword: str, hashtags: list[str], registry_entry: Optional[dict] = None) -> str:
@@ -391,7 +439,11 @@ def generate_scripts(opportunities: list[dict], n: int = DAILY_SCRIPT_COUNT) -> 
     # and "I avoided opening this cabinet for two whole years" posts went out. Drop
     # any variant claiming experience nobody here had, before it can be picked.
     clean_pool = []
-    for kw, variant in pool:
+    for kw, original in pool:
+        variant = without_reviews(original)
+        if variant is None:
+            print(f"[content-engine] rejected {kw} variant — nothing left without its Amazon ratings")
+            continue
         # Include the SCENES, not just the prose fields. This gate checked
         # hook/beat1/turn/result/caption only, while reel_producer gates the whole
         # rendered script — so a variant with a clean hook and an on-screen card
@@ -415,7 +467,7 @@ def generate_scripts(opportunities: list[dict], n: int = DAILY_SCRIPT_COUNT) -> 
             continue
         clean_pool.append((kw, variant))
     if not clean_pool:
-        print("[content-engine] every variant claims first-hand experience we do not have. "
+        print("[content-engine] every variant claims first-hand experience or leans on Amazon ratings. "
               "Refusing to ship. Run automation/clean_copy_library.py.")
         return []
     pool = clean_pool

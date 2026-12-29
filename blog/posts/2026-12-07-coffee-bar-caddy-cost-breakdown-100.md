@@ -4,13 +4,13 @@
 
 A single $28 caddy does not turn a counter covered in loose K-cups, three half-empty syrup bottles, and a lineup of mismatched mugs into something that looks like it belongs in a cafe. The Syruvia coffee bar caddy that's driving this trend solves exactly one problem — it holds pods and gadgets in one organized tray. It does not store syrup bottles upright, hang mugs where guests can grab them, or stop sticky rings from forming on the counter. The posts showing the full styled transformation are usually stacking three or four separate products, and almost nobody breaks out what each piece actually costs.
 
-This page does that math. Based on what's currently charting in Amazon's kitchen and home-organization categories, a realistic version of the 'cafe coffee bar' look runs closer to $100 across five pieces, not $28 for one. Below is a price-per-piece breakdown — bins for pods and syrup packets, a tiered rack for bottles, no-drill wall hooks for mugs, a scale if you're doing pour-over, and the utensils that make the whole setup look finished — pulled from listings with review counts in the tens of thousands, so you can see what's actually holding up under real use before you add anything to a cart.
+This page does that math. Based on what's currently charting in Amazon's kitchen and home-organization categories, a realistic version of the 'cafe coffee bar' look runs closer to $100 across five pieces, not $28 for one. Below is a price-per-piece breakdown — bins for pods and syrup packets, a tiered rack for bottles, no-drill wall hooks for mugs, a scale if you're doing pour-over, and the utensils that make the whole setup look finished — so you can price it out before you add anything to a cart.
 
 ## The Syrup Packet and Pod Problem Costs $13.99 to Fix
 
 Loose coffee pods and syrup packets are the single biggest source of counter clutter in a coffee station, and they're also the cheapest to fix. A 6-pack of multifunctional storage bins, sold primarily for closets and dorm rooms, works just as well dropped into a cabinet or lined up next to a coffee maker — each bin holds a category (pods, sweetener packets, stir sticks, filters) instead of letting them pool together in a drawer.
 
-The set runs $13.99 for six bins and has 8,851 ratings at a 4.0-star average. That review volume matters more than the star number here — at nearly 9,000 ratings, the complaints that do exist (a handful mention the plastic feeling thin for heavier items) are well-documented rather than hidden, and they don't apply to something as light as a coffee pod or sugar packet.
+The set runs $13.99 for six bins. The plastic may not suit heavier items, but that doesn't matter for something as light as a coffee pod or sugar packet.
 
 This is the step most 'coffee bar makeover' posts skip, because sorted bins aren't photogenic on their own. But they're the reason the caddy on top of them looks curated instead of like a catch-all.
 
@@ -26,7 +26,7 @@ This is the single most expensive piece in this breakdown, but it's also the one
 
 The lined-up mug wall is the single most-copied element of a styled coffee bar, and it's also the piece renters assume they can't have without drilling into a wall. The EUDELE Adhesive Shower Caddy set gets around that — it's marketed for shower walls, but it's a rustproof hook-and-shelf organizer that mounts with adhesive strips, no screws or anchors required, and comes as a 5-pack.
 
-At $19.99 for five units and 4.4 stars across 50,463 ratings, this is the highest review count of anything in this breakdown by a wide margin. That volume is the actual argument for it: 50,000+ people have mounted this somewhere and reported back, and the rating held at 4.4 across all of them. Mounted at counter height near a coffee station, the hooks hang mugs handle-out, cafe-style, and the small shelf above them holds a stack of saucers or a sugar bowl.
+The five-unit set costs $19.99. Mounted at counter height near a coffee station, the hooks hang mugs handle-out, cafe-style, and the small shelf above them holds a stack of saucers or a sugar bowl.
 
 Five units is more than one coffee bar needs — expect to use one or two near the coffee station and repurpose the rest elsewhere, which also lowers the effective cost per mug rail to roughly $4-8.
 
@@ -34,7 +34,7 @@ Five units is more than one coffee bar needs — expect to use one or two near t
 
 None of the organizing pieces above change how the coffee tastes. If the coffee bar is for actual pour-over or French press use and not just drip pods, the one tool that changes the result is a scale — coffee-to-water ratio by weight is the difference between consistently good coffee and guessing with a scoop.
 
-The Amazon Basics Digital Kitchen Scale is $11.14, has a tare function for zeroing out a carafe or filter before adding grounds, and switches between grams and ounces on an LCD display. It carries 4.7 stars across 120,509 ratings — the highest rating of anything in this breakdown, and more total reviews than the other four products combined.
+The Amazon Basics Digital Kitchen Scale is $11.14, has a tare function for zeroing out a carafe or filter before adding grounds, and switches between grams and ounces on an LCD display.
 
 This is the piece that's easiest to skip if the coffee station is purely for pods and mugs, and the one worth adding first if anyone using it actually brews. At $11.14, it's also the cheapest item here, so skipping it saves the least money relative to how much it improves the coffee itself.
 
@@ -42,7 +42,7 @@ This is the piece that's easiest to skip if the coffee station is purely for pod
 
 The detail that separates 'organized' from 'styled' in most before-and-after coffee bar posts is a small crock or jar of utensils sitting next to the machine — a long spoon for stirring, tongs for sugar cubes, a small whisk for frothing. It reads as intentional staging rather than storage.
 
-The Umite Chef 33-piece silicone utensil set isn't marketed as a coffee accessory — it's a full kitchen utensil set at $19.99 with 4.5 stars across 30,314 ratings — but pulling 3-4 relevant pieces (a small spoon, tongs, a whisk) into a short crock next to the station gets the visual without buying single-purpose coffee tools that cost more individually. The rest of the set still gets used for actual cooking, so the cost isn't sunk into a coffee bar prop.
+The Umite Chef 33-piece silicone utensil set isn't marketed as a coffee accessory — it's a full kitchen utensil set at $19.99 — but pulling 3-4 relevant pieces (a small spoon, tongs, a whisk) into a short crock next to the station gets the visual without buying single-purpose coffee tools that cost more individually. The rest of the set still gets used for actual cooking, so the cost isn't sunk into a coffee bar prop.
 
 This is the one item on this list that's optional for function and purely about the photo-ready version of the setup — worth including if the goal is specifically the cafe look guests comment on, skippable if the goal is just an organized counter.
 
@@ -66,7 +66,7 @@ Skipping the sliding basket organizer ($34.97) and utensil crock ($19.99) and ke
 
 **What's the best organizer for loose coffee pods and syrup packets?**
 
-A multi-bin set works better than a single tray because it separates categories — pods, sweetener packets, stir sticks — rather than letting them mix. The 6-pack bin set reviewed here runs $13.99 with 8,851 ratings.
+A multi-bin set works better than a single tray because it separates categories — pods, sweetener packets, stir sticks — rather than letting them mix. The 6-pack bin set covered here runs $13.99.
 
 **How much does the full five-piece coffee bar setup cost?**
 

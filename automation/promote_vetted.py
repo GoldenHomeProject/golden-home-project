@@ -241,7 +241,7 @@ REEL_STRUCTURES = {
   1. Hook: the moment/problem. On-screen text = the hook, cut to 3-7 words.
   2. Why it happens / the relatable detail (keep it true in general, not a personal story).
   3. The fix: what this product does, in plain words, tied to the problem.
-  4. Proof, ONCE and conversational (ONLY if reviews are 1,000+; otherwise who it suits).
+  4. Who it suits, or the one named feature that matters most.
   5. Payoff + CTA: the result for the viewer, then "Comment {KEYWORD} and I'll send the link." """,
     "countdown": """STRUCTURE: COUNTDOWN (5 scenes, ~20 s):
   1. Hook, no numbers in it: e.g. "Signs your sheets are the wrong size".
@@ -311,8 +311,6 @@ def build_variant(entry: dict, keyword: str) -> dict | None:
 
     cats = entry.get("categories", [])
     place = _place(cats)
-    reviews = entry.get("verified_reviews")
-    reviews_fmt = f"{_reviews_value(reviews):,}"
     avoid = recent_hooks()
     avoid_block = ("\n".join(f"- {h}" for h in avoid)
                    if avoid else "- (nothing published yet)")
@@ -324,15 +322,14 @@ def build_variant(entry: dict, keyword: str) -> dict | None:
 PRODUCT (these are the only facts you may state):
   name:     {entry.get('product_name')}
   price:    {entry.get('verified_price')}
-  rating:   {entry.get('verified_stars')} stars
-  reviews:  {reviews_fmt}
   room:     {place}
   category: {', '.join(cats) if cats else 'home'}
 
 HONESTY RULE - NON-NEGOTIABLE. Nobody here owns or has used this product. NEVER write
 "I found", "I bought", "I tried", "my {place} was a mess", "after three weeks", or any
-invented anecdote or personal result. Write about the PRODUCT and what its rating and
-review count show. Second person ("your drawer", "if your cabinet...") or plain
+invented anecdote or personal result. Write about the PRODUCT.
+Never mention star ratings, rating or review counts, or what customers or reviewers say: our
+Amazon Associates contract forbids it. Second person ("your drawer", "if your cabinet...") or plain
 descriptive voice is fine. Do not invent specs, colours, dimensions or claims that are
 not in the name above. Never promise a time-limited price.
 
@@ -367,7 +364,7 @@ never "product shot", never charts.
 
 VARIETY RULE. These are our last published openers. Your hook must not repeat their
 structure, phrasing or premise -- pick a genuinely different angle (a specific use case,
-a comparison, a common mistake, who it suits, what the review count implies, a
+a comparison, a common mistake, who it suits, a
 constraint like renting or small spaces):
 {avoid_block}
 
@@ -376,7 +373,7 @@ Return STRICT JSON only:
   "hook_category": "one of: scene, mistake, confrontation, constraint, satisfying_fix, question",
   "hook": "under 12 words, no digits, no fabricated experience",
   "beat1": "2-3 sentences: why the problem happens. Concrete, true in general.",
-  "turn": "2 sentences: what the product does about it. Mention {reviews_fmt} reviews at {entry.get('verified_stars')} stars at most once, rounded.",
+  "turn": "2 sentences: what the product does about it. No ratings or reviews.",
   "result": "1-2 sentences on the outcome for the reader, plus a price BAND for {entry.get('verified_price')} (e.g. 'under $50'), never the exact price.",
   "scenes": [
     {{"n": 1, "duration_sec": 3, "visual_prompt": "...", "on_screen_text": "Hook in 3-7 words", "voiceover": "...", "label": "(only for structures that ask for labels)"}},
@@ -417,6 +414,13 @@ Return STRICT JSON only:
     blob = " ".join(str(v.get(k, "")) for k in required[:4])
     if banned.search(blob):
         print(f"  [skip] {entry.get('asin')}: script claimed fabricated experience")
+        return None
+
+    # Nor Amazon ratings or reviews, in any field or scene (Associates Program Policies 2(t)).
+    spoken = " ".join([blob] + [f"{sc.get('on_screen_text', '')} {sc.get('voiceover', '')}"
+                                for sc in v.get("scenes") or []])
+    if gate.uses_reviews(spoken):
+        print(f"  [skip] {entry.get('asin')}: script uses ratings or reviews ({gate.uses_reviews(spoken)!r})")
         return None
 
     # A statistic is not a hook. Enforced in code because the prompt alone did not hold:

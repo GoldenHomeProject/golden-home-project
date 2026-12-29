@@ -16,7 +16,8 @@ products and writing it up — and a human posts it. If Reddit ever approves API
 this same draft becomes the payload and only a posting step needs adding.
 
 Rules every draft obeys:
-  * Value lives IN the post: the picks, their real rating and review counts, prices.
+  * Value lives IN the post: the picks and their prices. Never ratings or review
+    counts (Amazon Associates Program Policies 2(t)).
     Someone who never clicks still got something.
   * NO raw affiliate links in the body. One link to our hub page at the end, with an
     explicit disclosure line.
@@ -116,9 +117,8 @@ def _pick_set(today: date, skip_hubs: set):
                 continue
             good.append(p)
         if len(good) >= 3:
-            # The post says "ranked by how many people have reviewed them" — so rank
-            # them that way. The first draft kept chart order and the claim was false.
-            good.sort(key=lambda p: int(p.get("reviews") or 0), reverse=True)
+            # Chart order when we have it: the post says "in chart order", so it has to be.
+            good.sort(key=lambda p: int(p.get("rank") or 999))
             return cat, slug, query, good[:PICKS]
     return None
 
@@ -127,32 +127,24 @@ def build(cat: str, slug: str, query: str, picks: list) -> dict:
     prices = [float(str(p.get("price", "")).replace("$", "") or 0) for p in picks
               if str(p.get("price", "")).startswith("$")]
     ceiling = f"${int(max(prices)) + 1}" if prices else ""
-    title = (f"{query.capitalize()}: the {len(picks)} Amazon best-sellers with the "
-             f"most reviews right now{' (all under ' + ceiling + ')' if ceiling else ''}")
+    title = (f"{query.capitalize()}: the {len(picks)} Amazon best-sellers "
+             f"on the chart right now{' (all under ' + ceiling + ')' if ceiling else ''}")
 
     lines = [
         f"I track Amazon's live best-seller charts for {cat.lower()}. These are the "
-        f"picks currently near the top that also hold 4.5 stars or better, ranked by "
-        f"how many people have actually reviewed them:",
+        f"picks currently near the top, in chart order:",
         "",
     ]
     for i, p in enumerate(picks, 1):
         bits = [f"**{_clean(str(p.get('name') or p.get('title')))}**"]
         facts = []
-        if p.get("rating"):
-            facts.append(f"{p['rating']}★")
-        if p.get("reviews"):
-            try:
-                facts.append(f"{int(p['reviews']):,} reviews")
-            except (TypeError, ValueError):
-                pass
         if p.get("price"):
             facts.append(f"~{p['price']}")
-        lines.append(f"{i}. {bits[0]} — {', '.join(facts)}")
+        lines.append(f"{i}. {bits[0]}" + (f" — {', '.join(facts)}" if facts else ""))
     lines += [
         "",
-        "I haven't personally tested these; the rating and review count are the "
-        "evidence here, and prices move daily, so check before buying.",
+        "I haven't personally tested these, and prices move daily, so check the "
+        "listing before buying.",
         "",
         f"Full list with links, updated daily: {SITE}/blog/posts/{slug}.html",
         "",

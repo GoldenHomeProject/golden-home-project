@@ -18,11 +18,11 @@ The thing I want to establish before getting into specifics: I went into this ge
 
 ## The Exact Product I Bought — And Why This One, Not the $18 Options
 
-I spent 45 minutes reading Amazon reviews before committing, and I want to save you that time by explaining exactly what to look for.
+Here is exactly what to look for before committing.
 
 The roll I bought was a faux walnut wood grain peel-and-stick removable wallpaper, 17.7 inches wide, covering 57.5 square feet per roll. The color is a warm medium-brown — not the orange-toned laminate look that reads as fake immediately, but closer to the natural oak flooring that's dominated interior design since 2023. The grain pattern repeats every 24 inches, which is generous enough that the repeat isn't obvious unless you're hunting for it.
 
-What separated this from the $18 alternatives I looked at was backing weight. Budget peel-and-stick wallpaper tends to be flimsy enough that it creases the moment you try to reposition it mid-install. This product had a slightly thicker backing — not rigid, but with enough body that I could peel a section, hold it against the wall to check alignment, and adjust without the panel folding back on itself. That thickness difference is invisible in product photos, which is why you have to read reviews specifically for phrases like 'easy to reposition' and 'no creasing.'
+What separated this from the $18 alternatives I looked at was backing weight. Budget peel-and-stick wallpaper tends to be flimsy enough that it creases the moment you try to reposition it mid-install. This product had a slightly thicker backing — not rigid, but with enough body that I could peel a section, hold it against the wall to check alignment, and adjust without the panel folding back on itself. That thickness difference is invisible in product photos.
 
 At $34 for 57.5 square feet, the per-square-foot cost is **$0.59**. The cheapest real wood shiplap panels at my local hardware store were $2.10 per square foot before installation. Premium peel-and-stick brands like Tempaper run $1.57 per square foot for the same coverage. The value math is not close.
 
@@ -141,7 +141,7 @@ From 6 to 10 feet — which is normal bathroom viewing distance — the grain de
 
 **How long does installation actually take?**
 
-I installed 48 square feet in 3 hours and 10 minutes, including a redo on one panel where I rushed the grain alignment. Most reviewers report 2–4 hours for a standard bathroom accent wall. The first panel is the slowest — once you have a straight vertical reference line and understand how the backing peels, each subsequent panel goes noticeably faster. Budget a full Saturday morning to do it without rushing.
+I installed 48 square feet in 3 hours and 10 minutes, including a redo on one panel where I rushed the grain alignment. The first panel is the slowest — once you have a straight vertical reference line and understand how the backing peels, each subsequent panel goes noticeably faster. Budget a full Saturday morning to do it without rushing.
 
 **Can I use peel-and-stick wallpaper on bathroom tile?**
 

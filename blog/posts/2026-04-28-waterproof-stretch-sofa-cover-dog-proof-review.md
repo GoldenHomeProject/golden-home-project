@@ -21,7 +21,7 @@ What I actually needed was a cover that did four things:
 3. **Made hair removal easy** — not eliminated, but easy
 4. **Looked like furniture**, not like a tarp
 
-Most couch covers I had seen failed on at least two of those. The Mamma Mia cover, based on the product specs and over 4,200 Amazon reviews averaging 4.3 stars, looked like it might actually hit all four. So I ordered a size L in charcoal gray and documented what happened.
+Most couch covers I had seen failed on at least two of those. The Mamma Mia cover, based on the product specs, looked like it might actually hit all four. So I ordered a size L in charcoal gray and documented what happened.
 
 ## What Makes a Sofa Cover Actually Dog-Proof: The Specs That Matter
 
@@ -122,7 +122,7 @@ The size L fits most 3-cushion sofas up to approximately 90 inches wide. Measure
 
 **How does the Mamma Mia cover hold up to cat claws versus dog claws?**
 
-The fabric held up to dog nails — a blunt digging motion — with zero visible damage at six weeks. Multiple reviewers with cats report similar durability, though cats that actively scratch upholstery as a habit may eventually snag threads over time. Keeping nails trimmed is the best protection regardless of which cover brand you choose.
+The fabric held up to dog nails — a blunt digging motion — with zero visible damage at six weeks. Cats that actively scratch upholstery as a habit may eventually snag threads over time. Keeping nails trimmed is the best protection regardless of which cover brand you choose.
 
 **Can I machine wash the Mamma Mia sofa cover?**
 

@@ -56,11 +56,11 @@ def main() -> int:
     centred(d, "Home organization finds that actually work", font(34), 250, MUTED)
     centred(d, "Verified best-sellers · real prices · updated daily", font(28), 320, MUTED)
 
-    # Simple credibility strip — all facts the site genuinely enforces.
+    # What the site covers. Never ratings or review counts (Amazon Program Policies 2(t)).
     box_y = 410
     d.rounded_rectangle([140, box_y, W - 140, box_y + 90], radius=14,
                         outline=(212, 167, 69, 120), width=2)
-    centred(d, "$5–$35   ·   4.5★ and up   ·   thousands of reviews",
+    centred(d, "Kitchen   ·   Bath   ·   Bedroom   ·   Storage",
             font(26, bold=True), box_y + 30, GOLD)
 
     centred(d, "goldenhomeproject.com", font(26), H - 70, MUTED)

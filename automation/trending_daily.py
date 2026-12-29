@@ -20,7 +20,8 @@ Run modes:
 Guardrails (see feedback_ghp_trending_not_evergreen / _intent_not_volume / dead-ASIN):
   * Only /dp/<ASIN>?tag=goldenhomep0a-20 URLs — ASINs come straight off the live
     best-seller grid (Amazon-native proof they exist), never fabricated.
-  * Real scraped rating/review counts only — never invent ratings.
+  * Ratings and review counts choose the products but are never written on a page or in
+    copy: Amazon Associates Program Policies 2(t) forbids it without Creators API / PA API.
 """
 from __future__ import annotations
 
@@ -400,14 +401,14 @@ KEYWORD_COPY = {
     "sheets":       ["Soft and breathable for better sleep", "Holds up wash after wash", "An easy, affordable bedroom refresh"],
     "towel":        ["Absorbent and quick-drying", "Holds up to daily use", "A small upgrade you'll notice every day"],
 }
-GENERIC_COPY = ["Proven, everyday-useful design", "Loved across a huge number of reviews", "High value for the price"]
+GENERIC_COPY = ["Proven, everyday-useful design", "High value for the price"]
 
 
 def _benefits(p: dict) -> list[str]:
     """Three lines we can stand behind (2026-11-05). KEYWORD_COPY attached canned claims to
     any title containing a keyword ("Keeps drinks cold for hours", "Holds up wash after
-    wash", "Instant, accurate reads") that nobody had verified. Now: the rating and review
-    count, the chart rank, and a size or count only if the listing title states it."""
+    wash", "Instant, accurate reads") that nobody had verified. Now: the chart rank, and a
+    size or count only if the listing title states it."""
     import sys as _sys
     _sys.path.insert(0, str(Path(__file__).resolve().parent))
     try:
@@ -429,8 +430,6 @@ def _benefits(p: dict) -> list[str]:
 def _badge(pick: dict, i: int, picks: list[dict]) -> str:
     if pick["price_val"] == min(p["price_val"] for p in picks):
         return "Cheapest Pick"
-    if pick.get("rating") == max((p.get("rating") or 0) for p in picks):
-        return "Highest-Rated Pick"
     if i == 0:
         return "Top Seller"
     return f"#{pick.get('rank', i+1)} Best-Seller"
@@ -459,21 +458,10 @@ def _hub_facts(picks: list[dict]) -> dict:
     they are falsifiable, which is the house style anyway.
     """
     prices = sorted(p["price_val"] for p in picks if p.get("price_val"))
-    ratings = [p.get("rating") for p in picks if p.get("rating")]
-    reviews = []
-    for p in picks:
-        r = p.get("reviews") or p.get("review_count") or 0
-        if isinstance(r, str):
-            r = int(re.sub(r"[^0-9]", "", r) or 0)
-        reviews.append(int(r))
     return {
         "lo": f"${prices[0]:.2f}".replace(".00", "") if prices else "",
         "hi": f"${prices[-1]:.2f}".replace(".00", "") if prices else "",
         "median": f"${prices[len(prices)//2]:.2f}".replace(".00", "") if prices else "",
-        "rating_lo": f"{min(ratings):.1f}" if ratings else "",
-        "rating_hi": f"{max(ratings):.1f}" if ratings else "",
-        "reviews_total": f"{sum(reviews):,}" if any(reviews) else "",
-        "reviews_max": f"{max(reviews):,}" if any(reviews) else "",
         "under_10": sum(1 for x in prices if x < 10),
     }
 
@@ -488,8 +476,8 @@ def build_post(picks: list[dict], today: date, cat_label: str) -> tuple[str, str
     headline = target_query.title().replace(" And ", " and ")
     title = (f"{headline}: {n} Best-Sellers "
              f"(Updated {today.strftime('%B %Y')})")
-    desc = (f"The {target_query} on Amazon right now — {n} best-selling picks, "
-            f"each with 1,000+ reviews. Updated {today.strftime('%B %-d, %Y')}.")
+    desc = (f"The {target_query} on Amazon right now — {n} best-selling picks. "
+            f"Updated {today.strftime('%B %-d, %Y')}.")
 
     def afurl(a):
         return f"https://www.amazon.com/dp/{a}?tag={AFFIL_TAG}&ascsubtag={subtag}"
@@ -497,14 +485,13 @@ def build_post(picks: list[dict], today: date, cat_label: str) -> tuple[str, str
     item_list = [{"@type": "ListItem", "position": i + 1, "name": _clean_title(p["title"])}
                  for i, p in enumerate(picks)]
     rows = "\n".join(
-        f'    <tr><td>{esc(_clean_title(p["title"]))}</td><td>{p.get("rating","?")}&#9733; '
-        f'({(p.get("reviews") or 0)//1000}k+)</td><td>~{esc(p.get("price","")) }</td></tr>'
+        f'    <tr><td>{esc(_clean_title(p["title"]))}</td><td>~{esc(p.get("price","")) }</td></tr>'
         for p in picks)
     cards = "\n".join(
         f'''    <div class="product-card">
       <span class="pick-badge">{esc(_badge(p, i, picks))}</span>
       <div class="product-name">{esc(_clean_title(p["title"]))}</div>
-      <div class="product-rating">{p.get("rating","?")}&#9733; &middot; {(p.get("reviews") or 0):,}+ ratings &middot; ~{esc(p.get("price",""))}</div>
+      <div class="product-rating">~{esc(p.get("price",""))}</div>
       <ul class="value-stack">
         <li><strong>{esc(_benefits(p)[0])}</strong></li>
         <li>{esc(_benefits(p)[1])}</li>
@@ -553,40 +540,33 @@ def build_post(picks: list[dict], today: date, cat_label: str) -> tuple[str, str
     )
 
     intro_2 = (
-        f"Selling fast is not the same as good, so every pick also has to clear "
-        f"{MIN_RATING}&#9733; — this set holds {f['rating_lo']}&#9733;–{f['rating_hi']}&#9733; "
-        f"across {f['reviews_total']} ratings between them, the most-reviewed at "
-        f"{f['reviews_max']}. We have not handled these ourselves; that number is the "
-        f"evidence, and it is the honest kind."
-    ) if f["reviews_total"] else (
-        f"Selling fast is not the same as good, so every pick also has to clear "
-        f"{MIN_RATING}&#9733; across a large number of ratings. We have not handled these "
-        f"ourselves — the review record is the evidence."
+        "Selling fast is not the same as good, so every pick also has to be an established "
+        "product, not a brand-new listing. We have not handled these ourselves, so check the "
+        "listing details before you buy."
     )
 
     faq_choose = (
         f"Two filters, in this order. First, it has to already be selling — we start from "
         f"Amazon's live {cat_l} best-seller charts rather than picking favourites. Second, "
-        f"it has to survive scrutiny: {MIN_RATING}&#9733; minimum across thousands of "
-        f"ratings, so a handful of easily-gamed reviews cannot carry it. Anything that "
-        f"passes one filter and fails the other does not make the page."
+        f"it has to be established: a brand-new listing with no track record does not make "
+        f"the page."
     )
 
     faq_cheap = (
-        f"Because that is where this category's satisfaction actually lives. Today's "
+        f"Because that is what this category's best-seller chart looks like. Today's "
         f"{cat_l} picks top out at {f['hi']}, with a median of {f['median']}. Cheap, "
-        f"high-use items get reached for daily and rarely disappoint; the expensive "
+        f"high-use items get reached for daily; the expensive "
         f"version of a {cat_l} product is usually paying for a brand name, not for "
         f"solving the problem better."
     ) if f["hi"] else (
-        f"Cheap, high-use items get reached for daily and rarely disappoint. The expensive "
+        f"Cheap, high-use items get reached for daily. The expensive "
         f"version of a {cat_l} product usually pays for a brand name, not a better fix."
     )
 
     conclusion = (
         f"The pattern in this week's {cat_l} charts is the same one that shows up most "
-        f"weeks: what people actually buy is inexpensive, used constantly, and backed by "
-        f"a review count large enough to trust.\n\nPick the one you would reach for every "
+        f"weeks: what people actually buy is inexpensive and used "
+        f"constantly.\n\nPick the one you would reach for every "
         f"day. Check the live listing before you order — best-sellers move and these prices "
         f"shift. And skip anything that does not solve a recurring annoyance you can name."
     )
@@ -663,7 +643,7 @@ details p{{margin-top:10px;color:#c8c4bc;font-size:15px}}
     <p>{intro_2}</p>
   </div>
   <table class="cmp">
-    <tr><th>Pick</th><th>Rating</th><th>Price*</th></tr>
+    <tr><th>Pick</th><th>Price*</th></tr>
 {rows}
   </table>
   <p style="font-size:13px;color:#a8a4a0">*Live prices move — tap any pick for the current price.</p>
@@ -804,8 +784,7 @@ def main() -> int:
         return 0
 
     slug, html, record = build_post(picks, today, cat_label)
-    desc = (f"The {cat_label.lower()} products actually topping Amazon's charts this week — "
-            f"best-sellers with 1,000+ reviews each.")
+    desc = (f"The {cat_label.lower()} products actually topping Amazon's charts this week.")
     title = f"{len(picks)} {cat_label} Best-Sellers Everyone's Buying Right Now"
 
     if args.dry_run:

@@ -1,6 +1,6 @@
 # $89 Cabinet Kit Turns Oak Cabinets Burnt-Orange by Fall
 
-> An $89 kit covers oak cabinets in the burnt-orange tone HGTV and BHG are pushing this week. What reviewers say it actually takes to pull off.
+> An $89 kit covers oak cabinets in the burnt-orange tone HGTV and BHG are pushing this week. Here's what it actually takes to pull off.
 
 Every contractor quote for dated oak cabinets starts the same way: tear them out, order new boxes, budget $5,000 to $20,000 and three to six weeks of a kitchen you can't cook in. That's the default answer, and for most of the cabinets sitting in 1990s and early-2000s kitchens right now, it's the wrong one. The wood underneath is usually structurally fine — it's just orange-toned oak with a shine nobody wants anymore, in a kitchen that reads dark no matter how much light comes through the window.
 
@@ -18,7 +18,7 @@ Before any of that tinting happens, the cabinet surfaces have to be stripped of 
 
 A Cabinet Transformations-style kit typically bundles a liquid deglosser/cleaner, a bonding coat (the step that lets new paint grip old finished wood without full sanding), scuff pads, and a protective top coat — some kits add a glaze step for depth. Rust-Oleum's own labeling lists coverage around 200 square feet per kit, which translates to roughly 20–25 standard doors and drawers. A kitchen with a double run of upper and lower cabinets commonly needs two kits, not one, which changes the real cost from $89 to closer to $160–$180.
 
-Reviewers who've worked through the full process consistently flag three things: the deglosser has a strong solvent smell that needs real ventilation, not just a cracked window; the bond coat goes on thin and needs two to three light coats rather than one heavy one, or it stays tacky; and label-stated cure times run longer than people expect — dry-to-touch in about 2 hours, but light use closer to 3 days and full cure stretching toward 1–3 weeks depending on the specific product line. Doors come off the hinges for most of that window, which is also the only practical time to deal with whatever's been shoved in the back of the cabinets for years.
+Plan for three things in the full process: the deglosser has a strong solvent smell that needs real ventilation, not just a cracked window; the bond coat goes on thin and needs two to three light coats rather than one heavy one, or it stays tacky; and label-stated cure times run longer than people expect — dry-to-touch in about 2 hours, but light use closer to 3 days and full cure stretching toward 1–3 weeks depending on the specific product line. Doors come off the hinges for most of that window, which is also the only practical time to deal with whatever's been shoved in the back of the cabinets for years.
 
 Bagging up solvent-soaked rags, sanding dust, and painter's tape as you go matters more here than in a typical paint job, since oil-based deglossers and bond coats aren't something you want sitting loose in a kitchen trash can for a week.
 
@@ -26,11 +26,9 @@ Bagging up solvent-soaked rags, sanding dust, and painter's tape as you go matte
 
 Hardware is the detail that makes a repainted cabinet look like a finished renovation instead of a paint job over old pulls. Matte black hardware is the pairing most frequently shown against warm orange and terracotta tones in the current HGTV/BHG coverage, and it's a straightforward swap to make while the doors are already detached for painting.
 
-The Ravinte 30-pack of 5-inch matte black stainless steel cabinet pulls holds 4.7 stars across 38,159 ratings at $26.99 — enough pulls for most full-kitchen cabinet runs in one order, with matching screw lengths included so there's no second trip to the hardware store mid-project.
+The Ravinte 30-pack of 5-inch matte black stainless steel cabinet pulls runs $26.99 — enough pulls for most full-kitchen cabinet runs in one order, with matching screw lengths included so there's no second trip to the hardware store mid-project.
 
 **Dream outcome:** a kitchen that reads as a complete, intentional redesign — new color, new hardware — rather than 'cabinets someone painted.'
-
-**Why it's believable:** 38,159 ratings at 4.7 stars is a large enough sample that the finish and drilling template are proven, not a gamble on an unknown seller.
 
 **Speed:** since the doors are already off the hinges for the paint cure, swapping hardware adds roughly an hour to a project that's already in progress — it doesn't require a separate work session.
 
@@ -40,11 +38,9 @@ The Ravinte 30-pack of 5-inch matte black stainless steel cabinet pulls holds 4.
 
 Cure time on a cabinet paint job runs anywhere from a few days to a few weeks depending on the product, and during that window the cabinet interiors are already fully exposed and emptied. That's the one point in a kitchen's life when fixing a cluttered corner cabinet costs zero extra disruption — the mess is already out on the counters.
 
-The Set of 4 Non-Skid 10-Inch Lazy Susan Turntable Organizers holds 4.7 stars across 6,190 ratings at $24.99. Non-skid bases keep jars and bottles from sliding when the turntable rotates, and 10 inches fits standard base and wall cabinet depths without the organizer itself eating into usable shelf space.
+The Set of 4 Non-Skid 10-Inch Lazy Susan Turntable Organizers costs $24.99. Non-skid bases keep jars and bottles from sliding when the turntable rotates, and 10 inches fits standard base and wall cabinet depths without the organizer itself eating into usable shelf space.
 
 **Dream outcome:** corner and deep-shelf cabinets that function as storage instead of a place where the same can of beans gets lost for a year.
-
-**Why it's believable:** 6,190 ratings at 4.7 stars for a non-skid turntable is a large, consistent sample specifically praising the no-slide base over cheaper spinning trays.
 
 **Speed:** drop them in while cabinets sit empty during paint cure — no separate unloading step required since that work is already done.
 
@@ -54,9 +50,9 @@ The Set of 4 Non-Skid 10-Inch Lazy Susan Turntable Organizers holds 4.7 stars ac
 
 A newly painted cabinet run next to the same ten-year-old dish towels and oven mitts tends to make the rest of the kitchen look more dated by comparison, not less — the contrast draws attention to everything that didn't get updated. Swapping kitchen textiles into a tone that sits with burnt-orange or terracotta cabinets is a low-cost way to make the whole room read as finished rather than half-renovated.
 
-Amazon Basics' Soft and Thick Cotton Hand Towels run 4.6 stars across 19,272 ratings at $20.02 for a multi-pack, sized at 16 x 26 inches — large enough for actual hand-drying duty rather than purely decorative folded towels. Neutral white or cream towels read cleanly against a warm cabinet color without competing with it, which is the simpler styling choice compared to hunting for towels in an exact matching shade.
+Amazon Basics' Soft and Thick Cotton Hand Towels run $20.02 for a multi-pack, sized at 16 x 26 inches — large enough for actual hand-drying duty rather than purely decorative folded towels. Neutral white or cream towels read cleanly against a warm cabinet color without competing with it, which is the simpler styling choice compared to hunting for towels in an exact matching shade.
 
-This isn't a structural fix the way the paint kit or hardware swap is — it's the $20 detail that keeps a $89–$180 cabinet project from looking like an isolated change in an otherwise untouched kitchen. Reviewers consistently mention the towels holding up to repeated washing without the thinning that cheaper waffle towels show after a few months, which matters if they're going into daily kitchen rotation rather than staying folded on a rack.
+This isn't a structural fix the way the paint kit or hardware swap is — it's the $20 detail that keeps a $89–$180 cabinet project from looking like an isolated change in an otherwise untouched kitchen.
 
 ## FAQ
 
@@ -70,11 +66,11 @@ Rust-Oleum's own labeling lists coverage around 200 square feet, roughly 20–25
 
 **Do I need to sand oak cabinets before using the kit?**
 
-The kit's bonding coat is designed to skip full sanding, but reviewers consistently note that scuff-sanding any glossy or heavily varnished spots still improves adhesion and reduces peeling risk compared to skipping it entirely.
+The kit's bonding coat is designed to skip full sanding, but scuff-sanding any glossy or heavily varnished spots still improves adhesion and reduces peeling risk compared to skipping it entirely.
 
 **How long until the cabinets can be used normally again?**
 
-Per the product label, expect dry-to-touch around 2 hours, safe for light use around 3 days, and a full cure stretching 1 to 3 weeks depending on the specific kit. Rehanging doors too early is the most commonly reported cause of tackiness and marking.
+Per the product label, expect dry-to-touch around 2 hours, safe for light use around 3 days, and a full cure stretching 1 to 3 weeks depending on the specific kit. Rehanging doors too early is a common cause of tackiness and marking.
 
 **Is painting cabinets actually cheaper than refacing or replacing them?**
 

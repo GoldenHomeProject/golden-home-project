@@ -13,7 +13,7 @@ Reasons a script gets rejected (from docs/BRAND_VOICE.md):
 4. Contains banned hashtags
 5. >1 exclamation mark
 6. >1 long ALL CAPS word (>4 letters)
-7. Missing falsifiable detail (no number/dimension/review count in caption)
+7. Missing falsifiable detail (no number/dimension in caption)
 8. Contains banned hype words (amazing, game-changer, insane, etc.)
 """
 import json
@@ -144,6 +144,39 @@ RATING = re.compile(r"\b[1-5](?:\.\d)?\s*(?:\u2605|\u2b50|/\s*5\b|out of 5|[- ]?
                     r"\b(?:customer|amazon) reviews?\b|\b(?:highly|top|best)[- ]rated\b", re.I)
 
 
+# The same claims without a number: "owners report", "shoppers love", "what the reviews say", "most common complaint".
+REVIEW_CLAIM = re.compile(r"\b(?:buyers|owners|shoppers|customers|purchasers|users)\s+(?:\w+ly\s+)?(?:report|say|note|mention|describe|"
+                          r"flag|cite|complain|praise|rate|love|rave|agree|confirm)\w*\b|"
+                          r"\breview (?:data|counts?|volume|patterns?|record|history)\b|"
+                          r"\b(?:the|in|across|from|its|their|verified|combined|positive|negative)\s+(?:\w+\s+)?(?:reviews|ratings)\b|"
+                          r"\b[\d,]+[- ](?:rating|review)\b|\b(?:star|average|lowest|highest|higher|lower)[- ]rat(?:ed|ings?)\b|"
+                          r"\bcommon complaints?\b|\b[1-5]\.\d[- ]stars?\b", re.I)
+_LOAD_RATING = re.compile(r"\b(?:weight|suction|noise|heat|load|energy|weatherproof|waterproof)[- ]ratings?\b", re.I)
+
+
+def uses_reviews(text: str) -> str:
+    """The offending phrase if `text` uses Amazon ratings or reviews in any form, else ""."""
+    text = _LOAD_RATING.sub("", text or "")
+    m = RATING.search(text) or REVIEW_CLAIM.search(text)
+    return m.group(0) if m else ""
+
+
+def drop_review_sentences(text: str) -> str:
+    """Site copy (blog posts, page descriptions): drop each sentence that uses ratings or reviews, keep the
+    paragraphs, list items and prices. strip_ratings() below is the social version, which also scrubs prices."""
+    if not uses_reviews(text):
+        return text
+    lines = []
+    for line in (text or "").split("\n"):
+        if not uses_reviews(line):
+            lines.append(line)
+            continue
+        keep = [p for p in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'*$])", line) if not uses_reviews(p)]
+        if keep:
+            lines.append(" ".join(keep))
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+
 def strip_ratings(text: str) -> str:
     """Drop every sentence or ' · ' part that uses Amazon ratings or reviews, and any price (brand.SHOW_PRICES)."""
     from brand import scrub_prices
@@ -252,7 +285,7 @@ def check_script(script_path: Path) -> tuple[bool, list[str]]:
 
     # 7. Missing falsifiable detail
     if not FALSIFIABLE_PATTERN.search(caption):
-        reasons.append("no falsifiable detail (needs dimension / review count / % / piece count)")
+        reasons.append("no falsifiable detail (needs dimension / % / piece count)")
 
     # 8. Banned hype words
     for pattern in BANNED_HYPE_WORDS:
@@ -279,7 +312,7 @@ def check_script(script_path: Path) -> tuple[bool, list[str]]:
     if fabricated:
         reasons.append(
             f"fabricated first-hand experience: {fabricated.group(0)!r} — we do not own "
-            f"or use these products; write from ratings, review counts and specs")
+            f"or use these products; write from listed specs, dimensions and materials")
 
     return len(reasons) == 0, reasons
 

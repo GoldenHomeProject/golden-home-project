@@ -1,16 +1,16 @@
 # The $45 Humidifier Fix for a Bone-Dry Winter Bedroom
 
-> A $45 cool-mist humidifier with a humidity display can pull a winter bedroom from the teens to 40-50%. Here's what the specs and reviews show.
+> A $45 cool-mist humidifier with a humidity display can pull a winter bedroom from the teens to 40-50%. Here's what the specs show.
 
 Turn the thermostat up to 68°F on a January night and the humidity in that room doesn't rise with it — it falls. Forced-air heat doesn't add moisture, it just recirculates already-dry outdoor winter air, and a $10 hygrometer in most heated bedrooms will show a relative humidity reading somewhere between 15% and 25%. The EPA and most HVAC manufacturers put the comfortable indoor range at 30-50%. That gap is where the dry throat, the cracked knuckles, the static shock off the doorknob, and the 3 a.m. wake-up all come from, and it's a measurable problem, not a vague one.
 
-This page isn't a story about one household's humidifier. It's a look at what the large-room cool mist humidifier category — the $40-$50 units with a built-in digital humidity display — actually delivers according to listed specs and what reviewers who've run them through a full heating season report, plus the handful of other verified-review Amazon products that address why the room got that dry in the first place.
+This page isn't a story about one household's humidifier. It's a look at what the large-room cool mist humidifier category — the $40-$50 units with a built-in digital humidity display — actually delivers according to listed specs, plus the handful of other Amazon products that address why the room got that dry in the first place.
 
 ## Why Your Heated Bedroom Still Reads Under 30% Humidity
 
 Cold outdoor air holds very little moisture to begin with. Once a furnace pulls that air in and heats it, its relative humidity drops even further — heating air without adding moisture to it is, by definition, a drying process. A bedroom that reads 45% humidity in October can read 18% by January with the thermostat doing nothing differently except running longer each night.
 
-The symptoms people report aren't subtle once you connect them to a number: static shocks start showing up reliably below 25% relative humidity, nosebleeds and cracked skin become common below 20%, and wood furniture and flooring start to shrink and gap below 30%. None of this requires a sensitive household — it's a function of the air itself.
+The symptoms aren't subtle once you connect them to a number: static shocks start showing up reliably below 25% relative humidity, nosebleeds and cracked skin become common below 20%, and wood furniture and flooring start to shrink and gap below 30%. None of this requires a sensitive household — it's a function of the air itself.
 
 A basic hygrometer is cheap and confirms the problem in under a minute, but it doesn't fix anything. Fixing it means adding moisture back into the air faster than the heating system strips it out, which is the specific job a cool mist humidifier is built to do — provided it's sized for the room and you're not just guessing at the setting.
 
@@ -26,11 +26,11 @@ Cool mist also avoids the burn risk that comes with warm-mist humidifiers, which
 
 ## What the Specs on This Humidifier Category Actually Say
 
-Pulling listed specs across the top-selling large-room cool mist humidifiers with a humidity display in the $40-$50 range turns up a consistent pattern: 4.3-4.6 star averages, tank capacities clustered around 4-6 liters, and coverage claims of 400-753 sq. ft. — well beyond a single bedroom, which is why owners report being able to run them on a lower mist setting and stretch the runtime past the 24-hour mark.
+Pulling listed specs across the top-selling large-room cool mist humidifiers with a humidity display in the $40-$50 range turns up a consistent pattern: tank capacities clustered around 4-6 liters, and coverage claims of 400-753 sq. ft. — well beyond a single bedroom, which leaves room to run them on a lower mist setting and stretch the runtime.
 
-The most repeated complaint across reviewer threads in this category isn't the humidifier function itself — it's mineral buildup ('white dust') from hard tap water, which shows up as a fine residue on nearby furniture after a few weeks of use with unfiltered water. The fix reviewers consistently cite is running distilled or demineralized water instead of tap water, which isn't mentioned prominently on most listings but comes up constantly in the reviews section.
+The thing to watch in this category isn't the humidifier function itself — it's mineral buildup ('white dust') from hard tap water, which shows up as a fine residue on nearby furniture after a few weeks of use with unfiltered water. The fix is running distilled or demineralized water instead of tap water, which isn't mentioned prominently on most listings.
 
-The second most common note is tank-cleaning frequency: units left running on tap water for more than a week without a wipe-down are reported to develop a filmy buildup inside the tank, which most manufacturers recommend clearing every 3 days with a diluted vinegar rinse.
+Tank cleaning matters too: units left running on tap water for more than a week without a wipe-down can develop a filmy buildup inside the tank, which most manufacturers recommend clearing every 3 days with a diluted vinegar rinse.
 
 Neither issue is a defect — it's routine maintenance for any cool mist unit — but it's worth planning for before buying rather than discovering a month in.
 
@@ -38,7 +38,7 @@ Neither issue is a defect — it's routine maintenance for any cool mist unit �
 
 A humidifier adds moisture back into the air, but it's fighting a losing battle in a room that's leaking heat through thin window coverings, because the furnace just runs longer to compensate — and longer furnace runtime means more dry air cycling through. Reducing how often the heat kicks on reduces how fast the humidifier's work gets undone.
 
-Thermal-backed blackout curtains are a direct lever on that: NICETOWN's 84-inch, 2-panel blackout curtains carry a 4.7-star average across 61,995 ratings, with a thermal-insulated lining designed to cut drafts at the window — typically the single leakiest point in a bedroom. At $15.98, they're a smaller investment than the humidifier itself and address the cause rather than just the symptom.
+Thermal-backed blackout curtains are a direct lever on that: NICETOWN's 84-inch, 2-panel blackout curtains have a thermal-insulated lining designed to cut drafts at the window — typically the single leakiest point in a bedroom. At $15.98, they're a smaller investment than the humidifier itself and address the cause rather than just the symptom.
 
 Grommet-top styles like this one slide directly onto an existing curtain rod with no tools and no mounting hardware, which matters for renters who can't drill new hardware into the wall.
 
@@ -46,7 +46,7 @@ Grommet-top styles like this one slide directly onto an existing curtain rod wit
 
 The most direct way to stop drying out a bedroom is to run the furnace less, but that only works if you're not sacrificing comfort to do it. A heated throw blanket shifts the warmth from whole-room forced air — which dries the air as a side effect — to a localized heat source that doesn't.
 
-Bedsure's heated throw blanket lists a 4.3-star average across 10,913 ratings and includes a preheat function, so it reaches a usable temperature in minutes rather than requiring 15-20 minutes under a cold blanket while it slowly warms. At $39.99, dropping the thermostat 2-3 degrees overnight and relying on the throw to cover the gap is a reasonable trade: less forced-air runtime, same perceived warmth.
+Bedsure's heated throw blanket includes a preheat function, so it reaches a usable temperature in minutes rather than requiring 15-20 minutes under a cold blanket while it slowly warms. At $39.99, dropping the thermostat 2-3 degrees overnight and relying on the throw to cover the gap is a reasonable trade: less forced-air runtime, same perceived warmth.
 
 This isn't a replacement for the humidifier — it's a way to reduce how hard the humidifier has to work by cutting down on the drying cycle in the first place.
 
@@ -70,7 +70,7 @@ Large-room cool mist humidifiers in this price tier typically list coverage of 4
 
 **Why is there white dust around my humidifier?**
 
-That's mineral residue from tap water being released into the air along with the mist. It's the most repeated complaint in reviews of this humidifier category, and switching to distilled or demineralized water eliminates most of it.
+That's mineral residue from tap water being released into the air along with the mist. Switching to distilled or demineralized water eliminates most of it.
 
 **How often does a cool mist humidifier tank need to be cleaned?**
 
@@ -84,4 +84,4 @@ It's typically a standard feature at the $40-$50 price point rather than a premi
 
 Lowering the thermostat a few degrees reduces furnace runtime and the drying effect that comes with it, but it doesn't add moisture back to air that's already dry — pairing it with a humidifier addresses both sides of the problem.
 
-None of this requires replacing the heating system or renovating anything. A $45 large-room cool mist humidifier with a humidity display handles the core problem — dry heated air — by letting a target percentage do the work instead of a guess. The $15.98 blackout curtains and $39.99 heated throw address why the room got that dry in the first place, by cutting down on how long and how hard the furnace runs. Together they're a sub-$100 way to move a bedroom from a 15-20% winter reading back toward the 40-50% range that stops the static, the dry throat, and the restless nights. For more rundowns like this one, based on specs and review data rather than guesswork, the email list gets a new one roughly every week.
+None of this requires replacing the heating system or renovating anything. A $45 large-room cool mist humidifier with a humidity display handles the core problem — dry heated air — by letting a target percentage do the work instead of a guess. The $15.98 blackout curtains and $39.99 heated throw address why the room got that dry in the first place, by cutting down on how long and how hard the furnace runs. Together they're a sub-$100 way to move a bedroom from a 15-20% winter reading back toward the 40-50% range that stops the static, the dry throat, and the restless nights. For more rundowns like this one, based on specs rather than guesswork, the email list gets a new one roughly every week.

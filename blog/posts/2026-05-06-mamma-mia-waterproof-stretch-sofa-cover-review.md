@@ -24,7 +24,7 @@ It comes in sizes ranging from small (fits sofas 55–70 inches wide) up to XL (
 
 The fit mechanism is what actually matters here: elastic bands run along the underside hem, plus foam inserts you tuck into the seat-back gap. Every cheap slipcover I have owned relies only on the elastic hem, which is why they slide forward the moment someone sits down. The foam tuck system anchors the cover to the sofa's structure rather than just wrapping around the outside. That is a meaningful engineering difference.
 
-At $47 for the large size (fits 80–90 inches), this is priced $30 to $80 below comparable stretch covers from brands like SureFit, Gorilla Grip, and Subrtex. Mamma Mia Covers sells primarily through Amazon, where the product holds a 4.4-star rating across more than 11,000 reviews — a sample size large enough to take seriously.
+At $47 for the large size (fits 80–90 inches), this is priced $30 to $80 below comparable stretch covers from brands like SureFit, Gorilla Grip, and Subrtex. Mamma Mia Covers sells primarily through Amazon.
 
 ## Fit Test: How It Handled My 88-Inch Sofa
 

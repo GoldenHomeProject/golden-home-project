@@ -7,7 +7,8 @@ days ahead. Each guide is a real page on our site (pins link here, ?v=A|B keeps 
 test's attribution), rebuilt daily from today's best-seller scan so every pick is selling
 now, under the budget, 4.5+ stars with thousands of reviews, and judged giftable.
 
-Honesty: every line about a product comes from its listing title, rating and review count.
+Honesty: every line about a product comes from its listing title. Ratings and review counts
+pick the products but are never shown (Amazon Associates Program Policies 2(t)).
 No "we love", no "perfect for everyone", no claims the title does not make.
 
 Run (Pi cron, after chart_scan.py):  python3 automation/gift_guides.py
@@ -26,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 import pinterest_pipeline as pp  # noqa: E402
 from brand import price_band  # noqa: E402
-from content_quality_gate import fabrication_match  # noqa: E402
+from content_quality_gate import fabrication_match, uses_reviews  # noqa: E402
 
 POSTS = ROOT / "blog" / "posts"
 STATE = ROOT / "social" / "gift_guides.json"
@@ -105,7 +106,7 @@ def choose(g: dict, cands: list[dict]) -> list[dict]:
               f"{lst}\nPick the 6 that make the best gifts for that person (fewer if fewer fit; "
               "no two of the same type). For each give a short reason it suits them, using ONLY "
               "facts in its title (no claims about quality, durability or results, no first "
-              "person, no prices or numbers unless in the title, under 16 words). Reply ONLY JSON: "
+              "person, no star ratings or reviews, no prices or numbers unless in the title, under 16 words). Reply ONLY JSON: "
               '{"picks": [{"i": <index>, "type": "<generic item, 2-4 words, Title Case>", '
               '"why": "<reason>"}], "intro": "<2 sentences on what makes a good gift for this '
               'person, general advice, no product claims>"}')
@@ -128,13 +129,15 @@ def choose(g: dict, cands: list[dict]) -> list[dict]:
             continue
         text = f"{p.get('type', '')} {p.get('why', '')}"
         allowed = set(re.findall(r"\d+", c["name"]))
-        if ("$" in text or fabrication_match(text)
+        if ("$" in text or fabrication_match(text) or uses_reviews(text)
                 or any(n not in allowed for n in re.findall(r"\d+", text))):
             continue
         picks.append({**c, "type": p.get("type", ""), "why": p.get("why", "")})
     if len(picks) < 4:
         return []
     g["intro"] = d.get("intro", "") if not fabrication_match(d.get("intro", "")) else ""
+    if uses_reviews(g["intro"]):
+        g["intro"] = ""
     return picks
 
 
@@ -143,8 +146,8 @@ def render(g: dict, picks: list[dict]) -> str:
     now = datetime.now()
     month = now.strftime("%B %Y")
     title = f"{g['title']} ({month})"
-    desc = (f"{len(picks)} {g['title'].lower()}, each rated 4.5 stars or higher across "
-            f"thousands of ratings. Updated {now:%B %-d, %Y}.")
+    desc = (f"{len(picks)} {g['title'].lower()}. "
+            f"Updated {now:%B %-d, %Y}.")
     url = f"{SITE}/blog/posts/{g['slug']}.html"
     head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title)} | Golden Home Project</title>", head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc), head)
@@ -155,11 +158,11 @@ def render(g: dict, picks: list[dict]) -> str:
     sub = f"gift-{g['slug'][:24]}-{now:%Y%m%d}"
     cards = []
     for p in picks:
-        reviews = f"{int(p['reviews']):,}+ ratings" if p.get("reviews") else ""
+        band = price_band(str(p.get('price'))).lower()      # "" while brand.SHOW_PRICES is off
+        facts = f'\n      <div class="product-rating">{band}</div>' if band else ""
         cards.append(f"""    <div class="product-card">
       <span class="pick-badge">{html.escape(p['type'])}</span>
-      <div class="product-name">{html.escape(p['name'])}</div>
-      <div class="product-rating">{p.get('rating')}&#9733; &middot; {reviews} &middot; {price_band(str(p.get('price'))).lower()}</div>
+      <div class="product-name">{html.escape(p['name'])}</div>{facts}
       <ul class="value-stack"><li>{html.escape(p['why'])}</li></ul>
       <a class="cta" href="https://www.amazon.com/dp/{p['asin']}?tag=goldenhomep0a-20&amp;ascsubtag={sub}" rel="sponsored nofollow noopener" target="_blank">See it on Amazon &rarr;</a>
     </div>""")
@@ -184,7 +187,7 @@ def render(g: dict, picks: list[dict]) -> str:
   <div class="affiliate-disclosure">As an Amazon Associate, Golden Home Project earns from qualifying purchases. Prices and availability change often; check the live listing.</div>
   <div class="intro">
     <p>{html.escape(g.get('intro') or '')}</p>
-    <p>{"Every pick is on Amazon's best-seller charts this week, " if all(p.get("chart") for p in picks) else "Every pick is "}under ${g['cap']}, and rated 4.5&#9733; or higher across thousands of ratings. We have not tested these ourselves; the ratings are the evidence.</p>
+    <p>{"Every pick is on Amazon's best-seller charts this week and " if all(p.get("chart") for p in picks) else "Every pick is "}under ${g['cap']}. We have not tested these ourselves, so check the listing details before you buy.</p>
     {ship}
   </div>
   <section class="post-section">

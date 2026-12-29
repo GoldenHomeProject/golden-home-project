@@ -22,6 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from _claude_api import call_claude, call_claude_json
 from affiliate_links import build_affiliate_url
+from content_quality_gate import drop_review_sentences, uses_reviews
 
 ROOT = Path(__file__).resolve().parent.parent
 BLOG_DIR = ROOT / "blog"
@@ -38,7 +39,7 @@ Every post MUST hit ALL these bars:
 
 Google E-E-A-T (2026 rankings):
 - Experience: first-person, "I tested this" / "I bought this"
-- Expertise: specific numbers, measurements, comparisons, technical detail
+- Expertise: specific measurements, materials, comparisons, technical detail
 - Authoritativeness: cite specific products/brands by name
 - Trustworthiness: disclose affiliate relationships up front, admit tradeoffs
 
@@ -51,7 +52,7 @@ AIDA copy structure:
 Hormozi Grand Slam Offer value equation (per product):
 value = (Dream × Likelihood) / (Time × Effort)
 - State the dream outcome this product delivers
-- Show why it's believable (specific $ + reviews)
+- Show why it's believable (specific $ + listed specs, materials, dimensions)
 - Show speed of result
 - Show minimal effort required
 
@@ -60,6 +61,8 @@ Voice:
 - Conversational, skeptic-to-convert tone
 - NEVER "amazing", "game-changer", "you won't believe"
 - Always specific $ amounts, never "affordable" or "cheap"
+- NEVER use Amazon ratings or reviews in any form: no stars, no rating or review counts, no
+  "reviewers say", "owners report", "top-rated" or "common complaint". Our Amazon contract forbids it.
 - 1,800-2,400 words (Google's sweet spot for commercial-intent content)
 
 Output format: STRICT JSON — no prose, no fences."""
@@ -265,9 +268,8 @@ def _vetted_pool_prompt(opportunity: dict) -> str:
     lines = []
     for e in top:
         price = e.get("verified_price") or "?"
-        stars = e.get("verified_stars") or "?"
-        revs = e.get("verified_reviews") or "?"
-        lines.append(f"- {e.get('product_name','')[:90]} — {price}, {stars}star, {revs} reviews")
+        # Ratings chose this pool; they are not shown to the writer, so they cannot reach the page.
+        lines.append(f"- {e.get('product_name','')[:90]} — {price}")
     return (
         "PAYABLE PRODUCT POOL (verified live on Amazon; we earn a commission on these).\n"
         "PREFER these for featured_product whenever one genuinely fits the query — a\n"
@@ -301,16 +303,22 @@ WHO IS WRITING (docs/BRAND_VOICE.md, rev 2026-08-26): the desk that reads Amazon
 best-seller charts every day and keeps the prices. Not a person who owns this stuff.
 What makes us worth reading is not a story — it is observed data a competitor cannot
 invent with a prompt: this price moved, this product entered the chart this week, this
-one has 17,000 reviews and the complaints all say the same thing.
+one lists a 13 lb limit and that one lists none.
+
+NO AMAZON RATINGS OR REVIEWS - NON-NEGOTIABLE (Associates Program Policies 2(t)):
+Never write star ratings, rating or review counts, or anything customers, buyers, owners or
+reviewers say, report, praise or complain about. Not in the title, meta description, headings,
+body, product fields, FAQ or conclusion. No "top-rated", "highly rated", "best-reviewed", and no
+FAQ question about reviews. If you only know something from reviews, leave it out.
 
 HONESTY RULE — NON-NEGOTIABLE:
 Nobody at this site physically handled these products. NEVER claim first-hand testing,
 ownership, or personal results. Banned phrasings: "I tested", "I tried", "I bought",
 "I've used this for X months", "in my home", "after 3 weeks of use", "I measured",
 and any invented anecdote about using the product.
-Write from what is genuinely verifiable instead: star ratings, review counts, listed
-dimensions and materials, price, and what reviewers repeatedly report. Say "I compared",
-"I looked at what owners report", "reviewers consistently mention". A specific,
+Write from what is genuinely verifiable instead: listed dimensions, materials, capacity and
+features, price, best-seller chart position, and how the mechanism works. Say "I compared",
+"the listing gives", "measure this before you order". A specific,
 well-researched comparison is more persuasive than a fake story, and fabricated
 experience is both dishonest and penalized by search engines.
 
@@ -320,16 +328,16 @@ Return STRICT JSON matching this exact schema:
   "slug": "url-safe-slug",
   "meta_description": "<=155 chars, specific $, CTR-optimized",
   "keywords": ["5-8 target keywords"],
-  "intro": "2 paragraphs. Open with ONE of: a confrontation with received wisdom, a second-person scene (the READER in the room, no narrator), the review count used as the argument, a real constraint (renting, no drilling, shared bathroom), or what the best-seller charts actually show. Never open with Picture this / Imagine / Let us be honest / Tired of / We have all been there. Name the problem in concrete terms, then say what this page can actually tell you.",
+  "intro": "2 paragraphs. Open with ONE of: a confrontation with received wisdom, a second-person scene (the READER in the room, no narrator), a real constraint (renting, no drilling, shared bathroom), or what the best-seller charts actually show. Never open with Picture this / Imagine / Let us be honest / Tired of / We have all been there. Name the problem in concrete terms, then say what this page can actually tell you.",
   "sections": [
     {{
       "h2": "Section heading",
-      "body_markdown": "200-400 words in markdown. One falsifiable detail beats ten adjectives: holds 18 lbs per shelf, 4.6 stars across 17,274 ratings, 11 inches wide. Second person or plain description — never a story about using it yourself.",
+      "body_markdown": "200-400 words in markdown. One falsifiable detail beats ten adjectives: holds 18 lbs per shelf, 11 inches wide, powder-coated steel. Second person or plain description — never a story about using it yourself.",
       "featured_product": {{
         "name": "product name",
         "price_estimate": "$XX",
         "dream_outcome": "sentence",
-        "why_believable": "sentence",
+        "why_believable": "sentence: a listed spec, material or mechanism, never ratings or reviews",
         "how_fast": "sentence",
         "how_little_effort": "sentence",
         "amazon_search": "search keywords for Amazon"
@@ -346,7 +354,41 @@ Return STRICT JSON matching this exact schema:
     {{"anchor": "related post title", "href": "/products/post-XXX.html"}}
   ]
 }}"""
-    return call_claude_json(prompt, system=SYSTEM_PROMPT, max_tokens=8000)
+    post = {}
+    for _attempt in range(2):
+        post = call_claude_json(prompt, system=SYSTEM_PROMPT, max_tokens=8000)
+        if not uses_reviews(post.get("title", "")):
+            return remove_review_claims(post)
+        print(f"[blog-writer] title uses ratings or reviews, asking again: {post['title']!r}")
+    raise ValueError("title still uses Amazon ratings or reviews after 2 tries")
+
+
+def remove_review_claims(post: dict) -> dict:
+    """The prompt forbids Amazon ratings and reviews; this makes sure of it (Program Policies 2(t)).
+
+    Drops the offending sentences, and any FAQ whose question or whole answer is about reviews,
+    so the visible page, the JSON-LD and the markdown copy all come out clean."""
+    clean = drop_review_sentences
+    # Text cannot simply vanish here, so fall back to words already in the post.
+    post["meta_description"] = clean(post.get("meta_description", "")) or post["title"]
+    post["intro"] = clean(post.get("intro", ""))
+    post["conclusion"] = clean(post.get("conclusion", ""))
+    for sec in post.get("sections", []):
+        prod = sec.get("featured_product") or {}
+        if uses_reviews(sec.get("h2", "")):
+            sec["h2"] = prod.get("name") or "What to check before you buy"
+        sec["body_markdown"] = clean(sec.get("body_markdown", ""))
+        for k in ("dream_outcome", "why_believable", "how_fast", "how_little_effort"):
+            if prod.get(k):
+                prod[k] = clean(prod[k])
+    faq = []
+    for f in post.get("faq", []):
+        answer = clean(f.get("a", ""))
+        if answer and not uses_reviews(f.get("q", "")):
+            faq.append({**f, "a": answer})
+    post["faq"] = faq
+    post["keywords"] = [k for k in post.get("keywords", []) if not uses_reviews(k)]
+    return post
 
 
 DM_REGISTRY_PATH = ROOT / "social" / "dm_keyword_registry.json"
@@ -477,6 +519,11 @@ def render_html(post: dict, date_str: str, slug: str) -> str:
                 'we trust enough to link here. <a href="/blog/">Browse other Golden '
                 'Home Project picks</a>.</em></p>'
             )
+        value_html = "\n".join(
+            f"      <li><strong>{label}:</strong> {prod[key]}</li>"
+            for label, key in (("Outcome", "dream_outcome"), ("Why it works", "why_believable"),
+                               ("Speed", "how_fast"), ("Effort", "how_little_effort"))
+            if prod.get(key))
         sections_html.append(f"""
 <section class="post-section">
   <h2>{sec['h2']}</h2>
@@ -485,10 +532,7 @@ def render_html(post: dict, date_str: str, slug: str) -> str:
     <div class="product-name">{prod.get('name', '')}</div>
     <div class="product-price">{prod.get('price_estimate', '')}</div>
     <ul class="value-stack">
-      <li><strong>Outcome:</strong> {prod.get('dream_outcome', '')}</li>
-      <li><strong>Why it works:</strong> {prod.get('why_believable', '')}</li>
-      <li><strong>Speed:</strong> {prod.get('how_fast', '')}</li>
-      <li><strong>Effort:</strong> {prod.get('how_little_effort', '')}</li>
+{value_html}
     </ul>
     {cta_html}
   </div>

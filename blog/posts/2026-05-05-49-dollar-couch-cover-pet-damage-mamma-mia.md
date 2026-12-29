@@ -43,7 +43,7 @@ On the 3-seater size I ordered, the cover fits sofas from about 72 inches to 96 
 
 The fit is genuinely different from every other cover I've tried. Every other cover rested on top of the sofa's shape. The Mamma Mia wraps around it. Elastic leg loops on the underside hook around the sofa legs, and the tucking system at the cushion crease uses included foam rods that seat deep enough that a 70-pound dog landing at full speed doesn't dislodge anything.
 
-At 4,300+ Amazon reviews averaging 4.4 stars, the pattern in the positive feedback is consistent: buyers who replaced other slipcovers say this is the first one that didn't require daily readjustment. Negative reviews cluster around two issues — ordering the wrong size and the taupe colorway photographing warmer online than it appears in person (it reads as medium gray, not beige).
+Two things to check before ordering: measure your sofa so you get the right size, and if you're considering taupe, remember that online photos may not match the color in person.
 
 For $49, this cover does the cosmetic work of a $900 reupholstering job. It won't fix structural damage to your sofa, but if your problem is stains, fur, fading, or claw wear, it solves it completely in under five minutes.
 
@@ -87,7 +87,7 @@ Here's what actually happened over 60 days of real use with two 70-pound golden 
 
 **Will the Mamma Mia cover fit a sectional sofa?**
 
-Mamma Mia sells a dedicated L-shaped sectional size that covers most configurations up to 110 inches on the long side and 95 inches on the short side. For standard 3-seat sofas, the 3-seater fits widths from 72 to 96 inches. Measure your sofa width before ordering — the most common error reviewers report is ordering one size too small.
+Mamma Mia sells a dedicated L-shaped sectional size that covers most configurations up to 110 inches on the long side and 95 inches on the short side. For standard 3-seat sofas, the 3-seater fits widths from 72 to 96 inches. Measure your sofa width before ordering so you don't end up one size too small.
 
 **Is the Mamma Mia cover actually waterproof or just water-resistant?**
 
@@ -103,7 +103,7 @@ Machine wash cold on a delicate or gentle cycle. Tumble dry on low. Do not bleac
 
 **What sizes does the Mamma Mia cover come in?**
 
-Five sizes: loveseat (45–63 inches), 2-seater (58–72 inches), 3-seater (72–96 inches), XL sofa (96–116 inches), and L-shaped sectional. Each size has 20–24 inches of stretch range built into the fabric. For the best fit, aim for the middle of a size range rather than the very edge — reviews that mention poor fit almost always come from ordering at the outer limit of a size.
+Five sizes: loveseat (45–63 inches), 2-seater (58–72 inches), 3-seater (72–96 inches), XL sofa (96–116 inches), and L-shaped sectional. Each size has 20–24 inches of stretch range built into the fabric. For the best fit, aim for the middle of a size range rather than the very edge.
 
 **Can I use a couch cover on a leather sofa?**
 

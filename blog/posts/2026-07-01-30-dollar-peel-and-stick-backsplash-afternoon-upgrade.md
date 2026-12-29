@@ -56,7 +56,7 @@ Not if the wall is properly prepped and the paint is fully cured. I tested a hid
 
 **How long does peel-and-stick subway tile actually last before it peels or yellows?**
 
-Manufacturer claims and most reviews point to 3-5 years of indoor kitchen use before any yellowing or edge lifting, especially away from direct stove heat. Mine is 6 weeks in with zero lifting, but I'll update if that changes.
+Manufacturer claims point to 3-5 years of indoor kitchen use before any yellowing or edge lifting, especially away from direct stove heat. Mine is 6 weeks in with zero lifting, but I'll update if that changes.
 
 **Can I install this over existing tile instead of a painted wall?**
 

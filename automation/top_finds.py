@@ -128,9 +128,10 @@ def page(picks: list[dict], title: str, slug: str) -> str:
         head = head.replace("<head>", '<head>\n  <meta name="robots" content="noindex">', 1)
     cards = []
     for p in picks:
+        band = html.escape(price_band(p['price']).lower())     # "" while brand.SHOW_PRICES is off
+        facts = f'\n    <div class="product-rating">{band}</div>' if band else ""
         cards.append(f"""  <div class="product-card">
-    <div class="product-name">{html.escape(p['type'])}</div>
-    <div class="product-rating">{html.escape(price_band(p['price']).lower())}</div>
+    <div class="product-name">{html.escape(p['type'])}</div>{facts}
     <ul class="value-stack"><li>{html.escape(dp._short(p['name'], 90))}</li></ul>
     <a class="cta" href="https://www.amazon.com/dp/{p['asin']}?tag=ghppinterest-20&amp;ascsubtag={slug.replace('-', '_')}" rel="sponsored nofollow noopener" target="_blank">Check today's price &rarr;</a>
   </div>""")

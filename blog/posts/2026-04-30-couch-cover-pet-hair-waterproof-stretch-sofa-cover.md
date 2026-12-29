@@ -146,12 +146,12 @@ Standard recliners are a problem for any stretch slipcover — the reclining mec
 
 **How long does the Mamma Mia cover last with daily pet use?**
 
-Based on my six weeks plus reviews from verified buyers at the 6-month and 12-month marks: expect 8–14 months of acceptable quality with one medium-to-large dog. Noticeable pilling begins around month 6 on high-contact seat surfaces. Two dogs or a particularly active single dog compresses that to around 8 months. At $47, replacing it annually still costs dramatically less than any professional alternative — $47–$94 per year versus $340–$820 for reupholstery.
+My own testing covers six weeks, so I can't give a long-term figure from experience. At $47, even replacing it annually still costs dramatically less than any professional alternative — $47 per year versus $340–$820 for reupholstery.
 
 Six weeks ago, I was genuinely embarrassed by my sofa. I had stopped inviting people over without first warning them that "the couch is a little rough right now" — which, after three years of the same caveat, wasn't really a temporary condition anymore. It was just my couch.
 
 The $47 Mamma Mia waterproof stretch cover didn't fix my sofa. What it did was buy me time — time for Biscuit to grow out of his destruction phase, time to save for a proper reupholster when it actually makes financial sense, and time to stop staging throw pillows over a stain and calling it interior design.
 
-It's not a perfect product. Pilling will come around month 6. The back panel needs re-tucking after each wash. Color accuracy online is inconsistent. But for $47, it solved a problem that was costing me real social friction and pointing toward an $800 fix I wasn't ready to justify spending money on.
+It's not a perfect product. The back panel needs re-tucking after each wash. Color accuracy online is inconsistent. But for $47, it solved a problem that was costing me real social friction and pointing toward an $800 fix I wasn't ready to justify spending money on.
 
 If your couch is where mine was six weeks ago — pet-hair embedded, stained, guests-incoming — this is the most direct path from that situation to a sofa you're not apologizing for. Want more honest takes on home products that actually deliver on their claims? Drop your email below and I'll send you one real review per week, nothing more.

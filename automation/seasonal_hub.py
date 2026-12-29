@@ -158,7 +158,7 @@ def main() -> int:
     (td.PICKS_DIR / f"trending_picks_{today.isoformat()}_dorm.json").write_text(
         json.dumps(record, indent=2) + "\n")
     td.insert_index_card(slug, f"Dorm Room Essentials: {len(picks)} Picks Under ${int(td.MAX_PRICE)}",
-                         "The cheap, high-rated organizers that actually fit a dorm room.",
+                         "The cheap organizers that actually fit a dorm room.",
                          today.isoformat())
     print(f"[dorm] wrote blog/posts/{slug}.html")
     return 0

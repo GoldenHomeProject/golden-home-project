@@ -4,7 +4,7 @@
 
 Every rental unit seems to ship with the same ceiling fixture: a frosted glass dome, a boob light, or a bare flush-mount disc installed in whatever year the building went up, with a lease that flatly prohibits touching the wiring behind it. That single constraint rules out most of what lighting content assumes you can do — swap the fixture, run new wire, add a dimmer switch at the wall. What's left is a narrower category of product: something that plugs into a standard outlet, hangs from a hook or cup hook in the ceiling, and unplugs just as cleanly the day you move out.
 
-This page breaks down what a plug-in swag pendant kit is, what it costs on Amazon right now (single-socket kits with a 15-foot cord cluster between $28 and $45), what reviewers consistently flag as the failure point, and which other plug-in or no-drill products actually solve the problems a single new pendant leaves behind. None of it depends on taking anyone's word for how a fixture looks over a dining table — it's built from listed specs, published star ratings, and what buyers report after the cord has been up for a few months, not a few days.
+This page breaks down what a plug-in swag pendant kit is, what it costs on Amazon right now (single-socket kits with a 15-foot cord cluster between $28 and $45), what to plan for with the cord, and which other plug-in or no-drill products actually solve the problems a single new pendant leaves behind. None of it depends on taking anyone's word for how a fixture looks over a dining table — it's built from listed specs.
 
 ## What a Builder-Grade Flush Mount Is Actually Telling People
 
@@ -20,7 +20,7 @@ The mechanism is simple and hasn't changed much since swag lamps were popular in
 
 Installation is two parts. First, a ceiling hook — either a small screw-in cup hook (if the lease allows a single small screw hole, which is a much smaller ask than rewiring a box) or a rated adhesive ceiling hook for a no-hole option — holds the fixture at the height and position you want. Second, the cord runs from that hook to the nearest outlet, usually routed flat against the ceiling and down a wall corner using adhesive cord clips or a paintable cord cover channel, both sold separately for $8-$12.
 
-What reviewers flag most often across these kits isn't the fixture itself, it's cord management: a cord left to hang loose from the hook to the outlet looks unfinished and is the single most common complaint in listing reviews for this product category. The fixtures that get described as looking "built-in" rather than "strung up" are consistently the ones where the buyer bought a cord cover or clips at the same time, not as an afterthought. Weight capacity matters too — most single-socket pendant fixtures weigh under 3 lbs including the bulb, well within what a rated adhesive hook (typically rated 5-7 lbs) can hold long-term.
+The thing to watch with these kits isn't the fixture itself, it's cord management: a cord left to hang loose from the hook to the outlet looks unfinished. To make the fixture look "built-in" rather than "strung up," buy a cord cover or clips at the same time, not as an afterthought. Weight capacity matters too — most single-socket pendant fixtures weigh under 3 lbs including the bulb, well within what a rated adhesive hook (typically rated 5-7 lbs) can hold long-term.
 
 ## Where a Second No-Wiring Light Source Earns Its Keep
 
@@ -32,17 +32,17 @@ The same no-wiring constraint that applies to the ceiling applies here: any seco
 
 Swapping the main ceiling fixture solves the room the pendant hangs in, but most rental units have a second lighting problem the project doesn't touch: a hallway, closet, or bathroom with no fixture at all, or one on a switch nobody wants to fumble for in the dark. Because that fixture is a separate, smaller decision than the pendant, it's worth solving the same way — plug-in, no wiring, no permanent change — rather than leaving it as the one spot that still looks unfinished after the rest of the room has been upgraded.
 
-A motion-sensor night light solves a narrower but very specific version of this problem: closets, stairwells, and hallway dead zones where a full fixture is overkill but total darkness is a genuine inconvenience or safety issue. Reviewers of products in this category consistently describe the same use pattern — placed in a hallway or closet, forgotten about, and only noticed again when it triggers correctly in the dark, which is the sign the sensor threshold and placement were right the first time.
+A motion-sensor night light solves a narrower but very specific version of this problem: closets, stairwells, and hallway dead zones where a full fixture is overkill but total darkness is a genuine inconvenience or safety issue. Place it in a hallway or closet; if it triggers correctly in the dark, the sensor threshold and placement are right.
 
 ## Styling the Room So One New Fixture Doesn't Look Out of Place
 
 A modern pendant hanging over an otherwise untouched room can look like a single upgrade dropped into an unrelated space rather than a cohesive change, especially if the walls and surfaces underneath it are bare. The lowest-effort way to close that gap without a larger renovation is a styled surface directly under or near the new fixture — a small shelf with a plant, a stack of books, or a lamp gives the eye a second point of interest at a lower height, which makes the pendant read as part of a designed room rather than a standalone fix.
 
-For renters, that means a no-drill shelf option specifically, since a wall-mounted shelf under a swag pendant is exactly the kind of secondary change a lease's no-holes clause is written to prevent if installed with screws and anchors. An adhesive-mount floating shelf solves the same styling problem without triggering that restriction, and at 4.6 stars across 260 ratings on Amazon, it's rated well enough by other renters attaching it to drywall — the same surface type as most rental ceilings and walls — to trust for a light load like books or a small plant.
+For renters, that means a no-drill shelf option specifically, since a wall-mounted shelf under a swag pendant is exactly the kind of secondary change a lease's no-holes clause is written to prevent if installed with screws and anchors. An adhesive-mount floating shelf solves the same styling problem without triggering that restriction, for a light load like books or a small plant.
 
 ## What to Check Before It's in the Cart
 
-Cord length is the detail that trips up the most buyers after the fact. A 15-foot cord sounds generous until it's measured along the actual path a cord has to travel — across the ceiling, down a wall corner, along the baseboard to an outlet — rather than as a straight line from fixture to plug. Measure that path before ordering; if the nearest outlet is more than roughly 12-13 feet away by that route, a longer-cord kit or an extension is a better plan than hoping it reaches.
+Cord length is an easy detail to misjudge. A 15-foot cord sounds generous until it's measured along the actual path a cord has to travel — across the ceiling, down a wall corner, along the baseboard to an outlet — rather than as a straight line from fixture to plug. Measure that path before ordering; if the nearest outlet is more than roughly 12-13 feet away by that route, a longer-cord kit or an extension is a better plan than hoping it reaches.
 
 Check the ceiling hook's weight rating against the fixture's listed weight, including the bulb, and don't assume an adhesive hook rated for a wreath will hold a pendant with a metal shade. Confirm whether the kit includes an inline switch or expects the fixture to sit on a switched outlet — some rentals have zero switched outlets in the room a pendant is meant to go over a table in, which makes an inline switch the difference between a usable fixture and one that has to be unplugged by hand every night.
 
@@ -68,7 +68,7 @@ Only if the kit includes an inline dimmer switch, or a separate plug-in dimmer m
 
 **Is it safe to leave a swag pendant up long-term, not just for a short event?**
 
-Yes, provided the ceiling hook is rated for the fixture's weight (most single-socket pendants weigh under 3 lbs with the bulb) and the cord is secured flat against the ceiling with clips or a cover rather than left hanging loose, which is the top complaint in reviews of sagging installs.
+Yes, provided the ceiling hook is rated for the fixture's weight (most single-socket pendants weigh under 3 lbs with the bulb) and the cord is secured flat against the ceiling with clips or a cover rather than left hanging loose.
 
 **Will a plug-in pendant kit violate a rental lease?**
 

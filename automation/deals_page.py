@@ -102,8 +102,9 @@ def render(rows: list[dict], day: str) -> str:
     for name, items in sorted(groups.items(), key=lambda kv: -max(i["pct"] for i in kv[1])):
         cards = []
         for r in items:
-            facts = " &middot; ".join((f"{r['rating']}&#9733;", f"{int(r['reviews']):,}+ ratings",
-                                       html.escape("now " + price_band(r["now"]).lower())))
+            # never the rating or review count: Amazon Associates Program Policies 2(t)
+            band = price_band(r["now"]).lower()             # "" while brand.SHOW_PRICES is off
+            facts = f'\n      <div class="product-rating">now {html.escape(band)}</div>' if band else ""
             basis = ("below its typical early-November price (Nov 1-19)"
                      if r.get("basis") == "pre-sale median"
                      else "below its typical price over the past two weeks"
@@ -111,8 +112,7 @@ def render(rows: list[dict], day: str) -> str:
                      else f"lower than when we last saw it ({r['observed_from']})")
             cards.append(f"""    <div class="product-card">
       <span class="pick-badge">About {r['pct']:.0f}% off</span>
-      <div class="product-name">{html.escape(_short(r['title']))}</div>
-      <div class="product-rating">{facts}</div>
+      <div class="product-name">{html.escape(_short(r['title']))}</div>{facts}
       <ul class="value-stack"><li>About {r['pct']:.0f}% {basis}, from our own daily tracking.</li></ul>
       <a class="cta" href="https://www.amazon.com/dp/{r['asin']}?tag={TAG}&amp;ascsubtag={sub}" rel="sponsored nofollow noopener" target="_blank">Check today's price &rarr;</a>
     </div>""")
@@ -122,7 +122,7 @@ def render(rows: list[dict], day: str) -> str:
 <div class="wrap">
   <h1>{html.escape(title)}</h1>
   <div class="affiliate-disclosure">As an Amazon Associate, Golden Home Project earns from qualifying purchases. Deals change by the hour; the live listing is the real price.</div>
-  <div class="intro"><p>We check Amazon's home best-seller charts every morning. These {len(rows)} are on the chart today <strong>and</strong> cost less than {"their typical price before the sales started (Nov 1-19)" if any(r.get("basis") == "pre-sale median" for r in rows) else "their typical price over the past two weeks"}, by our own tracking, not a "was" price from the listing. We have not tested these ourselves; the ratings are the evidence. Updated {when}.</p></div>
+  <div class="intro"><p>We check Amazon's home best-seller charts every morning. These {len(rows)} are on the chart today <strong>and</strong> cost less than {"their typical price before the sales started (Nov 1-19)" if any(r.get("basis") == "pre-sale median" for r in rows) else "their typical price over the past two weeks"}, by our own tracking, not a "was" price from the listing. We have not tested these ourselves, so check the listing details before you buy. Updated {when}.</p></div>
 {chr(10).join(sections)}
   <a class="back-link" href="/links.html">&larr; More finds from our videos</a>
 </div>

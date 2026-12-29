@@ -10,8 +10,8 @@ It is dishonest to readers, it is what Google's helpful-content system penalises
 FTC treats an endorsement as a claim about genuine use. The same ban is already enforced
 on the blog and in promote_vetted; the library predates both.
 
-This rewrites each affected variant from the product's VERIFIED data — rating, review
-count, price, stated specs — in second person or plain description, then refuses to write
+This rewrites each affected variant from the product's VERIFIED data — price,
+stated specs — in second person or plain description, then refuses to write
 anything that still trips the ban.
 
     python3 automation/clean_copy_library.py [--dry-run] [--limit N]
@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _claude_api import call_claude_json  # noqa: E402
+from content_quality_gate import uses_reviews  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB = ROOT / "social" / "copy_library.json"
@@ -60,8 +61,6 @@ def rewrite(variant: dict, keyword: str, product: dict) -> dict | None:
 PRODUCT (the only facts you may state):
   name:    {name}
   price:   {product.get('verified_price') or 'unknown'}
-  rating:  {product.get('verified_stars') or 'unknown'} stars
-  reviews: {product.get('verified_reviews') or 'unknown'}
 
 CURRENT COPY (to replace):
   hook:   {variant.get('hook','')}
@@ -81,9 +80,11 @@ PICK ONE HOOK ANGLE and commit to it:
   - Confrontation: challenge the received wisdom ("Everyone says buy more bins. That's
     why your cabinet is still a mess.")
   - Second-person scene: put the READER in the room, no narrator
-  - Proof-of-demand: make the review count the argument
   - Constraint: a real limitation (renting, no drilling, shared bathroom, tiny room)
   - Question / Micro-insight / Category correction
+
+NO AMAZON RATINGS OR REVIEWS: never write stars, rating or review counts, or what customers,
+buyers or reviewers say. Our Amazon Associates contract forbids it.
 
 RULES: one falsifiable detail beats ten adjectives ("holds 18 lbs per shelf" over
 "sturdy"). Do NOT name the product in the hook — it belongs at the turn. No hype words,
@@ -102,6 +103,9 @@ Return STRICT JSON: {{"hook": "...", "beat1": "...", "turn": "...", "result": ".
     blob = " ".join(str(out[k]) for k in TEXT_KEYS)
     if BANNED.search(blob):
         print(f"    rewrite STILL fabricated ({BANNED.search(blob).group(0)!r}) — skipping")
+        return None
+    if uses_reviews(blob):
+        print(f"    rewrite uses ratings or reviews ({uses_reviews(blob)!r}) — skipping")
         return None
     return out
 

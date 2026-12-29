@@ -33,7 +33,7 @@ That is the full evening's dishes from a two-person household, all in one rack, 
 
 **The dream outcome:** a kitchen counter that functions as a workspace the moment dishes go into the rack — not after they are dry and put away. The Syruvia makes this permanent because the rack lives above the sink. There is no version of using it that returns the clutter to your counter.
 
-**Why this is believable at $38:** The rack has over 4,200 reviews on Amazon at a 4.5-star average as of May 2026. The 304 stainless steel specification is the same grade used in racks retailing at $70–$90 from premium brands. The price has held steady within a $3 range for the past 12 months.
+**Why this is believable at $38:** The 304 stainless steel specification is the same grade used in racks retailing at $70–$90 from premium brands. The price has held steady within a $3 range for the past 12 months.
 
 **Speed of result:** 9 minutes from opening the box to a mounted, loaded rack. No hardware, no adhesive, no measuring beyond confirming your sink width once.
 

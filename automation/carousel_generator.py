@@ -48,7 +48,7 @@ except ImportError:
 sys.path.insert(0, str(Path(__file__).parent))
 from _claude_api import call_claude_json, ClaudeUsageLimit  # noqa: E402
 from agent_log import append_log_entry  # noqa: E402
-from content_quality_gate import fabrication_match, generic_opener
+from content_quality_gate import fabrication_match, generic_opener, uses_reviews
 import brand  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -344,9 +344,12 @@ best-seller charts every day and keeps the prices. Nobody here has handled this 
 
 HONESTY RULE — NON-NEGOTIABLE: never claim first-hand use. No "I tried/I bought/I had/
 I avoided", no "my kitchen/my closet", no "three weeks ago", no invented result. Write
-second person ("your cabinet") or plain description. Ratings, review counts, dimensions
-and price are the evidence — and they are more persuasive than a story a reader
+second person ("your cabinet") or plain description. Dimensions, materials and what the
+name states are the evidence — and they are more persuasive than a story a reader
 half-suspects is fake.
+
+NO AMAZON RATINGS OR REVIEWS, in slides or caption: no stars, no rating or review counts, no
+"reviewers say". Our Amazon Associates contract forbids it.
 
 BANNED OPENERS (every AI affiliate account uses these): Picture this, Imagine, Let's be
 honest, Here's the thing, We've all been there, Ever wonder, Tired of, Say goodbye to,
@@ -408,6 +411,9 @@ Return STRICT JSON:
     bad = fabrication_match(blob)
     if bad:
         print(f"[carousel] REJECTED — fabricated first-hand experience: {bad!r}")
+        return None
+    if uses_reviews(blob):
+        print(f"[carousel] REJECTED — uses Amazon ratings or reviews: {uses_reviews(blob)!r}")
         return None
     stock = generic_opener(str(content.get("slide_1", "")))
     if stock:

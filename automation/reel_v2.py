@@ -359,16 +359,14 @@ def publish_links(s: dict, reel: str) -> str:
     sub = f"reel_{slug}_{datetime.now():%Y%m%d}"
     cards = []
     for n, it in enumerate(s["items"], 1):
-        facts = " &middot; ".join(x for x in (
-            f"{it['rating']}&#9733;" if it.get("rating") else "",
-            f"{int(it['reviews']):,}+ ratings" if it.get("reviews") else "",
-            html.escape(it["band"].lower())) if x)
+        # never the rating or review count: Amazon Associates Program Policies 2(t)
+        band = html.escape((it.get("band") or "").lower())
+        facts = f'\n      <div class="product-rating">{band}</div>' if band else ""
         href = html.escape(cc_links.campaign_link(it["asin"]) or
                            f"https://www.amazon.com/dp/{it['asin']}?tag={IG_TAG}&ascsubtag={sub}")
         cards.append(f"""    <div class="product-card">
       <span class="pick-badge">{n}. {html.escape(it['type'])}</span>
-      <div class="product-name">{html.escape(it['name'])}</div>
-      <div class="product-rating">{facts}</div>
+      <div class="product-name">{html.escape(it['name'])}</div>{facts}
       <ul class="value-stack"><li>{html.escape(it['benefit'])}</li></ul>
       <a class="cta" href="{href}" rel="sponsored nofollow noopener" target="_blank">See it on Amazon &rarr;</a>
     </div>""")
@@ -376,7 +374,7 @@ def publish_links(s: dict, reel: str) -> str:
 <div class="wrap">
   <h1>{html.escape(title)}</h1>
   <div class="affiliate-disclosure">As an Amazon Associate, Golden Home Project earns from qualifying purchases. Prices change often; check the live listing.</div>
-  <div class="intro"><p>Every product in the video, in order. Each one is a current Amazon best-seller with thousands of ratings. We have not tested these ourselves; the ratings are the evidence.</p></div>
+  <div class="intro"><p>Every product in the video, in order. Each one is a current Amazon best-seller. We have not tested these ourselves, so check the listing details before you buy.</p></div>
   <section class="post-section">
 {chr(10).join(cards)}
   </section>

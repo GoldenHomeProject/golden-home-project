@@ -48,7 +48,7 @@ At minute 8, I stood back. The claw gash on the arm was invisible. The grease st
 
 ## 6-Month Durability Report: 2 Labs, 12 Washes, and One Full Wine Spill
 
-Here is where I can add something most reviews cannot: I have been using this cover for six months, not six days. Most Amazon reviews are written within the first two weeks. What I care about is what happens at month three and month six.
+Here is what matters: I have been using this cover for six months, not six days. What I care about is what happens at month three and month six.
 
 **Pet hair accumulation:** My two labs shed year-round, but spring shedding is catastrophic — I pulled literal clumps off my previous sofa with a rubber brush that took 20 minutes per session. The Mamma Mia cover's smooth polyester surface means hair sits on top of the weave rather than embedding into it. A lint roller now handles 90% of the surface hair in under 2 minutes. The remaining fur in the crevices goes into the wash.
 
@@ -113,7 +113,7 @@ Yes — cold water, gentle cycle, tumble dry on low heat. I have washed mine app
 
 **Does the Mamma Mia cover work on leather or faux leather sofas?**
 
-The stretch fabric fits over a leather sofa, but the anchor straps may grip less securely on smooth leather legs than on fabric-upholstered or wood legs. Several reviewers report using small non-slip furniture pads under the sofa frame to compensate. The cover itself will not damage leather, but expect to readjust position slightly more often than on a fabric sofa.
+The stretch fabric fits over a leather sofa, but the anchor straps may grip less securely on smooth leather legs than on fabric-upholstered or wood legs. Small non-slip furniture pads under the sofa frame can help compensate. The cover itself will not damage leather, but expect to readjust position slightly more often than on a fabric sofa.
 
 **How is the Mamma Mia cover different from a $22 Amazon slipcover?**
 

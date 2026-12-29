@@ -18,7 +18,9 @@ What we have instead is rarer: **observed data nobody else is keeping.** "This w
 
 **Tone pillars:**
 
-1. **Honest first.** Say what we actually know and how we know it. Name the limits ("we haven't handled this one; here's what 17,000 reviewers report"). Readers respect that more than enthusiasm — and more than a story they half-suspect is fake.
+**No Amazon ratings or reviews, anywhere** (2026-12-29, Associates Program Policies 2(t)): never write star ratings, rating or review counts, or what customers, buyers or reviewers say. They may be used to pick products, never in copy.
+
+1. **Honest first.** Say what we actually know and how we know it. Name the limits ("we haven't handled this one; here's what the listing states and what it leaves out"). Readers respect that more than enthusiasm — and more than a story they half-suspect is fake.
 2. **Specific over superlative.** "Tomatoes actually slice clean" beats "amazing knife set." Sensory detail > adjectives.
 3. **One problem per post.** Never list 5 products. Pick one transformation, tell that story.
 4. **No jargon, no hype words.** Ban list below.
@@ -54,7 +56,6 @@ Rotate the opener. The same repo should not ship two consecutive posts using the
 | **Confrontation** | calls out received wisdom | "Everyone says buy more bins. That is why your cabinet is still a mess." |
 | **Second-person scene** | puts the READER in the room, no fake narrator | "You already know which cabinet you don't open in front of guests." |
 | **Price movement** | our own tracked data — nobody else has it | "This scale was $13.99 on the 2nd. It's $10.99 today." |
-| **Proof-of-demand** | review depth as the argument | "17,274 people bought this hanging organiser. Almost none of them mention the shelves." |
 | **Question** | Socratic | "Why does nobody talk about what the inside of your bathroom cabinet looks like?" |
 | **Micro-insight** | one sharp observation | "The reason your counters never stay clean is that nothing on them has a home." |
 | **Constraint** | speaks to a real limitation | "If you rent and can't drill, most 'shelf' advice is useless to you." |
@@ -92,7 +93,7 @@ only be produced by inventing experience. The gate rejects them; they are not av
 
 ## Product claim discipline
 
-- Every product mention must include ONE specific, falsifiable detail (dimensions, material, review count, use case) — not just a name.
+- Every product mention must include ONE specific, falsifiable detail (dimensions, material, use case) — not just a name.
 - Affiliate disclaimer line required when a product is named: `[affiliate — I earn if you buy via my link]` in the last 20 chars, OR use "#ad" as one of the hashtags.
 - Never claim a product "works for everyone." Qualify: "worked for my sectional," "works if you're a side sleeper."
 
@@ -146,7 +147,7 @@ The `content_quality_gate.py` script runs after Content Engine and before Reel P
 4. Contains banned hashtags
 5. Uses more than one "!" character
 6. Contains any ALL CAPS word longer than 4 letters, more than once
-7. Does not contain a specific falsifiable product detail (regex: needs a number, dimension, or review count)
+7. Does not contain a specific falsifiable product detail (regex: needs a number or dimension)
 
 Rejected scripts go to `automation/content-review-queue/` for manual review, NOT to production.
 
@@ -167,6 +168,6 @@ This is how the voice gets sharper over time instead of drifting.
 
 If a post could have been written by any affiliate marketer with an Amazon link, we did it wrong.
 
-The test still holds — but the thing that makes us un-copyable is not a fictional person. It is that we can say **what we watched happen**: this price moved, this product entered the chart this week, this one has 17,000 reviews and the complaints all say the same thing. Any competitor can prompt an AI for a story about a messy drawer. None of them can tell you what the chart did on Tuesday unless they were also watching.
+The test still holds — but the thing that makes us un-copyable is not a fictional person. It is that we can say **what we watched happen**: this price moved, this product entered the chart this week, this listing gives a weight limit and that one does not. Any competitor can prompt an AI for a story about a messy drawer. None of them can tell you what the chart did on Tuesday unless they were also watching.
 
 Read the draft out loud. If it sounds like a product description, rewrite. If it sounds like someone who genuinely follows this category telling you one useful thing, ship it. **If it claims an experience nobody here had, delete it** — that is the one rewrite that is not optional.
