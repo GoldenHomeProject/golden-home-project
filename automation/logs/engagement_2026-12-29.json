@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-29",
+  "agent": "engagement-monitor",
+  "metrics": {
+    "subscribers": 6660,
+    "total_views": 35234,
+    "total_videos": 336
+  },
+  "top_videos": [
+    {
+      "title": "Why Does the Couch Always Feel So Cold at Night? #shorts #am",
+      "views": 137,
+      "likes": 3,
+      "comments": 1
+    },
+    {
+      "title": "Stressed After A Long Day? Try Aromatherapy Shower Steamers ",
+      "views": 75,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Restless Hands Need This Puzzle Cube? #shorts #amazon",
+      "views": 40,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Clothes Keep Sliding Off Hangers? #shorts #amazonfind",
+      "views": 32,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Does Your Bath Mat Keep Sliding? #shorts #amazonfinds #h",
+      "views": 22,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why does your cold drink sweat all over the table? #shorts #",
+      "views": 21,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Still worried you left a candle burning too long? #shorts #a",
+      "views": 10,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Dumbbells Keep Slipping From Your Hands? #shorts #ama",
+      "views": 6,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Bed Sheets Always Wrinkle By Morning? Microfiber 4-Pi",
+      "views": 0,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "8 Amazon Finds People Are Buying This Week (Dec 27)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    }
+  ],
+  "comments_responded": 0,
+  "actions_taken": [
+    "New comment on video: \ud83d\udccc SHOP ALL PRODUCTS \u2014 Amazon links:<br><br>\u2460 Micro",
+    "Updated BUSINESS_BRAIN.md metrics"
+  ]
+}
