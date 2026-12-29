@@ -2,7 +2,7 @@
 
 > Swap one harsh overhead light for five warm layers — lamp, curtains, throw, candle — totaling under $90, compared on listed specs and price.
 
-Scroll Amazon's home lighting best-seller chart on any night this week and the same silhouette keeps showing up: a curved arc floor lamp, a warm LED bulb rated around 2700K, usually priced somewhere between $60 and $120. That's not a coincidence — it's a direct reaction to the single ceiling fixture most living rooms are built around, the one everyone in my house calls 'the big light.' One bulb, one angle, one flat wash of light that makes a room look like a waiting room the second the sun goes down.
+Scroll Amazon's home lighting best-seller chart on any night this week and the same silhouette keeps showing up: a curved arc floor lamp, a warm LED bulb rated around 2700K, usually priced somewhere between $60 and $120. That's not a coincidence — it's a direct reaction to the single ceiling fixture most living rooms are built around, the one people call 'the big light.' One bulb, one angle, one flat wash of light that makes a room look like a waiting room the second the sun goes down.
 
 I don't own any of these products, and I'm not going to pretend I spent a weekend testing them. What I can do is read the data the same way I'd read it for a client: listed prices, dimensions and materials. That's a more honest foundation than a fabricated "I tried this for three weeks" story, and it's enough to build a real plan — five specific, verifiable pieces that layer warm light and texture into a room currently lit by one switch.
 

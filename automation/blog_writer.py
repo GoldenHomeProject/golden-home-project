@@ -638,7 +638,7 @@ details[open] summary{{margin-bottom:10px;color:#d4a745}}
   <h1>{post['title']}</h1>
   <div class="meta">Published {date_str} · Golden Home Project · {sum(len(s.get('body_markdown','').split()) for s in post.get('sections',[]))}+ word read</div>
   <div class="affiliate-disclosure">
-    <strong>Affiliate disclosure:</strong> This post contains Amazon Associate links. If you buy through them I earn a small commission at no cost to you. I only recommend products I've actually used or would use myself.
+    <strong>Affiliate disclosure:</strong> This post contains Amazon Associate links. If you buy through them I earn a small commission at no cost to you. We choose products from their Amazon listings and have not tested them ourselves.
   </div>
   <div class="intro">{''.join(f'<p>{p}</p>' for p in post['intro'].split(chr(10)+chr(10)) if p.strip())}</div>
   {''.join(sections_html)}

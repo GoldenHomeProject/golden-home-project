@@ -2,7 +2,7 @@
 
 > Clear stackable bins, labels, and a $34 plan to turn an overstuffed closet into a boutique-style system you can copy this weekend.
 
-My closet has a pile problem. Sweaters avalanche off the top shelf the second I pull one free, three mismatched cardboard boxes from an Amazon order in 2023 are still doing duty as "storage," and I can't see what I own because half of it is folded into a shape only I understand — which means I don't understand it either. I've bought a shirt I already had twice this year because it was buried somewhere in that mess.
+My closet has a pile problem. Sweaters avalanche off the top shelf the second I pull one free, three mismatched cardboard boxes from an Amazon order in 2023 are still doing duty as "storage," and I can't see what I own because half of it is folded into a shape only I understand — which means I don't understand it either. It is easy to rebuy a shirt you already own when it is buried in a mess like that.
 
 The fix that keeps showing up when I dig into what actually works, instead of what looks good in a single after-photo, is embarrassingly simple: clear bins, real labels, and a shelf that supports weight instead of sagging under it. I priced out a system that starts at $34 for the core bin set and scales up from there depending on how far you want to take it — closet, pantry, or both. Here's exactly what's in it and where the $34 actually goes.
 
