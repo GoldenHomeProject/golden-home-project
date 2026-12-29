@@ -179,7 +179,7 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
         raw, webm, silent, vo = td / "wan.mp4", td / "clip.webm", td / "silent.mp4", td / "vo.mp3"
         vo_s = voiceover(voice, vo, key or headline) if voice else 0.0
         if vo_s:
-            dur = min(max(dur, vo_s + 1.6), 15.0)
+            dur = min(max(dur, vo_s + 1.2), 15.0)
         action = Path(action) if action and Path(action).exists() else None
         shots = [] if clip else ltx_shots(key or headline, 1 if action else 2)
         if action and shots:
@@ -228,6 +228,10 @@ def make(photo: Path, out: Path, headline: str, subline: str, *, key: str = "",
         k = min(max(0.8, dur / max(src, 1)), 2.5) if shots else max(1.0, dur / max(src, 1))
         if tall:
             import full_reel
+            cut, boxes = td / "cut.mp4", full_reel.detail_boxes(Path(photo), beats[0], beats[1])
+            if boxes and full_reel.cut_in(Path(photo), raw, boxes, cut, dur):
+                raw, k = cut, 1.0
+                LAST["closeups"] = boxes
             used = "full" if full_reel.compose(raw, silent, dur, k, headline, beats) else None
         else:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-vf",

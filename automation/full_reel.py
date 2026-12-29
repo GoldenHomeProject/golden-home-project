@@ -69,7 +69,7 @@ def compose(clip: Path, out: Path, dur: float, speed: float, head: str, beats: t
         smooth = ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
                   if speed > 1.05 else "fps=30")
         fc = (f"[0:v]setpts={speed:.3f}*PTS,{smooth},scale={W}:{H}:force_original_aspect_ratio=increase:"
-              f"flags=lanczos,crop={W}:{H},unsharp=5:5:0.6,tpad=stop_mode=clone:stop_duration=4,setsar=1[v];"
+              f"flags=lanczos,crop={W}:{H}{',unsharp=5:5:0.6' if speed != 1.0 else ''},tpad=stop_mode=clone:stop_duration=4,setsar=1[v];"
               f"[v][1:v]overlay=enable='lt(t,{a})'[x];[x][2:v]overlay=enable='gte(t,{a})*lt(t,{b})'[y];"
               f"[y][3:v]overlay=enable='gte(t,{b})',format=yuv420p[z]")
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(clip)]
@@ -81,4 +81,59 @@ def compose(clip: Path, out: Path, dur: float, speed: float, head: str, beats: t
                            capture_output=True, text=True, timeout=600)
         if r.returncode:
             print(f"  [full] ffmpeg failed: {r.stderr[-300:]}")
+        return r.returncode == 0 and out.exists()
+
+
+def detail_boxes(photo: Path, name: str, feature: str) -> list[tuple[float, float, float]]:
+    """Two close-up framings (centre x, centre y, width; fractions of the photo), or []."""
+    import json
+    import re
+    from pinterest_pipeline import _claude_text
+    out = _claude_text(
+        f"Read the image file {photo}. It shows: {name}. Pick two tight 9:16 close-ups of the PRODUCT for the first "
+        f"second of a video. First: where its texture or material shows best. Second: where this feature shows best: "
+        f"{feature} (if it cannot be seen, another good-looking part of the product). Product fills each close-up, no "
+        "background-only area, nothing that looks wrong. Fractions of the image, 0-1, width 0.45-0.65. Reply ONLY JSON: "
+        '[{"cx":0.5,"cy":0.6,"w":0.5},{"cx":0.5,"cy":0.8,"w":0.55}]', tools=True)
+    try:
+        return [(float(b["cx"]), float(b["cy"]), min(.7, max(.42, float(b["w"]))))
+                for b in json.loads(re.search(r"\[.*\]", out, re.S).group())][:2]
+    except (AttributeError, ValueError, KeyError, TypeError):
+        return []
+
+
+def cut_in(photo: Path, clip: Path, boxes: list, out: Path, dur: float) -> bool:
+    """Close-up, full view, close-up, full view (Marketing, 2026-12-29: one slow 13 s shot of a plain curtain,
+    with 85% of Shorts viewers swiping away). The close-ups are crops of our own checked photo."""
+    from PIL import Image
+    n = [1.4, round(dur * .34 - 1.4, 2), 1.6]
+    n.append(round(dur - sum(n), 2))
+    if len(boxes) < 2 or min(n) < .8:
+        return False
+    with tempfile.TemporaryDirectory() as t, Image.open(photo) as im:
+        im = im.convert("RGB")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+        for i, (cx, cy, w) in enumerate(boxes[:2]):
+            cw = im.width * w
+            ch = cw * H / W
+            x, y = min(max(cx * im.width - cw / 2, 0), im.width - cw), min(max(cy * im.height - ch / 2, 0), im.height - ch)
+            f = Path(t) / f"d{i}.png"
+            im.crop((round(x), round(y), round(x + cw), round(y + ch))).resize((W * 2, H * 2), Image.LANCZOS).save(f)
+            cmd += ["-i", str(f)]
+        cmd += ["-i", str(clip)]
+        src = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                    str(clip)], capture_output=True, text=True).stdout.strip() or 4)
+        k = max(1.0, (n[1] + n[3]) / src)
+        push = lambda i, s_, z0, z1: (f"[{i}:v]zoompan=z='{z0}+({z1}-{z0})*on/{round(s_ * 30)}':x='iw/2-iw/zoom/2':"
+                                      f"y='ih/2-ih/zoom/2':d={round(s_ * 30)}:s={W}x{H}:fps=30,setsar=1,format=yuv420p")
+        fc = (f"{push(0, n[0], 1.0, 1.08)}[a];{push(1, n[2], 1.08, 1.0)}[c];"
+              f"[2:v]setpts={k:.3f}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,"
+              f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},unsharp=5:5:0.6,setsar=1,"
+              f"format=yuv420p,tpad=stop_mode=clone:stop_duration=2,split[v1][v2];"
+              f"[v1]trim=0:{n[1]},setpts=PTS-STARTPTS[b];[v2]trim={n[1]}:{n[1] + n[3]:.2f},setpts=PTS-STARTPTS[d];"
+              "[a][b][c][d]concat=n=4:v=1[z]")
+        r = subprocess.run(cmd + ["-filter_complex", fc, "-map", "[z]", "-r", "30", "-c:v", "libx264", "-preset",
+                                  "veryfast", "-crf", "14", str(out)], capture_output=True, text=True, timeout=600)
+        if r.returncode:
+            print(f"  [full] cuts failed: {r.stderr[-300:]}")
         return r.returncode == 0 and out.exists()

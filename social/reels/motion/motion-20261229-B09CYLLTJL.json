@@ -1,7 +1,7 @@
 {
  "format": "motion_showcase",
  "layout": "full",
- "hook": "Shower Curtain Clinging To You?",
+ "hook": "Flimsy Shower Curtain?",
  "items": [
   {
    "asin": "B09CYLLTJL",
@@ -10,15 +10,27 @@
   }
  ],
  "motion": {
-  "voice": "en-US-AndrewNeural",
+  "voice": "en-US-EmmaNeural",
   "source": "ltx+action",
   "shots": [
-   "crane",
+   "dolly",
    "wan"
   ],
-  "music": "inspiration.mp3"
+  "closeups": [
+   [
+    0.52,
+    0.62,
+    0.5
+   ],
+   [
+    0.5,
+    0.3,
+    0.55
+   ]
+  ],
+  "music": "lovely_piano_song.mp3"
  },
- "voiceover": "Shower curtain clinging to you mid-rinse? This heavy duty waffle curtain has a weighted hem that keeps it hanging straight and away from your skin. Under $20, and an Amazon best-seller. Link in our profile.",
+ "voiceover": "Flimsy shower curtain? Try this heavy duty waffle shower curtain with thick waffle texture, under $20, an Amazon best-seller. Link in our profile.",
  "chart": {
   "category": "Bath",
   "rank": 17,

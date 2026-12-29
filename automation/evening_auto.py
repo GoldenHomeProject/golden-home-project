@@ -148,7 +148,7 @@ def write_copy(item: dict) -> dict | None:
         ' "hook": "first caption line, max 10 words, the same problem in other words, ends with one fitting emoji",'
         ' "tags": ["#tag1", "#tag2", "#tag3"],'
         ' "gain": "2-5 words, the one feature from the title that answers the problem, Title Case, '
-        'e.g. Leakproof Flip Lid or Deep 16-Inch Pocket",'
+        'e.g. Leakproof Flip Lid or Deep 16-Inch Pocket. Choose one a viewer can SEE in a photo of the product (its texture, shape, size, colour, parts) whenever the title states one",'
         ' "action": "one sentence for an AI video model: a gentle, realistic motion of THIS product '
         'gently, no people, no hands, static camera. The product stays upright and in place: it never '
         'flips, tips, falls, opens on its own or moves across the frame. Only soft secondary motion '
@@ -294,18 +294,23 @@ def write_vo(e: dict) -> str:
     from pinterest_pipeline import _claude_text
     from content_quality_gate import fabrication_match
     prompt = (
-        "Write the voiceover for a 9-second product video, 20 to 28 words, the way a friendly person "
+        "Write the voiceover for a 7-second product video, 14 to 20 words, the way a friendly person "
         f"talks. Open with this problem in your own words: {e['head']!r}. Then say how this product "
         f"answers it, using only these facts: product = {e['say']}; feature = {e.get('gain')}; price = "
         f"{e['band']}{'; it is an Amazon best-seller' if e['best'] else ''}. End with: Link in our "
-        "profile. No other facts or promises, no 'I' or 'we', no exclamation marks, no brand name. "
+        "profile. Name the feature; never say what it does for the viewer or that it solves the problem. No other facts or promises, no 'I' or 'we', no exclamation marks, no brand name. "
         "Reply with the voiceover only.")
     for _try in range(3):
         t = _claude_text(prompt).strip().strip('"')
         said = re.search(r"under (\$?\d+|[a-z-]+ ?[a-z]* dollars)", t, re.I)
-        if (14 <= len(t.split()) <= 36 and said and "profile" in t.lower() and not fabrication_match(t)
+        if (11 <= len(t.split()) <= 26 and said and "profile" in t.lower() and not fabrication_match(t)
                 and not re.search(r"\d+%|stars?\b|reviews?|guarantee|longer|forever|\balways|never", t, re.I)):
-            return t
+            # 12/29: "a weighted hem that keeps it ... away from your skin" (the listing says only "Weighted Hem")
+            v = _claude_text(f"Listing title: {(e.get('chart') or {}).get('listing') or e['say']}\nVoiceover: {t}\nDoes the "
+                             "voiceover state any product fact, benefit or result the title does not state? Ignore the opening "
+                             "question, the price, best-seller status and 'link in our profile'. Reply ONLY yes or no.").strip().lower()
+            if v.startswith("no"):
+                return t
     return ""
 
 
@@ -368,7 +373,7 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
             used, motion_post.LAST = "full", json.loads(meta.read_text())["motion"]   # done, not scheduled
         else:
             used = motion_post.make(REFS / f"{ref}.jpg", out, e["head"], e["sub"], key=ref,
-                                    kind="reel_evening", dur=10.0, kicker="Golden Home picks", voice=voice,
+                                    kind="reel_evening", dur=8.0, kicker="Golden Home picks", voice=voice,
                                     action=act if act.exists() else None,
                                     beats=(e["gain"], e["name"], e["band"].title(), "Link in our profile")
                                     if e.get("gain") else None)
