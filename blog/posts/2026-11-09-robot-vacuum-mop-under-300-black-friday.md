@@ -62,4 +62,4 @@ It can. Long hair can tangle the roller brush, so check it regularly, especially
 
 Plan on dock bags, replacement mop pads, and floor-cleaning solution on an ongoing basis — these are consumables you'll keep replacing.
 
-The transformation here is less about the robot and more about what leaves the room: the mop and bucket that used to sit in the kitchen corner because the floor needed attention often enough to make putting them away pointless. A wet-dry combo with a self-washing, self-emptying dock covers that daily maintenance on open hard floors, provided you budget for consumables and keep a manual mop around for stairs and corners it can't reach. If you want to hear what's next in this category, join the email list.
+The transformation here is less about the robot and more about what leaves the room: the mop and bucket that used to sit in the kitchen corner because the floor needed attention often enough to make putting them away pointless. A wet-dry combo with a self-washing, self-emptying dock covers that daily maintenance on open hard floors, provided you budget for consumables and keep a manual mop around for stairs and corners it can't reach.

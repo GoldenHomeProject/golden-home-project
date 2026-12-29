@@ -72,4 +72,4 @@ The Umite Chef utensil set plus the BAGAIL shelf liner address both the tool-con
 
 The data points in one direction: the fix for a cluttered kitchen drawer isn't more organizers for the same six mismatched gadgets, it's fewer gadgets stored better. A matched utensil set, a storage set, and a liner to keep the drawer from refilling itself cover the core of the before-to-after shift — cluttered drawer to clean counter — well before Thanksgiving prep starts in earnest.
 
-I pull this kind of comparison from Amazon's bestseller data every week, not from personal use, and I flag the gaps in the data rather than papering over them. If you want next week's chart movement in your inbox before the next seasonal spike, the signup is below.
+I pull this kind of comparison from Amazon's bestseller data every week, not from personal use, and I flag the gaps in the data rather than papering over them.

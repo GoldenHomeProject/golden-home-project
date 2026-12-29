@@ -68,4 +68,4 @@ For a no-drill rental with floor space to spare, the Freestanding Coat Rack with
 
 An entryway pile usually takes a combination of fixes, and which combination makes sense depends on whether you have wall access, floor space, or neither. Fabric bins catch what gets dropped, over-the-door hooks catch what gets worn, and a small wall rack catches the keys and mail that clutter a counter even after the floor is clear. The freestanding rack is the one product on this page that does the job alone, if floor space is the thing you have more of than wall access.
 
-None of this requires guessing — the listed specs are checkable on the product pages themselves. Compare what's actually on your floor against what each product is built to hold before buying. For more entryway and small-space comparisons as new bestseller data comes in, join the email list below.
+None of this requires guessing — the listed specs are checkable on the product pages themselves. Compare what's actually on your floor against what each product is built to hold before buying.

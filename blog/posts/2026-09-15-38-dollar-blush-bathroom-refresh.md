@@ -62,4 +62,4 @@ There's no fixed number in the product data, but mildew is more likely to build 
 
 Yes. A tension shower rod handles the curtain and liner without hardware, and the dancemoon squeegee hangs on a fixture hook rather than an adhesive strip or drilled mount, so the entire refresh described here is reversible.
 
-A literal blush bathroom bundle — matching curtain, mat, and towels from a single listing — isn't something this desk could verify as currently in stock. What you can put together is a functional refresh from separate pieces: a liner, hooks, washcloths, and a towel set. Pick any blush curtain and bath mat you like and layer these pieces around them. For the next roundup the moment a genuinely bundled blush set clears our verification process, sign up for the email list and it'll be the first thing you see.
+A literal blush bathroom bundle — matching curtain, mat, and towels from a single listing — isn't something this desk could verify as currently in stock. What you can put together is a functional refresh from separate pieces: a liner, hooks, washcloths, and a towel set. Pick any blush curtain and bath mat you like and layer these pieces around them.

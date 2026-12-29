@@ -359,7 +359,7 @@ Return STRICT JSON matching this exact schema:
     {{"q": "specific question buyers ask", "a": "direct answer with measurements, never a price"}}
     // 4-6 FAQs for FAQPage schema
   ],
-  "conclusion": "150-200 words, restate transformation + soft CTA to email list",
+  "conclusion": "150-200 words, restate the transformation and the one next step; never mention an email list, newsletter or signup (we have none)",
   "internal_links": [
     {{"anchor": "related post title", "href": "/products/post-XXX.html"}}
   ]

@@ -70,4 +70,4 @@ A 65.67-foot warm-white strand plus a 6.6-foot mantel strand covers both. Window
 
 A bare staircase and a dark mantle don't need a renovation to photograph well for the holidays — they need warm-white light in the right length. Two strands of LED lights, bought at the correct footage the first time, cover a full staircase spiral and a mantel. Window clings, a timer-controlled accent lamp, and a throw blanket round out the full entryway look, with no drilling, no professional install, and nothing that needs to stay up past New Year's.
 
-This comparison is based on listed specs — not a personal install — because what's useful here is the data, not a story. For more comparisons like this one as best-seller rankings shift through the rest of December, the email list gets the updates first.
+This comparison is based on listed specs — not a personal install — because what's useful here is the data, not a story.

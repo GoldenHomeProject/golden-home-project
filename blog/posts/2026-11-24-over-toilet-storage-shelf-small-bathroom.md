@@ -80,4 +80,4 @@ Not necessarily. The PXRACK under-sink organizer solves a cabinet-organization p
 
 The wall above a toilet doesn't fix itself, but it also doesn't take much to fix: a pair of floating shelves and a set of stackable drawers covers the two actual problems — no wall storage, and loose items with nowhere contained to go. Add the over-the-door option for a no-drill setup, the under-sink organizer if that cabinet is part of the mess, a set of turntables for the counter, and a bottle of Poo-Pourri to finish the job, depending on which problem is actually yours.
 
-None of this requires a renovation or a weekend — it requires picking the one or two items from this list that match what's actually cluttered in your bathroom. If you want the rest of this week's best-seller chart for small-space storage, that's what the newsletter covers.
+None of this requires a renovation or a weekend — it requires picking the one or two items from this list that match what's actually cluttered in your bathroom.

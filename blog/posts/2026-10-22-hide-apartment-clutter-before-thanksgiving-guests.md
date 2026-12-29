@@ -72,4 +72,4 @@ Fabric cubes (Amazon Basics or SONGMICS) work for lightweight, soft items like f
 
 A room divider doesn't help if the real problem is a closet door that won't shut. A hanging shelf organizer like the YOUDENOVA 6-shelf unit doubles usable closet storage on a single rod without using any floor space in the room.
 
-A folding screen isn't the only way to block a corner. The combination above does more: an anti-tip open shelf doing the job of a divider while actually storing what you're hiding, fabric cubes for the loose stuff, and a heavy-duty wire rack for anything too dense for fabric. If you want more ideas like this, that's what the email list is for.
+A folding screen isn't the only way to block a corner. The combination above does more: an anti-tip open shelf doing the job of a divider while actually storing what you're hiding, fabric cubes for the loose stuff, and a heavy-duty wire rack for anything too dense for fabric.

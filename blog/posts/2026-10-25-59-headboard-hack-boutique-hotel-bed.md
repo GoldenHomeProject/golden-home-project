@@ -70,4 +70,4 @@ The curtain-and-pillow combination is the lowest-commitment version: hang a tens
 
 The headboard problem isn't really about furniture — it's about a wall that reads unfinished the moment a mattress sits in front of it, and a panel kit, a curtain backdrop, or a floating shelf all solve that same problem at different commitment levels. None of them require owning the wall, and none require a weekend of assembly. What separates a styled headboard wall from a bare one is less about which product you buy and more about finishing the layer on top of it — the pillow stack, the matching window curtains — which is where most bare-mattress setups stop short.
 
-I track new entries on Amazon's bedroom bestseller charts daily. If that's useful, the email list gets those updates before they're buried in the general feed.
+I track new entries on Amazon's bedroom bestseller charts daily.

@@ -68,4 +68,4 @@ It's a specialty latex pillow built around one sleep position rather than a mass
 
 Four of the five core styling items are Bedsure; the accent pillow inserts are Utopia. Both show up repeatedly in the same buyer searches and are sold independently, so there's no compatibility issue mixing them — the duvet cover and comforter insert are the two pieces that need to match each other in size.
 
-None of this requires replacing the bed frame, the mattress, or the room's paint color — it requires an insert, a cover that gives the bed a single clean base color, and a layer or two of texture on top. If you want the next restock alert on any of these before you buy, that's what the email list is for — no spam.
+None of this requires replacing the bed frame, the mattress, or the room's paint color — it requires an insert, a cover that gives the bed a single clean base color, and a layer or two of texture on top.

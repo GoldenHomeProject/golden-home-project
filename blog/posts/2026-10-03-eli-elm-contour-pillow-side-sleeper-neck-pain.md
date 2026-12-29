@@ -84,4 +84,4 @@ Yes — a pillowcase is a decorative and comfort layer, not a barrier against sw
 
 Fixing a sagging, mismatched bed setup doesn't require replacing everything at once. The $114.99 Eli & Elm latex contour pillow is the one item on this page addressing an actual physical problem — side-sleeper neck alignment — while the gusset pillows, satin cases, decorative throws, and zippered covers are what turn a bed with one good pillow into a full hotel-style stack. You can start at either end: protect and style what you already own, or go straight for the pillow most likely to address neck pain and build the stack around it later.
 
-If you want the next roundup — including whichever bed-pillow or bedding picks move this week on Amazon's best-seller charts — before it goes live on the site, that's what the email list is for.
+

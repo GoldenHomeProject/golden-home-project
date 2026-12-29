@@ -78,4 +78,4 @@ A brass-to-warm-neutral kitchen refresh doesn't require a renovation budget. The
 
 What matters more than any single product is the finish decision — brass for the direct color match, matte black for contrast — and getting the screw spacing right before ordering, since that's the one measurement mistake that turns a good kit into a return.
 
-I track new entries in this category as they happen. If you want to know when a new finish shows up on the bestseller charts, that's what the newsletter covers — no fluff.
+I track new entries in this category as they happen.

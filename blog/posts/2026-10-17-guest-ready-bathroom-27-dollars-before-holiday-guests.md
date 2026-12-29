@@ -70,4 +70,4 @@ The counter caddy. It's the single item most directly tied to what a guest notic
 
 The before-and-after here isn't hypothetical: a counter crowded with toothpaste tubes and loose bottles versus a counter with a seven-slot caddy, and a bare wall above the toilet versus two floating shelves holding rolled towels. That's two separate pieces rather than one bundled kit. Going further — an under-sink basket system, an expandable drawer organizer, collapsible fabric cubes for the towels themselves — solves the cabinet clutter a guest never sees but the household deals with daily.
 
-None of this requires guessing. Check each listing for today's details. If you want this kind of category breakdown — what's actually climbing the best-seller charts — before the next seasonal rush, that's what the email list tracks weekly.
+None of this requires guessing. Check each listing for today's details.

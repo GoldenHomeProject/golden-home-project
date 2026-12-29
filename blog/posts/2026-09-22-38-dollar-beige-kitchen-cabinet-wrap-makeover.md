@@ -74,4 +74,4 @@ Edges near sinks and stoves can lift if they weren't heat-sealed during applicat
 
 A beige-and-gold — or beige-and-black — cabinet refresh holds up when you separate the wrap and hardware from the full project. A single roll of wrap won't cover a kitchen, but enough rolls plus a pack of hardware gets most mid-size kitchens most of the way to the transformation the current trend roundups are describing, without the $3,000-plus quote or the week without a kitchen. Backsplash tile, contrast lower cabinets, and under-sink organization are real add-ons worth planning separately rather than folding into one job.
 
-What's verifiable here — listed dimensions — is the part worth trusting; the exact color match and final look will vary by kitchen. Subscribe to the list for the next roundup when this category shifts again.
+What's verifiable here — listed dimensions — is the part worth trusting; the exact color match and final look will vary by kitchen.

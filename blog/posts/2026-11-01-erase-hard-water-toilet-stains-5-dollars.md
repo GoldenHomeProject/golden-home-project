@@ -64,4 +64,4 @@ It won't remove scale that's already bonded to glass or tile, but removing stand
 
 A toilet ring or a cloudy tub line is mineral scale, not dirt, and matching the tool to the job handles it better than a 15-second viral clip does: a clinging bleach gel for existing stains, an under-rim brush for the spot a flat pumice stick can't reach, a disposable-head scrubbing system for the recurring routine, and a squeegee to stop new spots from forming at all. None of it requires a plumbing project, and a pumice stick still has a place for the one-time mechanical job — just wet, never dry.
 
-If more bathroom and cleaning product breakdowns sound useful, that's what the email list covers. No bathroom photos.
+ No bathroom photos.

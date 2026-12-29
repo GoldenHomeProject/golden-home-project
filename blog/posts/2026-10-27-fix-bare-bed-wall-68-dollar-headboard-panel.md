@@ -76,4 +76,4 @@ The bare wall behind a bed isn't an oversight — it's a blind spot created by f
 
 Treat it as a four-part build rather than a single purchase, in the order that de-risks it: shelves first if you're unsure about commitment, the panel once you've confirmed stud locations, structural pillows next, and decorative throws last to lock in the color story. None of it requires removing the bed frame or buying new furniture.
 
-Want the next bare-wall fix before it hits the best-seller charts? The email list gets these comparisons — sizes, materials — before they're folded into a roundup post.
+Want the next bare-wall fix before it hits the best-seller charts?

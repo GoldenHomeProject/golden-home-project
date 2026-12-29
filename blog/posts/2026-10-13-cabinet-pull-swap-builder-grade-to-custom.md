@@ -76,4 +76,4 @@ The transformation here isn't mysterious: tarnished brass reads as old, high-con
 
 Where the data runs out, it's on you: your spacing, your cabinet color, your finish preference. What this page can tell you is which numbers to check before you order.
 
-If you want these breakdowns before a product shows up on the best-seller charts instead of after, that's what the email list is for — one weekly note, what moved, nothing else.
+

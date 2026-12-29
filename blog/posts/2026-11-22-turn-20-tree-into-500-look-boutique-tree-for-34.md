@@ -68,4 +68,4 @@ In material terms, yes — the technique (layered lights, offset ribbon spirals,
 
 The transformation here isn't about an expensive tree — it's a sequencing fix: warm-white lights deep in the branches, 3-4 diagonal velvet ribbon spirals offset from each other, and ornaments clustered in threes instead of hung one at a time. None of that requires buying more ornaments than a basic bundle ships with; it requires putting what's already in the box in the right place in the right order. Repeating the same palette on a second small surface, like a birch accent tree, is what makes a room look professionally styled rather than just decorated for the holidays.
 
-If you want updates on the specific bundle, light strand, and accent tree through the rest of the season, that's exactly what the email list covers, including which sellers are actually in stock versus listed as available.
+

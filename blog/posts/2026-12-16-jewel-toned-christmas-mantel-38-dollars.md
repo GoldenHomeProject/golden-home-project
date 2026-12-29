@@ -74,4 +74,4 @@ Yes — the 300-pack hooks are a standard twist design sized for both real and a
 
 Nine days out from Christmas, the fastest fix for a bare or mismatched mantel isn't a designer garland — it's four specific Amazon listings: velvet ribbon bows, ornament hooks, string lights, and a single statement velvet stocking. The jewel-tone trend that HGTV and Apartment Therapy are both pushing this month comes down to matte texture, warm light, and layered color depth — not one big purchase. Swap in a second ribbon color if you like, or stop at the core combo and let the warm-white lights do the heavier visual lifting.
 
-For more of these exact-product breakdowns as the holiday best-seller charts shift between now and December 25th, sign up for the email list below — new picks go out as rankings change, not on a fixed schedule.
+

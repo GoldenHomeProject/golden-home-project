@@ -80,4 +80,4 @@ Near the door you actually use to enter, not on the same wall as the storage bin
 
 A garage wall doesn't need a full renovation to stop being the place where clutter goes to hide — it needs visibility and zoning. Clear bins let you see what's inside without opening a box, wall-mounted shelves get everything off the floor where it collects dust and blocks foot traffic, and a couple of small additions — a hanging closet organizer, wheeled overflow bins, a key holder by the door — close the gaps that bins and shelves alone don't cover. Starting with one wall section is enough to prove the system works before expanding it to the rest of the garage or the hall closet.
 
-If you want the rest of this fall reset — the closet, the pantry, the entryway — laid out the same way, with the exact products, I send that breakdown to my email list before it goes on the site.
+

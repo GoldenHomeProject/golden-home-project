@@ -70,4 +70,4 @@ A dedicated garage or basement shelving unit, like a 3-shelf adjustable steel wi
 
 The ornament-box-and-wreath-bag bundle is a reasonable floor, not a ceiling. What actually prevents next December from starting with a dustpan full of glass is the combination this page breaks down: ornaments split across separated compartments instead of one shared box, a rigid container for the wreath instead of a bag that lets it flatten, light strands secured before they're boxed instead of after they're tangled, and a shelf that keeps the whole system off the garage floor where humidity and rolling bins undo a season of sorting. None of these are exotic products — they're ordinary bins, clips, hooks, and shelving, repurposed slightly for this specific problem.
 
-If a full breakdown of what's currently worth buying before each takedown season is useful, that's exactly what goes out to the email list before the next seasonal shift — specific products, not marketing language.
+

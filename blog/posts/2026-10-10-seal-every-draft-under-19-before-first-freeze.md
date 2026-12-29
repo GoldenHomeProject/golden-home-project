@@ -84,4 +84,4 @@ A draft-sealing kit won't lower a heating bill to zero, but it closes the specif
 
 If you're deciding what to seal first, start with whichever gap you can feel with your hand right now — that's the one costing you money today, not in January.
 
-Want the next fall and winter home fixes before the cold snap actually hits? Join the list and get them as they're found.
+Want the next fall and winter home fixes before the cold snap actually hits?

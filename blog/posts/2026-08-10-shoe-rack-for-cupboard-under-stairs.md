@@ -88,4 +88,4 @@ If the cupboard is deep enough to walk into, a modular system like the 5FT Small
 
 There's no single best shoe rack for a cupboard under the stairs — there's a best rack for your cupboard's specific height, depth, and slope. A tall, boxy end near the door calls for the VASAGLE Shoe Storage Bench. A cupboard that slopes with the staircase is better served by the Tangkula 4-Tier Stepped Bookshelf. A cupboard deep enough to walk into is worth converting entirely with the 5FT Small Closet System. And the shallow crawl-space end that swallows wasted square footage in almost every stair cupboard gets used, finally, with a six-piece organizer kit.
 
-Measure first, then match the pick to the geometry — that's the difference between a rack that sits half-empty because it doesn't fit and one that actually clears the floor. If you want more small-space storage breakdowns like this one, sent as I publish them, you can join my email list below.
+Measure first, then match the pick to the geometry — that's the difference between a rack that sits half-empty because it doesn't fit and one that actually clears the floor.

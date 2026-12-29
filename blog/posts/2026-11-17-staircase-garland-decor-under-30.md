@@ -76,4 +76,4 @@ Unwired velvet ribbon loses its loop shape within days of being tied. Wired-edge
 
 A bare staircase or mantel doesn't need a full redecorating budget to look pulled-together for the holidays — it needs the right length of garland, lights dense enough to read as warm rather than sparse, and bows wide enough to hold their shape once they're not sitting flat in a package. Each garland section is 9 feet, so plan on a second length if you're covering a full flight of stairs, and treat the string lights and the wired velvet ribbon as the two add-ons that most consistently close the gap between the listing photo and how it looks at home.
 
-I track spec changes on garland, ribbon, and holiday lighting through the season, since these listings get restocked between now and mid-December. If you want to know when something actually changes, the email list is where I send that update — one note, not a daily digest.
+I track spec changes on garland, ribbon, and holiday lighting through the season, since these listings get restocked between now and mid-December.

@@ -70,4 +70,4 @@ Yes. The candle warmer lamp plus the sheer curtains gets you a warm point light 
 
 The transformation here isn't one lamp — it's removing the single flat overhead light and replacing its job with several smaller, warmer, lower sources: a dimmable point light at seating height, a second glow tucked in an unlit corner, matte texture that absorbs rather than bounces that light, sheer fabric that tints the competing daylight, and a scent layer to round out the effect. The listed materials in this comparison came from the live Amazon listings rather than a personal account of using any of it.
 
-If you want this kind of side-by-side breakdown before the next seasonal shift (holiday lighting, post-holiday declutter, spring refresh), that's what the email list is for — a rundown of what's actually moving on the Amazon charts, sent out before the trend saturates.
+

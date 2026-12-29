@@ -82,4 +82,4 @@ Yes — the under-bed bins, collapsible fabric cubes, and hanging closet organiz
 
 The transformation here isn't a single product, it's a system: an under-bed bin that gets paper rolls off the floor, collapsible cubes that corral tape and scissors, pre-tied bows that cut curling time to zero, and either a wire rack or a hanging closet organizer to hold it all somewhere other than the carpet around the tree. None of these products were built specifically for gift wrap — that's visible in the listing titles — but each has a part to play in this seasonal, three-week job.
 
-Stock on items like these moves fast during the two weeks before Christmas. For a running update on which organization products are actually in stock this week, subscribe to the email list below — it's the same chart-watching this page is built from.
+Stock on items like these moves fast during the two weeks before Christmas.

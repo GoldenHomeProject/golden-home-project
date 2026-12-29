@@ -65,4 +65,4 @@ Electric spin scrubbers can clear loosened residue fast on camera, but a manual 
 
 A toilet bowl ring is a mineral deposit, not a dirt stain, and that single distinction is why the wrong tool can scrub for months without results. The sequence that actually resets a stained bowl to white starts with contact time — a clinging gel — then finishes the under-rim geometry with an angled brush, before switching to a disposable wand system to keep new deposits from ever bonding again.
 
-If you want the next comparison like this one — three Amazon products lined up against listed specs instead of marketing copy — before it goes live on the site, that's what the email list is for.
+

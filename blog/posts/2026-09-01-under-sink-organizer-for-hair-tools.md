@@ -86,4 +86,4 @@ Usually not. A flat, non-adjustable wire shelf risks not clearing the P-trap at 
 
 An under sink organizer for hair tools doesn't need to be complicated — it needs to clear the P-trap, hold a flat iron and a curling wand without melting anything nearby, and either hide the mess or get out of the way of it. Between the two picks here, the PXRACK's enclosed drawers solve for concealment and cord control in a shared bathroom; the Simple Houseware's open baskets solve for airflow in a lower-traffic one. Neither requires drilling, and both are easy to get wrong by skipping the tape measure — check your cabinet's width around the P-trap before ordering either one.
 
-I go through Amazon's best-seller charts for organizers like these on a regular basis and track when new listings show up. If you want the next one flagged, that's what the email list is for.
+I go through Amazon's best-seller charts for organizers like these on a regular basis and track when new listings show up.

@@ -74,4 +74,4 @@ The pen is grout-only and the gel reservoir runs out after limited use. The past
 
 Pink grout isn't a cleanliness problem, it's a moisture problem with a bacteria colony riding along on top of it. A whitening pen handles the visible symptom on narrow grout lines; a multi-purpose paste handles the same job across more surfaces, provided the grout is sealed. Neither one stops the regrowth on its own — that's the part a daily squeegee habit and a fast-drying cloth actually solve, by taking away the standing water the bacteria needs in the first place.
 
-The combination — treat the stain, then remove its food source — is the difference between a grout line that looks clean for a weekend and one that stays that way. If you want the next comparison before it goes up, including which grout sealants actually hold up against repeat Pink Stuff scrubbing, join the email list below.
+The combination — treat the stain, then remove its food source — is the difference between a grout line that looks clean for a weekend and one that stays that way.

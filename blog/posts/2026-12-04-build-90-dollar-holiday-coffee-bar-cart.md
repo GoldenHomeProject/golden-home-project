@@ -74,4 +74,4 @@ Yes — all five carts here are sold as general utility carts, not holiday-speci
 
 An empty corner or a cluttered counter isn't a styling problem, it's a storage-format problem — and a rolling cart fixes it in a way a fixed console or floating shelf can't, because it moves to wherever the hosting actually happens and moves back out when it's over.
 
-Pick from the five carts compared here based on what you're actually solving: the plain metal cart for stability, the pegboard version for a hanging mug display, the drawer cart for hiding small items, or the 4-tier version if you're running coffee and cocoa together. Add mugs and syrup bottles to finish the station. For more comparisons like this one before the next hosting season hits, subscribe to the email list.
+Pick from the five carts compared here based on what you're actually solving: the plain metal cart for stability, the pegboard version for a hanging mug display, the drawer cart for hiding small items, or the 4-tier version if you're running coffee and cocoa together. Add mugs and syrup bottles to finish the station.

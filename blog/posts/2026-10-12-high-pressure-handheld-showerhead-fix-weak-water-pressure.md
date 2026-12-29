@@ -72,4 +72,4 @@ Yes — because installation only involves unscrewing the original showerhead an
 
 The actual transformation here is narrow and specific: a handheld showerhead replaces a flow-restricted factory fixture using the same universal thread connection every US shower already has — a swap that needs no tools and no plumber. Pair it with a squeegee to manage the mineral spotting a stronger spray creates, and a set of 600 GSM towels to match the upgrade on the way out of the shower, and you have a full bathroom refresh.
 
-If you want the next best-seller shift on showerheads and the rest of this bathroom category tracked for you instead of re-checking Amazon yourself, that's what the email list is for — one note when something in this category moves.
+

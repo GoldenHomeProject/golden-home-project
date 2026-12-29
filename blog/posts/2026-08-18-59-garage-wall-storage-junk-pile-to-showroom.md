@@ -80,4 +80,4 @@ The YOUDENOVA hanging organizer and Lifewit 5-tier organizer both require zero d
 
 It's built for lighter closet categories like folded shirts and shoes rather than heavier items, since the fabric is the limiting factor.
 
-The gap between a garage floor buried in boxes and a wall that looks like the ones flooding Pinterest right now isn't a slat-wall system. Start with whichever pile is bothering you most: the entryway, the garage floor, or the closet, and build outward from there instead of trying to do the whole space in one weekend. If you want the next pick in this series before it goes live — I'm tracking a handful of other transformations in this same 'clear the floor' category — join the email list and I'll send the next one directly.
+The gap between a garage floor buried in boxes and a wall that looks like the ones flooding Pinterest right now isn't a slat-wall system. Start with whichever pile is bothering you most: the entryway, the garage floor, or the closet, and build outward from there instead of trying to do the whole space in one weekend.

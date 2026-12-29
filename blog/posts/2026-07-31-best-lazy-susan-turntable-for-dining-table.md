@@ -81,4 +81,4 @@ The search for the best lazy susan turntable for dining table use really comes d
 
 Whether your table seats four or fourteen, the sizing math is the same: one 10-inch tray for a small or square table, two for a long or large round one. No guessing, no oversized tray fighting your place settings.
 
-If you want more picks like this — compared on specs instead of guesswork — subscribe to the newsletter and I'll send the next round straight to your inbox.
+

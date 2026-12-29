@@ -80,4 +80,4 @@ The Alpha Grillers thermometer solves the failure mode with the highest cost —
 
 None of these six tools fix every part of Thanksgiving prep on their own, but stacked together they cover the actual sequence of the day: dicing and slicing with the Fullstar or Mueller, weighing ratios with the Ultrean scale, checking the turkey with the Alpha Grillers thermometer, and storing the result with the Vtopmart containers so it's still usable by Thursday.
 
-The transformation isn't a story about a kitchen gadget changing a holiday. It's a cutting board that goes from buried in half-chopped vegetables and one dull knife to bowls of sorted, prepped ingredients in minutes rather than an afternoon. If you want updates on tools like these before and after the holidays, that's what the email list is for — no extra noise.
+The transformation isn't a story about a kitchen gadget changing a holiday. It's a cutting board that goes from buried in half-chopped vegetables and one dull knife to bowls of sorted, prepped ingredients in minutes rather than an afternoon.

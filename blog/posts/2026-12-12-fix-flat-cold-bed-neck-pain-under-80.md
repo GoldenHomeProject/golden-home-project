@@ -88,4 +88,4 @@ Satin creates less friction against fill fibers than cotton does, which means sl
 
 None of this requires a down comforter to fix. There are two real problems — a pillow that's lost its loft, and a bed that runs cold without enough layered weight — and both have a specific fix: the Beckham Hotel Collection pillow set and the Bedsure cooling sheet set. Add the fleece blanket for extra warmth, or the $114.99 Eli & Elm latex pillow if you're specifically a side sleeper fighting neck pain, and the upgrade path is complete.
 
-If you want the next roundup when a verified down-alternative comforter enters the pool, that's what the email list tracks.
+

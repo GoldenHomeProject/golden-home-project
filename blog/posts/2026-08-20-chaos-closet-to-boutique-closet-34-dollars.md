@@ -82,4 +82,4 @@ Two habits help: labeling every bin so items go back to the same spot, and movin
 
 The gap between an overstuffed closet and one that looks like a boutique shelf isn't a bigger budget or a weekend renovation — it's visibility. Clear bins instead of cardboard, airtight containers instead of open bags, a second shelf instead of one overloaded rod, and hangers that match instead of fighting each other. Start with the clear bin set alone if that's all your budget allows this month; it's the single change that does the most work. Add the pantry containers, hanging shelves, and hangers as you go, and the under-bed bins last, once you actually know what needs to leave the closet entirely.
 
-If you want the next pick in this series before it goes live — I'm working through pantry, garage, and entryway next — drop your email below and I'll send it straight to your inbox instead of you having to dig for it later.
+

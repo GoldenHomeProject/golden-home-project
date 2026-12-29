@@ -80,4 +80,4 @@ Foam tape fills flat, even gaps along window sashes and door jambs (sides and to
 
 The transformation here isn't dramatic — it's a kit closing a 1/4 to 1/2-inch gap that was quietly doing two jobs at once: losing heat and letting in anything small enough to squeeze through. The door sweep handles the bottom gap, the sealant handles the frame and window perimeter, and for French or sliding glass doors specifically, a blackout curtain panel like the RYB HOME covers what the kit physically can't touch — heat loss through the glass itself. None of these fixes require a drill, a landlord's permission, or more than an afternoon.
 
-The honest limitation stands: this addresses doors and windows, not foundations or utility-line gaps, so if pests persist after sealing these spots, the next place to look is lower on the house. If you want these products tracked ahead of the first freeze, that's what the email list is for.
+The honest limitation stands: this addresses doors and windows, not foundations or utility-line gaps, so if pests persist after sealing these spots, the next place to look is lower on the house.

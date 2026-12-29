@@ -76,4 +76,4 @@ Most leases restrict permanent electrical or structural changes, not adhesive ho
 
 A dated flush mount or bare bulb is one of the few high-visibility problems in a rental that a plug-in kit can actually solve, because the fix doesn't require touching anything the lease protects. The pendant handles the ceiling; a strip light or two fills in the flat spots it leaves behind; a motion-sensor light handles the hallway or closet that never had a fixture worth mentioning; a no-drill shelf gives the eye somewhere else to land so the new light doesn't look dropped into an unstyled room. None of it needs a deposit-risking hole or a call to a landlord, and all of it comes back out clean at move-out.
 
-If tracking down the right cord length, hook rating, or complementary fixture for a specific room sounds like more research than it should be, that's exactly the kind of comparison this list gets sent out on — sign up for the email list and get the next rental-friendly upgrade breakdown before it's buried in a search results page.
+

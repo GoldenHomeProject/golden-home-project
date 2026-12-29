@@ -68,4 +68,4 @@ For windows under roughly 40 inches wide, MIULEE's 40" x 63" blackout set is siz
 
 The transformation here isn't a panel set bolted to a wall — it's the panel set plus three or four supporting layers: flanking shelves for architecture, a stacked pillow arrangement for height, and a blackout-plus-sheer drapery pairing for light control. There's a full version and a small-bedroom version, and neither one needs stud-finding or bed-frame modification.
 
-I follow this exact combination regularly, because Amazon's best-seller rankings shift week to week. If something changes significantly with a panel set, a pillow listing, or a curtain, it'll show up here first — worth bookmarking or joining the email list below if a bedroom refresh is on the list before winter nesting season sets in.
+I follow this exact combination regularly, because Amazon's best-seller rankings shift week to week.

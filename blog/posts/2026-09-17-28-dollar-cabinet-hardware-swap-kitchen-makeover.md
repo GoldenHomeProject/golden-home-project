@@ -75,4 +75,4 @@ Powder coating is a baked-on finish, which bonds more durably than sprayed paint
 
 A dated kitchen and an updated one, in most builder-grade or pre-2018 homes, are separated less by the cabinets themselves and more by what's screwed onto them. A 30-pack of matte black pulls, matched correctly to existing hole spacing, replaces every brass or plain knob in a standard kitchen — and the shelf liner, corner organizers, and backsplash covered here are the next levers if the hardware alone doesn't finish the job. None of this requires a permit, a demo day, or a renovation loan.
 
-Want the next round of picks before they hit the front page? The email list gets first look at what's climbing the Amazon charts before it shows up in a post.
+Want the next round of picks before they hit the front page?

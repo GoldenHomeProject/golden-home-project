@@ -64,4 +64,4 @@ One lazy Susan set, one airtight container set, and one collapsible storage cube
 
 The Costco oil-rationing spike is really a storage-capacity problem wearing a shopping-trend costume: bigger bottles, bought in advance, sitting on shelves sized for smaller ones. None of the fixes here require rebuilding a pantry. A non-skid turntable handles the oil. An airtight container set handles the bulk bags that go stale and lose their shape. A pull-out drawer system handles the canned goods hiding at the back of a cabinet, and a collapsible bin catches whatever's left loose.
 
-If you want the next comparison like this one before you shop — daily, based on what's actually moving on the best-seller charts rather than what's trending on social — the Golden Home Project email list sends exactly that.
+
