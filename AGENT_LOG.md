@@ -8296,8 +8296,8 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **FOR MARKETING DEPT / IAN — not GHP:** Kindall Brown license thread (Golden Anesthesia PLLC, LLC/legal); Transak privacy notice; Supabase $75 credits promo (redeem by Dec 31). Already logged; no reply sent.
 **Next agent hint:** Content Engine must rewrite first-person/priced Trend Scout hooks. Pipeline should resolve real ASINs; Associates needs 3 sales by ~2027-03-18; CJ AliExpress expires Dec 30.
 
-## 2026-12-29T13:15:51Z — Pinterest Pipeline
-**Ran:** Generated 4 pin(s) for the Pinterest traffic engine
-**Changed:** social/pinterest_queue.json
-**External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
-**Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+## 2026-12-29T13:16:09Z — Trend Scout
+**Ran:** Scanned 2 sources (google_trends_daily_us, pinterest) -> 85 items, ranked 5 opportunities
+**Changed:** automation/trends/2026-12-29.json, social/trend_feed.json
+**External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
+**Next agent hint:** Content Engine: today's top-3 opportunities are: $35 turned my tangled holiday mess into , $40 pantry reset: from cereal-box chaos , $18 made my gray grout look new again. W

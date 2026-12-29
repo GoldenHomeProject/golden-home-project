@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-29T13:16:09.219843Z",
+  "date": "2026-12-29",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "holiday decor storage",
+      "specific_product": "Zippered ornament organizer with dividers plus wreath storage bag set",
+      "brand": "Amazon generic",
+      "target_price": "$35",
+      "transformation_hook": "$35 turned my tangled holiday mess into one tidy stack",
+      "before_state": "Loose ornaments, crushed wreath, knotted lights and split cardboard boxes across the living room floor",
+      "after_state": "Ornaments in divided cases, wreath zipped flat, lights wrapped and labeled, stacked neatly in a closet",
+      "buyer_intent_keywords": [
+        "christmas ornament storage box",
+        "wreath storage bag",
+        "christmas light storage reels",
+        "holiday decoration organizer"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 35,
+      "why_now": "Post-Christmas takedown is a seasonal inference for December 29 rather than a measured spike, since no Amazon Movers & Shakers data was in the input."
+    },
+    {
+      "rank": 2,
+      "product_category": "pantry organization",
+      "specific_product": "Clear airtight food storage containers with labels",
+      "brand": "Amazon generic",
+      "target_price": "$40",
+      "transformation_hook": "$40 pantry reset: from cereal-box chaos to clear labeled bins",
+      "before_state": "Half-open bags, leftover holiday baking supplies and mismatched boxes spilling off crowded shelves",
+      "after_state": "Uniform labeled containers in rows with everything visible and reachable",
+      "buyer_intent_keywords": [
+        "airtight pantry containers set",
+        "pantry organization bins",
+        "clear food storage containers with labels",
+        "pantry makeover kit"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 34,
+      "why_now": "New Year reset season is starting and Apartment Therapy and Real Simple pins are already framing content around 2027 resolutions and fresh starts."
+    },
+    {
+      "rank": 3,
+      "product_category": "grout cleaner",
+      "specific_product": "Bleach-free grout cleaner with stiff grout brush",
+      "brand": "Amazon generic",
+      "target_price": "$18",
+      "transformation_hook": "$18 made my gray grout look new again. Watch the line appear",
+      "before_state": "Dingy, stained grout lines on a kitchen floor or shower wall after heavy holiday traffic",
+      "after_state": "Bright, even grout lines shown in a split-screen with one half still dirty",
+      "buyer_intent_keywords": [
+        "bleach free grout cleaner",
+        "best grout cleaner for tile floors",
+        "shower grout cleaner",
+        "grout brush"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 34,
+      "why_now": "Real Simple is currently pinning a bleach-free grout cleaner for kitchen floors and showers, and the visible before/after suits Reels."
+    },
+    {
+      "rank": 4,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "$47 hid the holiday spills and pet hair. No new couch needed",
+      "before_state": "Stained, pet-hair-covered sofa with flattened cushions after weeks of holiday guests",
+      "after_state": "Smooth, fitted, solid-color sofa with styled throw pillows that looks new",
+      "buyer_intent_keywords": [
+        "waterproof couch cover for dogs",
+        "stretch sofa cover",
+        "couch cover for pet hair",
+        "washable sofa slipcover"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 10,
+        "affiliate": 8,
+        "intent": 9
+      },
+      "composite_score": 33,
+      "why_now": "Post-hosting stains make this timely, and it carries the highest commission on the priority list at 24-30%, although couch covers are largely evergreen."
+    },
+    {
+      "rank": 5,
+      "product_category": "laundry room organization",
+      "specific_product": "Slim rolling storage cart for the gap beside the washer",
+      "brand": "Amazon generic",
+      "target_price": "$30",
+      "transformation_hook": "$30 turned a wasted 6-inch gap into my whole laundry station",
+      "before_state": "Detergent bottles, dryer sheets and stain sprays piled on top of the machines",
+      "after_state": "Clear machine tops with supplies tucked into a slim pull-out cart",
+      "buyer_intent_keywords": [
+        "slim rolling laundry cart",
+        "laundry room organization",
+        "narrow storage cart for small spaces",
+        "between washer and dryer organizer"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "Laundry appears repeatedly in current Real Simple pins and HGTV is featuring a Dream Home laundry space, while holiday linens add to the load."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
