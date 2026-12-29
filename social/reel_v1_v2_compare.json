@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:15",
+ "updated": "2026-12-29T08:16",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 34,
+   "reels": 36,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -581,9 +581,7 @@
    "ig_media": "17992286195878781",
    "youtube": "rexxYfqEcWg",
    "length_s": 11.0,
-   "comments_count": 0,
-   "like_count": 0,
-   "permalink": "https://www.instagram.com/reel/Dgl9ezHB0DR/",
+   "error": "<urlopen error _ssl.c:1012: The handshake operation timed out>",
    "plays": null,
    "saves": null,
    "shares": null,
@@ -1302,6 +1300,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/Dhd36ctKuoz/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-28",
+   "variant": "v2",
+   "title": "Why Do Bed Sheets Always Wrinkle By Morning?",
+   "ig_media": "18135294764308552",
+   "youtube": "MhsBBFIPelc",
+   "length_s": 11.7,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dhg1gMeCzZy/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-28",
+   "variant": "v2",
+   "title": "Why Does Sunlight Always Wake You Up Too Early?",
+   "ig_media": "18060902294827390",
+   "youtube": "xL6lPUo4RF4",
+   "length_s": 13.7,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhhQMbrhHhy/",
    "plays": null,
    "saves": null,
    "shares": null,
