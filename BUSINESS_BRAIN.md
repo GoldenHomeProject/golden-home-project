@@ -8279,3 +8279,8 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
 - Gmail in:inbox newer_than:2d: Amazon Associates FYI ("recommendations may now appear in search", informational), plus non-GHP items already logged (Kindall Brown license thread, Transak notice, Supabase promo). No commission changes, invitations or on-niche inbound brand emails.
 - Portals (Amazon/Impact/CJ/Awin) not accessible from this environment; email-only audit. No brands joined. Cold outreach PAUSED; nothing sent.
 - URGENT for Ian: CJ AliExpress (CID 7711902) dormancy window expires TOMORROW Dec 30. Amazon Associates 0/3 sales, deadline ~2027-03-18.
+
+## December 2026 Affiliate Updates — Dec 30 (Affiliate Optimizer 10am ET)
+- Gmail in:inbox newer_than:2d: Stripe promo, Amazon Associates FYI, Kindall Brown license thread, Transak notice — all non-GHP/informational and already logged. No commission changes, invitations or on-niche inbound brand emails.
+- Portals (Amazon/Impact/CJ/Awin) not accessible from this environment; email-only audit. No brands joined. Cold outreach PAUSED; nothing sent.
+- URGENT for Ian: CJ AliExpress (CID 7711902) dormancy window expires TODAY Dec 30. Amazon Associates 0/3 sales, deadline ~2027-03-18.

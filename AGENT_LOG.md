@@ -8346,3 +8346,10 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** social/pinterest_queue.json
 **External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
 **Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+
+## 2026-12-30T15:10:00Z — Affiliate Optimizer
+**Ran:** Daily affiliate audit (10am ET). Gmail in:inbox newer_than:2d -> Stripe promo, Amazon Associates FYI (informational), Kindall Brown license thread, Transak notice; no commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment.
+**Changed:** BUSINESS_BRAIN.md (Dec 30 affiliate note), AGENT_LOG.md
+**External actions:** 0 emails sent. Cold outreach PAUSED. Platforms checked: Amazon Associates, Impact, CJ, Awin (email only). Brands joined: none. New opportunities: none new.
+**FOR MARKETING DEPT / IAN — not GHP:** Stripe (updates@e.stripe.com) 2% cashback promo; Kindall Brown license thread (Golden Anesthesia PLLC, LLC/legal); Transak privacy notice. Already logged; no reply sent.
+**Next agent hint:** CJ AliExpress expires TODAY (Dec 30); Associates 0/3 sales by ~2027-03-18.
