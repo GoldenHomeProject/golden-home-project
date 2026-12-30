@@ -51,7 +51,16 @@ def main() -> int:
         print(f"[yt-cleanup] {len(vids)} videos listed")
     if a.fix:
         fixes = json.loads(FIXES.read_text())
-        todo = [k for k, f in fixes.items() if not f.get("done")][:a.fix]
+        ch = fixes.get("_channel")
+        if ch and not ch.get("done"):
+            c = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+            b = c["brandingSettings"]
+            b["channel"]["description"] = ch["description"]
+            yt.channels().update(part="brandingSettings", body={"id": c["id"], "brandingSettings": {"channel": b["channel"]}}).execute()
+            ch["done"] = "ok"
+            print("[yt-cleanup] channel description updated")
+        todo = sorted((k for k, f in fixes.items() if k != "_channel" and not f.get("done")),
+                      key=lambda k: (not fixes[k].get("own"), -fixes[k]["views"]))[:a.fix]
         ok = 0
         for k in todo:
             got = yt.videos().list(part="snippet", id=k).execute().get("items")
@@ -65,7 +74,14 @@ def main() -> int:
                 continue
             body = {x: s[x] for x in ("categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if x in s}
             body.update(title=fixes[k]["title"], description=fixes[k]["description"])
-            yt.videos().update(part="snippet", body={"id": k, "snippet": body}).execute()
+            try:
+                yt.videos().update(part="snippet", body={"id": k, "snippet": body}).execute()
+            except Exception as e:  # noqa: BLE001  out of daily quota, or one odd video: keep what is done
+                print(f"[yt-cleanup] {k}: {str(e)[:200]}")
+                if "quota" in str(e).lower():
+                    break
+                fixes[k]["done"] = "refused"
+                continue
             fixes[k]["done"] = "ok"
             ok += 1
         FIXES.write_text(json.dumps(fixes, indent=1, ensure_ascii=False))
