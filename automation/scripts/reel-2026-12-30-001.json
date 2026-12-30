@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-30T13:22:07.432463Z",
+  "date": "2026-12-30",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Stop replacing socks one worn-out pair at a time.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Hands pulling open a sock drawer at home, revealing a jumble of mismatched single socks.",
+      "on_screen_text": "The drawer mismatch problem",
+      "voiceover": "Stop replacing socks one worn-out pair at a time.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of hands sorting a small pile of unmatched socks on top of a made bed.",
+      "on_screen_text": "Odd socks pile up fast",
+      "voiceover": "Buy them one pair at a time and they wear out and disappear in the wash on different schedules, until half the drawer doesn't match anymore.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A neatly folded stack of identical white crew socks being placed into an open dresser drawer.",
+      "on_screen_text": "Buy the full set at once",
+      "voiceover": "Get a full set at the same time instead, so every sock starts on the same day and wears down together.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand lifting one folded pair of white cushioned crew socks out of a drawer holding six identical matching pairs.",
+      "on_screen_text": "Six matching pairs, one buy",
+      "voiceover": "This six-pack of Nike everyday cushioned training crew socks does exactly that.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hand holding a folded pair of crew socks next to a laundry basket, drawer visible and organized in the background.",
+      "on_screen_text": "Comment NIKE for the link",
+      "voiceover": "A drawer of socks that actually match, under $30. Comment NIKE and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop replacing socks one worn-out pair at a time.\n\nBuying socks one pair at a time means they wear out and vanish in the wash on different schedules. Within a few months half the drawer is orphaned, odd socks with no match left. You end up stalling on laundry day, digging for anything close enough.\n\nThis six-pack of Nike everyday cushioned training crew socks puts a full matching set in the drawer in one go. Instead of hunting for a pair, you grab two that already match.\n\nA drawer of matching cushioned crew socks, no more odd-sock shuffle, for under $30.\n\nComment NIKE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This six-pack of Nike everyday cushioned training crew socks puts a full matching set in the drawer in one go. Instead of hunting for a pair, you grab two that already match.",
+  "affiliate_strategy": {
+    "primary_product": "Nike Unisex Adult Everyday Cushioned Training Crew Socks (6-Packs) | Mens and Womens",
+    "dm_keyword": "NIKE",
+    "amazon_asin": "B00K5CN73A",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B00K5CN73A?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
