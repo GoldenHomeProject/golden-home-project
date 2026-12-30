@@ -207,10 +207,42 @@ var u=new URL(a.href);u.searchParams.set("tag","ghpyoutube-20");a.href=u.toStrin
 {END}"""
 
 
-BANNER = f"""{BSTART}
-<a href="/links.html#from-videos" style="display:block;text-align:center;padding:10px 16px;
-background:#d4a745;color:#0a0a0a;font-weight:700;text-decoration:none;font-size:15px">
-Saw a product in one of our videos? Find it here &rarr;</a>
+def home_block(videos: list[dict], n: int = 8) -> str:
+    """The newest pictured products at the top of the homepage. Every video ends on "tap the link in our
+    profile" and the Instagram bio opens the homepage, which showed no product at all until 2026-12-30."""
+    cards = []
+    for v in [v for v in videos if v.get("img")][:n]:
+        url = (cc_links.campaign_link(v["asin"]) or
+               f"https://www.amazon.com/dp/{v['asin']}?tag=ghpig-20&ascsubtag=home_{v['date'].replace('-', '')}")
+        cards.append(f'<a class="hp-card" href="{html.escape(url)}" rel="sponsored nofollow noopener" target="_blank">'
+                     f'<img src="{v["img"]}" alt="{html.escape(v["name"])}" width="360" height="450">'
+                     f'<span class="hp-body"><span class="hp-name">{html.escape(v["name"])}</span>'
+                     '<span class="hp-btn">See it on Amazon</span></span></a>')
+    if len(cards) < 4:
+        return f"{BSTART}\n{BEND}"
+    return f"""{BSTART}
+<style>
+.hp-wrap{{max-width:1080px;margin:0 auto;padding:92px 16px 8px}}
+.hp-wrap h1{{font-size:1.7rem;margin:0 0 6px;color:#f0ece4;text-align:center}}
+.hp-wrap p{{font-size:.92rem;color:#b9b3aa;margin:0 0 18px;text-align:center}}
+.hp-grid{{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}}
+@media(min-width:760px){{.hp-grid{{grid-template-columns:repeat(4,1fr);gap:18px}}}}
+.hp-card{{display:flex;flex-direction:column;text-decoration:none;background:#faf7f2;color:#1d1a16;border-radius:14px;overflow:hidden}}
+.hp-card img{{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#e9e3d8}}
+.hp-body{{display:flex;flex-direction:column;flex:1;padding:10px 12px 12px}}
+.hp-name{{font-weight:700;font-size:.92rem;line-height:1.25;margin-bottom:10px}}
+.hp-btn{{margin-top:auto;text-align:center;padding:10px 6px;border-radius:9px;background:#d4a745;font-size:.85rem;font-weight:700}}
+.hp-all{{display:block;text-align:center;margin:18px auto 0;color:#d4a745;font-weight:700;text-decoration:none;padding:10px}}
+</style>
+<section class="hp-wrap" id="home-picks">
+<h1>Shop what you saw</h1>
+<p>The products from our newest videos and posts. As an Amazon Associate we earn from qualifying purchases.</p>
+<div class="hp-grid">{''.join(cards)}</div>
+<a class="hp-all" href="/links.html#from-videos">See everything from our videos &rarr;</a>
+</section>
+<script>(function(){{if(new URLSearchParams(location.search).get("src")!=="yt")return;
+document.querySelectorAll('#home-picks a[href*="amazon.com/dp/"]').forEach(function(a){{try{{
+var u=new URL(a.href);u.searchParams.set("tag","ghpyoutube-20");a.href=u.toString();}}catch(e){{}}}});}})();</script>
 {BEND}"""
 
 
@@ -234,8 +266,7 @@ def main() -> int:
         page = page.replace(cta, section(vids) + "\n\n" + cta, 1)
     LINKS.write_text(page)
     idx = INDEX.read_text()
-    if BSTART not in idx:
-        INDEX.write_text(put(idx, BANNER, BSTART, BEND, "<body>"))
+    INDEX.write_text(put(idx, home_block(vids), BSTART, BEND, "</nav>"))   # after section(): it adds "img"
     print(f"[video-links] {len(vids)} video products on links.html (newest {vids[0]['date']})")
 
     def _git(*a):
