@@ -12727,6 +12727,23 @@
       "verified_stars": "4.7",
       "verified_reviews": 6354,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0BMF7PJ4X",
+      "product_name": "Travel Essentials, 22.5W/4.5A Flat Plug Power Strip, 6 Ft Extension Cord",
+      "categories": [
+        "dorm",
+        "college",
+        "organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BMF7PJ4X?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-30",
+      "verified_method": "source_dorm/search+dp",
+      "verified_price": "$13.98",
+      "verified_stars": "4.7",
+      "verified_reviews": 11243,
+      "discovery_source": "back_to_college_2026"
     }
   ]
 }
