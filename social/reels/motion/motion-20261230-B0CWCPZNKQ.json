@@ -1,0 +1,41 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Hot Pillow All Night?",
+ "items": [
+  {
+   "asin": "B0CWCPZNKQ",
+   "name": "Haze Blue Satin Pillowcase With Zipper",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AndrewNeural",
+  "source": "ltx+action",
+  "shots": [
+   "pull_back",
+   "wan"
+  ],
+  "closeups": [
+   [
+    0.42,
+    0.65,
+    0.5
+   ],
+   [
+    0.78,
+    0.62,
+    0.5
+   ]
+  ],
+  "music": "lovely_piano_song.mp3"
+ },
+ "voiceover": "Hot pillow, all night? This satin pillowcase zips closed and keeps Smooth Cooling Satin against your skin. Link in our profile.",
+ "chart": {
+  "category": "Top Home",
+  "rank": 33,
+  "source": "top",
+  "listing": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

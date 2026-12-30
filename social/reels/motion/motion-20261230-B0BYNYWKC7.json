@@ -1,0 +1,41 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Cold Floors Every Morning?",
+ "items": [
+  {
+   "asin": "B0BYNYWKC7",
+   "name": "Fuzzy Memory Foam House Slippers",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "orbit",
+   "wan"
+  ],
+  "closeups": [
+   [
+    0.5,
+    0.75,
+    0.5
+   ],
+   [
+    0.62,
+    0.68,
+    0.55
+   ]
+  ],
+  "music": "shining_stars.mp3"
+ },
+ "voiceover": "Stepping onto freezing floors each morning? These fuzzy memory foam house shoes feature Warm Memory Foam. Link in our profile.",
+ "chart": {
+  "category": "Top Fashion",
+  "rank": 23,
+  "source": "top",
+  "listing": "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes | Comfy, Soft, Lightweight, Breathable, Cloud,"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

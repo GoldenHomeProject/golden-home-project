@@ -887,7 +887,7 @@
    "source": "top",
    "listing": "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes | Comfy, Soft, Lightweight, Breathable, Cloud,"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2026-12-30",
@@ -909,6 +909,75 @@
    "rank": 33,
    "source": "top",
    "listing": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pil"
+  },
+  "status": "rendered"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "noon",
+  "asin": "B07FPQZG6V",
+  "ref": "B07FPQZG6Vv",
+  "gain": "Strong Rubber Grip Backing",
+  "head": "Bath Rug Keeps Sliding?",
+  "sub": "Strong Rubber Grip Backing",
+  "name": "Gorilla Grip Bathroom Rug",
+  "say": "the Gorilla Grip bathroom rug",
+  "band": "under $15",
+  "title": "Why Does Your Bath Rug Always Slide Across the Floor?",
+  "cap": "That bath rug keeps sliding across the wet floor 😩\n\nGorilla Grip Bathroom Rug: Strong Rubber Grip Backing. Today's price is on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": false,
+  "action": "Static camera on the bathroom rug lying flat and still on the floor, its soft pile fibers gently catching the light as a faint ripple passes through the fabric, the rug remaining fully in place the entire time.",
+  "chart": {
+   "category": "Home Décor",
+   "rank": 7,
+   "source": "bestsellers",
+   "listing": "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified | HuffPost 2026 Shopping Awards Winner, 3.8M S"
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "evening",
+  "asin": "B0C1S8332K",
+  "ref": "B0C1S8332Kv",
+  "gain": "Natural Semi-Sheer Linen",
+  "head": "Windows Feel Too Bare?",
+  "sub": "Natural Semi-Sheer Linen",
+  "name": "Natural Linen Semi-Sheer Curtains",
+  "say": "Natural linen semi sheer curtains, two panel set",
+  "band": "under $20",
+  "title": "Why do bare windows make a room feel unfinished?",
+  "cap": "Bare windows make every room feel unfinished 🪟\n\nNatural Linen Semi-Sheer Curtains: Natural Semi-Sheer Linen. Today's price is on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#farmhousedecor #homedecor #livingroom #amazonfinds #amazonhome",
+  "best": false,
+  "action": "Two natural semi-sheer linen curtain panels hang still in front of a window, the fabric gently rippling and settling as if stirred by a light breeze, static camera, no people.",
+  "chart": {
+   "category": "Window Treatments",
+   "rank": 18,
+   "source": "bestsellers",
+   "listing": "MYSKY HOME Linen Curtains for Living Room, Natural Semi Sheer Curtains & Drapes 84 inches Length 2 Panels Set Farmhouse "
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "noon",
+  "asin": "B00NX0WXQI",
+  "ref": "B00NX0WXQIv",
+  "gain": "Deep 16-Inch Pocket",
+  "head": "Sheet Keeps Popping Off?",
+  "sub": "Deep 16-Inch Pocket",
+  "name": "Grey Queen Deep Pocket Sheet Set",
+  "say": "Grey Queen Deep Pocket Hotel Sheet Set",
+  "band": "under $20",
+  "title": "Why Does Your Fitted Sheet Keep Popping Off?",
+  "cap": "Tired of your fitted sheet popping off the corner? 😩\n\nGrey Queen Deep Pocket Sheet Set: Deep 16-Inch Pocket. Today's price is on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": false,
+  "action": "A grey fitted sheet corner drapes snugly over a mattress edge, its deep pocket smoothing down to hug the corner as the fabric gently settles and ripples into place, camera static, nothing flips or falls.",
+  "chart": {
+   "category": "Top Home",
+   "rank": 30,
+   "source": "top",
+   "listing": "Queen Sheets Set, 4 Pieces 16\" Deep Pocket Hotel Luxury Bed Sheets, Grey | Hotel Luxury Sheets Set, Comfy & Breathable, "
   },
   "status": "queued"
  }
