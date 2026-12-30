@@ -5370,6 +5370,18 @@
       "topics": [
         "Bathroom Storage"
       ]
+    },
+    {
+      "ts": "2026-12-30T14:40:57Z",
+      "action": "pin_published",
+      "pin_id": "pin-2026-12-30-B09228LT3G",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B09228LT3G?tag=ghpbranda-20&ascsubtag=pinterest_brandA",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "Bedroom Storage"
+      ]
     }
   ]
 }
