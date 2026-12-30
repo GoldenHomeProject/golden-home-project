@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:16",
+ "updated": "2026-12-30T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -581,7 +581,9 @@
    "ig_media": "17992286195878781",
    "youtube": "rexxYfqEcWg",
    "length_s": 11.0,
-   "error": "<urlopen error _ssl.c:1012: The handshake operation timed out>",
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dgl9ezHB0DR/",
    "plays": null,
    "saves": null,
    "shares": null,
