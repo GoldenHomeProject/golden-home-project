@@ -3,7 +3,7 @@
 # This file is the single source of truth for the business.
 # Every agent reads it at start. Every agent updates it at end.
 # Humans review it weekly. Never delete history — append only.
-# Last updated: 2026-12-28 (Strategy & Outreach 9am)
+# Last updated: 2026-12-30 (Strategy & Outreach 9am)
 # ============================================================
 
 ---
@@ -8203,6 +8203,19 @@ Inbox (2d) = 1 Amazon Associates Super Saturday promo newsletter; no commission 
   2. Bathroom vanity drawer organizer set, under $25.
   3. Kitchen cabinet shelf riser / countertop organizer, under $40.
 - Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress expires Dec 30.
+
+### 2026-12-30 — Strategy & Outreach (9am ET)
+- Inbox (in:inbox newer_than:2d): Stripe cashback promo (new, non-GHP), Amazon Associates FYI (informational), Kindall Brown license thread, Transak notice. No on-niche inbound brand email. 0 emails sent. Cold outreach PAUSED.
+- Trend research (no verified view counts or competitor uploads): New Year reset peak is here; visual format that fits is slow "before chaos, after calm" reveals of pantry, closet, and under-sink spaces, using Trend Scout's Dec 30 ranking as the data source.
+- **Content ideas (transformation format, scene-first, second person, price bands, no first-person claims):**
+  1. "The pantry shelf where half-open bags go to hide" -> clear labeled bins reveal, under $40.
+  2. "The closet rod bending under every holiday gift" -> slim hangers + hanging shelves reveal, under $50.
+  3. "The cabinet under the sink nobody dares open" -> two-tier pull-out organizer reveal, under $35.
+- **Amazon picks for Pinterest pipeline (types; pipeline resolves real ASINs, none guessed; link https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Clear stackable pantry bins with labels (multi-pack), under $40.
+  2. Slim non-slip velvet hangers + hanging closet shelves, under $50.
+  3. Two-tier pull-out under-sink organizer, under $35.
+- Note: Associates 0/3 sales, closure ~2027-03-18. CJ AliExpress dormancy window expires TODAY (Dec 30).
 
 ---
 
