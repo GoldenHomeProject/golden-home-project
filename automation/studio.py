@@ -433,13 +433,19 @@ def remember(kind: str, layout: str) -> None:
 
 def render_varied(kind: str, photo: Path, out: Path, headline: str, subline: str, *, fmt: str,
                   kicker: str = "", key: str = "", motion: bool = False, dur: float = 7.0,
-                  options: tuple[str, ...] | None = None, video: Path | None = None) -> str | None:
+                  options: tuple[str, ...] | None = None, video: Path | None = None, check=None) -> str | None:
     """Render with the next layout in the rotation; falls through layouts on failure.
+    check(finished image) -> (ok, why): a design it refuses falls through too.
     Returns the layout used, or None."""
     opts = options or (MOTION_LAYOUTS if motion else STILL_LAYOUTS)
     for layout in choose(kind, key, opts):
         if render(photo, out, headline, subline, layout=layout, fmt=fmt, kicker=kicker, key=key,
                   motion=motion, dur=dur, video=video):
+            ok, why = check(Path(out)) if check else (True, "")
+            if not ok:
+                print(f"  [studio] {kind}: {layout} refused: {why}")
+                Path(out).unlink(missing_ok=True)
+                continue
             remember(kind, layout)
             print(f"  [studio] {kind}: {layout} ({fmt}{', motion' if motion else ''}) -> {Path(out).name}")
             return layout

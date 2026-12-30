@@ -1166,6 +1166,32 @@ _IN_PLACE = re.compile(r"(?<!baking )(?<!cookie )\b(?:sheets?|comforters?|duvets
                        r"bed skirts?|curtains?|drapes?|shower liners?|bedding)\b(?!\s+(?:clips?|rods?|rings?|hooks?|holders?))", re.I)
 
 
+def _still_looks(name: str) -> tuple[str, ...]:
+    """Curtains and bedding never get the cut-out look: 12/30 a black curtain went live with a
+    chair-shaped bite missing, because the photo passed every check and the cut-out came after."""
+    import studio
+    return tuple(L for L in studio.STILL_LAYOUTS if L != "spotlight" or not _IN_PLACE.search(name))
+
+
+def _finished_ok(img: Path) -> tuple[bool, str]:
+    """Last look at the finished design itself (every other check only sees the photo)."""
+    m = re.search(r"\{.*\}", _claude_text(
+        f"Read the image file {img.resolve()}. It is a finished shopping post, about to be published. Judge it at "
+        "phone size as a picky art director. Reject ONLY for a fault an ordinary person would notice: the product is "
+        "cut badly (a piece missing, ragged or chopped edge, stray scraps), the product is mostly hidden or cropped so "
+        "you cannot tell what it is, words overlap each other, run off the edge or cannot be read, or the headline "
+        "names something the picture plainly does not show. Taste is not a fault. Reply ONLY JSON: "
+        '{"ok": true/false, "why": "<12 words>"}', tools=True), re.S)
+    try:
+        v = json.loads(m.group()) if m else {}
+    except ValueError:
+        v = {}
+    if "ok" not in v:
+        return True, "unchecked"
+    print(f"  [finished] {'ok' if v['ok'] is True else 'REJECT'}: {str(v.get('why'))[:120]}")
+    return v["ok"] is True, str(v.get("why"))[:120]
+
+
 def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int],
                     allow_dev: bool, ref: Path | None) -> tuple[bool, str]:
     """AI lifestyle photo WITH the product as the hero (Ian, 2026-11-30).
@@ -1477,7 +1503,8 @@ def queue_ig_editorial(photo: Path, headline: str, subline: str, asin: str, name
     if media == "IMAGE":
         # rotating look (2026-12-02); the IG grid should not repeat the pin's layout either
         look = studio.render_varied("ig", photo, png, headline, subline, fmt="ig",
-                                    kicker=studio.kicker_for(asin), key=asin)
+                                    kicker=studio.kicker_for(asin), key=asin,
+                                    options=_still_looks(name), check=_finished_ok)
         if not look:
             return False
         Image.open(png).convert("RGB").save(out, "JPEG", quality=94, optimize=True)  # IG API: JPEG only
@@ -1885,7 +1912,8 @@ def main() -> int:
             editorial_sub = (" · ".join(x for x in (status, band) if x) if SHOW_PRICES else
                              " · ".join(x for x in (detail, "See today's price on Amazon") if x))
             used = studio.render_varied("pin", photo, img_path, headline, editorial_sub, fmt="pin",
-                                        kicker=kicker, key=asin)
+                                        kicker=kicker, key=asin,
+                                        options=_still_looks(name), check=_finished_ok)
             if used:
                 layout = used
         if layout != "brand_ab":
