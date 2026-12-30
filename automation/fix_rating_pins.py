@@ -58,6 +58,16 @@ def save(led: dict) -> None:
     tmp.replace(LEDGER)
 
 
+def patch(change) -> None:
+    """Re-read, change, write under a lock: plan and run can be going at the same time."""
+    import fcntl
+    with open(LEDGER.with_suffix(".lock"), "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        led = load()
+        change(led)
+        save(led)
+
+
 def todo_pins() -> list[dict]:
     q = json.loads(fp.QUEUE.read_text())
     return [e for e in q if e.get("posted_at") and
@@ -144,16 +154,19 @@ def plan(limit: int) -> int:
         r = led["pins"].setdefault(e["id"], {"old_title": e["title"], "old_desc": e.get("description") or ""})
         r["views"] = views.get(e["title"][:70], 0)
         r["posted_at"] = e["posted_at"]
+    def setup(L):
+        for k, r in led["pins"].items():
+            L["pins"].setdefault(k, {}).update({x: r[x] for x in ("old_title", "old_desc", "views", "posted_at")})
+    patch(setup)
     want = sorted((e for e in pins if not led["pins"][e["id"]].get("new")),
                   key=lambda e: -led["pins"][e["id"]]["views"])[:limit]
     collage = lambda e: not e["id"].startswith(("pin-", "problem_fix"))    # how-tos, guides, collages: keep their point
     with ThreadPoolExecutor(3) as ex:
         for e, new in zip(want, ex.map(lambda e: new_words(e, "" if collage(e) else names.get(e.get("asin"), "") or e["title"]), want)):
-            led["pins"][e["id"]]["new"] = new
+            patch(lambda L: L["pins"][e["id"]].update(new=new))
             if new is None:
                 log(f"{e['id']}: no safe wording found, will retry next plan")
-            save(led)
-    log(f"planned {sum(1 for r in led['pins'].values() if r.get('new'))} of {len(pins)}")
+    log(f"planned {sum(1 for r in load()['pins'].values() if r.get('new'))} of {len(pins)}")
     return 0
 
 
@@ -259,8 +272,7 @@ def run(dry: bool) -> int:
         log(f"already edited {done_today} today")
         return 0
     ok, why = reach_ok()
-    led["log"].append({"at": f"{datetime.now():%Y-%m-%dT%H:%M}", "reach": why, "go": ok})
-    save(led)
+    patch(lambda L: L["log"].append({"at": f"{datetime.now():%Y-%m-%dT%H:%M}", "reach": why, "go": ok}))
     if not ok:
         log(f"PAUSED: {why}")
         return 0
@@ -273,8 +285,8 @@ def run(dry: bool) -> int:
         pg.set_default_timeout(10000)
         if not led.get("scanned_at"):          # once: every pass over the boards counts as views
             hrefs = find_all(pg, {r["old_title"].strip() for _, r in led["pins"].items()})
-            led["hrefs"], led["scanned_at"] = hrefs, today
-            save(led)
+            led["hrefs"] = hrefs
+            patch(lambda L: L.update(hrefs=hrefs, scanned_at=today))
             log(f"found {len(hrefs)} of {len({r['old_title'] for r in led['pins'].values()})} titles on our boards")
         used = {r.get("href") for r in led["pins"].values() if r.get("status") == "ok"}
         left.sort(key=lambda kr: (-kr[1].get("views", 0), kr[1]["posted_at"]), reverse=False)
@@ -285,8 +297,7 @@ def run(dry: bool) -> int:
             cands = [h for h in led["hrefs"].get(r["old_title"].strip(), []) if h not in used]
             if not cands:
                 r["status"] = "not on our boards"
-                r["tries"] = 3
-                save(led)
+                patch(lambda L: L["pins"][k].update(status="not on our boards", tries=3))
                 continue
             res = ""
             for h in cands:
@@ -302,7 +313,7 @@ def run(dry: bool) -> int:
             if not dry:
                 r.update(status=res, at=f"{datetime.now():%Y-%m-%dT%H:%M}", tries=int(r.get("tries", 0)) + 1)
                 used.add(r["href"])
-                save(led)
+                patch(lambda L: L["pins"][k].update({x: r[x] for x in ("status", "at", "tries", "href")}))
                 if res.startswith("LINK"):
                     log("STOP: a link changed")
                     break
