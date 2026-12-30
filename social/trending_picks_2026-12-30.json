@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-30",
+  "category": "Kitchen",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-kitchen-gadgets.html",
+  "picks": [
+    {
+      "asin": "B0H4WB5B3G",
+      "name": "HydroJug Traveler 40oz",
+      "price": "$26.99",
+      "rating": 4.6,
+      "reviews": 23596,
+      "rank": 2
+    },
+    {
+      "asin": "B0DF49ML4P",
+      "name": "Owala SmoothSip Slider Insulated Travel Coffee Cup 20 oz Vanilla Bean",
+      "price": "$29.98",
+      "rating": 4.6,
+      "reviews": 18118,
+      "rank": 4
+    },
+    {
+      "asin": "B0113UZJE2",
+      "name": "Etekcity Food Kitchen Scale",
+      "price": "$9.99",
+      "rating": 4.6,
+      "reviews": 179547,
+      "rank": 5
+    },
+    {
+      "asin": "B0CPLVLFK2",
+      "name": "Turelar Immersion Blender Handheld Corded",
+      "price": "$35.99",
+      "rating": 4.5,
+      "reviews": 9073,
+      "rank": 13
+    },
+    {
+      "asin": "B0H1YJ7D42",
+      "name": "STANLEY Quencher ProTour Flipstraw Tumbler",
+      "price": "$24.00",
+      "rating": 4.7,
+      "reviews": 23634,
+      "rank": 15
+    },
+    {
+      "asin": "B0CHGFG64S",
+      "name": "ChefAide 5 Pieces Silicone Spatulas Set",
+      "price": "$8.99",
+      "rating": 4.7,
+      "reviews": 7290,
+      "rank": 17
+    }
+  ]
+}
