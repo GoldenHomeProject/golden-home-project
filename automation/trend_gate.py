@@ -8,7 +8,8 @@ gates that read different fields drift apart, so every poster imports this inste
 
 A post is CURRENT when it was made within the last 14 days, and:
   * it promotes a product that is selling now: on the all-category best-seller scan
-    (social/chart_now.json, fresh within 3 days), on a trending roundup from the last 3
+    (social/chart_now.json, fresh within 3 days), on that scan in the last 3 days
+    (social/chart_seen.json), on a trending roundup from the last 3
     days (social/trending_picks_<date>.json), or in a Creator Connections campaign that has
     not ended (social/creator_connections.json, which pays extra commission), or
   * it is a multi-product format (gift guide, checklist, deals, collage...) built in the
@@ -73,6 +74,9 @@ def current_asins(today: date | None = None) -> set | None:
         for p in (d if isinstance(d, list) else d.get("picks", [])):
             if isinstance(p, dict) and p.get("asin"):
                 out.add(p["asin"])
+    # Charts shuffle daily and videos are picked a day or two ahead: on 12/29 both videos had left
+    # that morning's chart and neither posted. On a chart in the last 3 days still counts.
+    out |= {a for a, seen in _load(SOCIAL / "chart_seen.json", {}).items() if str(seen) >= cut}
     for c in _load(SOCIAL / "creator_connections.json", {}).get("campaigns", []):
         if c.get("asin") and str(c.get("ends", "")) >= today.isoformat():
             out.add(c["asin"])
@@ -161,7 +165,7 @@ def is_current(e: dict, today: date | None = None) -> tuple[bool, str]:
     hit = asins & cur
     if hit:
         return True, f"{sorted(hit)[0]} selling now"
-    return False, f"{','.join(sorted(asins))} not on today's charts"
+    return False, f"{','.join(sorted(asins))} not on the charts in the last {CHART_MAX_AGE_DAYS} days"
 
 
 def chart_status() -> str:

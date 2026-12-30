@@ -31,6 +31,7 @@ from category_identity import in_category, off_niche_hit  # noqa: E402
 from trending_daily import CATEGORY_ROTATION, qualify, scrape_bestsellers  # noqa: E402
 
 OUT = ROOT / "social" / "chart_now.json"
+SEEN = ROOT / "social" / "chart_seen.json"
 MOVERS = ("Movers", "home", "https://www.amazon.com/gp/movers-and-shakers/home-garden/")
 # 2026-11-30 (Ian: "find cool, trending, highly desired and selling products"): the
 # whole-store charts, not just our sub-categories. The top of Home & Kitchen is HydroJug,
@@ -127,6 +128,15 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     OUT.write_text(json.dumps({"captured_at": now.isoformat(timespec="seconds"),
                                "items": keep}, indent=1))
+    # Last day each product was on a chart, for trend_gate (posts are made a day or two ahead).
+    try:
+        seen = json.loads(SEEN.read_text())
+    except (OSError, ValueError):
+        seen = {}
+    for k in keep:
+        seen[k["asin"]] = max(str(k.get("seen") or ""), seen.get(k["asin"], ""))
+    old = (today - timedelta(days=14)).isoformat()
+    SEEN.write_text(json.dumps({a: d for a, d in sorted(seen.items()) if d >= old}, indent=0))
     by = {}
     for k in keep:
         by[k["category"]] = by.get(k["category"], 0) + 1
@@ -134,7 +144,7 @@ def main() -> int:
 
     def _git(*a):
         return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True)
-    _git("add", str(OUT))
+    _git("add", str(OUT), str(SEEN))
     if _git("diff", "--staged", "--quiet").returncode:
         _git("-c", "user.name=GHP Ops", "-c", "user.email=goldenhomeprojectllc@gmail.com",
              "commit", "-q", "-m", f"charts: {len(keep)} proven chart products {now:%Y-%m-%d}")
