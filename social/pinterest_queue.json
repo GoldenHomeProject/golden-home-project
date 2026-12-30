@@ -14777,7 +14777,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2026-12-30-B0D8KXZ9XW.png",
     "queued_at": "2026-12-30T13:22:49.859723Z",
-    "posted": false,
+    "posted": true,
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
@@ -14785,7 +14785,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "magazine",
-    "ai_image": true
+    "ai_image": true,
+    "posted_at": "2026-12-30T14:42:17Z"
   },
   {
     "id": "pin-2026-12-30-B09228LT3G",
