@@ -14741,7 +14741,9 @@
     "recharted": true,
     "variant": "A",
     "layout": "arch",
-    "ai_image": true
+    "ai_image": true,
+    "blocked": true,
+    "blocked_reason": "says 100% blackout, photo shows daylight between the panels (12/30)"
   },
   {
     "id": "pin-2026-12-30-B07FPQZG6V",

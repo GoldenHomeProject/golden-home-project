@@ -115,13 +115,13 @@ def thumb(v: dict) -> str:
     Never an Amazon listing photo: their licence does not allow storing them."""
     out = THUMBS / f"{v['asin']}.webp"
     rel = f"/images/shop/{out.name}"
-    if out.exists():
-        return rel
     try:
         from PIL import Image
         from pinterest_pipeline import photo_blocked
         if photo_blocked(v["asin"]):            # drawn wrong: no picture beats a wrong one
             return ""
+        if out.exists():
+            return rel
         # Only photos that passed the picker's listing check ("v" files). Frames of old Shorts were
         # text over stock rooms, and 6 of 6 older gadget photos failed the inspector (2026-12-28).
         src = ROOT / "social" / "video_refs" / f"{v['asin']}v.jpg"
