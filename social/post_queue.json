@@ -13708,7 +13708,7 @@
   },
   {
     "name": "reel_2026-12-22_001",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-30_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-22-001.json",
     "media_type": "REELS",
     "video_url": null,
@@ -13732,7 +13732,7 @@
   },
   {
     "name": "reel_2026-12-22_002",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-30_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-22-002.json",
     "media_type": "REELS",
     "video_url": null,
