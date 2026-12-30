@@ -67,7 +67,7 @@ def todo_pins() -> list[dict]:
 def clean_title(t: str) -> str:
     t = scrub_prices(strip_ratings(t))
     t = re.sub(r"\s*[—–|-]\s*\$[\d.,]+\s*$|\s*(?:under|for|at)?\s*\$\d[\d.,]*", "", t, flags=re.I)
-    return re.sub(r"\s{2,}", " ", t).strip(" ,|:-—–·")
+    return re.sub(r"\s{2,}", " ", t.replace("…", "")).strip(" ,|:-—–·")
 
 
 def problem(title: str, desc: str, facts: str) -> str:
@@ -88,7 +88,7 @@ def new_words(e: dict, name: str) -> dict | None:
     old = STALE.sub("", scrub_prices(strip_ratings(e.get("description") or ""))).strip()
     if not name:                        # collages: several products, no single listing to check against
         facts = f"{title}. {old}"
-        ask = (f"Pin title: {title}\nOld description: {old}\nThe pin shows several products in one picture.")
+        ask = (f"Pin title: {title}\nOld description: {old}\nIt is a collage, guide or how-to: keep what it teaches or collects.")
     else:
         facts = f"{name}. {title}"
         ask = f"Amazon listing title: {name}\nPin title: {title}"
@@ -146,7 +146,7 @@ def plan(limit: int) -> int:
         r["posted_at"] = e["posted_at"]
     want = sorted((e for e in pins if not led["pins"][e["id"]].get("new")),
                   key=lambda e: -led["pins"][e["id"]]["views"])[:limit]
-    collage = lambda e: e["id"].startswith("collage")
+    collage = lambda e: not e["id"].startswith(("pin-", "problem_fix"))    # how-tos, guides, collages: keep their point
     with ThreadPoolExecutor(3) as ex:
         for e, new in zip(want, ex.map(lambda e: new_words(e, "" if collage(e) else names.get(e.get("asin"), "") or e["title"]), want)):
             led["pins"][e["id"]]["new"] = new
