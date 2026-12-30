@@ -113,7 +113,10 @@ def campaign_items(today: date) -> list[dict]:
 def candidates(today: date, sched: dict, queue: list) -> list[dict]:
     items = campaign_items(today) + _load(CHART, {}).get("items", [])
     seen = recent_asins(sched, queue, today)
-    ok = [i for i in items if i.get("asin") and i["asin"] not in seen and band(i.get("price", ""))]
+    # On a chart today or yesterday: the video posts up to two days later and trend_gate allows three.
+    fresh = (today - timedelta(days=1)).isoformat()
+    ok = [i for i in items if i.get("asin") and i["asin"] not in seen and band(i.get("price", ""))
+          and str(i.get("seen") or today) >= fresh]
     # Most likely to earn first (product_value.py, 2026-12-22; it was chart rank). Variety: the
     # same KIND of item (last word of the plain name) as one of the last six videos waits.
     kinds = {q["name"].lower().split()[-1] for q in sorted(queue, key=lambda q: q["date"])[-6:]}

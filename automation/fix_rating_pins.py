@@ -144,7 +144,8 @@ def plan(limit: int) -> int:
         r = led["pins"].setdefault(e["id"], {"old_title": e["title"], "old_desc": e.get("description") or ""})
         r["views"] = views.get(e["title"][:70], 0)
         r["posted_at"] = e["posted_at"]
-    want = [e for e in pins if not led["pins"][e["id"]].get("new")][:limit]
+    want = sorted((e for e in pins if not led["pins"][e["id"]].get("new")),
+                  key=lambda e: -led["pins"][e["id"]]["views"])[:limit]
     collage = lambda e: e["id"].startswith("collage")
     with ThreadPoolExecutor(3) as ex:
         for e, new in zip(want, ex.map(lambda e: new_words(e, "" if collage(e) else names.get(e.get("asin"), "") or e["title"]), want)):
