@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "GHP Bot"
           git config user.email "goldenhomeprojectllc@gmail.com"
-          git add automation/logs/yt_audit.json social/yt_fixes.json 2>/dev/null || git add automation/logs/yt_audit.json
+          git add -f automation/logs/yt_audit.json; [ -f social/yt_fixes.json ] && git add -f social/yt_fixes.json; true
           git diff --staged --quiet || git commit -q -m "youtube clean-up: audit/fix"
           for i in 1 2 3 4 5; do git pull --rebase --quiet origin main && git push --quiet origin main && exit 0; sleep 5; done
           exit 1
