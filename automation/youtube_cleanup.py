@@ -59,7 +59,19 @@ def main() -> int:
             yt.channels().update(part="brandingSettings", body={"id": c["id"], "brandingSettings": {"channel": b["channel"]}}).execute()
             ch["done"] = "ok"
             print("[yt-cleanup] channel description updated")
-        todo = sorted((k for k, f in fixes.items() if k != "_channel" and not f.get("done")),
+        ban = fixes.get("_banner")
+        if ban and not ban.get("done"):
+            from googleapiclient.http import MediaFileUpload
+            try:
+                url = yt.channelBanners().insert(media_body=MediaFileUpload(str(ROOT / ban["file"]), mimetype="image/jpeg")).execute()["url"]
+                c = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+                yt.channels().update(part="brandingSettings", body={"id": c["id"], "brandingSettings": {
+                    "channel": c["brandingSettings"]["channel"], "image": {"bannerExternalUrl": url}}}).execute()
+                ban["done"] = "ok"
+                print("[yt-cleanup] banner updated")
+            except Exception as e:  # noqa: BLE001
+                print(f"[yt-cleanup] banner: {str(e)[:250]}")
+        todo = sorted((k for k, f in fixes.items() if k[0] != "_" and not f.get("done")),
                       key=lambda k: (not fixes[k].get("own"), -fixes[k]["views"]))[:a.fix]
         ok = 0
         for k in todo:
@@ -85,7 +97,7 @@ def main() -> int:
             fixes[k]["done"] = "ok"
             ok += 1
         FIXES.write_text(json.dumps(fixes, indent=1, ensure_ascii=False))
-        print(f"[yt-cleanup] updated {ok}; {sum(1 for f in fixes.values() if not f.get('done'))} left")
+        print(f"[yt-cleanup] updated {ok}; {sum(1 for k, f in fixes.items() if k[0] != '_' and not f.get('done'))} left")
     return 0
 
 

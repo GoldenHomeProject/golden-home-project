@@ -1383,5 +1383,8 @@
  "_channel": {
   "description": "🏠 Golden Home Project: home and everyday finds from Amazon, plus our own home projects.\n\n🔗 Every product from our videos: goldenhomeproject.com/links.html?src=yt\n📱 Instagram: @golden_home_project\n\n⚠️ As an Amazon Associate, we earn from qualifying purchases. Product links are in the video descriptions.",
   "done": "ok"
+ },
+ "_banner": {
+  "file": "images/brand/youtube-banner.jpg"
  }
 }
