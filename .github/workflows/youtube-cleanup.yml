@@ -1,6 +1,6 @@
 name: YouTube description clean-up
 
-# Repair of old uploads (2026-12-30): 60 a day until social/yt_fixes.json is done, then delete the schedule.
+# Repair of old uploads (2026-12-30): 60 fixes and 50 hides a day until both lists are done, then delete the schedule.
 on:
   schedule:
     - cron: '40 9 * * *'
@@ -8,6 +8,10 @@ on:
     inputs:
       fix:
         description: 'How many videos to update (0 = audit only)'
+        required: false
+        default: '0'
+      hide:
+        description: 'How many videos from social/yt_hide.json to make private'
         required: false
         default: '0'
 
@@ -31,15 +35,17 @@ jobs:
         env:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
           FIX: ${{ github.event.inputs.fix || '60' }}
+          HIDE: ${{ github.event.inputs.hide || '50' }}
         run: |
           printf '%s' "$FIX" | grep -Eq '^[0-9]{1,3}$' || { echo "fix must be a number"; exit 1; }
+          printf '%s' "$HIDE" | grep -Eq '^[0-9]{1,3}$' || { echo "hide must be a number"; exit 1; }
           echo "$YT_TOKEN_JSON" > /tmp/yt_token.json
-          python3 automation/youtube_cleanup.py --yt-token /tmp/yt_token.json --audit --fix "$FIX"
+          python3 automation/youtube_cleanup.py --yt-token /tmp/yt_token.json --audit --fix "$FIX" --hide "$HIDE"
       - name: Save the result
         run: |
           git config user.name "GHP Bot"
           git config user.email "goldenhomeprojectllc@gmail.com"
-          git add -f automation/logs/yt_audit.json; [ -f social/yt_fixes.json ] && git add -f social/yt_fixes.json; true
+          git add -f automation/logs/yt_audit.json; [ -f social/yt_fixes.json ] && git add -f social/yt_fixes.json; [ -f social/yt_hide.json ] && git add -f social/yt_hide.json; true
           git diff --staged --quiet || git commit -q -m "youtube clean-up: audit/fix"
           for i in 1 2 3 4 5; do git pull --rebase --quiet origin main && git push --quiet origin main && exit 0; sleep 5; done
           exit 1

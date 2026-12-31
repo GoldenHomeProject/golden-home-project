@@ -8,6 +8,8 @@ stories nobody lived. Runs in GitHub Actions (youtube-cleanup.yml), where the to
   --audit        list every upload, write automation/logs/yt_audit.json
   --fix N        update up to N videos from social/yt_fixes.json {video id: {"title","description"}}
                  (50 quota units each of 10,000 a day; uploads use 1,600 each)
+  --hide N       set up to N videos from social/yt_hide.json to private (Ian's yes, 2026-12-31).
+                 Nothing is deleted; "public" in Studio brings one back. His own videos are never on it.
 """
 import argparse
 import json
@@ -27,6 +29,7 @@ def main() -> int:
     ap.add_argument("--yt-token", required=True)
     ap.add_argument("--audit", action="store_true")
     ap.add_argument("--fix", type=int, default=0)
+    ap.add_argument("--hide", type=int, default=0)
     a = ap.parse_args()
     yt = build("youtube", "v3", credentials=Credentials.from_authorized_user_file(a.yt_token), cache_discovery=False)
     if a.audit:
@@ -98,6 +101,35 @@ def main() -> int:
             ok += 1
         FIXES.write_text(json.dumps(fixes, indent=1, ensure_ascii=False))
         print(f"[yt-cleanup] updated {ok}; {sum(1 for k, f in fixes.items() if k[0] != '_' and not f.get('done'))} left")
+    if a.hide:
+        hf = ROOT / "social" / "yt_hide.json"
+        hid = json.loads(hf.read_text())
+        ok = 0
+        for k in [k for k, h in hid.items() if not h.get("done")][:a.hide]:
+            got = yt.videos().list(part="status", id=k).execute().get("items")
+            if not got:
+                hid[k]["done"] = "gone"
+                continue
+            st = got[0]["status"]
+            if st["privacyStatus"] == "private":
+                hid[k]["done"] = "private"
+                continue
+            # keep every other setting: a status update resets what it does not name
+            body = {x: st[x] for x in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                       "containsSyntheticMedia") if x in st}
+            try:
+                r = yt.videos().update(part="status", body={"id": k, "status": {**body, "privacyStatus": "private"}}).execute()
+            except Exception as e:  # noqa: BLE001
+                print(f"[yt-cleanup] hide {k}: {str(e)[:200]}")
+                if "quota" in str(e).lower():
+                    break
+                hid[k]["done"] = "refused"
+                continue
+            if r["status"]["privacyStatus"] == "private":
+                hid[k]["done"] = "private"
+                ok += 1
+        hf.write_text(json.dumps(hid, indent=1, ensure_ascii=False))
+        print(f"[yt-cleanup] hid {ok}; {sum(1 for h in hid.values() if not h.get('done'))} left to hide")
     return 0
 
 

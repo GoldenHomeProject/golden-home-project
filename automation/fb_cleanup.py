@@ -8,6 +8,9 @@ Only the text is changed; the picture or video, date and link targets stay.
 
   plan     read every post, write old and new text to ~/.ghp-engagement/fb_cleanup.json (changes nothing)
   run [N]  apply up to N planned edits, checking each by reading it back
+  hide [N] take posts marked "hide" off the page (dead products, rating headlines, invented stories;
+           Ian said yes 2026-12-31). Nothing is deleted.
+  unhide ID  put one back. Only timeline_visibility=forced_allow works; "normal" on a hidden post errors.
 """
 from __future__ import annotations
 
@@ -128,7 +131,41 @@ def run(n: int) -> int:
     return 0
 
 
+def visible(k: str, t: str, value: str | None = None) -> bool | None:
+    """Set (optionally) and read a post's place on the page. None = could not read it."""
+    if value:
+        requests.post(f"{fb.GRAPH}/{k}", data={"timeline_visibility": value, "access_token": t}, timeout=40)
+    hid = requests.get(f"{fb.GRAPH}/{k}", params={"fields": "is_hidden", "access_token": t}, timeout=30).json().get("is_hidden")
+    return None if hid is None else not hid
+
+
+def hide(n: int) -> int:
+    led, t, bad, done = json.loads(LEDGER.read_text()), tok(), 0, 0
+    for k in [k for k, r in led.items() if r.get("hide") and not r.get("hidden")][:n]:
+        ok = visible(k, t, "hidden") is False
+        led = json.loads(LEDGER.read_text())
+        if ok:
+            led[k].update(hidden=f"{datetime.now():%Y-%m-%dT%H:%M}", status="hidden")
+        LEDGER.write_text(json.dumps(led, indent=1, ensure_ascii=False))
+        done, bad = done + ok, 0 if ok else bad + 1
+        if bad >= 3:
+            print("[fb-cleanup] three hides in a row did not take, stopping at", k)
+            break
+        time.sleep(12)
+    left = sum(1 for r in led.values() if r.get("hide") and not r.get("hidden"))
+    print(f"[fb-cleanup {datetime.now():%F %H:%M}] hid {done}; {left} left to hide")
+    return 0
+
+
 if __name__ == "__main__":
+    if "unhide" in sys.argv:
+        key = sys.argv[-1]
+        back = visible(key, tok(), "forced_allow")
+        print(key, "back on the page" if back else "still hidden or unreadable")
+        raise SystemExit(0 if back else 1)
+    if "hide" in sys.argv:
+        nums = [int(x) for x in sys.argv[1:] if x.isdigit()]
+        raise SystemExit(hide(nums[0] if nums else 99))
     if "plan" in sys.argv:
         raise SystemExit(plan())
     nums = [int(x) for x in sys.argv[1:] if x.isdigit()]
