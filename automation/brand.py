@@ -95,14 +95,16 @@ import re as _re
 
 # Amazon Associates Program Policies (Participation Requirements 2, read 2026-12-29): "your Site may only show
 # prices" served by Amazon's own link or through Creators API / PA API. We have neither, and "Under $20" may count.
-# Off for all new content until Amazon says bands are fine. True brings the bands back everywhere.
+# SHOW_PRICES covers EXACT prices and price-drop claims: stays off, the policy names those.
+# SHOW_BANDS covers "Under $20" wording: on. Ian, 2026-12-31: "saying under 20 is fine no need to message them".
 SHOW_PRICES = False
+SHOW_BANDS = True
 
 
 def price_band(price) -> str:
     """'$24.99' -> 'Under $25', '$13.31' -> 'Under $15'. Unparseable -> ''."""
     m = _re.search(r"\d+(?:\.\d+)?", str(price or "").replace(",", ""))
-    if not m or not SHOW_PRICES:
+    if not m or not SHOW_BANDS:
         return ""
     v = float(m.group())
     step = 5 if v < 100 else 25
@@ -112,7 +114,7 @@ def price_band(price) -> str:
 
 def scrub_prices(text: str) -> str:
     """Replace every exact '$12.34' in copy with its band ('under $15')."""
-    if not SHOW_PRICES:
+    if not SHOW_BANDS:
         t = _re.sub(r"[ ,]*(?:[-\u2014\u2013\u00b7|(]\s*)?\b(?:(?:for|at|is|now|just|only|priced|under|below|around|about)\s+)*"
                     r"\$\s?\d[\d,]*(?:\.\d{2})?\)?", "", str(text or ""), flags=_re.I)
         return _re.sub(r"\s+([.,;])", r"\1", t)

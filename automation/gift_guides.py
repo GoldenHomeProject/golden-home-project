@@ -26,7 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "automation"))
 import pinterest_pipeline as pp  # noqa: E402
-from brand import SHOW_PRICES, price_band  # noqa: E402
+from brand import SHOW_BANDS, price_band  # noqa: E402
 from content_quality_gate import fabrication_match, uses_price, uses_reviews  # noqa: E402
 
 POSTS = ROOT / "blog" / "posts"
@@ -59,8 +59,8 @@ GUIDES = [
 
 def shown_title(g: dict) -> str:
     """The guide's name as printed. The budget still picks the products, but "Under $25" is a price
-    (Associates Program Policies 2(a)), so it only shows when brand.SHOW_PRICES is on."""
-    return g["title"] if SHOW_PRICES else re.sub(r" Under \$\d+", "", g["title"])
+    (Associates Program Policies 2(a)), so it only shows when brand.SHOW_BANDS is on."""
+    return g["title"] if SHOW_BANDS else re.sub(r" Under \$\d+", "", g["title"])
 
 
 def _price(p) -> float | None:
@@ -164,7 +164,7 @@ def render(g: dict, picks: list[dict]) -> str:
     sub = f"gift-{g['slug'][:24]}-{now:%Y%m%d}"
     cards = []
     for p in picks:
-        band = price_band(str(p.get('price'))).lower()      # "" while brand.SHOW_PRICES is off
+        band = price_band(str(p.get('price'))).lower()      # "" while brand.SHOW_BANDS is off
         facts = f'\n      <div class="product-rating">{band}</div>' if band else ""
         cards.append(f"""    <div class="product-card">
       <span class="pick-badge">{html.escape(p['type'])}</span>
@@ -174,7 +174,7 @@ def render(g: dict, picks: list[dict]) -> str:
     </div>""")
     intro = f"    <p>{html.escape(g['intro'])}</p>\n" if g.get("intro") else ""
     charting = "Every pick is on Amazon's best-seller charts this week" if all(p.get("chart") for p in picks) else ""
-    if SHOW_PRICES:
+    if SHOW_BANDS:
         lead = f"{charting} and under ${g['cap']}. " if charting else f"Every pick is under ${g['cap']}. "
     else:
         lead = f"{charting}. " if charting else ""

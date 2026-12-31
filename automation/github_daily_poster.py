@@ -476,8 +476,10 @@ def deals_line(src):
 
 
 def price_tag(p):
-    from brand import SHOW_PRICES
-    return f" — {p['price']}" if SHOW_PRICES and p.get("price") else ""
+    from brand import SHOW_BANDS, SHOW_PRICES
+    price = str(p.get("price") or "")
+    band = SHOW_BANDS and price.lower().startswith("under $")
+    return f" — {price}" if price and (SHOW_PRICES or band) else ""
 
 
 def build_description(title, products, tag, channel="yt"):

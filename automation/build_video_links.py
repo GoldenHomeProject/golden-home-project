@@ -147,8 +147,8 @@ def thumb(v: dict) -> str:
 
 def bands() -> dict:
     """asin -> 'Under $25' from today's chart scan. Bands only, never an exact price."""
-    from brand import SHOW_PRICES
-    if not SHOW_PRICES:
+    from brand import SHOW_BANDS
+    if not SHOW_BANDS:
         return {}
     try:
         from evening_auto import band

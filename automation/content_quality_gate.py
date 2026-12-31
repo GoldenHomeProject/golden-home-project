@@ -169,12 +169,18 @@ PRICE = re.compile(r"\$\s?\d|\b\d[\d,.]*[ -]?(?:dollars?|bucks|cents?)\b|"
                    r"\bprice (?:drops?|cuts?|history|tracking)\b|\bpriced (?:at|under|below)\b|\bon sale\b", re.I)
 
 
+BAND = re.compile(r"\bunder \$\d{1,4}(?![\d.,]*\d)", re.I)
+
+
 def uses_price(text: str) -> str:
-    """The offending phrase if `text` states a price while brand.SHOW_PRICES is off, else ""."""
+    """The offending phrase if `text` states an exact price or price drop while brand.SHOW_PRICES is off, else "".
+    "Under $20" passes while brand.SHOW_BANDS is on."""
     try:
-        from brand import SHOW_PRICES
+        from brand import SHOW_BANDS, SHOW_PRICES
     except ImportError:           # brand needs PIL, which not every venv has
-        SHOW_PRICES = False
+        SHOW_BANDS, SHOW_PRICES = True, False
+    if SHOW_BANDS:
+        text = BAND.sub("", text or "")
     m = None if SHOW_PRICES else PRICE.search(text or "")
     return m.group(0) if m else ""
 

@@ -1910,7 +1910,7 @@ def main() -> int:
             # the next look if one fails; editorial is in the rotation and is the fallback.
             import studio
             editorial_sub = (" · ".join(x for x in (status, band) if x) if SHOW_PRICES else
-                             " · ".join(x for x in (detail, "See today's price on Amazon") if x))
+                             " · ".join(x for x in (detail, band or "See today's price on Amazon") if x))
             used = studio.render_varied("pin", photo, img_path, headline, editorial_sub, fmt="pin",
                                         kicker=kicker, key=asin,
                                         options=_still_looks(name), check=_finished_ok)

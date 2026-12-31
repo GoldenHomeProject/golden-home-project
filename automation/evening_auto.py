@@ -67,7 +67,7 @@ def _load(p: Path, default):
         return default
 
 
-from brand import SHOW_PRICES  # noqa: E402
+from brand import SHOW_BANDS, SHOW_PRICES  # noqa: E402
 
 
 def band(price: str) -> str:
@@ -206,7 +206,8 @@ def entry_for(d: date, item: dict, c: dict, slot: str = "evening") -> dict:
         sub = f"{'Gift Pick' if d.strftime('%m-%d') <= '12-24' else 'Amazon Find'} · {b.title()}"
         fact = f"{c['short']}, {b} on Amazon."
     if not SHOW_PRICES:       # no price and no best-seller claim: both can be stale by the day it posts
-        sub, fact, best = c["gain"], f"{c['short']}: {c['gain']}. Today's price is on Amazon.", False
+        sub, fact, best = c["gain"], (f"{c['short']}: {c['gain']}. {b[0].upper() + b[1:]} on Amazon." if SHOW_BANDS and b else
+                                      f"{c['short']}: {c['gain']}. Today's price is on Amazon."), False
     tags = " ".join((c["tags"] + ["#amazonfinds", "#amazonhome"])[:5])
     return {"date": d.isoformat(), "slot": slot, "asin": item["asin"], "ref": item["asin"] + "v",
             "gain": c["gain"], "head": c["head"], "sub": sub,
@@ -407,7 +408,7 @@ def render(today: date, sched: dict, queue: list, dry: bool) -> list:
             "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"}, indent=1))
         sched[slot_key(e["date"], slot)] = {
             "date": e["date"], "title": e["title"], "video_file": f"motion/{stem}.mp4",
-            "video_dir": "reels", "products": [{"name": e["name"], "price": e["band"] if SHOW_PRICES else "", "asin": e["asin"]}],
+            "video_dir": "reels", "products": [{"name": e["name"], "price": e["band"] if SHOW_BANDS else "", "asin": e["asin"]}],
             "caption_override": e["cap"], "ig": True, "source": f"social/reels/motion/{stem}.json",
             "variant": variant, "slot": slot}
         e["status"] = "rendered"

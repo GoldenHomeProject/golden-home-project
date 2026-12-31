@@ -440,12 +440,14 @@ def build_gift_guide(items, pin_id, v, out):
     return dict(asin=asin, board=pp.GIFT_BOARD[0], title=(headline if gd['search'].lower() in headline.lower()
                                               else f"{gd['search'].title()}: {headline}")[:95],
                 desc=(f"{headline}: " + ", ".join(t["type"] for t in tiles) +
-                      ". Each one rated 4.5 stars or higher across thousands of ratings." + holiday_note()),
+                      "." + holiday_note()),
                 tag="gift", ai=False, guide=slug, link=f"{SITE}/blog/posts/{slug}.html?v={v}")
 
 
 def build_deals(items, pin_id, v, out):
     """Black Friday - Cyber Monday: products whose price really dropped (price_drops.py)."""
+    if not pp.SHOW_PRICES:      # price-drop claims: Associates Program Policies
+        return None
     drops = pp.price_drops_map()
     on = {i["asin"]: i for i in items}
     rows = []
