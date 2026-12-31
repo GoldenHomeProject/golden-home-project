@@ -1,0 +1,41 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Windows Feel Too Bare?",
+ "items": [
+  {
+   "asin": "B0C1S8332K",
+   "name": "Natural Linen Semi-Sheer Curtains",
+   "band": "Under $20"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-BrianNeural",
+  "source": "ltx+action",
+  "shots": [
+   "dolly",
+   "wan"
+  ],
+  "closeups": [
+   [
+    0.3,
+    0.55,
+    0.5
+   ],
+   [
+    0.45,
+    0.35,
+    0.55
+   ]
+  ],
+  "music": "ukulele_song.mp3"
+ },
+ "voiceover": "Windows feel too bare? Natural semi-sheer linen curtains soften the space with a light, airy touch. Link in our profile.",
+ "chart": {
+  "category": "Window Treatments",
+  "rank": 18,
+  "source": "bestsellers",
+  "listing": "MYSKY HOME Linen Curtains for Living Room, Natural Semi Sheer Curtains & Drapes 84 inches Length 2 Panels Set Farmhouse "
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

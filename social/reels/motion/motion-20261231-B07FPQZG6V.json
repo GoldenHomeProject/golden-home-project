@@ -1,0 +1,41 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Bath Rug Keeps Sliding?",
+ "items": [
+  {
+   "asin": "B07FPQZG6V",
+   "name": "Gorilla Grip Bathroom Rug",
+   "band": "Under $15"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-AvaNeural",
+  "source": "ltx+action",
+  "shots": [
+   "push_in",
+   "wan"
+  ],
+  "closeups": [
+   [
+    0.45,
+    0.78,
+    0.55
+   ],
+   [
+    0.3,
+    0.9,
+    0.5
+   ]
+  ],
+  "music": "funshine.mp3"
+ },
+ "voiceover": "Bath rug keeps sliding? The Gorilla Grip bathroom rug fixes that with a strong rubber grip backing. Link in our profile.",
+ "chart": {
+  "category": "Home D\u00e9cor",
+  "rank": 7,
+  "source": "bestsellers",
+  "listing": "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified | HuffPost 2026 Shopping Awards Winner, 3.8M S"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}

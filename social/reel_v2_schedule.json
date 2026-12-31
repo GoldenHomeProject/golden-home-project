@@ -784,5 +784,59 @@
   "source": "social/reels/motion/motion-20261230-B0BYNYWKC7.json",
   "variant": "motion_voice",
   "slot": "evening"
+ },
+ "2026-12-31": {
+  "date": "2026-12-31",
+  "title": "Why Does Your Bath Rug Always Slide Across the Floor?",
+  "video_file": "motion/motion-20261231-B07FPQZG6V.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Gorilla Grip Bathroom Rug",
+    "price": "under $15",
+    "asin": "B07FPQZG6V"
+   }
+  ],
+  "caption_override": "That bath rug keeps sliding across the wet floor 😩\n\nGorilla Grip Bathroom Rug: Strong Rubber Grip Backing. Today's price is on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261231-B07FPQZG6V.json",
+  "variant": "motion_voice",
+  "slot": "noon"
+ },
+ "2026-12-31 evening": {
+  "date": "2026-12-31",
+  "title": "Why do bare windows make a room feel unfinished?",
+  "video_file": "motion/motion-20261231-B0C1S8332K.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Natural Linen Semi-Sheer Curtains",
+    "price": "under $20",
+    "asin": "B0C1S8332K"
+   }
+  ],
+  "caption_override": "Bare windows make every room feel unfinished 🪟\n\nNatural Linen Semi-Sheer Curtains: Natural Semi-Sheer Linen. Today's price is on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#farmhousedecor #homedecor #livingroom #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20261231-B0C1S8332K.json",
+  "variant": "motion_voice",
+  "slot": "evening"
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "title": "Why Does Your Fitted Sheet Keep Popping Off?",
+  "video_file": "motion/motion-20270101-B00NX0WXQI.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Grey Queen Deep Pocket Sheet Set",
+    "price": "under $20",
+    "asin": "B00NX0WXQI"
+   }
+  ],
+  "caption_override": "Tired of your fitted sheet popping off the corner? 😩\n\nGrey Queen Deep Pocket Sheet Set: Deep 16-Inch Pocket. Today's price is on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20270101-B00NX0WXQI.json",
+  "variant": "motion_voice",
+  "slot": "noon"
  }
 }
