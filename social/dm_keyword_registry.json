@@ -12853,6 +12853,54 @@
       "verified_stars": "4.8",
       "verified_reviews": 22781,
       "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0DQHHCGHQ",
+      "product_name": "BOZYBO Rain Shower Head with Handheld Showerhead, Nickel 1.8GPM | 12\" High Pressure Rainfall Shower Heads, Handheld Show",
+      "categories": [
+        "home",
+        "Bath"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DQHHCGHQ?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-31",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$52.99",
+      "verified_stars": "4.4",
+      "verified_reviews": 10209,
+      "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B07QLYF88C",
+      "product_name": "Cotton Paradise Turkish 6 Piece Towel Set for Bathroom Soft Absorbent Dry | 100% Cotton OEKO Tex Certificated 600 GSM Ul",
+      "categories": [
+        "home",
+        "Bath"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07QLYF88C?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-31",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$35.99",
+      "verified_stars": "4.4",
+      "verified_reviews": 51356,
+      "discovery_source": "harvest_catalogue"
+    },
+    {
+      "asin": "B0CGDLK8JY",
+      "product_name": "Bath Mat,Ultra Thin Bathroom Rugs,Rubber Bath Mats for Bathroom,No Slip Bath Rugs,Quick Dry,Machine Washable,Low Pile,Ab",
+      "categories": [
+        "home",
+        "Bath"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CGDLK8JY?tag=goldenhomep0a-20",
+      "status": "live",
+      "verified_at": "2026-12-31",
+      "verified_method": "best_seller_grid",
+      "verified_price": "$8.89",
+      "verified_stars": "4.4",
+      "verified_reviews": 6825,
+      "discovery_source": "harvest_catalogue"
     }
   ]
 }
