@@ -6,7 +6,7 @@
    "viewCount": "35314",
    "subscriberCount": "6660",
    "hiddenSubscriberCount": false,
-   "videoCount": "339"
+   "videoCount": "338"
   }
  },
  "videos": [
@@ -38,7 +38,7 @@
     "roomtransformation",
     "shorts"
    ],
-   "views": 25,
+   "views": 30,
    "privacy": "public",
    "duration": "PT9S"
   },
@@ -133,7 +133,7 @@
     "roomtransformation",
     "shorts"
    ],
-   "views": 40,
+   "views": 41,
    "privacy": "public",
    "duration": "PT15S"
   },
@@ -2639,7 +2639,7 @@
     "shorts"
    ],
    "views": 0,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT15S"
   },
   {
