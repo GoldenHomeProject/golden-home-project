@@ -8299,3 +8299,7 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
   2. Entryway stackable shoe rack, under $40.
   3. Laundry room lidded stackable bins / over-door rack, under $35.
 - Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
+
+### 2026-12-31 — Affiliate Optimizer (10am ET)
+- Inbox (in:inbox newer_than:2d): Impact Pit Boss Grills contract expiry (not an active GHP partner), Amazon Associates promo (Prime Video/Audible sign-up earnings, informational), Supabase, GitHub CI failure, Stripe promo. No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. Brands joined: none. 0 emails sent. Cold outreach PAUSED.
+- NEXT ACTIONS (Ian): (1) CJ AliExpress dormancy window passed Dec 30: check CJ status/reactivation. (2) Rewarx (Awin 129153, 50%) / Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic, tag goldenhomep0a-20 (HIGH). High-AOV scan unchanged (air purifiers, robot vacuums, linen bedding, desk accessories).

@@ -8385,3 +8385,10 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **Changed:** automation/scripts/reel-2026-12-31-*.json, social/post_queue.json
 **External actions:** none
 **Next agent hint:** Quality Gate should review before Reel Producer renders. Hooks: mistake: Stop buying a bottle that sweats everywhere. | mistake: Skip the paper banner. Hang gold numbers on the wa | mistake: Stop buying hand warmers one pack at a time.
+
+## 2026-12-31T15:10:00Z — Affiliate Optimizer
+**Ran:** Daily affiliate audit (10am ET). Gmail in:inbox newer_than:2d -> Impact Pit Boss contract expiry (not active partner), Amazon Associates promo (informational), Supabase, GitHub CI failure, Stripe promo; no commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment.
+**Changed:** BUSINESS_BRAIN.md (Dec 31 affiliate note), AGENT_LOG.md
+**External actions:** 0 emails sent. Cold outreach PAUSED. Platforms checked: Amazon Associates, Impact, CJ, Awin (email only). Brands joined: none. New opportunities: none new.
+**FOR MARKETING DEPT / IAN — not GHP:** Supabase $75 credit expires Dec 31; GitHub Actions "YouTube description clean-up" failure on main; Stripe 2% cashback promo; Impact Pit Boss notice. Already logged; no reply sent.
+**Next agent hint:** Verify CJ AliExpress status after Dec 30 expiry; Associates 0/3 sales by ~2027-03-18.
