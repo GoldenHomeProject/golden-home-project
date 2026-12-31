@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-12-31T13:40:33.204406Z",
+  "date": "2026-12-31",
+  "seq": 2,
+  "hook_category": "mistake",
+  "hook": "Skip the paper banner. Hang gold numbers on the wall instead.",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands pressing tape onto a paper number banner on a living room wall, one corner already peeling.",
+      "on_screen_text": "POV: the paper banner keeps peeling",
+      "voiceover": "Skip the paper banner. Hang gold numbers on the wall instead."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Wide shot of a party wall with a small paper banner looking flat and lost against string lights and furniture.",
+      "on_screen_text": "Paper reads small from the couch",
+      "voiceover": "From across the room, paper letters just look thin, and by midnight half the tape has already let go."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands holding up a large inflated gold foil number balloon next to a bare wall, comparing its size to a throw pillow for scale.",
+      "on_screen_text": "42-inch gold foil numbers",
+      "voiceover": "These gold foil number balloons come in at 42 inches, so one wall is all it takes to spell out the year."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Wide shot of a living room wall now filled with oversized gold foil numbers glowing under string lights, friends gathered near it with drinks raised.",
+      "on_screen_text": "Now the wall is the backdrop",
+      "voiceover": "Suddenly the wall is the photo spot instead of an afterthought behind the couch."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Close-up of a phone camera framing the gold number balloon wall as someone takes a group photo at a party.",
+      "on_screen_text": "Comment GOER for the link",
+      "voiceover": "Comment GOER and I'll send the link."
+    }
+  ],
+  "caption": "Skip the paper banner. Hang gold numbers on the wall instead.\n\nPaper banners sag by the end of the night and the tape on the letters gives out right when people start taking photos. From across a packed living room, cut-out paper letters also just read as small and flat against a full wall.\n\nThese GOER foil number balloons spell out a big gold version of the year across the wall instead of paper. At 42 inches each, they're sized to fill a backdrop the way a paper banner can't.\n\nThe wall becomes a backdrop people actually stop to photograph, and the whole set stays under $15.\n\nComment GOER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "These GOER foil number balloons spell out a big gold version of the year across the wall instead of paper. At 42 inches each, they're sized to fill a backdrop the way a paper banner can't.",
+  "affiliate_strategy": {
+    "primary_product": "GOER Gold 2027 Foil Number Balloons for 2027 New Year Eve Festival Party Supplies Graduation Decorations (42 Inch)",
+    "dm_keyword": "GOER",
+    "amazon_asin": "B0GK17R7Y1",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0GK17R7Y1?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-31T13:40:33.221988Z",
+  "date": "2026-12-31",
+  "seq": 3,
+  "hook_category": "mistake",
+  "hook": "Stop buying hand warmers one pack at a time.",
+  "reel_format": "mistake",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A hand digging through a cluttered kitchen junk drawer, pushing aside batteries and loose papers, looking for something that isn't there.",
+      "on_screen_text": "Stop buying these one pair at a time",
+      "voiceover": "Stop buying hand warmers one pack at a time.",
+      "label": ""
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A person standing at a car door in a driveway on a frosty morning, patting down coat pockets and finding them empty.",
+      "on_screen_text": "Empty drawer, cold morning, no backup",
+      "voiceover": "You use the one pair you had, and by the next cold morning there's nothing left in the drawer.",
+      "label": "The mistake"
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a hand sliding a small cardboard box into a hallway closet shelf next to gloves and scarves.",
+      "on_screen_text": "Keep a stash at home instead",
+      "voiceover": "Instead, keep a stash at home so there's always a pair ready before you head out.",
+      "label": "Instead"
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands opening a bulk box of individually wrapped hand warmer packets on a kitchen counter, pulling several out.",
+      "on_screen_text": "40 pairs in one bulk pack",
+      "voiceover": "This bulk pack comes with 40 pairs, so the drawer stays stocked all season.",
+      "label": "The fix"
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A hand tucking a small warmer packet into a coat pocket by the front door before heading outside.",
+      "on_screen_text": "Comment HOTHANDS for the link",
+      "voiceover": "Comment HOTHANDS and I'll send the link.",
+      "label": "Save this"
+    }
+  ],
+  "caption": "Stop buying hand warmers one pack at a time.\n\nCold snaps always show up faster than the errand list. You grab a single pair at the gas station, use them once, and by the next cold morning the drawer is empty again.\n\nA bulk pack of 40 pairs means there's always a pair on hand instead of none. No extra stop, no scrambling before the game or the walk.\n\nOne drawer, always stocked for the season ahead, for under $30.\n\nComment HOTHANDS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "A bulk pack of 40 pairs means there's always a pair on hand instead of none. No extra stop, no scrambling before the game or the walk.",
+  "affiliate_strategy": {
+    "primary_product": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
+    "dm_keyword": "HOTHANDS",
+    "amazon_asin": "B0007ZF4OA",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0007ZF4OA?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

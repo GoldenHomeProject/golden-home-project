@@ -14337,5 +14337,77 @@
       "affiliate_url": null
     },
     "hook": "Stop replacing socks one worn-out pair at a time."
+  },
+  {
+    "name": "reel_2026-12-31_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-31-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying a bottle that sweats everywhere.\n\nA cold drink inside a bottle without real insulation meets warmer air on the outside, and that gap turns into condensation. That water pools under the bottle on a desk, soaks into a bag, or drips into a car cupholder.\n\nThe HydroJug Sport 32 oz bottle is ceramic-lined with triple wall vacuum insulation built into stainless steel. The outside stays separate from whatever is cold or hot inside.\n\nA dry desk, a dry bag, and a dry cupholder, all for under $25.\n\nComment PICK and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Freshly Pick'd | Ceramic-lined, triple wall vacuum insulate",
+      "dm_keyword": "PICK",
+      "amazon_asin": "B0H4WRRP5H",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0H4WRRP5H?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying a bottle that sweats everywhere."
+  },
+  {
+    "name": "reel_2026-12-31_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-31-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Skip the paper banner. Hang gold numbers on the wall instead.\n\nPaper banners sag by the end of the night and the tape on the letters gives out right when people start taking photos. From across a packed living room, cut-out paper letters also just read as small and flat against a full wall.\n\nThese GOER foil number balloons spell out a big gold version of the year across the wall instead of paper. At 42 inches each, they're sized to fill a backdrop the way a paper banner can't.\n\nThe wall becomes a backdrop people actually stop to photograph, and the whole set stays under $15.\n\nComment GOER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "GOER Gold 2027 Foil Number Balloons for 2027 New Year Eve Festival Party Supplies Graduation Decorations (42 Inch)",
+      "dm_keyword": "GOER",
+      "amazon_asin": "B0GK17R7Y1",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0GK17R7Y1?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Skip the paper banner. Hang gold numbers on the wall instead."
+  },
+  {
+    "name": "reel_2026-12-31_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2026-12-31-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Stop buying hand warmers one pack at a time.\n\nCold snaps always show up faster than the errand list. You grab a single pair at the gas station, use them once, and by the next cold morning the drawer is empty again.\n\nA bulk pack of 40 pairs means there's always a pair on hand instead of none. No extra stop, no scrambling before the game or the walk.\n\nOne drawer, always stocked for the season ahead, for under $30.\n\nComment HOTHANDS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
+      "dm_keyword": "HOTHANDS",
+      "amazon_asin": "B0007ZF4OA",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0007ZF4OA?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Stop buying hand warmers one pack at a time."
   }
 ]
