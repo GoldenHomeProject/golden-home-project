@@ -13768,7 +13768,7 @@
   },
   {
     "name": "reel_2026-12-23_001",
-    "status": "awaiting_video",
+    "status": "superseded_2026-12-31_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-23-001.json",
     "media_type": "REELS",
     "video_url": null,
