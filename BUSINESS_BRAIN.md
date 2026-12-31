@@ -8284,3 +8284,6 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
 - Gmail in:inbox newer_than:2d: Stripe promo, Amazon Associates FYI, Kindall Brown license thread, Transak notice — all non-GHP/informational and already logged. No commission changes, invitations or on-niche inbound brand emails.
 - Portals (Amazon/Impact/CJ/Awin) not accessible from this environment; email-only audit. No brands joined. Cold outreach PAUSED; nothing sent.
 - URGENT for Ian: CJ AliExpress (CID 7711902) dormancy window expires TODAY Dec 30. Amazon Associates 0/3 sales, deadline ~2027-03-18.
+
+### 2026-12-31 Email Monitor note
+- Impact.com: Outdoor Brands (Pit Boss Grills program, #10421) contract for account Golden Home Project (7104029) expires 12:00 AM PT 12/31/26. Not an active GHP partner; no action. Payouts for actions before expiry still earned.
