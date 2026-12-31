@@ -192,7 +192,15 @@ def find_all(pg, titles: set[str]) -> dict[str, list[str]]:
                      and not h.endswith(("_saved/", "_created/", "_profile/"))})
     found: dict[str, list[str]] = {}
     for b in boards:
-        pg.goto("https://www.pinterest.com" + b, wait_until="domcontentloaded", timeout=30000)
+        for attempt in (1, 2, 3):              # one slow board must not lose the whole scan
+            try:
+                pg.goto("https://www.pinterest.com" + b, wait_until="domcontentloaded", timeout=30000)
+                break
+            except Exception as ex:  # noqa: BLE001
+                log(f"{b} attempt {attempt}: {str(ex)[:60]}")
+                time.sleep(10)
+        else:
+            continue
         time.sleep(5)
         seen, still = set(), 0
         for _ in range(60):
