@@ -1173,6 +1173,16 @@ def _still_looks(name: str) -> tuple[str, ...]:
     return tuple(L for L in studio.STILL_LAYOUTS if L != "spotlight" or not _IN_PLACE.search(name))
 
 
+_KINDS = re.compile(r"curtain liner|curtain|\brug|bath mat|blanket|sheet|pillow|comforter|duvet|quilt|slipper|towel|hanger|"
+                    r"dumbbell|lamp|candle|organizer|\bbin|basket|shel(?:f|ves)|hook|mirror|clock|vase|tray|mug|tumbler|bottle", re.I)
+
+
+def product_kind(name: str) -> str:
+    """Plain product type from a listing title, for keeping a day's pins varied."""
+    m = _KINDS.search(name or "")
+    return m.group().lower() if m else ""
+
+
 def _finished_ok(img: Path) -> tuple[bool, str]:
     """Last look at the finished design itself (every other check only sees the photo)."""
     m = re.search(r"\{.*\}", _claude_text(
@@ -1180,7 +1190,9 @@ def _finished_ok(img: Path) -> tuple[bool, str]:
         "phone size as a picky art director. Reject ONLY for a fault an ordinary person would notice: the product is "
         "cut badly (a piece missing, ragged or chopped edge, stray scraps), the product is mostly hidden or cropped so "
         "you cannot tell what it is, words overlap each other, run off the edge or cannot be read, or the headline "
-        "names something the picture plainly does not show. Taste is not a fault. Reply ONLY JSON: "
+        "names something the picture plainly does not show. Also reject: words that promise blackout, darkness or "
+        "blocked light while bright daylight comes through a gap or past the curtain, and a second, different product "
+        "of the same type beside it, so a shopper cannot tell which one is for sale. Taste is not a fault. Reply ONLY JSON: "
         '{"ok": true/false, "why": "<12 words>"}', tools=True), re.S)
     try:
         v = json.loads(m.group()) if m else {}
@@ -1712,10 +1724,15 @@ def main() -> int:
         entries = mixed
         print(f"  [gift] {len(gifts)} gift-eligible; 1 in {n_gift} slots is a gift pin")
 
+    # 12/31: four of a day's four new pins were curtains. One of each kind may wait in the queue.
+    waiting = {product_kind(str(p.get("title"))) for p in queue if not p.get("posted_at") and not p.get("blocked")
+               and str(p.get("queued_at", ""))[:10] >= (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%d")} - {""}
     for entry in entries:
         if made >= args.max:
             break
         asin = entry["asin"]
+        if not args.force and product_kind(str(entry.get("product_name") or "")) in waiting:
+            continue
         # Hard gate: only ASIN-verified products may become pins (April 2026
         # dead-ASIN incident). status="live" is set by the verification flow.
         if entry.get("status") != "live":

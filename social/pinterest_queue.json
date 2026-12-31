@@ -14834,7 +14834,9 @@
     "recharted": false,
     "variant": "A",
     "layout": "editorial",
-    "ai_image": true
+    "ai_image": true,
+    "blocked": true,
+    "blocked_reason": "photo shows a second, black curtain that is not the product 2026-12-31"
   },
   {
     "id": "pin-2026-12-31-B09NM2CTCL",
@@ -14878,7 +14880,9 @@
     "recharted": true,
     "variant": "A",
     "layout": "poster",
-    "ai_image": true
+    "ai_image": true,
+    "blocked": true,
+    "blocked_reason": "says blackout, photo shows bright daylight through the gap 2026-12-31"
   },
   {
     "id": "pin-2026-12-31-B09TT6C82J",
@@ -14900,6 +14904,8 @@
     "recharted": false,
     "variant": "A",
     "layout": "magazine",
-    "ai_image": true
+    "ai_image": true,
+    "blocked": true,
+    "blocked_reason": "says blocks light, photo shows a light gap and a sheer beside it 2026-12-31"
   }
 ]
