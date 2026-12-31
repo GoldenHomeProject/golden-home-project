@@ -10460,6 +10460,157 @@
         ],
         "reel_format": "countdown"
       }
+    ],
+    "PICK": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying a bottle that sweats everywhere.",
+        "beat1": "A cold drink inside a bottle without real insulation meets warmer air on the outside, and that gap turns into condensation. That water pools under the bottle on a desk, soaks into a bag, or drips into a car cupholder.",
+        "turn": "The HydroJug Sport 32 oz bottle is ceramic-lined with triple wall vacuum insulation built into stainless steel. The outside stays separate from whatever is cold or hot inside.",
+        "result": "A dry desk, a dry bag, and a dry cupholder, all for under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a condensation-covered water bottle on a wooden desk with a faint water ring beside it.",
+            "on_screen_text": "Stop the sweaty bottle",
+            "voiceover": "Stop buying a bottle that sweats everywhere.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands filling a plain stainless steel water bottle with ice and water at a kitchen sink.",
+            "on_screen_text": "The usual grab",
+            "voiceover": "The usual move is just grabbing any steel bottle and filling it with ice.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A water bottle sitting in a car cupholder with drips pooling on the plastic underneath.",
+            "on_screen_text": "Rings on every desk",
+            "voiceover": "Without real insulation, the outside gets just as cold and wet as the water inside.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A hand holding an insulated stainless steel water bottle upright on a kitchen counter, the outside completely dry.",
+            "on_screen_text": "Triple wall, ceramic lined",
+            "voiceover": "This one is ceramic-lined with triple wall vacuum insulation built into the steel.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A bottle resting dry next to a laptop and a work bag on a home office desk.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Good fit if you carry a bottle on a desk or in a bag all day. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
+    ],
+    "HOTHANDS": [
+      {
+        "hook_category": "mistake",
+        "hook": "Stop buying hand warmers one pack at a time.",
+        "beat1": "Cold snaps always show up faster than the errand list. You grab a single pair at the gas station, use them once, and by the next cold morning the drawer is empty again.",
+        "turn": "A bulk pack of 40 pairs means there's always a pair on hand instead of none. No extra stop, no scrambling before the game or the walk.",
+        "result": "One drawer, always stocked for the season ahead, for under $30.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A hand digging through a cluttered kitchen junk drawer, pushing aside batteries and loose papers, looking for something that isn't there.",
+            "on_screen_text": "Stop buying these one pair at a time",
+            "voiceover": "Stop buying hand warmers one pack at a time.",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "A person standing at a car door in a driveway on a frosty morning, patting down coat pockets and finding them empty.",
+            "on_screen_text": "Empty drawer, cold morning, no backup",
+            "voiceover": "You use the one pair you had, and by the next cold morning there's nothing left in the drawer.",
+            "label": "The mistake"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of a hand sliding a small cardboard box into a hallway closet shelf next to gloves and scarves.",
+            "on_screen_text": "Keep a stash at home instead",
+            "voiceover": "Instead, keep a stash at home so there's always a pair ready before you head out.",
+            "label": "Instead"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hands opening a bulk box of individually wrapped hand warmer packets on a kitchen counter, pulling several out.",
+            "on_screen_text": "40 pairs in one bulk pack",
+            "voiceover": "This bulk pack comes with 40 pairs, so the drawer stays stocked all season.",
+            "label": "The fix"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A hand tucking a small warmer packet into a coat pocket by the front door before heading outside.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Comment {KEYWORD} and I'll send the link.",
+            "label": "Save this"
+          }
+        ],
+        "reel_format": "mistake"
+      }
+    ],
+    "CARE": [
+      {
+        "hook_category": "constraint",
+        "hook": "Got a thick mattress and a topper on top?",
+        "beat1": "Standard sheets are cut for a regular mattress, so once you add a topper the fitted sheet stretches tight and the elastic corner slips loose by morning. You end up retucking the same corner every single day.",
+        "turn": "This set is built with fourteen-inch deep pockets, made to reach around a thicker mattress and still sit snug. It comes as a three-piece wrinkle-free microfiber set, so the fabric pulls on without needing an iron first.",
+        "result": "The sheet stays tucked around a taller mattress instead of popping off overnight, and the set runs under $15.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of hands pulling a fitted sheet corner down over the deep corner of a thick mattress with a topper, soft morning bedroom light.",
+            "on_screen_text": "when the corner actually stays",
+            "voiceover": "POV: you've got a thick mattress and a topper on top."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hands smoothing a fitted sheet over a mattress edge, the elastic corner starting to lift and slide off slightly.",
+            "on_screen_text": "mornings start with popped corners",
+            "voiceover": "A regular sheet stretches tight over the extra height, then slips loose overnight."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand tucking sheet fabric deep underneath a thick mattress corner, showing the pocket stretching fully over the edge.",
+            "on_screen_text": "fourteen-inch deep pockets",
+            "voiceover": "This set has fourteen-inch deep pockets, so the fabric tucks all the way under."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Wide shot of a neatly made bed with smooth microfiber sheets and pillow, soft daylight through a window.",
+            "on_screen_text": "three pieces, no ironing",
+            "voiceover": "It's a three-piece microfiber set that's wrinkle free, so the bed looks made without ironing."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Hands fluffing a pillow on a neatly made bed with smooth, snug-fitting sheets, warm cozy bedroom light.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "No more retucking that one corner. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "pov"
+      }
     ]
   },
   "hashtag_pools": {

@@ -3135,6 +3135,51 @@
       "source": "chart",
       "keyword": "BICYCLE",
       "promoted_at": "2026-12-30T13:22:24Z"
+    },
+    {
+      "asin": "B0H4WRRP5H",
+      "product_name": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Freshly Pick'd | Ceramic-lined, triple wall vacuum insulate",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$23.99",
+      "verified_stars": "4.6",
+      "verified_reviews": 8132,
+      "source": "chart",
+      "keyword": "PICK",
+      "promoted_at": "2026-12-31T13:20:55Z"
+    },
+    {
+      "asin": "B0007ZF4OA",
+      "product_name": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
+      "categories": [
+        "home",
+        "Top Sports"
+      ],
+      "status": "live",
+      "verified_price": "$25.60",
+      "verified_stars": "4.8",
+      "verified_reviews": 53158,
+      "source": "chart",
+      "keyword": "HOTHANDS",
+      "promoted_at": "2026-12-31T13:21:18Z"
+    },
+    {
+      "asin": "B00Q7OAW1U",
+      "product_name": "Amazon Basics Lightweight Super Soft Easy Care Wrinkle Free Microfiber 3 Piece Bed Sheet Set with 14-Inch Deep Pockets, ",
+      "categories": [
+        "home",
+        "Top Home"
+      ],
+      "status": "live",
+      "verified_price": "$11.93",
+      "verified_stars": "4.7",
+      "verified_reviews": 15125,
+      "source": "chart",
+      "keyword": "CARE",
+      "promoted_at": "2026-12-31T13:21:46Z"
     }
   ],
   "_vetted_doc": "Verified-live Amazon ASINs cleared for blog/SEO/IG-caption use but NOT yet wired to a Meta comment-to-DM automation. Promote to `entries` (with a unique keyword) only AFTER creating the matching Meta Business Suite automation. Always use https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20 \u2014 never search URLs.",
