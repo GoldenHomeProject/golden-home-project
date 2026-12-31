@@ -8287,3 +8287,15 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
 
 ### 2026-12-31 Email Monitor note
 - Impact.com: Outdoor Brands (Pit Boss Grills program, #10421) contract for account Golden Home Project (7104029) expires 12:00 AM PT 12/31/26. Not an active GHP partner; no action. Payouts for actions before expiry still earned.
+
+## December 2026 Visual Trend Insights — Dec 31 (Strategy & Outreach 9am ET)
+- Research: no verified 100K+ view hooks or competitor (Nest With Me / DIY Creators / Gater) uploads available from this environment. Trend Scout Dec 31 top: chaotic pantry reset, closet reset, pet-hair couch. New Year "fresh start" reset is the dominant visual theme; entryway/laundry resets are under-used by recent ideas.
+- **Content ideas (transformation format, second person, no numbers in hook, price bands):**
+  1. "The front door opens onto a pile of shoes" → entryway shoe rack + wall hooks reveal, under $40. Series: "Reset Week" ep. 1.
+  2. "The laundry shelf where nothing has a place" → lidded bins + labels + over-door rack, under $35. "Reset Week" ep. 2.
+  3. "The pantry shelf where everything migrates to the back" → clear canisters + turntable, under $40 (Trend Scout #1).
+- **Amazon picks for Pinterest pipeline (product types; pipeline resolves real ASINs, none guessed; link format https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Pantry clear lidded canisters / turntable organizer set, under $40.
+  2. Entryway stackable shoe rack, under $40.
+  3. Laundry room lidded stackable bins / over-door rack, under $35.
+- Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
