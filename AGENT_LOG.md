@@ -8407,8 +8407,8 @@ this exact failure mode; the Claude GitHub App still lacks contents:write.
 **FOR MARKETING DEPT / IAN — not GHP:** Supabase Security newsletter; Supabase credit promo; GitHub Actions "YouTube description clean-up" failure on main (7a93629); Impact notifications@app.impact.com Pit Boss Grills expiry (platform notice, not replied). Already logged; no reply sent.
 **Next agent hint:** Pipeline should resolve real ASINs; Associates needs 3 sales by ~2027-03-18; verify CJ AliExpress status.
 
-## 2027-01-01T13:23:18Z — Pinterest Pipeline
-**Ran:** Generated 4 pin(s) for the Pinterest traffic engine
-**Changed:** social/pinterest_queue.json
-**External actions:** Pexels (backgrounds) + Claude CLI (pin copy)
-**Next agent hint:** post_pinterest.py (Pi) drains pinterest_queue.json once a Pinterest business account is logged into the Pi Chromium profile.
+## 2027-01-01T13:23:23Z — Trend Scout
+**Ran:** Scanned 2 sources (google_trends_daily_us, pinterest) -> 85 items, ranked 5 opportunities
+**Changed:** automation/trends/2027-01-01.json, social/trend_feed.json
+**External actions:** reddit_pi_cache + google_trends + pinterest_rss + amazon_movers_pi_cache
+**Next agent hint:** Content Engine: today's top-3 opportunities are: $36 turned my chaotic pantry into one I , $47 made my pet-hair couch look new agai, $32 fixed my overstuffed closet in one a

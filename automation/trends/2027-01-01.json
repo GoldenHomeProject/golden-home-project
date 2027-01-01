@@ -1,0 +1,131 @@
+{
+  "generated_at": "2027-01-01T13:23:23.193437Z",
+  "date": "2027-01-01",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "pantry organization",
+      "specific_product": "clear stackable pantry bins with labels (multi-pack)",
+      "brand": "Amazon generic",
+      "target_price": "$36",
+      "transformation_hook": "$36 turned my chaotic pantry into one I can actually find things in",
+      "before_state": "Half-open bags, toppling boxes and duplicate groceries hidden at the back of deep shelves",
+      "after_state": "Labeled clear bins grouped by use, with everything visible and reachable",
+      "buyer_intent_keywords": [
+        "pantry organization bins",
+        "clear stackable storage bins",
+        "pantry organizers and storage",
+        "pantry containers with labels"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 37,
+      "why_now": "Real Simple's organizing and decluttering pins line up with New Year's resets, though this feed had no Amazon Movers or Reddit data to confirm purchase momentum, so scores are judgment calls and prices are unverified estimates."
+    },
+    {
+      "rank": 2,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "$47 made my pet-hair couch look new again",
+      "before_state": "Stained, faded sofa coated in pet hair with sagging, mismatched throws",
+      "after_state": "Fitted solid-color cover, smooth cushions and one accent pillow for a cozy, clean living room",
+      "buyer_intent_keywords": [
+        "waterproof couch cover for dogs",
+        "stretch sofa cover",
+        "couch cover for pet hair",
+        "washable sofa slipcover"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 10,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 35,
+      "why_now": "Apartment Therapy's living room pins and Real Simple's cozy-decor advice support a winter refresh, and the 24-30% commission makes this largely evergreen item especially worth testing."
+    },
+    {
+      "rank": 3,
+      "product_category": "closet organization",
+      "specific_product": "slim velvet hangers plus hanging closet shelf organizer",
+      "brand": "Amazon generic",
+      "target_price": "$32",
+      "transformation_hook": "$32 fixed my overstuffed closet in one afternoon",
+      "before_state": "Crammed rod with bulky mismatched hangers, sweater piles and shoes covering the floor",
+      "after_state": "Uniform slim hangers, folded sweaters in hanging shelves and a clear floor",
+      "buyer_intent_keywords": [
+        "velvet hangers 50 pack",
+        "hanging closet organizer",
+        "small closet organization",
+        "closet space savers"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 8
+      },
+      "composite_score": 34,
+      "why_now": "January 1 is a natural moment for a closet reset, consistent with the decluttering and daily-organization pins from Real Simple and BHG."
+    },
+    {
+      "rank": 4,
+      "product_category": "garage storage",
+      "specific_product": "heavy-duty wall-mounted tool and gear organizer rail",
+      "brand": "Amazon generic",
+      "target_price": "$29",
+      "transformation_hook": "$29 got the clutter off my garage floor",
+      "before_state": "Rakes, brooms, cords and sports gear leaning in corners and blocking the walkway",
+      "after_state": "Tools hung in a neat row on the wall with an open, swept floor",
+      "buyer_intent_keywords": [
+        "garage tool organizer wall mount",
+        "garage storage ideas",
+        "broom and mop holder",
+        "garage wall organization system"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "HGTV is currently pinning inexpensive garage storage upgrades, although cold weather may limit how many people tackle the project right now."
+    },
+    {
+      "rank": 5,
+      "product_category": "small bathroom storage",
+      "specific_product": "over-the-toilet storage shelf",
+      "brand": "Amazon generic",
+      "target_price": "$45",
+      "transformation_hook": "$45 gave my tiny bathroom the storage it was missing",
+      "before_state": "Toiletries crowding the sink and spare toilet paper sitting on the floor",
+      "after_state": "Clear counter with towels and toiletries styled on vertical shelves above the toilet",
+      "buyer_intent_keywords": [
+        "over the toilet storage",
+        "small bathroom storage ideas",
+        "bathroom space saver shelf",
+        "apartment bathroom organizer"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 8,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 31,
+      "why_now": "Apartment Therapy's 43-square-foot bathroom makeover pin gives a timely small-bathroom angle, though it is a single signal rather than proof of a surge."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
