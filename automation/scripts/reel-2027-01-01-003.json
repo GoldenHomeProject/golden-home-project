@@ -1,0 +1,62 @@
+{
+  "created_at": "2027-01-01T14:08:09.546955Z",
+  "date": "2027-01-01",
+  "seq": 3,
+  "hook_category": "scene",
+  "hook": "Scooping shouldn't feel like chipping ice off the bottom.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand holding a metal litter scoop, pressing against a hardened clump stuck to the corner of a plastic litter box",
+      "on_screen_text": "Chipping ice off the box",
+      "voiceover": "Scooping shouldn't feel like chipping ice off the bottom."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Overhead shot of a litter box corner with dried, uneven litter residue clinging to the plastic edge",
+      "on_screen_text": "Missed spots after every scoop",
+      "voiceover": "Ordinary litter clumps unevenly, so bits stick to the corners and bottom no matter how often you scoop."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand sliding a scoop smoothly under a clump of litter in a clean box, the clump lifting away in one motion",
+      "on_screen_text": "No more scraping the box",
+      "voiceover": "Arm and Hammer Slide Platinum is built for easy clean-up, so clumps lift away instead of clinging to the box."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A cat walking toward a clean, tidy litter box in a bright laundry room corner",
+      "on_screen_text": "Freshness that works all day",
+      "voiceover": "It's made for anyone who wants the box staying fresh around the clock with triple-action odor control."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "An 18 pound bag of clumping cat litter set beside a clean litter box on a laundry room floor",
+      "on_screen_text": "Comment HAMMER for the link",
+      "voiceover": "An 18 pound bag that makes clean-up simpler and keeps the room smelling fresh, for under twenty dollars. Comment HAMMER and I'll send the link."
+    }
+  ],
+  "caption": "Scooping shouldn't feel like chipping ice off the bottom.\n\nOrdinary litter clumps unevenly, so bits stick to the corners and bottom of the box no matter how often you scoop. Over time that buildup is what makes clean-up feel like work instead of a quick pass.\n\nArm & Hammer Slide Platinum is built for easy clean-up, with clumping litter that lifts away instead of clinging to the box. It also carries 24/7 odor control with triple-action freshness, so the box isn't just easier to clean, it smells better between scoops.\n\nLess scraping at the box and a room that doesn't announce the litter box is there, in an 18 pound bag under $20.\n\nComment HAMMER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "Arm & Hammer Slide Platinum is built for easy clean-up, with clumping litter that lifts away instead of clinging to the box. It also carries 24/7 odor control with triple-action freshness, so the box ",
+  "affiliate_strategy": {
+    "primary_product": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odor Control, Triple-Action Freshness, Non-",
+    "dm_keyword": "HAMMER",
+    "amazon_asin": "B089LLHMQL",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B089LLHMQL?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

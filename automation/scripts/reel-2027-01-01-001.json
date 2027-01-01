@@ -1,0 +1,62 @@
+{
+  "created_at": "2027-01-01T14:08:09.448550Z",
+  "date": "2027-01-01",
+  "seq": 1,
+  "hook_category": "constraint",
+  "hook": "Got a thick mattress and a topper on top?",
+  "reel_format": "pov",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands pulling a fitted sheet corner down over the deep corner of a thick mattress with a topper, soft morning bedroom light.",
+      "on_screen_text": "when the corner actually stays",
+      "voiceover": "POV: you've got a thick mattress and a topper on top."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hands smoothing a fitted sheet over a mattress edge, the elastic corner starting to lift and slide off slightly.",
+      "on_screen_text": "mornings start with popped corners",
+      "voiceover": "A regular sheet stretches tight over the extra height, then slips loose overnight."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hand tucking sheet fabric deep underneath a thick mattress corner, showing the pocket stretching fully over the edge.",
+      "on_screen_text": "fourteen-inch deep pockets",
+      "voiceover": "This set has fourteen-inch deep pockets, so the fabric tucks all the way under."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Wide shot of a neatly made bed with smooth microfiber sheets and pillow, soft daylight through a window.",
+      "on_screen_text": "three pieces, no ironing",
+      "voiceover": "It's a three-piece microfiber set that's wrinkle free, so the bed looks made without ironing."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hands fluffing a pillow on a neatly made bed with smooth, snug-fitting sheets, warm cozy bedroom light.",
+      "on_screen_text": "Comment CARE for the link",
+      "voiceover": "No more retucking that one corner. Comment CARE and I'll send the link."
+    }
+  ],
+  "caption": "Got a thick mattress and a topper on top?\n\nStandard sheets are cut for a regular mattress, so once you add a topper the fitted sheet stretches tight and the elastic corner slips loose by morning. You end up retucking the same corner every single day.\n\nThis set is built with fourteen-inch deep pockets, made to reach around a thicker mattress and still sit snug. It comes as a three-piece wrinkle-free microfiber set, so the fabric pulls on without needing an iron first.\n\nThe sheet stays tucked around a taller mattress instead of popping off overnight, and the set runs under $15.\n\nComment CARE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This set is built with fourteen-inch deep pockets, made to reach around a thicker mattress and still sit snug. It comes as a three-piece wrinkle-free microfiber set, so the fabric pulls on without nee",
+  "affiliate_strategy": {
+    "primary_product": "Amazon Basics Lightweight Super Soft Easy Care Wrinkle Free Microfiber 3 Piece Bed Sheet Set with 14-Inch Deep Pockets, ",
+    "dm_keyword": "CARE",
+    "amazon_asin": "B00Q7OAW1U",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B00Q7OAW1U?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "created_at": "2027-01-01T14:08:09.490087Z",
+  "date": "2027-01-01",
+  "seq": 2,
+  "hook_category": "question",
+  "hook": "Why does every spare controller feel different in your hands?",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of a hand picking up a white game controller off a couch cushion in a living room",
+      "on_screen_text": "Your spare controller feels off?",
+      "voiceover": "Why does every spare controller feel different in your hands?"
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a thumb pressing a worn, shiny trigger on an older game controller",
+      "on_screen_text": "Triggers go slick with use",
+      "voiceover": "Triggers and bumpers wear smooth over time, so your thumb slides instead of gripping."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of a finger pressing down on a worn, mushy d-pad on a controller",
+      "on_screen_text": "D-pad presses feel mushy",
+      "voiceover": "The d-pad feels mushy, and every input lags half a second behind your thumb."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hands holding a white game controller near a TV, with a phone's Bluetooth settings screen visible nearby",
+      "on_screen_text": "Still needs a cord to connect",
+      "voiceover": "And it's stuck plugged into one console instead of moving with you."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Hands holding a white game controller up toward the camera in a living room, TV softly lit in the background",
+      "on_screen_text": "Comment WIRELESS for the link",
+      "voiceover": "This one's got textured triggers, a hybrid d-pad, and Xbox Wireless or Bluetooth so it goes anywhere. Comment WIRELESS and I'll send the link."
+    }
+  ],
+  "caption": "Why does every spare controller feel different in your hands?\n\nTriggers and bumpers go smooth with use, so your thumb slides instead of grips during a close match. Shared or spare controllers are usually the oldest ones in the house, so the d-pad feels mushy and inputs lag half a second behind your thumb.\n\nThis one has textured triggers and bumpers plus a hybrid D-pad, and it connects over Xbox Wireless or Bluetooth so it's not tied to one console.\n\nA second controller that actually feels as good as your main one, for under $50.\n\nComment WIRELESS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This one has textured triggers and bumpers plus a hybrid D-pad, and it connects over Xbox Wireless or Bluetooth so it's not tied to one console.",
+  "affiliate_strategy": {
+    "primary_product": "XBOX Wireless Gaming Controller | Robot White | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, U",
+    "dm_keyword": "WIRELESS",
+    "amazon_asin": "B0F1HTGDTL",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0F1HTGDTL?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

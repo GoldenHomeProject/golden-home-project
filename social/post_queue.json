@@ -14421,5 +14421,77 @@
       "affiliate_url": null
     },
     "hook": "Stop buying hand warmers one pack at a time."
+  },
+  {
+    "name": "reel_2027-01-01_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2027-01-01-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Got a thick mattress and a topper on top?\n\nStandard sheets are cut for a regular mattress, so once you add a topper the fitted sheet stretches tight and the elastic corner slips loose by morning. You end up retucking the same corner every single day.\n\nThis set is built with fourteen-inch deep pockets, made to reach around a thicker mattress and still sit snug. It comes as a three-piece wrinkle-free microfiber set, so the fabric pulls on without needing an iron first.\n\nThe sheet stays tucked around a taller mattress instead of popping off overnight, and the set runs under $15.\n\nComment CARE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Amazon Basics Lightweight Super Soft Easy Care Wrinkle Free Microfiber 3 Piece Bed Sheet Set with 14-Inch Deep Pockets, ",
+      "dm_keyword": "CARE",
+      "amazon_asin": "B00Q7OAW1U",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B00Q7OAW1U?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Got a thick mattress and a topper on top?"
+  },
+  {
+    "name": "reel_2027-01-01_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2027-01-01-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Why does every spare controller feel different in your hands?\n\nTriggers and bumpers go smooth with use, so your thumb slides instead of grips during a close match. Shared or spare controllers are usually the oldest ones in the house, so the d-pad feels mushy and inputs lag half a second behind your thumb.\n\nThis one has textured triggers and bumpers plus a hybrid D-pad, and it connects over Xbox Wireless or Bluetooth so it's not tied to one console.\n\nA second controller that actually feels as good as your main one, for under $50.\n\nComment WIRELESS and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "XBOX Wireless Gaming Controller | Robot White | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, U",
+      "dm_keyword": "WIRELESS",
+      "amazon_asin": "B0F1HTGDTL",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0F1HTGDTL?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Why does every spare controller feel different in your hands?"
+  },
+  {
+    "name": "reel_2027-01-01_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2027-01-01-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Scooping shouldn't feel like chipping ice off the bottom.\n\nOrdinary litter clumps unevenly, so bits stick to the corners and bottom of the box no matter how often you scoop. Over time that buildup is what makes clean-up feel like work instead of a quick pass.\n\nArm & Hammer Slide Platinum is built for easy clean-up, with clumping litter that lifts away instead of clinging to the box. It also carries 24/7 odor control with triple-action freshness, so the box isn't just easier to clean, it smells better between scoops.\n\nLess scraping at the box and a room that doesn't announce the litter box is there, in an 18 pound bag under $20.\n\nComment HAMMER and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odor Control, Triple-Action Freshness, Non-",
+      "dm_keyword": "HAMMER",
+      "amazon_asin": "B089LLHMQL",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B089LLHMQL?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Scooping shouldn't feel like chipping ice off the bottom."
   }
 ]
