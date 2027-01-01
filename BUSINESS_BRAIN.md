@@ -8315,3 +8315,8 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
   2. Bathroom over-toilet or corner storage shelf, under $50.
   3. Bedroom nightstand organizer caddy + cable clips, under $25.
 - Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
+
+## January 2027 Affiliate Update — Jan 1 (Affiliate Optimizer 10am ET)
+- Gmail in:inbox newer_than:2d: same 5 threads as Email Monitor (no commission changes, invitations or on-niche inbound). Portals not accessible from this environment.
+- Impact Pit Boss Grills contract lapsed Dec 31 (not an active GHP partner). CJ AliExpress status after Dec 30 still unverified — Ian to check CJ portal.
+- Associates: 0/3 qualifying sales; need 3 by ~2027-03-18. Cold outreach remains PAUSED.
