@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:15",
+ "updated": "2027-01-01T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,7 +9,7 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 38,
+   "reels": 40,
    "like_count": 0.0,
    "comments_count": 0.0,
    "link_replies": 0.0
@@ -1258,6 +1258,42 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/Dhl8JxYIhVw/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-31",
+   "variant": "v2",
+   "title": "Why Does Your Bath Rug Always Slide Across the Floor?",
+   "ig_media": "18197820130409602",
+   "youtube": "csnZhMcTxKA",
+   "length_s": 9.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhoIprdibWZ/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2026-12-31",
+   "variant": "v2",
+   "title": "Still Skipping Workouts? Dumbbells for Home",
+   "ig_media": "18117595244189720",
+   "youtube": "STl3iXyKNDw",
+   "length_s": 8.0,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhofwY_CSvc/",
    "plays": null,
    "saves": null,
    "shares": null,
