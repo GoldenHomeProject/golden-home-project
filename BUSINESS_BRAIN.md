@@ -8303,3 +8303,15 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
 ### 2026-12-31 — Affiliate Optimizer (10am ET)
 - Inbox (in:inbox newer_than:2d): Impact Pit Boss Grills contract expiry (not an active GHP partner), Amazon Associates promo (Prime Video/Audible sign-up earnings, informational), Supabase, GitHub CI failure, Stripe promo. No commission changes, invitations or on-niche inbound brand emails. Portals not accessible from this environment. Brands joined: none. 0 emails sent. Cold outreach PAUSED.
 - NEXT ACTIONS (Ian): (1) CJ AliExpress dormancy window passed Dec 30: check CJ status/reactivation. (2) Rewarx (Awin 129153, 50%) / Promeed (Awin 100833, 12%) portal accepts. (3) Best Choice 15% accept on Impact. (4) Associates 0/3 sales by ~2027-03-18: drive /dp/ traffic, tag goldenhomep0a-20 (HIGH). High-AOV scan unchanged (air purifiers, robot vacuums, linen bedding, desk accessories).
+
+## January 2027 Visual Trend Insights — Jan 1 (Strategy & Outreach 9am ET)
+- Research: no verified 100K+ view hooks or competitor (Nest With Me / DIY Creators / Gater) uploads available from this environment. "New Year reset" remains the dominant visual theme; kitchen-drawer, bathroom-shelf and bedroom-nightstand resets not yet used in recent ideas.
+- **Content ideas (transformation format, second person, no numbers in hook, price bands):**
+  1. "The kitchen drawer you have to jiggle to close" → expandable drawer dividers reveal, under $30. Series: "Reset Week" ep. 3.
+  2. "The bathroom corner where towels and bottles pile up" → over-toilet / corner shelf reveal, under $50. "Reset Week" ep. 4.
+  3. "The nightstand buried under cords and clutter" → nightstand caddy + cord clips, under $25. "Reset Week" ep. 5.
+- **Amazon picks for Pinterest pipeline (product types; pipeline resolves real ASINs, none guessed; link format https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. Expandable bamboo/plastic kitchen drawer dividers, under $30.
+  2. Bathroom over-toilet or corner storage shelf, under $50.
+  3. Bedroom nightstand organizer caddy + cable clips, under $25.
+- Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
