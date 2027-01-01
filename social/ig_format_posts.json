@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-08",
-  "hook": "White Elephant Gift Ideas: White Elephant Gifts Under $25 People Actually Want",
-  "asin": "B0DZFGTCLR",
-  "name": "",
-  "format": "gift_guide"
- },
- {
   "date": "2026-11-09",
   "hook": "Stocking Stuffers For Adults: Stocking Stuffers for the Home Under $15",
   "asin": "B0DGYQPDS3",
@@ -417,6 +410,13 @@
   "hook": "Blackout Curtains That Keep Rooms Dark",
   "asin": "B0F32X2289",
   "name": "100% Blackout Linen Curtains for Bedroom 84 Inch Long Ivory 2\u2026",
+  "format": "editorial"
+ },
+ {
+  "date": "2027-01-01",
+  "hook": "White Sheer Curtains With Rod Pocket Top",
+  "asin": "B0B3544GYM",
+  "name": "White Sheer Curtains 84 inches Long 2 Panels Set for Living\u2026",
   "format": "editorial"
  }
 ]
