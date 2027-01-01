@@ -10611,6 +10611,152 @@
         ],
         "reel_format": "pov"
       }
+    ],
+    "HAMMER": [
+      {
+        "hook_category": "scene",
+        "hook": "Scooping shouldn't feel like chipping ice off the bottom.",
+        "beat1": "Ordinary litter clumps unevenly, so bits stick to the corners and bottom of the box no matter how often you scoop. Over time that buildup is what makes clean-up feel like work instead of a quick pass.",
+        "turn": "Arm & Hammer Slide Platinum is built for easy clean-up, with clumping litter that lifts away instead of clinging to the box. It also carries 24/7 odor control with triple-action freshness, so the box isn't just easier to clean, it smells better between scoops.",
+        "result": "Less scraping at the box and a room that doesn't announce the litter box is there, in an 18 pound bag under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand holding a metal litter scoop, pressing against a hardened clump stuck to the corner of a plastic litter box",
+            "on_screen_text": "Chipping ice off the box",
+            "voiceover": "Scooping shouldn't feel like chipping ice off the bottom."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a litter box corner with dried, uneven litter residue clinging to the plastic edge",
+            "on_screen_text": "Missed spots after every scoop",
+            "voiceover": "Ordinary litter clumps unevenly, so bits stick to the corners and bottom no matter how often you scoop."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Hand sliding a scoop smoothly under a clump of litter in a clean box, the clump lifting away in one motion",
+            "on_screen_text": "No more scraping the box",
+            "voiceover": "Arm and Hammer Slide Platinum is built for easy clean-up, so clumps lift away instead of clinging to the box."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A cat walking toward a clean, tidy litter box in a bright laundry room corner",
+            "on_screen_text": "Freshness that works all day",
+            "voiceover": "It's made for anyone who wants the box staying fresh around the clock with triple-action odor control."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "An 18 pound bag of clumping cat litter set beside a clean litter box on a laundry room floor",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "An 18 pound bag that makes clean-up simpler and keeps the room smelling fresh, for under twenty dollars. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "problem_fix"
+      }
+    ],
+    "THICK": [
+      {
+        "hook_category": "scene",
+        "hook": "You kneel down and the floor hits your knees first",
+        "beat1": "Hard floors don't give much, and a thin mat barely changes that. Your knees and wrists take the impact during stretches, planks, or kneeling poses. On top of that, a mat with no grip can shift under you mid-move.",
+        "turn": "The Amazon Basics Extra Thick Exercise Yoga Mat adds extra cushioning between you and the floor. It comes with a carrying strap, so once you're done you can roll it up and sling it over your shoulder instead of wrestling it under your arm.",
+        "result": "More padding under your knees and hands during a workout, and an easier way to carry the mat to and from wherever you're using it, all under $25.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "A person kneeling on a thin mat on a hardwood floor, hands pressing down, knees visibly flat against the hard surface underneath.",
+            "on_screen_text": "Hard floors, unprotected knees",
+            "voiceover": "You kneel down and the floor hits your knees first."
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Close-up of knees pressing into a thin exercise mat on a hardwood floor during a stretch, slight discomfort visible on the face.",
+            "on_screen_text": "Knees ache halfway through workout",
+            "voiceover": "A thin mat barely softens the floor under your knees."
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "A mat sliding slightly across a wood floor as someone shifts their weight into a lunge position.",
+            "on_screen_text": "Mat slides out from under you",
+            "voiceover": "If the mat keeps sliding away, every move starts over."
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "A person rolling up an exercise mat and awkwardly tucking it under one arm near a doorway.",
+            "on_screen_text": "Stuffing it under your arm",
+            "voiceover": "And rolling it up to carry it anywhere becomes its own workout. The Amazon Basics Extra Thick Exercise Yoga Mat adds more cushion underfoot and comes with a carrying strap."
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "A rolled-up yoga mat with a shoulder strap resting by the front door, ready to grab on the way out.",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "More cushion under your knees, and a strap so it's easy to carry. Comment {KEYWORD} and I'll send the link."
+          }
+        ],
+        "reel_format": "countdown"
+      }
+    ],
+    "ASTERCOOK": [
+      {
+        "hook_category": "question",
+        "hook": "Why does every spoon scratch your nonstick pan?",
+        "beat1": "Most kitchen drawers have a mix of metal and stiff plastic spoons, and whoever's cooking just grabs the closest one. Those hard edges don't bend with the curve of the pan, so they scrape the coating with every stir.",
+        "turn": "Astercook's two pack swaps that for nonstick safe silicone heads on long wooden handles. They're heat resistant and BPA-free, so they're built for direct contact with a hot nonstick surface.",
+        "result": "Your pan's coating takes less of a beating while you cook, and the pair runs under $20.",
+        "scenes": [
+          {
+            "n": 1,
+            "duration_sec": 3,
+            "visual_prompt": "Close-up of a hand stirring sauce in a nonstick skillet with a metal spoon, the spoon edge dragging across the pan surface",
+            "on_screen_text": "Metal scrapes coating every time",
+            "voiceover": "Why does every spoon scratch your nonstick pan?",
+            "label": ""
+          },
+          {
+            "n": 2,
+            "duration_sec": 4,
+            "visual_prompt": "Hand reaching into a cluttered kitchen utensil drawer, pulling out a random metal or hard plastic spoon",
+            "on_screen_text": "Grab whatever's in the drawer",
+            "voiceover": "Most of us just grab whatever's in the drawer, metal spoon or stiff plastic, it doesn't matter.",
+            "label": "The usual way"
+          },
+          {
+            "n": 3,
+            "duration_sec": 4,
+            "visual_prompt": "Overhead shot of a nonstick pan with visible scratch marks in the coating, a rigid spoon resting on the edge",
+            "on_screen_text": "Hard edges wear down coating",
+            "voiceover": "Those hard edges don't bend with the pan, so they wear down the coating a little more every time you stir.",
+            "label": "The problem"
+          },
+          {
+            "n": 4,
+            "duration_sec": 4,
+            "visual_prompt": "Hand stirring a pot of soup with a silicone-head spoon with a wooden handle, the silicone flexing gently against the pot wall",
+            "on_screen_text": "Nonstick safe silicone heads",
+            "voiceover": "Astercook's two pack swaps that for nonstick safe silicone heads on long wooden handles, heat resistant and BPA-free.",
+            "label": "The swap"
+          },
+          {
+            "n": 5,
+            "duration_sec": 5,
+            "visual_prompt": "Two silicone spoons with wooden handles resting side by side on a kitchen counter near a stovetop",
+            "on_screen_text": "Comment {KEYWORD} for the link",
+            "voiceover": "Good for anyone cooking on a nonstick pan, under twenty dollars for the pair. Comment {KEYWORD} and I'll send the link.",
+            "label": "Worth it if"
+          }
+        ],
+        "reel_format": "versus"
+      }
     ]
   },
   "hashtag_pools": {
