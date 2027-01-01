@@ -5430,6 +5430,18 @@
       "topics": [
         "Home Organization Ideas"
       ]
+    },
+    {
+      "ts": "2027-01-01T14:42:23Z",
+      "action": "pin_published",
+      "pin_id": "pin-2027-01-01-B0F332CCLK",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://goldenhomeproject.com/blog/posts/best-blackout-curtains.html?v=A",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "Bedroom Storage"
+      ]
     }
   ]
 }
