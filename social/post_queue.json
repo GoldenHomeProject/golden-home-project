@@ -13876,7 +13876,7 @@
   },
   {
     "name": "reel_2026-12-25_001",
-    "status": "awaiting_video",
+    "status": "superseded_2027-01-02_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-25-001.json",
     "media_type": "REELS",
     "video_url": null,
@@ -13900,7 +13900,7 @@
   },
   {
     "name": "reel_2026-12-25_002",
-    "status": "awaiting_video",
+    "status": "superseded_2027-01-02_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-25-002.json",
     "media_type": "REELS",
     "video_url": null,
@@ -13924,7 +13924,7 @@
   },
   {
     "name": "reel_2026-12-25_003",
-    "status": "awaiting_video",
+    "status": "superseded_2027-01-02_never_rendered",
     "script_path": "automation/scripts/reel-2026-12-25-003.json",
     "media_type": "REELS",
     "video_url": null,
