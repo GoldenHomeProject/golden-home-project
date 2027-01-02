@@ -8320,3 +8320,15 @@ I haven't changed any files. I can make the truncation fix in `ceo_review.py` if
 - Gmail in:inbox newer_than:2d: same 5 threads as Email Monitor (no commission changes, invitations or on-niche inbound). Portals not accessible from this environment.
 - Impact Pit Boss Grills contract lapsed Dec 31 (not an active GHP partner). CJ AliExpress status after Dec 30 still unverified — Ian to check CJ portal.
 - Associates: 0/3 qualifying sales; need 3 by ~2027-03-18. Cold outreach remains PAUSED.
+
+## January 2027 Visual Trend Insights — Jan 2 (Strategy & Outreach 9am ET)
+- Research: no verified 100K+ view hooks or competitor (Nest With Me / DIY Creators / Gater) uploads available from this environment. Trend Scout today: small-kitchen cabinet organizers (Real Simple pinning space-saving hacks), pet-proof couch covers (evergreen), entryway drop zones. New Year organizing still the dominant visual theme.
+- **Content ideas (transformation format, second person, no numbers in hook, price bands):**
+  1. "The deep cabinet where everything disappears at the back" → pull-out 2-tier cabinet organizer reveal, under $40. "Reset Week" ep. 6.
+  2. "The couch your dog has claimed as their own" → stretch waterproof couch cover reveal, under $50.
+  3. "The pile of shoes that greets you at the door" → hall tree / shoe bench drop zone reveal, under $100.
+- **Amazon picks for Pinterest pipeline (product types; pipeline resolves real ASINs, none guessed; link format https://www.amazon.com/dp/<ASIN>?tag=goldenhomep0a-20):**
+  1. 2-tier pull-out under-sink / cabinet organizer, under $40.
+  2. Waterproof stretch sofa cover (pet-friendly), under $50.
+  3. Entryway hall tree with shoe bench and hooks, under $100.
+- Reminder: Associates 0/3 qualifying sales, closure ~2027-03-18.
