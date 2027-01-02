@@ -15068,5 +15068,27 @@
     "ai_label": true,
     "approved_by": "Ian in chat 2027-01-01: yes post the heated throw video and pin",
     "posted_at": "2027-01-02T05:02:14Z"
+  },
+  {
+    "id": "pin-2027-01-02-B01NBNDC1T",
+    "asin": "B01NBNDC1T",
+    "board": "Bedroom Storage & Bedding",
+    "title": "Pillow Inserts 18x18 Inches, Square Cushion Fillers for Covers",
+    "description": "These are 18x18 inch pillow inserts made to fill square pillow covers and shams. They suit anyone needing a square filler sized to match an 18x18 cover, priced under $15. Amazon affiliate link, we may earn a commission at no extra cost to you.",
+    "link": "https://www.amazon.com/dp/B01NBNDC1T?tag=ghpbranda-20&ascsubtag=pinterest_brandA",
+    "image_path": "social/pinterest/pin-2027-01-02-B01NBNDC1T.png",
+    "media": "image",
+    "fallback_image_path": null,
+    "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2027-01-02-B01NBNDC1T.png",
+    "queued_at": "2027-01-02T13:17:44.945382Z",
+    "posted": false,
+    "source": "pinterest_pipeline",
+    "drop_observed_to": "2027-01-02",
+    "gift_key": null,
+    "overlay_hook": "18x18 Square Pillow Inserts For Covers",
+    "recharted": true,
+    "variant": "A",
+    "layout": "magazine",
+    "ai_image": true
   }
 ]
