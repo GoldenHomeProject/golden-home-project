@@ -15058,7 +15058,7 @@
     "fallback_image_path": null,
     "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2027-01-02-B0BZR6YBHK-person.png",
     "queued_at": "2027-01-02T05:00:57.919158Z",
-    "posted": false,
+    "posted": true,
     "source": "ai_person",
     "overlay_hook": "A Heated Throw For Cold Couch Nights",
     "variant": "A",
@@ -15066,6 +15066,7 @@
     "ai_image": true,
     "ai_person": true,
     "ai_label": true,
-    "approved_by": "Ian in chat 2027-01-01: yes post the heated throw video and pin"
+    "approved_by": "Ian in chat 2027-01-01: yes post the heated throw video and pin",
+    "posted_at": "2027-01-02T05:02:14Z"
   }
 ]

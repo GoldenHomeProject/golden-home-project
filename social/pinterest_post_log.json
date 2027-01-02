@@ -5466,6 +5466,18 @@
       "topics": [
         "Home Organization Ideas"
       ]
+    },
+    {
+      "ts": "2027-01-02T05:02:13Z",
+      "action": "pin_published",
+      "pin_id": "pin-2027-01-02-B0BZR6YBHK-person",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B0BZR6YBHK?tag=ghppinterest-20&ascsubtag=pinterest_aiperson",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "Bedroom Storage"
+      ]
     }
   ]
 }
