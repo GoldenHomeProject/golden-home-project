@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:15",
+ "updated": "2027-01-02T08:15",
  "note": "watch_pct = avg watch time / reel length (IG has no 3-second-hold metric). Clicks and orders: Associates report by ascsubtag.",
  "summary": {
   "v1": {
@@ -9,8 +9,8 @@
    "link_replies": null
   },
   "v2": {
-   "reels": 40,
-   "like_count": 0.0,
+   "reels": 42,
+   "like_count": 0.1,
    "comments_count": 0.0,
    "link_replies": 0.0
   }
@@ -1274,7 +1274,7 @@
    "youtube": "csnZhMcTxKA",
    "length_s": 9.0,
    "comments_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "permalink": "https://www.instagram.com/reel/DhoIprdibWZ/",
    "plays": null,
    "saves": null,
@@ -1292,8 +1292,44 @@
    "youtube": "STl3iXyKNDw",
    "length_s": 8.0,
    "comments_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "permalink": "https://www.instagram.com/reel/DhofwY_CSvc/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2027-01-01",
+   "variant": "v2",
+   "title": "Why Does Your Fitted Sheet Keep Popping Off?",
+   "ig_media": "18123808244100537",
+   "youtube": "SBP_nGTFU4M",
+   "length_s": 8.8,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhqwCnLOvlr/",
+   "plays": null,
+   "saves": null,
+   "shares": null,
+   "avg_watch_s": null,
+   "watch_pct": null,
+   "keyword": null,
+   "link_replies": null
+  },
+  {
+   "date": "2027-01-01",
+   "variant": "v2",
+   "title": "Why do bare windows make a room feel unfinished?",
+   "ig_media": "18097782923703647",
+   "youtube": "GIAgR_Jmhko",
+   "length_s": 8.4,
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhrGyXstGF6/",
    "plays": null,
    "saves": null,
    "shares": null,
