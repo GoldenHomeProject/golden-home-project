@@ -1,0 +1,56 @@
+{
+  "captured_at": "2027-01-02",
+  "category": "Home",
+  "source": "Amazon Best Sellers (live Pi scrape)",
+  "post": "blog/posts/best-home-organization-products.html",
+  "picks": [
+    {
+      "asin": "B00FXNAAW2",
+      "name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers",
+      "price": "$19.99",
+      "rating": 4.8,
+      "reviews": 242417,
+      "rank": 2
+    },
+    {
+      "asin": "B0C1G78CY2",
+      "name": "EUDELE Adhesive Shower Caddy",
+      "price": "$9.99",
+      "rating": 4.5,
+      "reviews": 53637,
+      "rank": 15
+    },
+    {
+      "asin": "B07R6XLKYW",
+      "name": "ZOBER Large Christmas Ornament Storage Box",
+      "price": "$29.99",
+      "rating": 4.6,
+      "reviews": 25795,
+      "rank": 16
+    },
+    {
+      "asin": "B0B7JGC67R",
+      "name": "Lifewit 80L Large Laundry Baskets",
+      "price": "$11.98",
+      "rating": 4.4,
+      "reviews": 40044,
+      "rank": 26
+    },
+    {
+      "asin": "B0C3QZ7SNF",
+      "name": "Cisily Sponge Holder for Kitchen Sink",
+      "price": "$13.99",
+      "rating": 4.6,
+      "reviews": 16560,
+      "rank": 30
+    },
+    {
+      "asin": "B079M8FPTW",
+      "name": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free",
+      "price": "$27.60",
+      "rating": 4.7,
+      "reviews": 19276,
+      "rank": 35
+    }
+  ]
+}
