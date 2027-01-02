@@ -5442,6 +5442,18 @@
       "topics": [
         "Bedroom Storage"
       ]
+    },
+    {
+      "ts": "2027-01-02T02:15:51Z",
+      "action": "pin_published",
+      "pin_id": "pin-2027-01-01-B01CS31R94",
+      "board": "Bedroom Storage & Bedding",
+      "link": "https://www.amazon.com/dp/B01CS31R94?tag=ghpbranda-20&ascsubtag=pinterest_brandA",
+      "ui": "new",
+      "amazon_tag": true,
+      "topics": [
+        "Bedroom Storage"
+      ]
     }
   ]
 }
