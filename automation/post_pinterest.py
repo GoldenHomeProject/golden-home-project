@@ -538,6 +538,23 @@ def publish_pin_new(pin: dict, dry: bool) -> str:
                     page.keyboard.press("Escape")
             except Exception:
                 page.keyboard.press("Escape")
+        # Pinterest's own answer to NY's synthetic-performer law: "Mark as AI-Modified", then
+        # "This Pin includes an AI-generated person or voice". No switch, no post (2027-01-02).
+        if pin.get("ai_person"):
+            try:
+                who = page.locator("input[id*='ai-disclosure'][id$='synthetic-performer']").first
+                main_sw = page.locator("input[id*='ai-disclosure']:not([id$='synthetic-performer'])").first
+                for sw in (main_sw, who):
+                    sw.scroll_into_view_if_needed(timeout=8000)
+                    if not sw.is_checked():
+                        sw.click(force=True, timeout=8000)
+                        jitter(1, 2)
+                if not (main_sw.is_checked() and who.is_checked()):
+                    raise RuntimeError("switch stayed off")
+                print(f"  [new-ui] {pin['id']}: AI-generated person disclosed")
+            except Exception as e:  # noqa: BLE001
+                print(f"  [new-ui] {pin['id']}: AI switch: {str(e)[:120]}")
+                return fail("ai_disclosure")
         shot("ready")
         print(f"  [new-ui] {pin['id']}: board={board!r} topics={topics} amazon_tag={tagged}")
         if dry:
@@ -755,6 +772,8 @@ def main() -> int:
         result = "new_ui:video"
         if pin.get("media") != "video":
             result = publish_pin_new(pin, args.dry)
+            if result.startswith("new_ui:") and pin.get("ai_person"):
+                result = "ai_person_not_posted:" + result[7:]   # the old builder has no AI switch
             if result.startswith("new_ui:"):
                 print(f"[pinterest] {pin['id']}: new tool failed at {result[7:]} — old builder")
                 log_event("new_ui_fallback", pin["id"], step=result[7:])
