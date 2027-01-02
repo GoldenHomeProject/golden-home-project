@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-02",
+  "agent": "engagement-monitor",
+  "metrics": {
+    "subscribers": 6660,
+    "total_views": 35407,
+    "total_videos": 232
+  },
+  "top_videos": [
+    {
+      "title": "Why Does the Couch Always Feel So Cold at Night? #shorts #am",
+      "views": 138,
+      "likes": 3,
+      "comments": 1
+    },
+    {
+      "title": "Why Are Your Feet Always Cold At Home? Fuzzy Memory Foam Hou",
+      "views": 130,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Does Sunlight Always Wake You Up Too Early? 100% Blackou",
+      "views": 127,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Still Skipping Workouts? Dumbbells for Home Dumbbell Hand We",
+      "views": 92,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Does Your Bath Rug Always Slide Across the Floor? Gorill",
+      "views": 89,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "A Waffle Weave Shower Curtain, Up Close Waffle Shower Curtai",
+      "views": 53,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Clothes Keep Sliding Off Hangers? #shorts #amazonfind",
+      "views": 33,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Do Bed Sheets Always Wrinkle By Morning? Microfiber 4-Pi",
+      "views": 21,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "Why Does Your Fitted Sheet Keep Popping Off? Grey Queen Deep",
+      "views": 13,
+      "likes": 0,
+      "comments": 1
+    },
+    {
+      "title": "8 Amazon Finds People Are Buying This Week (Dec 27)",
+      "views": 4,
+      "likes": 1,
+      "comments": 0
+    }
+  ],
+  "comments_responded": 0,
+  "actions_taken": [
+    "Updated BUSINESS_BRAIN.md metrics"
+  ]
+}
