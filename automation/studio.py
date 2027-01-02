@@ -268,7 +268,7 @@ h1{{position:absolute;top:{top + 46}px;left:60px;right:60px;text-align:center;fo
 
 BUILDERS = {"magazine": _magazine, "arch": _arch, "spotlight": _spotlight, "poster": _poster, "trio": _trio}
 HEAD_MAX = {"magazine": 96, "arch": 80, "spotlight": 92, "poster": 88, "trio": 84}
-NOTES = ("trending now", "worth a look", "gift idea?", "on our list")
+NOTES = ("trending now", "worth a look", "on our list")   # "gift idea?" ran on a yoga block in January
 
 
 def _page(layout: str, c: dict, motion: bool, dur: float) -> str:

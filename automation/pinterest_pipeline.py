@@ -1070,6 +1070,11 @@ def _fetch_listing_photo(asin: str) -> Path | None:
 # dozen best-sellers were redrawn and rejected every morning, which used up the image allowance.
 PHOTO_REJECTS = Path.home() / ".ghp-engagement" / "photo_rejects.json"
 REJECT_DAYS = 14
+# 2027-01-01: 45 of the 50 best-earning products were resting here, so the picker was down to
+# curtains (9 of 13 pins with a known type in two weeks). A 90-130 word description drew two of
+# them right (yoga blocks, a bath rug) that had failed every time, so everything gets another go.
+DETAIL_SINCE = "2027-01-02"
+KIND_REST_DAYS = 5          # one pin of each product type (curtains, rugs...) every five days
 
 
 def photo_blocked(asin: str) -> str:
@@ -1079,6 +1084,7 @@ def photo_blocked(asin: str) -> str:
         return "on ai_photo_block.json (the model draws it wrong)"
     at = str(((load_json(PHOTO_REJECTS, {}) or {}).get(asin or "") or {}).get("at", ""))
     cut = (datetime.now(timezone.utc) - timedelta(days=REJECT_DAYS)).strftime("%Y-%m-%d")
+    cut = max(cut, DETAIL_SINCE)      # older failures were drawn from a 45-word description
     return f"photo rejected {at}, resting {REJECT_DAYS} days" if at and at >= cut else ""
 
 
@@ -1168,12 +1174,15 @@ _IN_PLACE = re.compile(r"(?<!baking )(?<!cookie )\b(?:sheets?|comforters?|duvets
 
 def _still_looks(name: str) -> tuple[str, ...]:
     """Curtains and bedding never get the cut-out look: 12/30 a black curtain went live with a
-    chair-shaped bite missing, because the photo passed every check and the cut-out came after."""
+    chair-shaped bite missing, because the photo passed every check and the cut-out came after.
+    Nor do rugs and mats: cut off their floor they stand on one corner in mid-air (2027-01-01)."""
     import studio
-    return tuple(L for L in studio.STILL_LAYOUTS if L != "spotlight" or not _IN_PLACE.search(name))
+    flat = re.search(r"\brugs?\b|\bmats?\b|\brunner\b", name, re.I)
+    return tuple(L for L in studio.STILL_LAYOUTS if L != "spotlight" or not (flat or _IN_PLACE.search(name)))
 
 
-_KINDS = re.compile(r"curtain liner|curtain|\brug|bath mat|blanket|sheet|pillow|comforter|duvet|quilt|slipper|towel|hanger|"
+_KINDS = re.compile(r"curtain liner|curtain|\brug|bath mat|yoga|exercise mat|hamper|humidifier|heater|lunch (?:bag|box)|blender|"
+                    r"skillet|food storage|blanket|sheet|pillow|comforter|duvet|quilt|slipper|towel|hanger|"
                     r"dumbbell|lamp|candle|organizer|\bbin|basket|shel(?:f|ves)|hook|mirror|clock|vase|tray|mug|tumbler|bottle", re.I)
 
 
@@ -1222,10 +1231,15 @@ def _product_pin_ai(name: str, board: str, out_path: Path, size: tuple[int, int]
             "material, visible parts), using the title only to name it. " if ref else
             "Use only what the title says or what such a product plainly looks like. ")
     out = _claude_text(
-        "Amazon listing title:\n" + name + "\n\nWrite ONE sentence (max 45 words) that "
-        "visually describes this product for a photographer: what it is, shape, colour, "
-        "material and visible parts. " + look + "No brand names, no logos, no text on the "
-        "product. Then on a new line, a fitting setting in a home (max 15 words). Reply as "
+        "Amazon listing title:\n" + name + "\n\nDescribe this product in 80-120 words for a "
+        "photo generator that has never seen it and must draw it exactly. In this order: what it is and its "
+        "outline and proportions (how many times taller or longer than wide); every part, where it sits and "
+        "how it joins the next; where each colour is; surface texture and which way stripes, ribs or seams run; "
+        "straps or handles (how many, where attached, how they hang); how many pieces are in the picture "
+        "(write 'exactly two', and for a big multipack a few pieces in use, each clearly separate with a gap). "
+        "Say only what IS there, never what is missing. No people or body parts, even if the listing shows some. "
+        + look + "No brand names, no logos, no text on the "
+        "product. Separately, a fitting setting in a home (max 15 words). Reply as "
         "JSON: {\"product\": \"...\", \"setting\": \"...\"}", tools=bool(ref))
     m = re.search(r"\{.*\}", out, re.S)
     try:
@@ -1351,10 +1365,32 @@ def _judge_product(out_path: Path, desc: str, ref: Path | None = None) -> tuple[
     if ok and ref:      # second, blind look: the first pass knows the description and is lenient
         ok, why = _same_product(out_path, ref)
         note += f"; second look {'same' if ok else 'DIFFERENT'}: {why}"
+        if not ok and why != "unchecked" and not _real_difference(out_path, ref, why):
+            ok = True
+            note += " (looked again: not a real difference)"
     if ok and ref:      # last: a slow part-by-part inspection (both looks passed fused hangers 12/27)
         ok, why = _inspect_product(out_path, ref)
         note += f"; inspector {'publish' if ok else 'REJECT'}: {why}"
     return bool(ok), note
+
+
+def _real_difference(render: Path, ref: Path, claim: str) -> bool:
+    """Is the blind look's complaint true? It works from two written descriptions, and on 2027-01-01
+    it turned a faint pressed-in brand name into "recessed finger-grip holes" three times running.
+    Anything but a clear "false" keeps the rejection."""
+    out = _claude_text(
+        f"Image 1: {render.resolve()}\nImage 2: {ref}\nRead both files. Image 1 is our picture of a product, image 2 is "
+        f"the shop's photo of it. Someone who never saw them side by side claims this difference: \"{claim}\"\n"
+        "Look closely at that exact spot in BOTH images. \"real\" is false only if the claimed part is not "
+        "actually there (a shadow, a printed or pressed-in brand mark, a crease), or both products have it and it just shows "
+        "differently because the item is turned or cropped another way. It is true if a shopper would see "
+        "a different product when the box arrives. Reply ONLY JSON: {\"see\": \"<what is really there, 15 words>\", "
+        "\"real\": true/false}", tools=True)
+    m = re.search(r"\{.*\}", out, re.S)
+    try:
+        return json.loads(m.group()).get("real") is not False if m else True
+    except ValueError:
+        return True
 
 
 def _inspect_product(render: Path, ref: Path) -> tuple[bool, str]:
@@ -1726,7 +1762,12 @@ def main() -> int:
 
     # 12/31: four of a day's four new pins were curtains. One of each kind may wait in the queue.
     waiting = {product_kind(str(p.get("title"))) for p in queue if not p.get("posted_at") and not p.get("blocked")
-               and str(p.get("queued_at", ""))[:10] >= (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%d")} - {""}
+               and str(p.get("queued_at", ""))[:10] >= (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%d")}
+    # 2027-01-01: that only looked at pins still waiting, so curtains went out every single day.
+    waiting |= {product_kind(str(p.get("title"))) for p in queue if str(p.get("posted_at") or "")[:10]
+                > (datetime.now(timezone.utc) - timedelta(days=KIND_REST_DAYS)).strftime("%Y-%m-%d")}
+    waiting -= {""}
+    print(f"  [variety] resting types: {', '.join(sorted(waiting)) or 'none'}")
     for entry in entries:
         if made >= args.max:
             break
@@ -2006,6 +2047,7 @@ def main() -> int:
             # self-label unless a platform or law requires it; never strip/evade detection.
         })
         made += 1
+        waiting |= {product_kind(name)} - {""}      # and not twice in this run
         print(f"  [pin] {asin} board={board!r} link={'blog' if link.startswith(SITE) else 'amazon'} -> {rel}")
         if ai_product and not ig_done:    # any product-photo layout, not only "editorial"
             ig_done = queue_ig_editorial(photo, headline, editorial_sub, asin, name,

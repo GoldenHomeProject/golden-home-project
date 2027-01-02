@@ -130,8 +130,10 @@ EASY = re.compile(r"sheet set|bed sheets?|blanket|\bthrow\b|comforter|duvet|quil
 def draws_well(item: dict) -> float:
     name = str(item.get("name") or item.get("product_name") or "")
     if re.search(r"sheet set|bed sheets?", name, re.I):     # "4 piece sheet set" is one made bed
-        return 1.6
-    return .35 if HARD.search(name) else 1.6 if EASY.search(name) else 1.0
+        return 1.2
+    # 2027-01-01: was .35 / 1.0 / 1.6. A 4.6x push towards fabric beat every real difference in
+    # what sells and turned the feed into curtains. Now only a tie-breaker.
+    return .7 if HARD.search(name) else 1.2 if EASY.search(name) else 1.0
 
 
 def ranked(items: list[dict], today: date | None = None) -> list[dict]:

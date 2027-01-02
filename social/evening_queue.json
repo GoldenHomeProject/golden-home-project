@@ -1005,7 +1005,7 @@
   "status": "queued"
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-06",
   "slot": "evening",
   "asin": "B09228LT3G",
   "ref": "B09228LT3Gv",
@@ -1024,6 +1024,29 @@
    "rank": 27,
    "source": "bestsellers",
    "listing": "Joydeco Blackout Curtains for Bedroom 84 Inch - Black Out Curtains with Grommets Thermal Insulated Room Darkening Light "
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "evening",
+  "asin": "B07PP4NQHP",
+  "ref": "B07PP4NQHPv",
+  "gain": "Non-Slip Foam, Beveled Edges",
+  "head": "Starting Yoga at Home?",
+  "sub": "Non-Slip Foam, Beveled Edges",
+  "name": "Yoga Blocks, Set of 2",
+  "say": "A set of two foam yoga blocks",
+  "band": "under $15",
+  "title": "Starting Yoga at Home? You May Want Yoga Blocks",
+  "cap": "Floor feel far away in every stretch? 🧘\n\nYoga Blocks, Set of 2: Non-Slip Foam, Beveled Edges. Under $15 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#yogablocks #homeworkout #yogaathome #amazonfinds #amazonhome",
+  "best": false,
+  "action": "Two black foam yoga blocks stand still on a pale blue mat in a bright room, the blocks never move or change shape, only soft daylight slowly shifts across the floor and wall, static camera.",
+  "chart": {
+   "category": "Top Sports",
+   "rank": 10,
+   "source": "top",
+   "listing": "Gaiam Yoga Block - Supportive Latex-Free Eva Foam - Soft Non-Slip Surface with Beveled Edges for Yoga, Pilates, Meditati"
   },
   "status": "queued"
  }

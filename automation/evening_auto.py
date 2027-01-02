@@ -119,12 +119,13 @@ def candidates(today: date, sched: dict, queue: list) -> list[dict]:
           and str(i.get("seen") or today) >= fresh]
     # Most likely to earn first (product_value.py, 2026-12-22; it was chart rank). Variety: the
     # same KIND of item (last word of the plain name) as one of the last six videos waits.
-    kinds = {q["name"].lower().split()[-1] for q in sorted(queue, key=lambda q: q["date"])[-6:]}
-    words = lambda i: set(re.findall(r"[a-z]+", i["name"].lower()[:70]))
+    from pinterest_pipeline import product_kind
+    kinds = {product_kind(q["name"]) for q in sorted(queue, key=lambda q: q["date"])[-6:]} - {""}
     # A repeated kind is marked down, not sent to the back: the absolute rule left only things we
-    # cannot draw (2026-12-28: 12 tries, 0 usable).
+    # cannot draw (2026-12-28: 12 tries, 0 usable). 2027-01-01: .6 on the last word of the name
+    # still gave three curtain videos in six days; .3 on the product type.
     return sorted(ok, key=lambda i: -product_value.value(i, today) * product_value.draws_well(i)
-                  * (.6 if kinds & words(i) else 1))
+                  * (.3 if product_kind(i["name"]) in kinds else 1))
 
 
 def write_copy(item: dict) -> dict | None:

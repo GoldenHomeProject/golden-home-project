@@ -15021,14 +15021,15 @@
     "recharted": false,
     "variant": "A",
     "layout": "spotlight",
-    "ai_image": true
+    "ai_image": true,
+    "blocked": "picture does not match the real rug (soft fade, no hard stripes)"
   },
   {
     "id": "pin-2027-01-02-B07PP4NQHP",
     "asin": "B07PP4NQHP",
     "board": "Workout Essentials",
-    "title": "Yoga Block - Non-Slip EVA Foam with Beveled Edges for Pilates",
-    "description": "This yoga block is made from latex-free EVA foam with a soft, non-slip surface and beveled edges. It adds support for yoga, Pilates, and meditation practice. Amazon affiliate link, we may earn a commission at no extra cost to you.",
+    "title": "Yoga Blocks Set of 2, Non-Slip EVA Foam with Beveled Edges for Home Yoga and Pilates",
+    "description": "Two black yoga blocks in latex-free EVA foam, 4 x 6 x 9 inches, with a non-slip surface and beveled edges. A handy pair for a home yoga, Pilates or stretching corner when the floor feels far away. Amazon affiliate link, we may earn a commission at no extra cost to you.",
     "link": "https://www.amazon.com/dp/B07PP4NQHP?tag=ghpbranda-20&ascsubtag=pinterest_brandA",
     "image_path": "social/pinterest/pin-2027-01-02-B07PP4NQHP.png",
     "media": "image",
@@ -15039,10 +15040,10 @@
     "source": "pinterest_pipeline",
     "drop_observed_to": null,
     "gift_key": null,
-    "overlay_hook": "A Non-Slip Yoga Block For Support",
+    "overlay_hook": "Starting Yoga at Home? Grab Two Blocks",
     "recharted": false,
     "variant": "A",
-    "layout": "poster",
+    "layout": "editorial",
     "ai_image": true
   }
 ]
