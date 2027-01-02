@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-09",
-  "hook": "Stocking Stuffers For Adults: Stocking Stuffers for the Home Under $15",
-  "asin": "B0DGYQPDS3",
-  "name": "",
-  "format": "gift_guide"
- },
- {
   "date": "2026-11-10",
   "hook": "Teacher Gifts Under $15",
   "asin": "B001GM60LE",
@@ -417,6 +410,13 @@
   "hook": "White Sheer Curtains With Rod Pocket Top",
   "asin": "B0B3544GYM",
   "name": "White Sheer Curtains 84 inches Long 2 Panels Set for Living\u2026",
+  "format": "editorial"
+ },
+ {
+  "date": "2027-01-02",
+  "hook": "18x18 Square Pillow Inserts For Covers",
+  "asin": "B01NBNDC1T",
+  "name": "Utopia Bedding 18x18 Pillow Inserts",
   "format": "editorial"
  }
 ]
