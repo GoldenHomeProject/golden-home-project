@@ -1,0 +1,62 @@
+{
+  "created_at": "2027-01-02T12:47:09.444827Z",
+  "date": "2027-01-02",
+  "seq": 3,
+  "hook_category": "constraint",
+  "hook": "Party's in an hour and the wall's still bare.",
+  "reel_format": "problem_fix",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A close-up of hands holding balloons against a plain, bare living room wall, looking around as if something is missing before a party.",
+      "on_screen_text": "Wall's still bare, party's soon",
+      "voiceover": "Party's in an hour and the wall's still bare."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "A cake table set up in a living room with balloons and a banner, but the wall behind it is empty and plain.",
+      "on_screen_text": "Everything's ready except the wall",
+      "voiceover": "The table's set, the balloons are up, but that one stretch of wall behind it is still empty in every photo."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Hands taping a black metallic foil curtain panel to a wall, the strands catching the light as the panel unrolls down to the floor.",
+      "on_screen_text": "Two foil panels, tape and done",
+      "voiceover": "This is two black foil curtain panels with a tinsel back, each over seven feet long, that tape straight to the wall."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A wide shot of two black metallic foil curtain panels hung side by side covering a full wall width behind a party table.",
+      "on_screen_text": "Side by side, covers the wall",
+      "voiceover": "Hang the two panels side by side and they cover a full section of wall for one backdrop."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Kids posing for a photo in front of the finished black foil curtain backdrop, the metallic strands shimmering behind them.",
+      "on_screen_text": "Comment ZATAYE for the link",
+      "voiceover": "Now the photo spot is covered, not the carpet, for under ten dollars. Comment ZATAYE and I'll send the link."
+    }
+  ],
+  "caption": "Party's in an hour and the wall's still bare.\n\nBirthday setups get pushed to the last minute, and a plain wall behind the cake table shows up in every photo. Balloons and a sign only cover so much space, and there's rarely time to plan a whole backdrop.\n\nThis is a two pack of black metallic foil curtains with a tinsel back, each panel 3.28 by 7.05 feet, made to hang behind a table or against a wall. Tape or tack them up and the bare stretch of wall is covered in minutes.\n\nThe photo spot goes from an empty wall to a full foil backdrop with two panels side by side, and it comes in under $10.\n\nComment ZATAYE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is a two pack of black metallic foil curtains with a tinsel back, each panel 3.28 by 7.05 feet, made to hang behind a table or against a wall. Tape or tack them up and the bare stretch of wall is",
+  "affiliate_strategy": {
+    "primary_product": "ZATAYE 2 Pack Black Foil Curtain Backdrop Birthday Party Decorations | Black, Metallic Foil, 3.28 x 7.05 FT, Tinsel Back",
+    "dm_keyword": "ZATAYE",
+    "amazon_asin": "B0DLNKN7Q1",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B0DLNKN7Q1?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

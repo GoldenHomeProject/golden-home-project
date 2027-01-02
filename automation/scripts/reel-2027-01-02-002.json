@@ -1,0 +1,62 @@
+{
+  "created_at": "2027-01-02T12:47:09.431541Z",
+  "date": "2027-01-02",
+  "seq": 2,
+  "hook_category": "scene",
+  "hook": "You kneel down and the floor hits your knees first",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "A person kneeling on a thin mat on a hardwood floor, hands pressing down, knees visibly flat against the hard surface underneath.",
+      "on_screen_text": "Hard floors, unprotected knees",
+      "voiceover": "You kneel down and the floor hits your knees first."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Close-up of knees pressing into a thin exercise mat on a hardwood floor during a stretch, slight discomfort visible on the face.",
+      "on_screen_text": "Knees ache halfway through workout",
+      "voiceover": "A thin mat barely softens the floor under your knees."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "A mat sliding slightly across a wood floor as someone shifts their weight into a lunge position.",
+      "on_screen_text": "Mat slides out from under you",
+      "voiceover": "If the mat keeps sliding away, every move starts over."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "A person rolling up an exercise mat and awkwardly tucking it under one arm near a doorway.",
+      "on_screen_text": "Stuffing it under your arm",
+      "voiceover": "And rolling it up to carry it anywhere becomes its own workout. The Amazon Basics Extra Thick Exercise Yoga Mat adds more cushion underfoot and comes with a carrying strap."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "A rolled-up yoga mat with a shoulder strap resting by the front door, ready to grab on the way out.",
+      "on_screen_text": "Comment THICK for the link",
+      "voiceover": "More cushion under your knees, and a strap so it's easy to carry. Comment THICK and I'll send the link."
+    }
+  ],
+  "caption": "You kneel down and the floor hits your knees first\n\nHard floors don't give much, and a thin mat barely changes that. Your knees and wrists take the impact during stretches, planks, or kneeling poses. On top of that, a mat with no grip can shift under you mid-move.\n\nThe Amazon Basics Extra Thick Exercise Yoga Mat adds extra cushioning between you and the floor. It comes with a carrying strap, so once you're done you can roll it up and sling it over your shoulder instead of wrestling it under your arm.\n\nMore padding under your knees and hands during a workout, and an easier way to carry the mat to and from wherever you're using it, all under $25.\n\nComment THICK and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "The Amazon Basics Extra Thick Exercise Yoga Mat adds extra cushioning between you and the floor. It comes with a carrying strap, so once you're done you can roll it up and sling it over your shoulder ",
+  "affiliate_strategy": {
+    "primary_product": "Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap",
+    "dm_keyword": "THICK",
+    "amazon_asin": "B01LP0U5X0",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B01LP0U5X0?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}

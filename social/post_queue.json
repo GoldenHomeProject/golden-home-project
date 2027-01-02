@@ -14481,5 +14481,77 @@
       "affiliate_url": null
     },
     "hook": "Scooping shouldn't feel like chipping ice off the bottom."
+  },
+  {
+    "name": "reel_2027-01-02_001",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2027-01-02-001.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Signs your deck of cards is done\n\nA deck gets worn down fast once it is the only one in the house. Cards stick together, a few go missing under the couch, and suddenly game night stalls out mid-round.\n\nThis is two full decks in one pack, standard poker size, with an air-cushion finish for shuffling. One deck can sit as the backup while the other gets used.\n\nA spare deck means a missing card does not end the game, all for under $10.\n\nComment BICYCLE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Bicycle Playing Cards 2 Pack Standard Poker Size Red and Blue | Air-Cushion Finish, Over 130 Years Trusted, 52 Cards Plu",
+      "dm_keyword": "BICYCLE",
+      "amazon_asin": "B00E4AMFKK",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B00E4AMFKK?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Signs your deck of cards is done"
+  },
+  {
+    "name": "reel_2027-01-02_002",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2027-01-02-002.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "You kneel down and the floor hits your knees first\n\nHard floors don't give much, and a thin mat barely changes that. Your knees and wrists take the impact during stretches, planks, or kneeling poses. On top of that, a mat with no grip can shift under you mid-move.\n\nThe Amazon Basics Extra Thick Exercise Yoga Mat adds extra cushioning between you and the floor. It comes with a carrying strap, so once you're done you can roll it up and sling it over your shoulder instead of wrestling it under your arm.\n\nMore padding under your knees and hands during a workout, and an easier way to carry the mat to and from wherever you're using it, all under $25.\n\nComment THICK and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap",
+      "dm_keyword": "THICK",
+      "amazon_asin": "B01LP0U5X0",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B01LP0U5X0?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "You kneel down and the floor hits your knees first"
+  },
+  {
+    "name": "reel_2027-01-02_003",
+    "status": "awaiting_video",
+    "script_path": "automation/scripts/reel-2027-01-02-003.json",
+    "media_type": "REELS",
+    "video_url": null,
+    "caption": "Party's in an hour and the wall's still bare.\n\nBirthday setups get pushed to the last minute, and a plain wall behind the cake table shows up in every photo. Balloons and a sign only cover so much space, and there's rarely time to plan a whole backdrop.\n\nThis is a two pack of black metallic foil curtains with a tinsel back, each panel 3.28 by 7.05 feet, made to hang behind a table or against a wall. Tape or tack them up and the bare stretch of wall is covered in minutes.\n\nThe photo spot goes from an empty wall to a full foil backdrop with two panels side by side, and it comes in under $10.\n\nComment ZATAYE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+    "hashtags": [
+      "#amazonhomefinds",
+      "#homehacks2026",
+      "#smallspacesolutions"
+    ],
+    "affiliate": {
+      "primary_product": "ZATAYE 2 Pack Black Foil Curtain Backdrop Birthday Party Decorations | Black, Metallic Foil, 3.28 x 7.05 FT, Tinsel Back",
+      "dm_keyword": "ZATAYE",
+      "amazon_asin": "B0DLNKN7Q1",
+      "amazon_affiliate_url": "https://www.amazon.com/dp/B0DLNKN7Q1?tag=goldenhomep0a-20",
+      "asin_pending": false,
+      "fallback_brands": [],
+      "affiliate_network": "amazon",
+      "affiliate_url": null
+    },
+    "hook": "Party's in an hour and the wall's still bare."
   }
 ]

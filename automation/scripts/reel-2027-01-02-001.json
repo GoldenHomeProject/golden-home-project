@@ -1,0 +1,62 @@
+{
+  "created_at": "2027-01-02T12:47:09.417569Z",
+  "date": "2027-01-02",
+  "seq": 1,
+  "hook_category": "mistake",
+  "hook": "Signs your deck of cards is done",
+  "reel_format": "countdown",
+  "scenes": [
+    {
+      "n": 1,
+      "duration_sec": 3,
+      "visual_prompt": "Close-up of hands shuffling a worn, slightly bent deck of playing cards on a wooden table",
+      "on_screen_text": "Signs your deck is done",
+      "voiceover": "Signs your deck of cards is done."
+    },
+    {
+      "n": 2,
+      "duration_sec": 4,
+      "visual_prompt": "Hands trying to fan out playing cards that are sticking together at a kitchen table",
+      "on_screen_text": "Cards stick together now",
+      "voiceover": "The cards start sticking together when you shuffle."
+    },
+    {
+      "n": 3,
+      "duration_sec": 4,
+      "visual_prompt": "Person counting a spread of playing cards on a table, looking puzzled, a gap visible in the rows",
+      "on_screen_text": "You keep counting one short",
+      "voiceover": "You deal and realize a card or two just isn't there."
+    },
+    {
+      "n": 4,
+      "duration_sec": 4,
+      "visual_prompt": "Hand pulling a fresh, unopened red and blue playing card box out of a drawer next to the old worn deck",
+      "on_screen_text": "No backup means game over",
+      "voiceover": "And with only one deck, that's the end of game night. This pack gives you two full decks, red and blue, with an air-cushion finish for shuffling."
+    },
+    {
+      "n": 5,
+      "duration_sec": 5,
+      "visual_prompt": "Overhead shot of two card decks, red and blue, set out on a table ready for a game with friends' hands reaching in",
+      "on_screen_text": "Comment BICYCLE for the link",
+      "voiceover": "Keep one in play and one as backup, for under ten dollars. Comment BICYCLE and I'll send the link."
+    }
+  ],
+  "caption": "Signs your deck of cards is done\n\nA deck gets worn down fast once it is the only one in the house. Cards stick together, a few go missing under the couch, and suddenly game night stalls out mid-round.\n\nThis is two full decks in one pack, standard poker size, with an air-cushion finish for shuffling. One deck can sit as the backup while the other gets used.\n\nA spare deck means a missing card does not end the game, all for under $10.\n\nComment BICYCLE and I'll reply with the link.\nAmazon affiliate \u2014 I earn a small commission at no extra cost to you.\n\n#amazonhomefinds #homehacks2026 #smallspacesolutions",
+  "hashtags": [
+    "#amazonhomefinds",
+    "#homehacks2026",
+    "#smallspacesolutions"
+  ],
+  "specific_falsifiable_detail": "This is two full decks in one pack, standard poker size, with an air-cushion finish for shuffling. One deck can sit as the backup while the other gets used.",
+  "affiliate_strategy": {
+    "primary_product": "Bicycle Playing Cards 2 Pack Standard Poker Size Red and Blue | Air-Cushion Finish, Over 130 Years Trusted, 52 Cards Plu",
+    "dm_keyword": "BICYCLE",
+    "amazon_asin": "B00E4AMFKK",
+    "amazon_affiliate_url": "https://www.amazon.com/dp/B00E4AMFKK?tag=goldenhomep0a-20",
+    "asin_pending": false,
+    "fallback_brands": [],
+    "affiliate_network": "amazon",
+    "affiliate_url": null
+  }
+}
