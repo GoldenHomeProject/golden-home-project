@@ -858,5 +858,23 @@
   "slot": "evening",
   "ai_person": true,
   "ai_label": true
+ },
+ "2027-01-02": {
+  "date": "2027-01-02",
+  "title": "Why Do Throw Pillow Covers Always Look Flat?",
+  "video_file": "motion/motion-20270102-B0DXKC5G3H.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "18x18 Throw Pillow Inserts 2 Pack",
+    "price": "under $15",
+    "asin": "B0DXKC5G3H"
+   }
+  ],
+  "caption_override": "Pillow covers looking saggy and flat on your couch? 🛋️\n\n18x18 Throw Pillow Inserts 2 Pack: Full and Fluffy Filling. Under $15 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20270102-B0DXKC5G3H.json",
+  "variant": "motion_voice",
+  "slot": "noon"
  }
 }

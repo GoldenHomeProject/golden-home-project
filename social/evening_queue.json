@@ -1002,7 +1002,7 @@
    "source": "bestsellers",
    "listing": "MIULEE 18x18 Throw Pillows Inserts 2 Pack, Decorative Pillows for Couch Bed | 100% Virgin Filling, Full and Fluffy, Lumb"
   },
-  "status": "queued"
+  "status": "rendered"
  },
  {
   "date": "2027-01-06",
@@ -1047,6 +1047,52 @@
    "rank": 10,
    "source": "top",
    "listing": "Gaiam Yoga Block - Supportive Latex-Free Eva Foam - Soft Non-Slip Surface with Beveled Edges for Yoga, Pilates, Meditati"
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "noon",
+  "asin": "B07H71SBC4",
+  "ref": "B07H71SBC4v",
+  "gain": "Soft Bamboo Fabric",
+  "head": "Crinkly Mattress Cover Again?",
+  "sub": "Soft Bamboo Fabric",
+  "name": "Bamboo King Mattress Protector",
+  "say": "a bamboo king size mattress protector",
+  "band": "under $40",
+  "title": "Why Does Your Mattress Protector Always Crinkle?",
+  "cap": "Tired of that crinkly plastic cover sound at night? 😴\n\nBamboo King Mattress Protector: Soft Bamboo Fabric. Under $40 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": false,
+  "action": "A soft bamboo-fabric mattress protector lies smooth and flat on a bed, its edges gently settling as a faint ripple passes across the fabric surface under soft ambient light, camera static throughout.",
+  "chart": {
+   "category": "Bedding",
+   "rank": 12,
+   "source": "bestsellers",
+   "listing": "PlushDeluxe Bamboo Waterproof Mattress Protector, King Size, Ultra Soft | Breathable, Noiseless, Hypoallergenic, Washabl"
+  },
+  "status": "queued"
+ },
+ {
+  "date": "2027-01-04",
+  "slot": "noon",
+  "asin": "B0D89V1RX1",
+  "ref": "B0D89V1RX1v",
+  "gain": "Non Slip Backing",
+  "head": "Rug Sliding Underfoot?",
+  "sub": "Non Slip Backing",
+  "name": "2x6 Vintage Washable Hallway Runner Rug",
+  "say": "A Two By Six Washable Hallway Runner Rug",
+  "band": "under $20",
+  "title": "Why Does Your Hallway Rug Keep Sliding Around?",
+  "cap": "Tired of rugs that slip and slide around? 😬\n\n2x6 Vintage Washable Hallway Runner Rug: Non Slip Backing. Under $20 on Amazon.\n\nShown here as a styled render; check the listing for details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#amazonfinds #amazonhome",
+  "best": false,
+  "action": "The vintage-pattern runner rug lies flat on a hallway floor as a soft fabric ripple gently passes across its surface, the non-slip backing holding it perfectly still and in place, with no other motion in the frame.",
+  "chart": {
+   "category": "Home Décor",
+   "rank": 9,
+   "source": "bestsellers",
+   "listing": "2x6 Hallway Washable Runner Rug : Vintage Soft Kitchen Laundry Runner with Non Slip Backing Farmhouse Entryway Living Ro"
   },
   "status": "queued"
  }

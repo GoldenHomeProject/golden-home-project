@@ -1,0 +1,37 @@
+{
+ "format": "motion_showcase",
+ "layout": "full",
+ "hook": "Pillows Looking Flat?",
+ "items": [
+  {
+   "asin": "B0DXKC5G3H",
+   "name": "18x18 Throw Pillow Inserts 2 Pack",
+   "band": "Under $15"
+  }
+ ],
+ "motion": {
+  "voice": "en-US-EmmaNeural",
+  "source": "wan",
+  "closeups": [
+   [
+    0.33,
+    0.73,
+    0.5
+   ],
+   [
+    0.55,
+    0.8,
+    0.6
+   ]
+  ],
+  "music": "city_sunshine.mp3"
+ },
+ "voiceover": "Pillows gone flat? These Eighteen by Eighteen Inch Pillow Inserts, Two Pack bring full and fluffy filling back. Link in our profile.",
+ "chart": {
+  "category": "Home D\u00e9cor",
+  "rank": 22,
+  "source": "bestsellers",
+  "listing": "MIULEE 18x18 Throw Pillows Inserts 2 Pack, Decorative Pillows for Couch Bed | 100% Virgin Filling, Full and Fluffy, Lumb"
+ },
+ "approved_by": "Ian in chat 2026-12-04 (automate the products), 2026-12-22 (second video a day)"
+}
