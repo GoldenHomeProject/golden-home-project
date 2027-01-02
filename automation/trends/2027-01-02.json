@@ -1,0 +1,131 @@
+{
+  "generated_at": "2027-01-02T11:56:57.535490Z",
+  "date": "2027-01-02",
+  "opportunities": [
+    {
+      "rank": 1,
+      "product_category": "small kitchen organizers",
+      "specific_product": "2-tier pull-out under-sink and cabinet organizer set",
+      "brand": "Amazon generic",
+      "target_price": "$35",
+      "transformation_hook": "$35 gave my tiny kitchen cabinets a second level",
+      "before_state": "Bottles, sponges and containers piled in a deep cabinet, with items lost at the back",
+      "after_state": "Two sliding tiers with grouped, visible supplies and everything within reach",
+      "buyer_intent_keywords": [
+        "under sink organizer",
+        "small kitchen storage ideas",
+        "pull out cabinet organizer",
+        "space saving kitchen organizer"
+      ],
+      "scores": {
+        "trend": 8,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 9
+      },
+      "composite_score": 36,
+      "why_now": "Real Simple is pinning Amazon space-saving hacks for tiny kitchens just as New Year organizing starts (the feed received showed no Amazon or Reddit data to confirm purchase momentum)."
+    },
+    {
+      "rank": 2,
+      "product_category": "couch covers",
+      "specific_product": "Mamma Mia waterproof stretch sofa cover",
+      "brand": "Mamma Mia Covers",
+      "target_price": "$47",
+      "transformation_hook": "$47 hid the pet hair and stains without buying a new couch",
+      "before_state": "Faded, stained sofa coated in pet hair with sagging, mismatched throws",
+      "after_state": "Smooth, fitted neutral cover with two accent pillows in a cozy living room",
+      "buyer_intent_keywords": [
+        "waterproof couch cover for dogs",
+        "stretch sofa cover",
+        "pet hair couch protector",
+        "couch cover that stays in place"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 10,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 33,
+      "why_now": "This is mainly an evergreen, high-commission (24-30%) pick, with light support from Apartment Therapy's living room pin featuring a denim sofa."
+    },
+    {
+      "rank": 3,
+      "product_category": "entryway storage",
+      "specific_product": "Entryway hall tree with shoe bench and coat hooks",
+      "brand": "Best Choice Products",
+      "target_price": "$90",
+      "transformation_hook": "$90 turned our shoe pile into a real foyer",
+      "before_state": "Shoes scattered by the door, coats draped on chairs and keys missing every morning",
+      "after_state": "Defined drop zone with shoes under the bench, coats on hooks and a tray for keys",
+      "buyer_intent_keywords": [
+        "entryway bench with shoe storage",
+        "hall tree with hooks",
+        "small entryway organization",
+        "mudroom storage bench"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 9,
+        "intent": 8
+      },
+      "composite_score": 33,
+      "why_now": "BHG is currently pinning entryway storage mistakes and drop zones, which fits New Year resets and winter coat and boot clutter."
+    },
+    {
+      "rank": 4,
+      "product_category": "garage storage",
+      "specific_product": "Wall-mounted garage tool organizer rail with adjustable hooks",
+      "brand": "Amazon generic",
+      "target_price": "$30",
+      "transformation_hook": "$30 got everything off my garage floor",
+      "before_state": "Rakes, brooms, cords and sports gear leaning in corners and blocking the floor",
+      "after_state": "Tools and gear hung in a neat row on the wall with a clear walkway below",
+      "buyer_intent_keywords": [
+        "garage wall organizer",
+        "garage tool storage rack",
+        "broom and rake holder wall mount",
+        "garage organization ideas"
+      ],
+      "scores": {
+        "trend": 7,
+        "transformation": 9,
+        "affiliate": 9,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "HGTV is pinning simple, inexpensive garage storage upgrades during the January decluttering window."
+    },
+    {
+      "rank": 5,
+      "product_category": "bathroom storage",
+      "specific_product": "Over-the-toilet storage shelf unit",
+      "brand": "Amazon generic",
+      "target_price": "$45",
+      "transformation_hook": "$45 added shelves to my tiny bathroom without a remodel",
+      "before_state": "Toiletries crowding the sink, spare rolls on the floor and empty wall above the toilet",
+      "after_state": "Styled shelves with rolled towels, baskets and a clear countertop",
+      "buyer_intent_keywords": [
+        "over the toilet storage",
+        "small bathroom organization",
+        "bathroom shelf over toilet",
+        "renter friendly bathroom storage"
+      ],
+      "scores": {
+        "trend": 6,
+        "transformation": 9,
+        "affiliate": 10,
+        "intent": 7
+      },
+      "composite_score": 32,
+      "why_now": "Apartment Therapy's 43-square-foot bathroom makeover supports a budget small-bathroom angle, though demand here is largely evergreen."
+    }
+  ],
+  "raw_signal_count": 85,
+  "sources_used": [
+    "google_trends_daily_us",
+    "pinterest"
+  ]
+}
