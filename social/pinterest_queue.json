@@ -15045,5 +15045,27 @@
     "variant": "A",
     "layout": "editorial",
     "ai_image": true
+  },
+  {
+    "id": "pin-2027-01-02-B0BZR6YBHK-person",
+    "asin": "B0BZR6YBHK",
+    "board": "Bedroom Storage & Bedding",
+    "title": "Heated Throw Blanket for the Couch, 50x60 Grey Sherpa with 6 Heat Settings",
+    "description": "A soft grey heated throw with sherpa backing for cold couch nights. 50 x 60 inches, 6 heat settings, 6 timer settings, 8-hour auto shut-off, and machine washable. The person shown is an AI-generated model. Amazon affiliate link, we may earn a commission at no extra cost to you.",
+    "link": "https://www.amazon.com/dp/B0BZR6YBHK?tag=ghppinterest-20&ascsubtag=pinterest_aiperson",
+    "image_path": "social/pinterest/pin-2027-01-02-B0BZR6YBHK-person.png",
+    "media": "image",
+    "fallback_image_path": null,
+    "image_url": "https://goldenhomeproject.com/social/pinterest/pin-2027-01-02-B0BZR6YBHK-person.png",
+    "queued_at": "2027-01-02T05:00:57.919158Z",
+    "posted": false,
+    "source": "ai_person",
+    "overlay_hook": "A Heated Throw For Cold Couch Nights",
+    "variant": "A",
+    "layout": "ai_person",
+    "ai_image": true,
+    "ai_person": true,
+    "ai_label": true,
+    "approved_by": "Ian in chat 2027-01-01: yes post the heated throw video and pin"
   }
 ]

@@ -838,5 +838,25 @@
   "source": "social/reels/motion/motion-20270101-B00NX0WXQI.json",
   "variant": "motion_voice",
   "slot": "noon"
+ },
+ "2027-01-02 evening": {
+  "date": "2027-01-02",
+  "title": "Cold Couch at Night? Try a Heated Throw Blanket",
+  "video_file": "motion/motion-20270102-B0BZR6YBHK.mp4",
+  "video_dir": "reels",
+  "products": [
+   {
+    "name": "Heated Throw Blanket, 6 Heat Settings",
+    "price": "under $45",
+    "asin": "B0BZR6YBHK"
+   }
+  ],
+  "caption_override": "Couch too cold at night? 🥶\n\nBedsure Heated Throw Blanket: 6 heat settings and an 8-hour auto shut-off. Under $45 on Amazon.\n\nThe person in this video is an AI-generated model; check the listing for product details.\n\n#ad As an Amazon Associate we earn from qualifying purchases.\n\n#heatedblanket #cozyhome #winterhome #amazonfinds #amazonhome",
+  "ig": true,
+  "source": "social/reels/motion/motion-20270102-B0BZR6YBHK.json",
+  "variant": "ai_person",
+  "slot": "evening",
+  "ai_person": true,
+  "ai_label": true
  }
 }

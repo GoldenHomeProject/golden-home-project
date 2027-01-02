@@ -61,6 +61,8 @@ def week_items(days: int = 7, max_items: int = 8) -> list[dict]:
             continue
         if d.get("deleted"):                          # taken down on purpose: never re-air it
             continue
+        if s.get("ai_person"):                        # the weekly upload carries no AI disclosure
+            continue
         if str(d.get("date", "")) < cut:
             continue
         aff = s.get("affiliate_strategy") or {}

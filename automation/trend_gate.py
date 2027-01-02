@@ -136,6 +136,10 @@ def has_text_card(e: dict) -> bool:
 def is_current(e: dict, today: date | None = None) -> tuple[bool, str]:
     """(ok, reason). reason is for the log line."""
     today = today or datetime.now(timezone.utc).date()
+    # NY Gen. Bus. Law 396-b(3): a realistic AI person in an ad must be disclosed. Whoever burns
+    # "AI-generated model" into the picture sets ai_label; without it nothing posts on any channel.
+    if e.get("ai_person") and e.get("ai_label") is not True:
+        return False, "AI person without the on-screen AI-generated model label"
     # Stock-photo slides under a generic tip. Entries carried no status, so the 12/22 clean-up
     # missed them and one posted that night (2026-12-23).
     if e.get("source") == "carousel_generator" or "/social/carousels/" in str(e.get("image_urls") or ""):

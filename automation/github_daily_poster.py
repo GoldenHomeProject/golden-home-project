@@ -512,8 +512,8 @@ def build_pin_comment(products, tag, channel="yt"):
     return "\n".join(lines)
 
 
-def post_yt_short(video_path, title, description, pin_comment, yt_token):
-    token = yt_token.get("token") or yt_token.get("access_token")
+def post_yt_short(video_path, title, description, pin_comment, yt_token, ai_person=False):
+    token =yt_token.get("token") or yt_token.get("access_token")
     headers = {"Authorization": f"Bearer {token}"}
 
     metadata = {
@@ -525,6 +525,8 @@ def post_yt_short(video_path, title, description, pin_comment, yt_token):
         },
         "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
     }
+    if ai_person:      # YouTube's "altered or synthetic content" answer: a realistic AI person
+        metadata["status"]["containsSyntheticMedia"] = True
     init = requests.post(
         "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
         headers={**headers, "Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4"},
@@ -741,14 +743,16 @@ def main():
     try:
         from end_card import add_end_card
         carded = Path("/tmp") / f"endcard_{video_path.name}"
-        if add_end_card(video_path, carded):
+        # It blurs the last 2 s, and with them the "AI-generated model" label the law requires.
+        if not entry.get("ai_person") and add_end_card(video_path, carded):
             yt_file = carded
             print("  End card added.")
     except Exception as e:  # noqa: BLE001
         print(f"  End card skipped: {str(e)[:160]}")
 
     print(f"\n  Uploading to YouTube...")
-    yt_id = post_yt_short(str(yt_file), yt_title, description, pin_comment, yt_token)
+    yt_id = post_yt_short(str(yt_file), yt_title, description, pin_comment, yt_token,
+                          ai_person=bool(entry.get("ai_person")))
 
     # IG ships when entry opts in (`ig: True`). Saturday weekly cadence is the
     # default for the legacy calendar; DM-funnel reels override and post any day.

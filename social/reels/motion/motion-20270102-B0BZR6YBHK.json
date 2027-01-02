@@ -1,0 +1,16 @@
+{
+ "format": "motion_showcase",
+ "layout": "ai_person",
+ "hook": "Cold Couch Nights?",
+ "ai_person": true,
+ "ai_label": true,
+ "items": [
+  {
+   "asin": "B0BZR6YBHK",
+   "name": "Heated Throw Blanket",
+   "band": "Under $45"
+  }
+ ],
+ "voiceover": "Couch too cold at night? This heated throw has six heat settings, and an eight hour auto shut-off. Link in our profile.",
+ "approved_by": "Ian in chat 2027-01-01: yes post the heated throw video and pin"
+}
